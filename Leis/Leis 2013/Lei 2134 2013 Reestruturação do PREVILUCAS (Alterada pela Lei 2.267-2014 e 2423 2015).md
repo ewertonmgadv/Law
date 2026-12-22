@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2134 2013 Reestruturação do PREVILUCAS (
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2134 2013 Reestruturação do PREVILUCAS (Alterada pela Lei 2.267-2014 e 2423 2015) - imagens"
 ---
 # Lei 2134 2013 Reestruturação do PREVILUCAS (Alterada pela Lei 2.267-2014 e 2423 2015)
 
@@ -2376,3 +2378,9 @@ Responsável pelo lançamento dos Créditos a Receber.
 | * ~~Exerce a direção dos trabalhos do setor que lhe está subordinado;~~ * ~~Executa serviços de suporte administrativo nas diversas atividades do Previlucas, relativas às rotinas administrativas e fluxo normal de tarefas do órgão;~~ * ~~Executa serviços de apoio ao recebimento, conferência do cadastramento previdenciário, controle de entrada e saída de materiais no almoxarifado, efetuando registros, preenchendo formulários, atendendo solicitações a fim de suprir as diversas áreas Previdenciárias de acordo com as orientações recebidas do superior imediato;~~ * ~~Acompanha e executa as rotinas dos processos previdenciários da elaboração aos pagamentos dos mesmos;~~ * ~~Promove por todos os meios ao seu alcance o aperfeiçoamento dos serviços sob sua direção;~~ * ~~Distribui as tarefas, orienta e fiscaliza a sua execução;~~ * ~~Executa outras tarefas correlatas que lhe forem determinadas pelo superior imediato;~~ * ~~Zela pela qualidade dos serviços e pelo bom funcionamento do órgão;~~ * ~~Zela por todos os equipamentos e materiais permanentes e de consumo, com vista a sua preservação, rendimento e economia, responsabilizando-se pelos mesmos.~~ |
 
 (Alterado pela Lei nº 2423 de 05 de maio de 2015)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2134 2013 Reestruturação do PREVILUCAS (Alterada pela Lei 2.267-2014 e 2423 2015) - imagens/`:
+
+![Lei 2134 2013 Reestruturação do PREVILUCAS (Alterada pela Lei 2.267-2014 e 2423 2015) – imagem 1](Lei%202134%202013%20Reestrutura%C3%A7%C3%A3o%20do%20PREVILUCAS%20%28Alterada%20pela%20Lei%202.267-2014%20e%202423%202015%29%20-%20imagens/imagem-01.jpg)

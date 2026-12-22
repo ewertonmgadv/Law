@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2629 2017-Termo Superintendência Regional
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 2017/Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego - imagens"
 ---
 # Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego
 
@@ -35,3 +37,14 @@ Lucas do Rio Verde, Estado de Mato Grosso, 28 de março de 2017.
 **FLORI LUIZ BINOTTI**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego - imagens/`:
+
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 1](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-01.jpg)
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 2](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-02.jpg)
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 3](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-03.jpg)
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 4](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-04.jpg)
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 5](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-05.jpg)
+![Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego – imagem 6](Lei%202629%202017-Termo%20Superintend%C3%AAncia%20Regional%20do%20Trabalho%20e%20Emprego%20-%20imagens/imagem-06.jpg)

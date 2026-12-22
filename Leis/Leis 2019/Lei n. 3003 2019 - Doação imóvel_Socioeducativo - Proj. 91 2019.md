@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 3003 2019 - Doação imóvel_Socioeduca
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2019/Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 - imagens"
 ---
 # Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019
 
@@ -42,3 +44,12 @@ Lucas do Rio Verde, 04 de dezembro de 2019.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 - imagens/`:
+
+![Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 – imagem 1](Lei%20n.%203003%202019%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel_Socioeducativo%20-%20Proj.%2091%202019%20-%20imagens/imagem-01.jpg)
+![Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 – imagem 2](Lei%20n.%203003%202019%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel_Socioeducativo%20-%20Proj.%2091%202019%20-%20imagens/imagem-02.jpg)
+![Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 – imagem 3](Lei%20n.%203003%202019%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel_Socioeducativo%20-%20Proj.%2091%202019%20-%20imagens/imagem-03.jpg)
+![Lei n. 3003 2019 - Doação imóvel_Socioeducativo - Proj. 91 2019 – imagem 4](Lei%20n.%203003%202019%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel_Socioeducativo%20-%20Proj.%2091%202019%20-%20imagens/imagem-04.jpg)

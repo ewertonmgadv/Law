@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2010/LDO-20-08-2010/04Anexo_I_Rela02_CAPA-LDO_I_02 - imagens"
 ---
 # 04Anexo_I_Rela02_CAPA-LDO_I_02
 
@@ -19,3 +21,9 @@ LDO
 ANEXO I
 
 RELATÓRIO IH
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `04Anexo_I_Rela02_CAPA-LDO_I_02 - imagens/`:
+
+![04Anexo_I_Rela02_CAPA-LDO_I_02 – imagem 1](04Anexo_I_Rela02_CAPA-LDO_I_02%20-%20imagens/pagina-001.jpg)

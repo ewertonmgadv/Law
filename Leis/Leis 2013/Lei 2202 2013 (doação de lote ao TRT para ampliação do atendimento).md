@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2202 2013 (doação de lote ao TRT para am
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2202 2013 (doação de lote ao TRT para ampliação do atendimento) - imagens"
 ---
 # Lei 2202 2013 (doação de lote ao TRT para ampliação do atendimento)
 
@@ -38,3 +40,10 @@ Município de Lucas do Rio Verde/MT, 19 de dezembro de 2013.
 
 1. **MIGUEL VAZ RIBEIRO**
 2. **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2202 2013 (doação de lote ao TRT para ampliação do atendimento) - imagens/`:
+
+![Lei 2202 2013 (doação de lote ao TRT para ampliação do atendimento) – imagem 1](Lei%202202%202013%20%28doa%C3%A7%C3%A3o%20de%20lote%20ao%20TRT%20para%20amplia%C3%A7%C3%A3o%20do%20atendimento%29%20-%20imagens/imagem-01.jpg)
+![Lei 2202 2013 (doação de lote ao TRT para ampliação do atendimento) – imagem 2](Lei%202202%202013%20%28doa%C3%A7%C3%A3o%20de%20lote%20ao%20TRT%20para%20amplia%C3%A7%C3%A3o%20do%20atendimento%29%20-%20imagens/imagem-02.jpg)

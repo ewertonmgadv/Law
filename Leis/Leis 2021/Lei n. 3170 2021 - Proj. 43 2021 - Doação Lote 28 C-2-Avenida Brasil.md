@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3170 2021 - Proj. 43 2021 - Doação Lo
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2021/Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil - imagens"
 ---
 # Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil
 
@@ -57,3 +59,16 @@ Lucas do Rio Verde-MT, 19 de maio de 2021
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil - imagens/`:
+
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 1](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-01.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 2](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-02.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 3](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-03.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 4](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-04.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 5](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-05.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 6](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-06.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 7](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-07.jpg)
+![Lei n. 3170 2021 - Proj. 43 2021 - Doação Lote 28 C-2-Avenida Brasil – imagem 8](Lei%20n.%203170%202021%20-%20Proj.%2043%202021%20-%20Doa%C3%A7%C3%A3o%20Lote%2028%20C-2-Avenida%20Brasil%20-%20imagens/imagem-08.jpg)

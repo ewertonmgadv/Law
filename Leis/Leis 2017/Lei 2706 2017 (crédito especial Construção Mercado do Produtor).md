@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2706 2017 (crédito especial Construção 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2017/Lei 2706 2017 (crédito especial Construção Mercado do Produtor) - imagens"
 ---
 # Lei 2706 2017 (crédito especial Construção Mercado do Produtor)
 
@@ -90,3 +92,10 @@ Lucas do Verde-MT, 25 de outubro de 2017.
 | 1 | 20- AGRICULTURA | 334 – FOMENTO AO TRABALHO | 0602- AGRONEGÓCIO FAMILIAR | 1112 – CONSTRUÇÃO DO MERCADO DO PRODUTOR | 1112 – CONSTRUÇÃO DO MERCADO DO PRODUTOR | REALIZAR A CONSTRUÇÃO DO MERCADO DO PRODUTOR |  |  |  | 448.727,73 |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – CONTRATO DE REPASSE Nº 841306/2016/MAPA/CAIXA**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2706 2017 (crédito especial Construção Mercado do Produtor) - imagens/`:
+
+![Lei 2706 2017 (crédito especial Construção Mercado do Produtor) – imagem 1](Lei%202706%202017%20%28cr%C3%A9dito%20especial%20Constru%C3%A7%C3%A3o%20Mercado%20do%20Produtor%29%20-%20imagens/imagem-01.jpg)
+![Lei 2706 2017 (crédito especial Construção Mercado do Produtor) – imagem 2](Lei%202706%202017%20%28cr%C3%A9dito%20especial%20Constru%C3%A7%C3%A3o%20Mercado%20do%20Produtor%29%20-%20imagens/imagem-02.jpg)

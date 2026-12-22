@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4029 2026-PL 97 2026 - Autoriza a Desmembr
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2026/Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS - imagens"
 ---
 # Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS
 
@@ -49,3 +51,10 @@ Lucas do Rio Verde – MT, 08 de dezembro de 2026.
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS - imagens/`:
+
+![Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS – imagem 1](Lei%204029%202026-PL%2097%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Alterar%20Destina%C3%A7%C3%A3o%20-%20SAAE%20-%20Vival%20dos%20IP%C3%8AS%20-%20imagens/imagem-01.jpg)
+![Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS – imagem 2](Lei%204029%202026-PL%2097%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Alterar%20Destina%C3%A7%C3%A3o%20-%20SAAE%20-%20Vival%20dos%20IP%C3%8AS%20-%20imagens/imagem-02.jpg)

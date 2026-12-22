@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2147 2013 (ceder área a Associação dos 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2013/Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) - imagens"
 ---
 # Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI)
 
@@ -49,3 +51,13 @@ Município de Lucas do Rio Verde, 21 de agosto de 2013.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) - imagens/`:
+
+![Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) – imagem 1](Lei%202147%202013%20%28ceder%20%C3%A1rea%20a%20Associa%C3%A7%C3%A3o%20dos%20Colaboradores%20do%20SICREDI%29%20-%20imagens/imagem-01.jpg)
+![Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) – imagem 2](Lei%202147%202013%20%28ceder%20%C3%A1rea%20a%20Associa%C3%A7%C3%A3o%20dos%20Colaboradores%20do%20SICREDI%29%20-%20imagens/imagem-02.jpg)
+![Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) – imagem 3](Lei%202147%202013%20%28ceder%20%C3%A1rea%20a%20Associa%C3%A7%C3%A3o%20dos%20Colaboradores%20do%20SICREDI%29%20-%20imagens/imagem-03.jpg)
+![Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) – imagem 4](Lei%202147%202013%20%28ceder%20%C3%A1rea%20a%20Associa%C3%A7%C3%A3o%20dos%20Colaboradores%20do%20SICREDI%29%20-%20imagens/imagem-04.jpg)
+![Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI) – imagem 5](Lei%202147%202013%20%28ceder%20%C3%A1rea%20a%20Associa%C3%A7%C3%A3o%20dos%20Colaboradores%20do%20SICREDI%29%20-%20imagens/imagem-05.jpg)

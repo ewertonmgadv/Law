@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3239 2021-Proj. 101 2021 - doação e a
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2021/Lei n. 3239 2021-Proj. 101 2021 - doação e afetação-BDR - imagens"
 ---
 # Lei n. 3239 2021-Proj. 101 2021 - doação e afetação-BDR
 
@@ -46,3 +48,10 @@ Lucas do Rio Verde-MT, 24 de setembro de 2021.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3239 2021-Proj. 101 2021 - doação e afetação-BDR - imagens/`:
+
+![Lei n. 3239 2021-Proj. 101 2021 - doação e afetação-BDR – imagem 1](Lei%20n.%203239%202021-Proj.%20101%202021%20-%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-BDR%20-%20imagens/imagem-01.jpg)
+![Lei n. 3239 2021-Proj. 101 2021 - doação e afetação-BDR – imagem 2](Lei%20n.%203239%202021-Proj.%20101%202021%20-%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-BDR%20-%20imagens/imagem-02.jpg)

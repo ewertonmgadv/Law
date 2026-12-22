@@ -11,6 +11,8 @@ paginas: 30
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 30
+pasta_imagens: "Leis/Leis 2014/LEI N. 2312.2014 (afetação sergipe) Vera- anexo - imagens"
 ---
 # LEI N. 2312.2014 (afetação sergipe) Vera- anexo
 
@@ -1286,3 +1288,38 @@ Rômulo César de Lima Matos = AS
 Arquiteto e Urb. CAU A49784-3 Departananto e do ver.
 
 Munigiçro de tome
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2312.2014 (afetação sergipe) Vera- anexo - imagens/`:
+
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 1](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-001.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 2](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-002.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 3](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-003.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 4](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-004.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 5](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-005.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 6](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-006.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 7](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-007.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 8](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-008.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 9](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-009.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 10](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-010.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 11](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-011.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 12](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-012.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 13](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-013.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 14](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-014.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 15](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-015.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 16](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-016.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 17](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-017.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 18](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-018.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 19](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-019.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 20](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-020.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 21](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-021.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 22](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-022.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 23](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-023.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 24](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-024.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 25](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-025.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 26](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-026.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 27](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-027.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 28](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-028.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 29](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-029.jpg)
+![LEI N. 2312.2014 (afetação sergipe) Vera- anexo – imagem 30](LEI%20N.%202312.2014%20%28afeta%C3%A7%C3%A3o%20sergipe%29%20Vera-%20anexo%20-%20imagens/pagina-030.jpg)

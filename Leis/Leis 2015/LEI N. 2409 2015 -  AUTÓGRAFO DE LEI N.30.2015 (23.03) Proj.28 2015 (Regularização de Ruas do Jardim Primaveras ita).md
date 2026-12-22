@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 12
+pasta_imagens: "Leis/Leis 2015/LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) - imagens"
 ---
 # LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita)
 
@@ -67,3 +69,20 @@ Lucas do Rio Verde – MT, 24 de março de 2015.
 **ANEXO V**
 
 **ANEXO VI**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) - imagens/`:
+
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 1](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 2](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 3](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 4](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 5](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 6](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-06.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 7](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-07.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 8](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-08.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 9](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-09.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 10](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-10.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 11](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-11.jpg)
+![LEI N. 2409 2015 -  AUTÓGRAFO DE LEI N.30.2015 (23.03) Proj.28 2015 (Regularização de Ruas do Jardim Primaveras ita) – imagem 12](LEI%20N.%202409%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.30.2015%20%2823.03%29%20Proj.28%202015%20%28Regulariza%C3%A7%C3%A3o%20de%20Ruas%20do%20Jardim%20Primaveras%20ita%29%20-%20imagens/imagem-12.jpg)

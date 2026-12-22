@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3993 2026-PL 61 2026 - Desafetação Anel 
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2026/Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos - imagens"
 ---
 # Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos
 
@@ -51,3 +53,11 @@ Lucas do Rio Verde – MT, 23 de setembro de 2026.
 **ANEXO III**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos - imagens/`:
+
+![Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos – imagem 1](Lei%203993%202026-PL%2061%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20P%C3%A1tio%20de%20Recolhimento%20de%20Ve%C3%ADculos%20-%20imagens/imagem-01.jpg)
+![Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos – imagem 2](Lei%203993%202026-PL%2061%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20P%C3%A1tio%20de%20Recolhimento%20de%20Ve%C3%ADculos%20-%20imagens/imagem-02.jpg)
+![Lei 3993 2026-PL 61 2026 - Desafetação Anel Viário - Pátio de Recolhimento de Veículos – imagem 3](Lei%203993%202026-PL%2061%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20P%C3%A1tio%20de%20Recolhimento%20de%20Ve%C3%ADculos%20-%20imagens/imagem-03.jpg)

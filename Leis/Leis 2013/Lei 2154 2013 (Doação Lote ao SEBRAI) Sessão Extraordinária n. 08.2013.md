@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2154 2013 (Doação Lote ao SEBRAI) Sessã
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2154 2013 (Doação Lote ao SEBRAI) Sessão Extraordinária n. 08.2013 - imagens"
 ---
 # Lei 2154 2013 (Doação Lote ao SEBRAI) Sessão Extraordinária n. 08.2013
 
@@ -39,3 +41,10 @@ Município de Lucas do Rio Verde/MT, 25 de setembro de 2013.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2154 2013 (Doação Lote ao SEBRAI) Sessão Extraordinária n. 08.2013 - imagens/`:
+
+![Lei 2154 2013 (Doação Lote ao SEBRAI) Sessão Extraordinária n. 08.2013 – imagem 1](Lei%202154%202013%20%28Doa%C3%A7%C3%A3o%20Lote%20ao%20SEBRAI%29%20Sess%C3%A3o%20Extraordin%C3%A1ria%20n.%2008.2013%20-%20imagens/imagem-01.jpg)
+![Lei 2154 2013 (Doação Lote ao SEBRAI) Sessão Extraordinária n. 08.2013 – imagem 2](Lei%202154%202013%20%28Doa%C3%A7%C3%A3o%20Lote%20ao%20SEBRAI%29%20Sess%C3%A3o%20Extraordin%C3%A1ria%20n.%2008.2013%20-%20imagens/imagem-02.jpg)

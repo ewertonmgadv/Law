@@ -11,6 +11,8 @@ paginas: 23
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 23
+pasta_imagens: "Leis/Leis 2021/Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI - imagens"
 ---
 # Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI
 
@@ -1030,3 +1032,31 @@ Loteamento Jaime Seiti Fujii II, até a divisa com a Rua L2.
 Lucas do Rio Verde-MT, Abril de 2021.
 
 CAU A160822-3
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI - imagens/`:
+
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 1](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-001.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 2](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-002.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 3](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-003.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 4](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-004.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 5](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-005.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 6](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-006.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 7](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-007.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 8](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-008.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 9](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-009.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 10](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-010.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 11](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-011.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 12](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-012.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 13](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-013.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 14](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-014.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 15](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-015.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 16](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-016.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 17](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-017.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 18](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-018.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 19](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-019.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 20](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-020.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 21](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-021.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 22](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-022.jpg)
+![Lei n. 3234 2021-Proj. 90 2021 -ANEXOS- unificação-desmembramento-afetação-Fujii VI – imagem 23](Lei%20n.%203234%202021-Proj.%2090%202021%20-ANEXOS-%20unifica%C3%A7%C3%A3o-desmembramento-afeta%C3%A7%C3%A3o-Fujii%20VI%20-%20imagens/pagina-023.jpg)

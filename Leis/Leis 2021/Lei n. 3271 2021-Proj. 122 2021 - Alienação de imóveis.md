@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3271 2021-Proj. 122 2021 - Alienação 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 28
+pasta_imagens: "Leis/Leis 2021/Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis - imagens"
 ---
 # Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis
 
@@ -206,3 +208,36 @@ Lucas do Rio Verde-MT, 18 de novembro de 2021.
 **ANEXO – XXVIII**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis - imagens/`:
+
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 1](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-01.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 2](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-02.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 3](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-03.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 4](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-04.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 5](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-05.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 6](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-06.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 7](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-07.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 8](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-08.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 9](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-09.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 10](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-10.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 11](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-11.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 12](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-12.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 13](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-13.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 14](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-14.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 15](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-15.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 16](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-16.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 17](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-17.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 18](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-18.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 19](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-19.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 20](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-20.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 21](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-21.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 22](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-22.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 23](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-23.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 24](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-24.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 25](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-25.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 26](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-26.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 27](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-27.jpg)
+![Lei n. 3271 2021-Proj. 122 2021 - Alienação de imóveis – imagem 28](Lei%20n.%203271%202021-Proj.%20122%202021%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20imagens/imagem-28.jpg)

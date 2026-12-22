@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.2015 (07.12) - Proj. 100 2015 imprensa  imovel Cessão de Imóvel Público de 8 - imagens"
 ---
 # LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.2015 (07.12) - Proj. 100 2015 imprensa  imovel Cessão de Imóvel Público de 8
 
@@ -47,3 +49,10 @@ Lucas do Rio Verde - MT, 10 de dezembro de 2015.
 **Prefeito Municipal**
 
 **MAPA LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.2015 (07.12) - Proj. 100 2015 imprensa  imovel Cessão de Imóvel Público de 8 - imagens/`:
+
+![LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.2015 (07.12) - Proj. 100 2015 imprensa  imovel Cessão de Imóvel Público de 8 – imagem 1](LEI%20N.%202496%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20119.2015%20%2807.12%29%20-%20Proj.%20100%202015%20imprensa%20%20imovel%20Cess%C3%A3o%20de%20Im%C3%B3vel%20P%C3%BAblico%20de%208%20-%20imagens/imagem-01.jpg)
+![LEI N. 2496 2015 - AUTÓGRAFO DE LEI N. 119.2015 (07.12) - Proj. 100 2015 imprensa  imovel Cessão de Imóvel Público de 8 – imagem 2](LEI%20N.%202496%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20119.2015%20%2807.12%29%20-%20Proj.%20100%202015%20imprensa%20%20imovel%20Cess%C3%A3o%20de%20Im%C3%B3vel%20P%C3%BAblico%20de%208%20-%20imagens/imagem-02.jpg)

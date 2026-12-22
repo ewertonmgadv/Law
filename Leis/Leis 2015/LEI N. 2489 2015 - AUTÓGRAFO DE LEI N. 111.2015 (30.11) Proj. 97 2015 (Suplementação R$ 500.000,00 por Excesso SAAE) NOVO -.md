@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 (Suplementação R$ 500.000,00 por Excesso SAAE) NOVO - - imagens"
 ---
 # LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 (Suplementação R$ 500.000,00 por Excesso SAAE) NOVO -
 
@@ -102,3 +104,9 @@ Lucas do Rio Verde – MT, 02 de dezembro de 2015.
 | 6 | 17 - SANEAMENTO | 512 - SANEAMENTO BASICO URBANO | 1302 – H2O PARA TODOS | 2016 - MANUTENÇÃO DO SETOR DA AGUA | 2016 - MANUTENÇÃO DO SETOR DA AGUA | 2016 - MANUTENÇÃO DO SETOR DA AGUA |  | 53.500,00 |  |  |
 | 7 | 17 - SANEAMENTO | 512 - SANEAMENTO BASICO URBANO | 1304 – SANEAMENTO – CIDADE LIMPA | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | MANTER O SETOR DE RESÍDUOS SÓLIDOS |  | 218.500,00 |  | 7 |
 | 8 | 17 - SANEAMENTO | 512 - SANEAMENTO BASICO URBANO | 1304 – SANEAMENTO – CIDADE LIMPA | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | MANTER O SETOR DE RESÍDUOS SÓLIDOS |  | 52.000,00 |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 (Suplementação R$ 500.000,00 por Excesso SAAE) NOVO - - imagens/`:
+
+![LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 (Suplementação R$ 500.000,00 por Excesso SAAE) NOVO - – imagem 1](LEI%20N.%202489%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20111.2015%20%2830.11%29%20Proj.%2097%202015%20%28Suplementa%C3%A7%C3%A3o%20R%24%20500.000%2C00%20por%20Excesso%20SAAE%29%20NOVO%20-%20-%20imagens/imagem-01.jpg)

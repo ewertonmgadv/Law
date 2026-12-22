@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2035 2012 (Denomina Vias do Loteamento Maf
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2012/Lei 2035 2012 (Denomina Vias do Loteamento Mafini) - imagens"
 ---
 # Lei 2035 2012 (Denomina Vias do Loteamento Mafini)
 
@@ -70,3 +72,10 @@ Lucas do Rio Verde, 30 de abril de 2012.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2035 2012 (Denomina Vias do Loteamento Mafini) - imagens/`:
+
+![Lei 2035 2012 (Denomina Vias do Loteamento Mafini) – imagem 1](Lei%202035%202012%20%28Denomina%20Vias%20do%20Loteamento%20Mafini%29%20-%20imagens/imagem-01.jpg)
+![Lei 2035 2012 (Denomina Vias do Loteamento Mafini) – imagem 2](Lei%202035%202012%20%28Denomina%20Vias%20do%20Loteamento%20Mafini%29%20-%20imagens/imagem-02.jpg)

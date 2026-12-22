@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2152 2013 (Retifica lotes do entorno do C�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 9
+pasta_imagens: "Leis/Leis 2013/Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) - imagens"
 ---
 # Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas)
 
@@ -39,3 +41,17 @@ Município de Lucas do Rio Verde/MT, 11 de setembro de 2013.
 **OTAVIANO OLAVO PIVETA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) - imagens/`:
+
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 1](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-01.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 2](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-02.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 3](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-03.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 4](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-04.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 5](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-05.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 6](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-06.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 7](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-07.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 8](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-08.jpg)
+![Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas) – imagem 9](Lei%202152%202013%20%28Retifica%20lotes%20do%20entorno%20do%20C%C3%B3rrego%20Lucas%29%20-%20imagens/imagem-09.jpg)

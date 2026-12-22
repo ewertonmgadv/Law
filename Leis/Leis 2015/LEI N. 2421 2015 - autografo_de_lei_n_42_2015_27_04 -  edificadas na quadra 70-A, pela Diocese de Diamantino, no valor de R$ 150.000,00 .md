@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2421 2015 - autografo_de_lei_n_42_2015_
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2015/LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00  - imagens"
 ---
 # LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00 
 
@@ -98,3 +100,11 @@ Lucas do Rio Verde – MT, 29 de abril de 2015.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUB-FUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 13- CULTURA | 122 –  ADMINISTRA-  ÇÃO GERAL | 1501 – GESTÃO INTEGRADA DE PRESERVAÇÃO DO PATRIMÔNIO CULTURAL, HISTÓRICO E ARTÍSTICO LUVERDENSE | 2714 –  MANUTENÇÃO DO DEPARTAMENTO DE CULTURA | 2714 –  MANUTENÇÃO DO DEPARTAMENTO DE CULTURA | AQUISIÇÃO PRÉDIO EDIFICADO NA QUADRA 70-A, PARA FINS CULTURAIS |  | 150.000,00 |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00  - imagens/`:
+
+![LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00  – imagem 1](LEI%20N.%202421%202015%20-%20autografo_de_lei_n_42_2015_27_04%20-%20%20edificadas%20na%20quadra%2070-A%2C%20pela%20Diocese%20de%20Diamantino%2C%20no%20valor%20de%20R%24%20150.000%2C00%20%20-%20imagens/imagem-01.jpg)
+![LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00  – imagem 2](LEI%20N.%202421%202015%20-%20autografo_de_lei_n_42_2015_27_04%20-%20%20edificadas%20na%20quadra%2070-A%2C%20pela%20Diocese%20de%20Diamantino%2C%20no%20valor%20de%20R%24%20150.000%2C00%20%20-%20imagens/imagem-02.jpg)
+![LEI N. 2421 2015 - autografo_de_lei_n_42_2015_27_04 -  edificadas na quadra 70-A, pela Diocese de Diamantino, no valor de R$ 150.000,00  – imagem 3](LEI%20N.%202421%202015%20-%20autografo_de_lei_n_42_2015_27_04%20-%20%20edificadas%20na%20quadra%2070-A%2C%20pela%20Diocese%20de%20Diamantino%2C%20no%20valor%20de%20R%24%20150.000%2C00%20%20-%20imagens/imagem-03.jpg)

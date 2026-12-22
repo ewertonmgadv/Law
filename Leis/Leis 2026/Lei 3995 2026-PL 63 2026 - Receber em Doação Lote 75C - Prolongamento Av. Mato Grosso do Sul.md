@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3995 2026-PL 63 2026 - Receber em Doação
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2026/Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento Av. Mato Grosso do Sul - imagens"
 ---
 # Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento Av. Mato Grosso do Sul
 
@@ -41,3 +43,9 @@ Lucas do Rio Verde – MT, 23 de setembro de 2026.
 *Projeto de Lei nº 63/2026*
 
 Anexo Único
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento Av. Mato Grosso do Sul - imagens/`:
+
+![Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento Av. Mato Grosso do Sul – imagem 1](Lei%203995%202026-PL%2063%202026%20-%20Receber%20em%20Doa%C3%A7%C3%A3o%20Lote%2075C%20-%20Prolongamento%20Av.%20Mato%20Grosso%20do%20Sul%20-%20imagens/imagem-01.jpg)

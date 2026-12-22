@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3436 2022-Proj. 101 2022 - Alteração 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 2022/Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI - imagens"
 ---
 # Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI
 
@@ -67,3 +69,14 @@ ANEXO IV
 ANEXO V
 
 ANEXO VI
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI - imagens/`:
+
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 1](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-01.jpg)
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 2](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-02.jpg)
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 3](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-03.jpg)
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 4](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-04.jpg)
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 5](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-05.jpg)
+![Lei n. 3436 2022-Proj. 101 2022 - Alteração de imóveis-Loteamento Industrial VI – imagem 6](Lei%20n.%203436%202022-Proj.%20101%202022%20-%20Altera%C3%A7%C3%A3o%20de%20im%C3%B3veis-Loteamento%20Industrial%20VI%20-%20imagens/imagem-06.jpg)

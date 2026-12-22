@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3338 2022-Proj. 20 2022 - Termo de Coop
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2022/Lei n. 3338 2022-Proj. 20 2022 - Termo de Cooperação Instituto Ayrton Senna - imagens"
 ---
 # Lei n. 3338 2022-Proj. 20 2022 - Termo de Cooperação Instituto Ayrton Senna
 
@@ -419,3 +421,10 @@ CPF: CPF:
 1. https://www.unicef.org/brazil/comunicados-de-imprensa/criancas-de-6-10-anos-sao-mais-afetadas-pela-exclusao-escolar-na-pandemia [↑](#footnote-ref-2)
 2. https://www.unicef.org/brazil/comunicados-de-imprensa/criancas-de-6-10-anos-sao-mais-afetadas-pela-exclusao-escolar-na-pandemia [↑](#footnote-ref-3)
 3. https://www.educacao.sp.gov.br/estudantes-dos-anos-iniciais-tiveram-regressao-na-aprendizagem-durante-pandemia-mostra-avaliacao/ [↑](#footnote-ref-4)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3338 2022-Proj. 20 2022 - Termo de Cooperação Instituto Ayrton Senna - imagens/`:
+
+![Lei n. 3338 2022-Proj. 20 2022 - Termo de Cooperação Instituto Ayrton Senna – imagem 1](Lei%20n.%203338%202022-Proj.%2020%202022%20-%20Termo%20de%20Coopera%C3%A7%C3%A3o%20Instituto%20Ayrton%20Senna%20-%20imagens/imagem-01.jpg)
+![Lei n. 3338 2022-Proj. 20 2022 - Termo de Cooperação Instituto Ayrton Senna – imagem 2](Lei%20n.%203338%202022-Proj.%2020%202022%20-%20Termo%20de%20Coopera%C3%A7%C3%A3o%20Instituto%20Ayrton%20Senna%20-%20imagens/imagem-02.jpg)

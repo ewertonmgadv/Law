@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 14 2423 15 2460 15 2538 16) - imagens"
 ---
 # Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 14 2423 15 2460 15 2538 16)
 
@@ -2734,3 +2736,10 @@ Zela por todos os equipamentos e materiais permanentes e de consumo, com vista a
 * Responsável pela solicitação das guias de IRRF (das empresas e das folhas de pagamento)
 * Responsável pelo cadastramento do Acompanhamento dos Contratos no sistema SAD.
 * Responsável pelo lançamento dos Créditos a Receber.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 14 2423 15 2460 15 2538 16) - imagens/`:
+
+![Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 14 2423 15 2460 15 2538 16) – imagem 1](Lei%202134%202013%20Rees%20%20PREVILUCAS%20%28Alt%20Lei%202.267%2014%202423%2015%202460%2015%202538%2016%29%20-%20imagens/imagem-01.jpg)
+![Lei 2134 2013 Rees  PREVILUCAS (Alt Lei 2.267 14 2423 15 2460 15 2538 16) – imagem 2](Lei%202134%202013%20Rees%20%20PREVILUCAS%20%28Alt%20Lei%202.267%2014%202423%2015%202460%2015%202538%2016%29%20-%20imagens/imagem-02.jpg)

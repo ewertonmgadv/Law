@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3108 2020 - Superavit SAAE 445.000-Proj
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2020/Lei n. 3108 2020 - Superavit SAAE 445.000-Proj 69 2020 - imagens"
 ---
 # Lei n. 3108 2020 - Superavit SAAE 445.000-Proj 69 2020
 
@@ -91,3 +93,9 @@ Lucas do Rio Verde-MT, 16 de outubro de 2020.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3108 2020 - Superavit SAAE 445.000-Proj 69 2020 - imagens/`:
+
+![Lei n. 3108 2020 - Superavit SAAE 445.000-Proj 69 2020 – imagem 1](Lei%20n.%203108%202020%20-%20Superavit%20SAAE%20445.000-Proj%2069%202020%20-%20imagens/imagem-01.jpg)

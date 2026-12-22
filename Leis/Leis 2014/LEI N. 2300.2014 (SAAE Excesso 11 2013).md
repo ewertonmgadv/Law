@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2300.2014 (SAAE Excesso 11 2013).docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2300.2014 (SAAE Excesso 11 2013) - imagens"
 ---
 # LEI N. 2300.2014 (SAAE Excesso 11 2013)
 
@@ -219,3 +221,10 @@ Lucas do Rio Verde/MT, 08 de julho de 2014.
 |  |
 
 **ANEXO V – CÁLCULO PREVISÃO DE EXCESSO DE ARRECADAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2300.2014 (SAAE Excesso 11 2013) - imagens/`:
+
+![LEI N. 2300.2014 (SAAE Excesso 11 2013) – imagem 1](LEI%20N.%202300.2014%20%28SAAE%20Excesso%2011%202013%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2300.2014 (SAAE Excesso 11 2013) – imagem 2](LEI%20N.%202300.2014%20%28SAAE%20Excesso%2011%202013%29%20-%20imagens/imagem-02.jpg)

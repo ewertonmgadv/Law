@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2499 2015 - AUTÓGRAFO DE LEI N. 122.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2499 2015 - AUTÓGRAFO DE LEI N. 122.2015 (07.12) - Proj. 107 2015 CESSÃO DE ÁREA DE 1.019,67 M2 A Seicho-No-Ie n - imagens"
 ---
 # LEI N. 2499 2015 - AUTÓGRAFO DE LEI N. 122.2015 (07.12) - Proj. 107 2015 CESSÃO DE ÁREA DE 1.019,67 M2 A Seicho-No-Ie n
 
@@ -47,3 +49,9 @@ Lucas do Rio Verde - MT, 10 de dezembro de 2015.
 **Prefeito Municipal**
 
 **MAPA DE LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2499 2015 - AUTÓGRAFO DE LEI N. 122.2015 (07.12) - Proj. 107 2015 CESSÃO DE ÁREA DE 1.019,67 M2 A Seicho-No-Ie n - imagens/`:
+
+![LEI N. 2499 2015 - AUTÓGRAFO DE LEI N. 122.2015 (07.12) - Proj. 107 2015 CESSÃO DE ÁREA DE 1.019,67 M2 A Seicho-No-Ie n – imagem 1](LEI%20N.%202499%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20122.2015%20%2807.12%29%20-%20Proj.%20107%202015%20CESS%C3%83O%20DE%20%C3%81REA%20DE%201.019%2C67%20M2%20A%20Seicho-No-Ie%20n%20-%20imagens/imagem-01.jpg)

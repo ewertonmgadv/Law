@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2041 2012 (desafetar e afetar Rua K e Av. 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2012/Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) - imagens"
 ---
 # Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara)
 
@@ -36,3 +38,12 @@ Lucas do Rio Verde, 17 de maio de 2012.
 **JOCI PICCINI**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) - imagens/`:
+
+![Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) – imagem 1](Lei%202041%202012%20%28desafetar%20e%20afetar%20Rua%20K%20e%20Av.%20B%20-%20Itambiquara%29%20-%20imagens/imagem-01.jpg)
+![Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) – imagem 2](Lei%202041%202012%20%28desafetar%20e%20afetar%20Rua%20K%20e%20Av.%20B%20-%20Itambiquara%29%20-%20imagens/imagem-02.jpg)
+![Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) – imagem 3](Lei%202041%202012%20%28desafetar%20e%20afetar%20Rua%20K%20e%20Av.%20B%20-%20Itambiquara%29%20-%20imagens/imagem-03.jpg)
+![Lei 2041 2012 (desafetar e afetar Rua K e Av. B - Itambiquara) – imagem 4](Lei%202041%202012%20%28desafetar%20e%20afetar%20Rua%20K%20e%20Av.%20B%20-%20Itambiquara%29%20-%20imagens/imagem-04.jpg)

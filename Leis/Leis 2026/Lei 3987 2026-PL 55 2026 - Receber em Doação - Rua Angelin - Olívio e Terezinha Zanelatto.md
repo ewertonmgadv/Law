@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3987 2026-PL 55 2026 - Receber em Doação
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2026/Lei 3987 2026-PL 55 2026 - Receber em Doação - Rua Angelin - Olívio e Terezinha Zanelatto - imagens"
 ---
 # Lei 3987 2026-PL 55 2026 - Receber em Doação - Rua Angelin - Olívio e Terezinha Zanelatto
 
@@ -43,3 +45,9 @@ Lucas do Rio Verde – MT, de 11 de setembro de 2026.
 **Anexo Único**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3987 2026-PL 55 2026 - Receber em Doação - Rua Angelin - Olívio e Terezinha Zanelatto - imagens/`:
+
+![Lei 3987 2026-PL 55 2026 - Receber em Doação - Rua Angelin - Olívio e Terezinha Zanelatto – imagem 1](Lei%203987%202026-PL%2055%202026%20-%20Receber%20em%20Doa%C3%A7%C3%A3o%20-%20Rua%20Angelin%20-%20Ol%C3%ADvio%20e%20Terezinha%20Zanelatto%20-%20imagens/imagem-01.jpg)

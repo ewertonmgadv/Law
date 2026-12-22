@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2699 2017 -(Suplem. por excesso Conv.- Qua
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 15
+pasta_imagens: "Leis/Leis 2017/Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) - imagens"
 ---
 # Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós)
 
@@ -82,3 +84,23 @@ Lucas do Verde-MT, 16 de outubro de 2017.
 | 1 | 12 - EDUCAÇÃO | 361 – ENSINO FUNDAMENTAL | 1004 – ENSINO FUNDAMENTAL, APRENDER COM QUALIDADE | 1013 – CONSTRUÇÃO/AMPLIAÇÃO DE ESCOLAS | 1013 – CONSTRUÇÃO/AMPLIAÇÃO DE ESCOLAS | CONSTRUIR/AMPLIAR ESCOLAS |  |  |  | 150.000,00 |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – TERMO DE CONVÊNIO Nº 1193-2017 ENTRE SECRETARIA DE ESTADO DE EDUCAÇÃO, ESPORTE E LAZER E A PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) - imagens/`:
+
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 1](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-01.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 2](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-02.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 3](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-03.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 4](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-04.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 5](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-05.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 6](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-06.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 7](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-07.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 8](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-08.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 9](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-09.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 10](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-10.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 11](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-11.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 12](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-12.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 13](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-13.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 14](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-14.jpg)
+![Lei 2699 2017 -(Suplem. por excesso Conv.- Quadra- Escola Eça de Queirós) – imagem 15](Lei%202699%202017%20-%28Suplem.%20por%20excesso%20Conv.-%20Quadra-%20Escola%20E%C3%A7a%20de%20Queir%C3%B3s%29%20-%20imagens/imagem-15.jpg)

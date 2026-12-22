@@ -8,6 +8,8 @@ arquivo_original: "Leis/Leis 2011/Lei 1983 2011 (Novo Loteamento Industrial).doc
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2011/Lei 1983 2011 (Novo Loteamento Industrial) - imagens"
 ---
 # Lei 1983 2011 (Novo Loteamento Industrial)
 
@@ -52,3 +54,16 @@ Lucas do Rio Verde, 14 de novembro 2011.
 ****
 
 **ANEXO II**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1983 2011 (Novo Loteamento Industrial) - imagens/`:
+
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 1](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-01.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 2](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-02.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 3](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-03.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 4](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-04.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 5](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-05.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 6](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-06.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 7](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-07.jpg)
+![Lei 1983 2011 (Novo Loteamento Industrial) – imagem 8](Lei%201983%202011%20%28Novo%20Loteamento%20Industrial%29%20-%20imagens/imagem-08.jpg)

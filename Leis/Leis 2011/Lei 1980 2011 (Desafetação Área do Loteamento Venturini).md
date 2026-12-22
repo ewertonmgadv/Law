@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2011/Lei 1980 2011 (Desafetação Área do Loteamen
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2011/Lei 1980 2011 (Desafetação Área do Loteamento Venturini) - imagens"
 ---
 # Lei 1980 2011 (Desafetação Área do Loteamento Venturini)
 
@@ -34,3 +36,11 @@ Lucas do Rio Verde, 03 de novembro 2011.
 **Prefeito Municipal**
 
 **MAPA DE LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1980 2011 (Desafetação Área do Loteamento Venturini) - imagens/`:
+
+![Lei 1980 2011 (Desafetação Área do Loteamento Venturini) – imagem 1](Lei%201980%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Venturini%29%20-%20imagens/imagem-01.jpg)
+![Lei 1980 2011 (Desafetação Área do Loteamento Venturini) – imagem 2](Lei%201980%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Venturini%29%20-%20imagens/imagem-02.jpg)
+![Lei 1980 2011 (Desafetação Área do Loteamento Venturini) – imagem 3](Lei%201980%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Venturini%29%20-%20imagens/imagem-03.jpg)

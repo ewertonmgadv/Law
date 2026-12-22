@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comod
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2014/LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson - imagens"
 ---
 # LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson
 
@@ -71,3 +73,12 @@ Lucas do Rio Verde - MT, \_\_ de \_\_\_\_\_\_\_\_\_ de 2014.
 **1)Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2)Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
 **CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson - imagens/`:
+
+![LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson – imagem 1](LEI%20N.%202375.2014%20%2812.12%29%20Proj.%20132%202014%20%28Comodato%20Casa%20Lar%29%20com%20Anexos%20Eberson%20-%20imagens/imagem-01.jpg)
+![LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson – imagem 2](LEI%20N.%202375.2014%20%2812.12%29%20Proj.%20132%202014%20%28Comodato%20Casa%20Lar%29%20com%20Anexos%20Eberson%20-%20imagens/imagem-02.jpg)
+![LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson – imagem 3](LEI%20N.%202375.2014%20%2812.12%29%20Proj.%20132%202014%20%28Comodato%20Casa%20Lar%29%20com%20Anexos%20Eberson%20-%20imagens/imagem-03.jpg)
+![LEI N. 2375.2014 (12.12) Proj. 132 2014 (Comodato Casa Lar) com Anexos Eberson – imagem 4](LEI%20N.%202375.2014%20%2812.12%29%20Proj.%20132%202014%20%28Comodato%20Casa%20Lar%29%20com%20Anexos%20Eberson%20-%20imagens/imagem-04.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese - imagens"
 ---
 # LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese
 
@@ -43,3 +45,10 @@ Lucas do Rio Verde - MT, 27 de agosto de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese - imagens/`:
+
+![LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese – imagem 1](LEI%20N.%202457%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2080.2015%20%2824.08%29%20Proj.%2068%20%202015%20-%20Rosa%20Mistica.doc%20%20lote%20II%2015.08-%20Diocese%20-%20imagens/imagem-01.jpg)
+![LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese – imagem 2](LEI%20N.%202457%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2080.2015%20%2824.08%29%20Proj.%2068%20%202015%20-%20Rosa%20Mistica.doc%20%20lote%20II%2015.08-%20Diocese%20-%20imagens/imagem-02.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3071 2020 - Autógrafo de Lei N. 52 - P
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2020/Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementação excesso para apoio financeiro da União aos entes que recebem FPM contrato de gestão) - imagens"
 ---
 # Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementação excesso para apoio financeiro da União aos entes que recebem FPM contrato de gestão)
 
@@ -84,3 +86,9 @@ Lucas do Rio Verde - MT, 01 de julho de 2020.
 **ANEXO IV**
 
 **MEDIDA PROVISÓRIA 938, DE 02/04/2020 E COMUNICADO APLIC TCE 16/20**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementação excesso para apoio financeiro da União aos entes que recebem FPM contrato de gestão) - imagens/`:
+
+![Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementação excesso para apoio financeiro da União aos entes que recebem FPM contrato de gestão) – imagem 1](Lei%20n.%203071%202020%20-%20Aut%C3%B3grafo%20de%20Lei%20N.%2052%20-%20Proj.%2044%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20para%20apoio%20financeiro%20da%20Uni%C3%A3o%20aos%20entes%20que%20recebem%20FPM%20contrato%20de%20gest%C3%A3o%29%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 3004 2019 - Alienação de imóveis - P
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 41
+pasta_imagens: "Leis/Leis 2019/Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 - imagens"
 ---
 # Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019
 
@@ -198,3 +200,49 @@ Lucas do Rio Verde-MT, 04 de dezembro de 2019.
 **ANEXO – XL**
 
 **ANEXO – XLI**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 - imagens/`:
+
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 1](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-01.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 2](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-02.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 3](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-03.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 4](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-04.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 5](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-05.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 6](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-06.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 7](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-07.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 8](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-08.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 9](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-09.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 10](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-10.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 11](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-11.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 12](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-12.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 13](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-13.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 14](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-14.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 15](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-15.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 16](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-16.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 17](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-17.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 18](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-18.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 19](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-19.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 20](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-20.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 21](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-21.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 22](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-22.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 23](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-23.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 24](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-24.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 25](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-25.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 26](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-26.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 27](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-27.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 28](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-28.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 29](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-29.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 30](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-30.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 31](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-31.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 32](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-32.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 33](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-33.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 34](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-34.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 35](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-35.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 36](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-36.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 37](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-37.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 38](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-38.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 39](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-39.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 40](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-40.jpg)
+![Lei n. 3004 2019 - Alienação de imóveis - Proj. 86 2019 – imagem 41](Lei%20n.%203004%202019%20-%20Aliena%C3%A7%C3%A3o%20de%20im%C3%B3veis%20-%20Proj.%2086%202019%20-%20imagens/imagem-41.jpg)

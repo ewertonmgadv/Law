@@ -1,0 +1,121 @@
+---
+titulo: "Dec. 3681 2017 - Abre crédito suplementar-58.193,71"
+tipo: "Decreto"
+numero: "3681"
+ano: 2017
+ementa: "Abre crédito suplementar e dá outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3681/d"
+arquivo_original: "Decretos/Decretos 2017/Dec. 3681 2017 - Abre crédito suplementar-58.193,71.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3681 2017 - Abre crédito suplementar-58.193,71
+
+**DECRETO N. 3.681, DE 06 DE NOVEMBRO DE 2017.**
+
+*Abre crédito suplementar e dá outras providências*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n. 2.599 de 28/11/2016.
+
+**DECRETA**
+
+**Art.1º** Fica aberto no Orçamento do Município um crédito suplementar no valor de R$58.193,71 (cinquenta e oito mil, cento e noventa e três reais e setenta e um centavos) para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO**
+
+MATERIAL DE CONSUMO
+
+02.03.10.04.122.0301.2031.0000.3.3.90.30.00.0100000000 1.500,00
+
+**SECRETARIA MUNICIPAL DE FINANÇAS**
+
+DIÁRIAS - CIVIL
+
+02.04.10.04.122.0401.2251.0000.3.3.90.14.00.0100000000 400,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+OBRIGAÇÕES PATRONAIS
+
+02.08.20.10.305.0802.2152.0000.3.1.91.13.00.0114160000 723,94
+
+OBRIGAÇÕES PATRONAIS
+
+02.08.20.10.301.0803.2135.0000.3.1.91.13.00.0114120000 5.000,00
+
+OBRIGAÇÕES PATRONAIS
+
+02.08.20.10.301.0803.2198.0000.3.1.91.13.00.0102000000 20.000,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.302.0804.2145.0000.3.3.90.39.00.0102000000 7.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇAO**
+
+MATERIAL DE CONSUMO
+
+02.10.10.12.361.1009.2085.0000.3.3.90.30.00.0130000000 23.069,77
+
+**SECRETARIA MUNICIPAL DE ESPORTE E LAZER**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.11.10.27.812.1103.2185.0000.3.3.90.39.00.0100000000 500,00
+
+**Art.2º** Para cumprimento do artigo anterior e de acordo com o art.43, parágrafo 1.º inciso III da Lei Federal n. 4.320/64 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO**
+
+MATERIAL DE CONSUMO
+
+02.03.10.04.128.0404.2009.0000.3.3.90.30.00.0100000000 -400,00
+
+MATERIAL DE CONSUMO
+
+02.03.30.04.122.0306.2192.0000.3.3.90.30.00.0100000000 -1.500,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+MATERIAL DE CONSUMO
+
+02.05.10.26.782.0505.2203.0000.3.3.90.30.00.0130000000 -23.069,77
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL
+
+02.08.20.10.301.0803.2135.0000.3.1.90.11.00.0114120000 -5.000,00
+
+VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL
+
+02.08.20.10.301.0803.2198.0000.3.1.90.11.00.0102000000 -20.000,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.302.0804.2119.0000.3.3.90.39.00.0102000000 -7.000,00
+
+OBRIGAÇÕES PATRONAIS
+
+02.08.20.10.305.0802.2152.0000.3.1.90.13.00.0114160000 -523,94
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.305.0802.2152.0000.3.3.90.39.00.0114160000 -200,00
+
+**SECRETARIA MUNICIPAL DE ESPORTE E LAZER**
+
+PASSAGENS E DESPESAS COM LOCOMOÇÃO
+
+02.11.10.27.812.1102.2170.0000.3.3.90.33.00.0100000000 -500,00
+
+**Art.3º** Este decreto entra em vigor da data de sua publicação.
+
+**Art.4º** Revogam-se as disposições em contrário.
+
+Lucas do Rio Verde-MT, 06 de novembro de 2017
+
+**FLORI LUIZ BINOTTI**
+
+**PREFEITO MUNICIPAL**

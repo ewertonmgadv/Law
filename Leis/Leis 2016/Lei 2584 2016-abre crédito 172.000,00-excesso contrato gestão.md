@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2584 2016-abre crédito 172.000,00-excesso
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2584 2016-abre crédito 172.000,00-excesso contrato gestão - imagens"
 ---
 # Lei 2584 2016-abre crédito 172.000,00-excesso contrato gestão
 
@@ -86,3 +88,9 @@ Lucas do Rio Verde-MT, 18 de outubro de 2016.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 10-SAÚDE | 302-ASSISTÊNCIA HOSPITALR E AMBULATORIAL | 0804-MAC – MÉDIA E ALTA COMPLEXIDADE | 2151- MANUTENÇÃO DAS SUBVENÇÕES SOCIAIS | 2151- MANUTENÇÃO DAS SUBVENÇÕES SOCIAIS | REALIZAR MANUTENÇÃO DE CONTRATO DE GESTÃO COM A FUNDAÇÃO LUVERDENSE DE SAÚDE PARA FOMENTO E EXECUÇÃO DE ATIVIDADES NA ÁREA DA SAÚDE. |  |  | R$ 172.000,00 |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2584 2016-abre crédito 172.000,00-excesso contrato gestão - imagens/`:
+
+![Lei 2584 2016-abre crédito 172.000,00-excesso contrato gestão – imagem 1](Lei%202584%202016-abre%20cr%C3%A9dito%20172.000%2C00-excesso%20contrato%20gest%C3%A3o%20-%20imagens/imagem-01.jpg)

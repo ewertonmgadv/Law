@@ -10,6 +10,8 @@ arquivo_original: "Leis/RUA/Lei 2045 2012 (Altera Lei n. 2035.2012 (Denomina Via
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/RUA/Lei 2045 2012 (Altera Lei n. 2035.2012 (Denomina Vias do Loteamento Mafini EMENDADO 25.04) - imagens"
 ---
 # Lei 2045 2012 (Altera Lei n. 2035.2012 (Denomina Vias do Loteamento Mafini EMENDADO 25.04)
 
@@ -56,3 +58,9 @@ Lucas do Rio Verde, 22 de maio de 2012.
 **MAPA DE LOCALIZAÇÃO DO PARQUE DAS ARARAS**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2045 2012 (Altera Lei n. 2035.2012 (Denomina Vias do Loteamento Mafini EMENDADO 25.04) - imagens/`:
+
+![Lei 2045 2012 (Altera Lei n. 2035.2012 (Denomina Vias do Loteamento Mafini EMENDADO 25.04) – imagem 1](Lei%202045%202012%20%28Altera%20Lei%20n.%202035.2012%20%28Denomina%20Vias%20do%20Loteamento%20Mafini%20EMENDADO%2025.04%29%20-%20imagens/imagem-01.jpg)

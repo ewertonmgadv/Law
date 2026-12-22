@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2191 2013 (doar lote a ACILVE no Pq. das A
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2191 2013 (doar lote a ACILVE no Pq. das Américas para campanha de natal) - imagens"
 ---
 # Lei 2191 2013 (doar lote a ACILVE no Pq. das Américas para campanha de natal)
 
@@ -33,3 +35,10 @@ data_conversao: "2026-12-22"
 1. Município de Lucas do Rio Verde/MT, 04 de dezembro de 2013.
 2. **OTAVIANO OLAVO PIVETA**
 3. **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2191 2013 (doar lote a ACILVE no Pq. das Américas para campanha de natal) - imagens/`:
+
+![Lei 2191 2013 (doar lote a ACILVE no Pq. das Américas para campanha de natal) – imagem 1](Lei%202191%202013%20%28doar%20lote%20a%20ACILVE%20no%20Pq.%20das%20Am%C3%A9ricas%20para%20campanha%20de%20natal%29%20-%20imagens/imagem-01.jpg)
+![Lei 2191 2013 (doar lote a ACILVE no Pq. das Américas para campanha de natal) – imagem 2](Lei%202191%202013%20%28doar%20lote%20a%20ACILVE%20no%20Pq.%20das%20Am%C3%A9ricas%20para%20campanha%20de%20natal%29%20-%20imagens/imagem-02.jpg)

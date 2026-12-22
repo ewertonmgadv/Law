@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2932 2019 - Avenida Dallalba-doação N
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 12
+pasta_imagens: "Leis/Leis 2019/Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo - imagens"
 ---
 # Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo
 
@@ -72,3 +74,20 @@ Lucas do Rio Verde-MT, 23 de maio de 2019.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo - imagens/`:
+
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 1](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-01.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 2](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-02.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 3](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-03.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 4](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-04.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 5](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-05.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 6](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-06.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 7](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-07.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 8](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-08.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 9](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-09.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 10](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-10.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 11](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-11.jpg)
+![Lei n. 2932 2019 - Avenida Dallalba-doação Novo Tempo – imagem 12](Lei%20n.%202932%202019%20-%20Avenida%20Dallalba-doa%C3%A7%C3%A3o%20Novo%20Tempo%20-%20imagens/imagem-12.jpg)

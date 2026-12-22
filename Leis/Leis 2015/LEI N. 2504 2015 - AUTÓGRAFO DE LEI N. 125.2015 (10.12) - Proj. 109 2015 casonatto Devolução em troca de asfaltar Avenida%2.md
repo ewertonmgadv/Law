@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.2015 (10.12) - Proj. 109 2015 casonatto Devolução em troca de asfaltar Avenida%2 - imagens"
 ---
 # LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.2015 (10.12) - Proj. 109 2015 casonatto Devolução em troca de asfaltar Avenida%2
 
@@ -66,3 +68,10 @@ Lucas do Rio Verde-MT, 15 de dezembro de 2015.
 **ANEXO VII**
 
 **ANEXO VIII**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.2015 (10.12) - Proj. 109 2015 casonatto Devolução em troca de asfaltar Avenida%2 - imagens/`:
+
+![LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.2015 (10.12) - Proj. 109 2015 casonatto Devolução em troca de asfaltar Avenida%2 – imagem 1](LEI%20N.%202504%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20125.2015%20%2810.12%29%20-%20Proj.%20109%202015%20casonatto%20Devolu%C3%A7%C3%A3o%20em%20troca%20de%20asfaltar%20Avenida%252%20-%20imagens/imagem-01.jpg)
+![LEI N. 2504 2015 - AUTÓGRAFO DE LEI N. 125.2015 (10.12) - Proj. 109 2015 casonatto Devolução em troca de asfaltar Avenida%2 – imagem 2](LEI%20N.%202504%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20125.2015%20%2810.12%29%20-%20Proj.%20109%202015%20casonatto%20Devolu%C3%A7%C3%A3o%20em%20troca%20de%20asfaltar%20Avenida%252%20-%20imagens/imagem-02.jpg)

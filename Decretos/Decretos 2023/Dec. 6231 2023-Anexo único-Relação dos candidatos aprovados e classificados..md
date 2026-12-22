@@ -1,0 +1,112537 @@
+---
+titulo: "Dec. 6231 2023-Anexo único-Relação dos candidatos aprovados e classificados."
+tipo: "Decreto"
+numero: "6231"
+ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6231/d"
+anexo: true
+arquivo_original: "Decretos/Decretos 2023/Dec. 6231 2023-Anexo único-Relação dos candidatos aprovados e classificados..pdf"
+formato_original: "pdf"
+paginas: 125
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 6231 2023-Anexo único-Relação dos candidatos aprovados e classificados.
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente Comunitário Saúde - Macrorregião 1 - PSF III, PSF V, PSF VIII e PSF XI
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257012082
+
+EMERSON DELFINO LOTERIO
+
+257000092
+
+FABIANE  DE CÁSSIA SILVA DA ROCHA
+
+257008565
+
+JESSICA TATIELE ABBEG FANK DUARTE
+
+257006402
+
+VANESSA  SANTANA
+
+257000843
+
+RAFAEL MAGALHÃES
+
+257010901
+
+STEPHANI PRISCILA  MARON
+
+257008739
+
+ELLEN LICIA  ALVES
+
+257005978
+
+JOSÉ  HÉLIO MOREIRA
+
+257004878
+
+HELENA DE ALMEIDA WILLE
+
+257010012
+
+VALDENIRA  DA SILVA TORRES
+
+257013433
+
+HELENITA BATISTA
+
+257005689
+
+SUZIVANE  AIRES BATISTA MELLO DE ALMEIDA
+
+257009145
+
+JAIRO  FONSECA DE SOUSA
+
+257005809
+
+PATRÍCIA LIMA BARREIROS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+03/05/1995
+
+ 19.50
+
+8.00
+
+9.00
+
+26/08/1984
+
+ 21.00
+
+4.00
+
+8.00
+
+21/11/1992
+
+ 15.00
+
+6.00
+
+9.00
+
+15/06/1990
+
+ 13.50
+
+6.00
+
+10.00
+
+20/04/1994
+
+ 13.50
+
+7.00
+
+8.00
+
+23/12/1994
+
+ 15.00
+
+5.00
+
+8.00
+
+26/05/1980
+
+ 16.50
+
+5.00
+
+6.00
+
+07/01/1965
+
+ 13.50
+
+5.00
+
+9.00
+
+10/07/1955
+
+ 16.50
+
+2.00
+
+8.00
+
+14/02/1978
+
+ 16.50
+
+3.00
+
+7.00
+
+19/02/1993
+
+ 13.50
+
+5.00
+
+8.00
+
+03/05/1978
+
+ 15.00
+
+3.00
+
+8.00
+
+13/09/1987
+
+ 13.50
+
+3.00
+
+9.00
+
+10/07/1984
+
+ 15.00
+
+3.00
+
+7.00
+
+257013488
+
+ANGELA BARBARA DE CASSIA CAMPELO SOARES SANTANA
+
+AC
+
+05/01/1984
+
+ 12.00
+
+7.00
+
+6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 36.50
+
+ 33.00
+
+ 30.00
+
+ 29.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 36.50
+
+ 33.00
+
+ 30.00
+
+ 29.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente Comunitário Saúde - Macrorregião 3 - PSF XIII, PSF XV e PSF XVII
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001810
+
+LAURA FRANCISCA REGO VIEIRA
+
+257002222
+
+BENEDITO GOMES DA SILVA
+
+257011810
+
+GILEARDE JOSE MOREIRA
+
+257000684
+
+KHRISCIA  GOMES SILVA
+
+257013952
+
+IZAIAS FERREIRA DE AZEVEDO
+
+257001497
+
+TATIANE CONCEICAO  PEREIRA DE VASCONCELOS
+
+257001440
+
+CRISTIANE SANTOS DO NASCIMENTO
+
+257007165
+
+MARLENE PAULINO DA SILVA
+
+257011363
+
+EVELYN BEATRIZ  BOTELHO
+
+257011739
+
+MATEUS PEREIRA  WEIRICH
+
+257001115
+
+LETICIA CARRIS COSTA
+
+257003857
+
+REGIANE  AGUIAR DE SOUZA SILVA
+
+257008879
+
+ITALO THOMAS  COSTA GONDIM
+
+257006017
+
+ROSIMAR SOARES FALCÃO DE SOUZA
+
+257001006
+
+CRISTIANE MARTINS DA  SILVA SOUSA
+
+257001317
+
+DANIELI  ALVES DO NASCIMENTO
+
+257004191
+
+RUTILENE  PEREIRA DIAS
+
+257001046
+
+LUANA NUNES  DE SANTANA
+
+257000921
+
+IZUILENE DA SILVA CANAVARROS  WURMSTICH
+
+257005539
+
+JOSIENE LUZ DOMINGUES
+
+257001761
+
+MARIA APARECIDA PEREIRA DOS SANTOS
+
+257013903
+
+CINEIA URBANA CRUZ
+
+257009245
+
+PRISCILA EVEN RODRIGUES SAMPAIO
+
+257007125
+
+GICELE  FERREIRA DE SOUZA
+
+257002296
+
+ANA LAURA  DA CONCEIÇÃO
+
+257007363
+
+LIDIANA  MARIA BATISTA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/10/1986
+
+ 22.50
+
+4.00
+
+7.00
+
+17/07/1982
+
+ 18.00
+
+7.00
+
+8.00
+
+20/07/1985
+
+ 19.50
+
+5.00
+
+8.00
+
+02/06/1991
+
+ 19.50
+
+5.00
+
+8.00
+
+02/01/1963
+
+ 18.00
+
+4.00
+
+10.00
+
+18/04/1994
+
+ 18.00
+
+5.00
+
+7.00
+
+25/04/1988
+
+ 16.50
+
+4.00
+
+9.00
+
+29/04/1983
+
+ 16.50
+
+3.00
+
+10.00
+
+07/03/2001
+
+ 18.00
+
+4.00
+
+7.00
+
+18/12/2000
+
+ 15.00
+
+6.00
+
+8.00
+
+03/02/1985
+
+ 15.00
+
+5.00
+
+9.00
+
+05/11/1984
+
+ 15.00
+
+6.00
+
+7.00
+
+16/03/1997
+
+ 15.00
+
+5.00
+
+8.00
+
+18/01/1980
+
+ 19.50
+
+2.00
+
+6.00
+
+23/03/1988
+
+ 16.50
+
+5.00
+
+6.00
+
+23/11/1989
+
+ 18.00
+
+4.00
+
+5.00
+
+06/11/1989
+
+ 18.00
+
+3.00
+
+6.00
+
+19/01/1990
+
+ 18.00
+
+3.00
+
+6.00
+
+10/06/1988
+
+ 15.00
+
+5.00
+
+7.00
+
+22/09/1991
+
+ 15.00
+
+5.00
+
+7.00
+
+29/08/1977
+
+ 15.00
+
+4.00
+
+8.00
+
+09/07/1982
+
+ 16.50
+
+4.00
+
+6.00
+
+28/01/1986
+
+ 16.50
+
+3.00
+
+7.00
+
+09/06/1980
+
+ 13.50
+
+4.00
+
+9.00
+
+03/01/1989
+
+ 15.00
+
+4.00
+
+7.00
+
+21/02/1979
+
+ 15.00
+
+5.00
+
+5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 33.50
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 25.00
+
+ 33.50
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente de Combate às Endemias
+
+Inscrição
+
+Nome
+
+257011918
+
+ELIELZE  COELHO VALENTE
+
+257007351
+
+LUCAS BORGES PEROBELLI
+
+257003639
+
+JANETE DE SOUZA ALMEIDA CUNHA
+
+257009606
+
+JOECELINO  MIRANDA DE CERQUEIRA
+
+257010474
+
+EUZENEI  VASCONCELOS
+
+257008233
+
+GEANE  REIS DA SILVA ROCHA
+
+257013794
+
+FERNANDO DA SILVA  FERNANDO
+
+257011687
+
+NATAN  MONTEIRO RAIMUNDO
+
+257009745
+
+FRANCISJUNIOR RODRIGUES
+
+257012434
+
+ALEX JUNIOR  ALVES PIRES
+
+257002173
+
+RODRIGO MELO JORGE DA CUNHA
+
+257013641
+
+KELLY BOA MORTE MAGALHAES
+
+257002616
+
+MARIA CRISTIANE  MACIEL
+
+257010376
+
+KELEN OLIVEIRA DOS SANTOS
+
+257010432
+
+LELIANE  ANTUNES RODRIGUES
+
+257006564
+
+ALINE MARCELE  DISPERATTI DOS SANTOS LEONARDI
+
+257011090
+
+JOANA D'ARC  DA MATA E SILVA BAICERE
+
+257009775
+
+ANA ERIKA SILVA  CAMARA PEREIRA
+
+257005800
+
+FRANCISCO BRUNOS DAS  CHAGAS XAVIER
+
+257012148
+
+NATHÁLIA  BARBOZA PERES
+
+257012548
+
+ALDEMIR JOSÉ DA PAIXÃO GOMES
+
+257002406
+
+PAULO CESAR PEREIRA DA SILVA  SILVA
+
+257010820
+
+LEIDIANE  ANTUNES RODRIGUES
+
+257009666
+
+SANDRA MEIRE  FLAUSINO DA SILVA
+
+257002067
+
+LEANDRO  ROBERTO  SERAFIM
+
+257012432
+
+FABIANO  MONTEIRO
+
+257006871
+
+MATEUS AUGUSTO COSTA DAVERSA
+
+257000986
+
+ELIANE  SAMPAIO CONCEIÇÃO
+
+257006928
+
+RONILZA MARIA DE ARRUDA
+
+257010168
+
+ERIK RAFAEL  OLIVEIRA DE FARIAS
+
+257005844
+
+FRANCISCO  DAS CHAGAS GOMES
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+18/07/1986
+
+ 25.50
+
+7.00
+
+8.00
+
+29/08/2004
+
+ 21.00
+
+9.00
+
+8.00
+
+23/06/1971
+
+ 19.50
+
+6.00
+
+10.00
+
+01/04/2006
+
+ 18.00
+
+8.00
+
+8.00
+
+12/04/1977
+
+ 21.00
+
+5.00
+
+7.00
+
+08/07/1992
+
+ 21.00
+
+4.00
+
+8.00
+
+09/10/1982
+
+ 19.50
+
+6.00
+
+7.00
+
+08/03/2001
+
+ 16.50
+
+8.00
+
+8.00
+
+22/05/1998
+
+ 21.00
+
+3.00
+
+8.00
+
+13/08/1994
+
+ 18.00
+
+6.00
+
+8.00
+
+31/05/1976
+
+ 22.50
+
+3.00
+
+6.00
+
+27/04/1981
+
+ 19.50
+
+6.00
+
+6.00
+
+25/05/1970
+
+ 19.50
+
+5.00
+
+7.00
+
+13/05/1983
+
+ 19.50
+
+5.00
+
+7.00
+
+12/08/1996
+
+ 19.50
+
+5.00
+
+7.00
+
+22/06/1984
+
+ 19.50
+
+4.00
+
+8.00
+
+11/04/1981
+
+ 21.00
+
+3.00
+
+7.00
+
+25/12/1984
+
+ 18.00
+
+5.00
+
+8.00
+
+20/07/1992
+
+ 18.00
+
+4.00
+
+9.00
+
+21/12/2004
+
+ 19.50
+
+4.00
+
+7.00
+
+16/06/1986
+
+ 15.00
+
+6.00
+
+9.00
+
+22/08/1977
+
+ 16.50
+
+5.00
+
+8.00
+
+27/11/1993
+
+ 16.50
+
+5.00
+
+8.00
+
+28/05/1969
+
+ 16.50
+
+4.00
+
+9.00
+
+31/12/1983
+
+ 16.50
+
+4.00
+
+9.00
+
+12/09/1983
+
+ 13.50
+
+6.00
+
+10.00
+
+26/06/2005
+
+ 15.00
+
+7.00
+
+7.00
+
+20/02/1989
+
+ 15.00
+
+4.00
+
+10.00
+
+15/04/1977
+
+ 16.50
+
+7.00
+
+5.00
+
+17/12/1988
+
+ 16.50
+
+4.00
+
+8.00
+
+01/11/1988
+
+ 16.50
+
+2.00
+
+10.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 40.50
+
+ 38.00
+
+ 35.50
+
+ 34.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 40.50
+
+ 38.00
+
+ 35.50
+
+ 34.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente de Combate às Endemias
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010323
+
+EDMILSON  BENEDITO VENTURA
+
+257013838
+
+FELIPH MICKAEL FULLY DA SILVA  FELIPH
+
+AC
+
+AC
+
+23/12/1982
+
+ 13.50
+
+8.00
+
+7.00
+
+29/08/2004
+
+ 15.00
+
+6.00
+
+7.00
+
+257009441
+
+FRANCIVANIA  DE OLIVEIRA FERREIRA
+
+PCD
+
+07/10/1999
+
+ 19.50
+
+2.00
+
+6.00
+
+257002330
+
+JUCELI  ANDRADE DE ARAÚJO LIMA
+
+257011182
+
+ROBERTA  LEITE NETO
+
+257004729
+
+ARNALDO  SOUZA
+
+257013437
+
+NELSIMARIA FERREIRA DA CRUZ SILVA
+
+257010946
+
+VANESSA FONSECA ALEGRE
+
+257006359
+
+EMERSON  OLIVEIRA DA SILVA
+
+257005938
+
+ESTER DE SOUZA AMARAL DE AZEVEDO  AZEVEDO
+
+257005363
+
+ELIENDIA MARIA MENDES DA SILVA
+
+257001553
+
+GENY GONÇALVES DE SOUZA
+
+257008121
+
+VAGNO  ANTÔNIO PRIMO
+
+257004275
+
+CLEIDE  ALVES PINTO DE OLIVEIRA
+
+257012433
+
+ALEX SANDRO ALVES PIRES
+
+257009812
+
+ROSÂNGELA  SILVA FERREIRA
+
+257006908
+
+GABRIELLY  MACIEL MACHADO DE BARROS
+
+257011705
+
+DEIZE ANDREA DE LIMA
+
+257003032
+
+ANDREZA LOPES
+
+257003882
+
+SILVANA APARECIDA  DA SILVA
+
+257005074
+
+JURUNA DOS SANTOS ARAUJO ARAUJO
+
+257006098
+
+RAIMUNDO NONATO
+
+257004113
+
+SOCORRO CÍCERA BEZERRA ALVES CÍCERA
+
+257006233
+
+DANIEL BRASIL
+
+257005837
+
+LYDIANE RAFAELLY  DE SENA FERNANDES
+
+257011239
+
+ADNA MARIA  DA SILVA
+
+257008273
+
+POLIANA  SILVA SOUZA
+
+257011757
+
+GILSON MACEDO DE OLIVEIRA
+
+257001088
+
+EDUARDO PAULINO DA SILVA ROCHA
+
+257009008
+
+JUCILEA MARIA DA PAZ
+
+257003358
+
+RONALDO LIMA BARROS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/05/1986
+
+ 18.00
+
+2.00
+
+7.00
+
+18/01/1992
+
+ 15.00
+
+6.00
+
+6.00
+
+15/04/1982
+
+ 15.00
+
+4.00
+
+8.00
+
+08/06/1987
+
+ 15.00
+
+4.00
+
+8.00
+
+09/06/1992
+
+ 15.00
+
+4.00
+
+8.00
+
+24/07/1974
+
+ 12.00
+
+8.00
+
+7.00
+
+08/02/1984
+
+ 16.50
+
+5.00
+
+5.00
+
+08/09/1974
+
+ 16.50
+
+4.00
+
+6.00
+
+01/01/1984
+
+ 16.50
+
+4.00
+
+6.00
+
+16/07/1971
+
+ 16.50
+
+2.00
+
+8.00
+
+02/05/1981
+
+ 13.50
+
+6.00
+
+7.00
+
+13/08/1994
+
+ 13.50
+
+4.00
+
+9.00
+
+20/12/1978
+
+ 15.00
+
+6.00
+
+5.00
+
+06/12/2003
+
+ 15.00
+
+5.00
+
+6.00
+
+22/06/1986
+
+ 15.00
+
+3.00
+
+8.00
+
+06/07/1992
+
+ 15.00
+
+3.00
+
+8.00
+
+27/07/1969
+
+ 12.00
+
+7.00
+
+7.00
+
+30/01/1983
+
+ 12.00
+
+5.00
+
+9.00
+
+07/06/1987
+
+ 13.50
+
+3.00
+
+9.00
+
+01/12/1988
+
+ 13.50
+
+2.00
+
+10.00
+
+04/03/1997
+
+ 10.50
+
+6.00
+
+9.00
+
+16/03/1996
+
+ 10.50
+
+5.00
+
+10.00
+
+13/05/1967
+
+ 15.00
+
+5.00
+
+5.00
+
+09/06/1995
+
+ 15.00
+
+5.00
+
+5.00
+
+28/10/1980
+
+ 15.00
+
+4.00
+
+6.00
+
+13/08/1995
+
+ 15.00
+
+4.00
+
+6.00
+
+18/05/1982
+
+ 15.00
+
+2.00
+
+8.00
+
+06/02/1984
+
+ 15.00
+
+2.00
+
+8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente de Combate às Endemias
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004928
+
+SOLANGE  DE SOUZA BRINGHENTI
+
+257003296
+
+ROSÂNGELA  DA SILVA ALVES
+
+AC
+
+AC
+
+07/09/1976
+
+ 12.00
+
+6.00
+
+7.00
+
+21/06/1992
+
+ 12.00
+
+4.00
+
+9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 62
+ 63
+
+ 25.00
+
+ 25.00
+
+ 64
+
+ 63
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Motorista de Ambulância
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004970
+
+ANTONIO GILAILSON SANTOS DE ALENCAR
+
+257012820
+
+ELIAS DA ROSA BARBOSA
+
+257003501
+
+ROSANE  PEREIRA CANDIDO MENDES
+
+257000938
+
+LUIZ  EVANDRO DE OLIVEIRA BISPO
+
+257006377
+
+GERRESSY LUIZ ALVES SANTOS CÂNDIDO DA SILVA
+
+257012113
+
+ROGER CUNHA VELTER
+
+257012096
+
+ANDERSON  SANTOS DE ALMEIDA MOTA
+
+257008430
+
+GLEGUISTONE  OLIVEIRA DA SILVA
+
+257008647
+
+LUIZ CARLOS  DE SOUZA
+
+257013319
+
+GILBERTO  FERREIRA
+
+257002286
+
+ZILDOMAR JOSÉ  FIALHO BATISTA
+
+257011883
+
+MANOEL ESTEVAM DE CAMPOS ESTEVAM
+
+257002586
+
+BRYAN  JOHNNY MIRANDA COSTA
+
+257008585
+
+ABINADAB RIBEIRO
+
+257007795
+
+FRANCIMAR  DE JESUS SILVA
+
+257007372
+
+WAGNER  DE OLIVEIRA NASCIMENTO
+
+257006057
+
+MARCELO JOSE ABRAAO
+
+257004727
+
+CLAUDEMIR  TEIXEIRA VILAS BOAS
+
+257008048
+
+FABRICIO  SANTOS
+
+257003439
+
+NEWTON PIRES DA SILVA
+
+257013082
+
+NERALDO PINTO  DE MIRANDA
+
+257002150
+
+MAICON APARECIDO DE SOUZA
+
+257012543
+
+SIDNEY  JOSÉ RIBEIRO
+
+257013657
+
+MARCO  ANTONIO ALVES DA SILVA
+
+257012586
+
+GUSTAVO  DA FONTOURA
+
+257005578
+
+EVERTON MARIANO
+
+257008522
+
+EDUARDO FELIPE BIS TEIXEIRA
+
+257012964
+
+ALEXANDRE FELIX CONCEIÇÃO DAMASCENO
+
+257004631
+
+ANDERSON COMUNELLO RODRIGUES
+
+257002724
+
+VANDERVAN  BATISTA SIMÃO
+
+257003739
+
+JOSIMAR DA LUZ
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+12/09/1990
+
+ 25.50
+
+9.00
+
+8.00
+
+14/10/1987
+
+ 25.50
+
+7.00
+
+9.00
+
+07/05/1974
+
+ 22.50
+
+7.00
+
+9.00
+
+09/10/1986
+
+ 19.50
+
+10.00
+
+9.00
+
+12/01/1989
+
+ 21.00
+
+6.00
+
+10.00
+
+05/05/1980
+
+ 19.50
+
+8.00
+
+8.00
+
+31/05/1978
+
+ 19.50
+
+7.00
+
+9.00
+
+22/06/1984
+
+ 15.00
+
+10.00 10.00
+
+31/12/1972
+
+ 19.50
+
+7.00
+
+7.00
+
+11/01/1971
+
+ 18.00
+
+7.00
+
+8.00
+
+06/05/1974
+
+ 18.00
+
+7.00
+
+8.00
+
+05/03/1973
+
+ 15.00
+
+8.00
+
+10.00
+
+04/05/1994
+
+ 16.50
+
+9.00
+
+7.00
+
+02/04/2000
+
+ 16.50
+
+8.00
+
+8.00
+
+12/12/1988
+
+ 18.00
+
+6.00
+
+8.00
+
+06/02/1985
+
+ 18.00
+
+6.00
+
+7.00
+
+05/07/1989
+
+ 15.00
+
+7.00
+
+9.00
+
+02/06/1992
+
+ 16.50
+
+7.00
+
+7.00
+
+11/09/1995
+
+ 15.00
+
+5.00
+
+10.00
+
+03/04/1975
+
+ 16.50
+
+7.00
+
+6.00
+
+04/11/1958
+
+ 16.50
+
+5.00
+
+7.00
+
+01/06/1990
+
+ 16.50
+
+6.00
+
+6.00
+
+20/05/1980
+
+ 13.50
+
+8.00
+
+7.00
+
+15/05/1971
+
+ 15.00
+
+6.00
+
+7.00
+
+18/06/1984
+
+ 15.00
+
+6.00
+
+7.00
+
+01/05/1986
+
+ 15.00
+
+4.00
+
+9.00
+
+29/08/1991
+
+ 15.00
+
+4.00
+
+9.00
+
+26/02/1996
+
+ 16.50
+
+4.00
+
+7.00
+
+22/08/1988
+
+ 15.00
+
+5.00
+
+7.00
+
+29/01/1987
+
+ 15.00
+
+4.00
+
+8.00
+
+31/07/1967
+
+ 15.00
+
+3.00
+
+9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 42.50
+
+ 41.50
+
+ 38.50
+
+ 38.50
+
+ 37.00
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 29.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 42.50
+
+ 41.50
+
+ 38.50
+
+ 38.50
+
+ 37.00
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 29.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Motorista de Ambulância
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010646
+
+RENATO SALGADO STOPA DE SOUZA
+
+257001388
+
+LUCIANO BISPO BARBOSA DA SILVA
+
+257011064
+
+THIAGO APARECIDO  FERNANDES
+
+257011695
+
+CLAUDINEI  APARECIDO TIAGO
+
+257009533
+
+ROGÉRIO DE MATOS
+
+257013677
+
+ALDO ALENCAR GOMES
+
+257013233
+
+BENEDITO  JOSÉ DE MORAES
+
+257012051
+
+LUCIANO SEBASTIO DE PAIVA
+
+257009144
+
+ADRIANA  SOARES DE OLIVEIRA MASCARELLO
+
+257008364
+
+ANDERSON ARCE
+
+257005823
+
+PEDRO   BARROS DE SOUZA
+
+257009568
+
+ANTONIO ALVES BANDEIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+31/08/1992
+
+ 12.00
+
+7.00
+
+8.00
+
+14/05/1993
+
+ 12.00
+
+5.00
+
+10.00
+
+27/07/1982
+
+ 16.50
+
+4.00
+
+6.00
+
+13/12/1974
+
+ 16.50
+
+3.00
+
+7.00
+
+11/09/1980
+
+ 16.50
+
+3.00
+
+7.00
+
+27/10/1989
+
+ 10.50
+
+8.00
+
+8.00
+
+07/02/1979
+
+ 15.00
+
+5.00
+
+6.00
+
+21/03/1986
+
+ 15.00
+
+3.00
+
+8.00
+
+12/08/1977
+
+ 12.00
+
+5.00
+
+9.00
+
+05/04/1990
+
+ 16.50
+
+3.00
+
+6.00
+
+17/12/1981
+
+ 13.50
+
+4.00
+
+8.00
+
+22/12/1978
+
+ 13.50
+
+3.00
+
+9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Operador de Máquinas e Equipamentos
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009604
+
+JOENE  PERRÚ DE CERQUEIRA
+
+257011935
+
+EVERSON JOSE  SMANIOTTO
+
+257010544
+
+HELTON DAMIAO
+
+257010738
+
+JONAS RAFAEL VIANNA DO CARMO
+
+257009410
+
+ROGÉRIO CARDOSO
+
+257002241
+
+JOEL MARCOS  SCHULZ
+
+257011321
+
+ANTONINHO LASTA
+
+257008118
+
+ERITON RODRIGUES FERNANDES
+
+257002862
+
+SANDRO  SOUZA NASCIMENTO
+
+257002595
+
+FLAVIO  BARBOSA FEITOSA
+
+257005139
+
+LEANDRO VAZ DE ACACIO  VAZ
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/07/1982
+
+ 28.50
+
+10.00
+
+7.00
+
+05/06/1982
+
+ 27.00
+
+9.00
+
+9.00
+
+31/12/1989
+
+ 28.50
+
+7.00
+
+7.00
+
+10/11/1986
+
+ 27.00
+
+7.00
+
+8.00
+
+08/08/1992
+
+ 27.00
+
+7.00
+
+7.00
+
+26/07/1995
+
+ 24.00
+
+9.00
+
+7.00
+
+24/08/1967
+
+ 18.00
+
+7.00
+
+7.00
+
+21/01/1984
+
+ 15.00
+
+7.00
+
+9.00
+
+28/11/1979
+
+ 16.50
+
+5.00
+
+7.00
+
+17/05/1982
+
+ 18.00
+
+3.00
+
+7.00
+
+06/12/1989
+
+ 16.50
+
+5.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 45.50
+
+ 45.00
+
+ 42.50
+
+ 42.00
+
+ 41.00
+
+ 40.00
+
+ 32.00
+
+ 31.00
+
+ 28.50
+
+ 28.00
+
+ 25.50
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+ 45.50
+
+ 45.00
+
+ 42.50
+
+ 42.00
+
+ 41.00
+
+ 40.00
+
+ 32.00
+
+ 31.00
+
+ 28.50
+
+ 28.00
+
+ 25.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 10
+
+ 11
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008749
+
+MAYARA BARROS  DE ARAUJO
+
+257010191
+
+ADRIANO RAFAEL  SCHMIDT
+
+257009822
+
+WESLEY HENRIQUE DE MELLO AGUIAR
+
+257011851
+
+PEDRO LUCAS ABREU MAZZONETTO
+
+257012032
+
+BENEANE  PEREIRA DE ARAUJO
+
+257003483
+
+SAMARA  SILVA DE OLIVEIRA
+
+257003148
+
+ANDRÉ    MARINHO ALVES DOS SANTOS
+
+257003293
+
+MILTON  CARLOS BRIZARD
+
+257010062
+
+YHAN LINO SILVA CAETANO
+
+257005502
+
+LORENA CAROLINE  SOUSA SANTANA
+
+257004041
+
+CAROLINA BEATRIZ MATTER
+
+257009522
+
+EDSON  GEANINY
+
+257013213
+
+GLAUCIA VIVIANE SANTIAGO
+
+257002652
+
+CELI MARIA  GOLOMBIEWSKI
+
+257012754
+
+VANESSA ETHIANE BIRNFELD
+
+257009893
+
+JEFFERSON DAVID  DE LUNA SANTOS
+
+257004181
+
+WELLINGTON JUNIOR FIORI
+
+257001092
+
+NEWTON AUGUSTO GOMES
+
+257004607
+
+MAYCON BACH FINKLER
+
+257007278
+
+FERNANDO HENRIQUE BEZERRA SILVA
+
+257010629
+
+FABIANE  FONTANA
+
+257006013
+
+DIOGO FALCÃO DE SOUZA
+
+257002757
+
+RIAN DE ALMEIDA
+
+257001889
+
+JOYCE  LUZ DOMINGUES
+
+257012486
+
+ESTEFANY  DA SILVA VENTURA RODRIGUES
+
+257007318
+
+LUARA MARTINS
+
+257007376
+
+HELIDERCLEI BATTISTON
+
+257005949
+
+KELVIN GAMA DA COSTA
+
+257010540
+
+PEDRO RICARDO DOS SANTOS SILVA
+
+257006456
+
+LUCAS RODRIGUES DE ANDRADE
+
+257001026
+
+TAYNAH ISABEL  BARELLA CASAGRANDE
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+13/12/1991
+
+ 10.00
+
+10/04/1990
+
+04/03/1993
+
+15/09/2002
+
+31/10/1996
+
+02/10/1987
+
+10/12/1991
+
+31/07/1973
+
+29/11/1993
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+04/11/1993
+
+ 10.00
+
+18/04/1984
+
+24/08/1992
+
+09/07/1994
+
+27/08/1985
+
+09/04/1984
+
+11/01/1996
+
+14/03/1999
+
+23/01/1992
+
+10/04/2005
+
+20/08/1984
+
+28/03/1979
+
+18/12/2001
+
+02/04/2001
+
+09/02/1993
+
+17/11/1993
+
+16/04/1999
+
+20/08/1991
+
+15/09/1993
+
+29/06/1987
+
+20/11/1995
+
+12/04/2000
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+5.00
+
+5.00
+
+3.00
+
+4.00
+
+3.00
+
+5.00
+
+3.00
+
+4.00
+
+4.00
+
+1.00
+
+4.00
+
+5.00
+
+2.00
+
+4.00
+
+4.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+3.00
+
+5.00
+
+3.00
+
+5.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+5.00
+
+5.00
+
+4.00
+
+3.00
+
+4.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+5.00
+
+3.00
+
+1.00
+
+3.00
+
+3.00
+
+3.00
+
+5.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+28.50
+
+ 48.50
+
+27.00
+
+ 44.00
+
+27.00
+
+ 42.00
+
+24.00
+
+ 41.00
+
+24.00
+
+ 40.00
+
+25.50
+
+ 39.50
+
+24.00
+
+ 39.00
+
+24.00
+
+ 39.00
+
+25.50
+
+ 38.50
+
+22.50
+
+ 38.50
+
+22.50
+
+ 38.50
+
+22.50
+
+ 38.50
+
+22.50
+
+ 38.50
+
+24.00
+
+ 38.00
+
+24.00
+
+ 38.00
+
+24.00
+
+ 38.00
+
+24.00
+
+ 38.00
+
+21.00
+
+ 38.00
+
+22.50
+
+ 37.50
+
+24.00
+
+ 37.00
+
+24.00
+
+ 37.00
+
+21.00
+
+ 37.00
+
+21.00
+
+ 37.00
+
+21.00
+
+ 37.00
+
+25.50
+
+ 36.50
+
+22.50
+
+ 36.50
+
+22.50
+
+ 36.50
+
+24.00
+
+ 36.00
+
+21.00
+
+ 36.00
+
+21.00
+
+ 36.00
+
+21.00
+
+ 36.00
+
+ 48.50
+
+ 44.00
+
+ 42.00
+
+ 41.00
+
+ 40.00
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257007029
+
+AC
+CLEIDIANE MARQUES SANTOS ALMADA  MARQUES SANTOS
+
+257008834
+
+PATRICIA  DE QUADROS WERLANG
+
+257007642
+
+GLEICIANE  LIMA VINHAL
+
+257008498
+
+ELISENA  LINS MARCON
+
+257007479
+
+LUSIMAR OLIVEIRA DO NASCIMENTO
+
+257004747
+
+MALISSON  GOMES BISPO
+
+257008464
+
+GUILHERME ANTONIO TORTELLI
+
+257009503
+
+NATHALIA BRANDÃO ROMANHUK
+
+257003435
+
+ALICE YOSHIKO DA SILVA
+
+257005968
+
+JOANA BENÍCIO DA SILVA
+
+257005635
+
+DAYSEMAR DALVY
+
+257012679
+
+CLAUDERSON JESUS PEREIRA
+
+257011751
+
+JESSICA MOREIRA DOS SANTOS
+
+257002048
+
+ETHIANE DE ALMEIDA VIDAL
+
+257008061
+
+ILIAMARA ALBINA  DA SILVA SANTOS
+
+257006387
+
+VANEZA  DE SOUZA SILVA
+
+257008355
+
+PATRÍCIA  SCHEDLER
+
+257008898
+
+MAURCIO  DA ROCHA JUSTINO
+
+257002970
+
+ALAN MELQUÍADES DE CARVALHO
+
+257003139
+
+BIANCA DA SILVA ALVES
+
+257003802
+
+FLAVIO GABRIEL FARIAS DOS SANTOS
+
+257011663
+
+JEFFERSON COSTA PEREIRA DO NASCIMENTO
+
+257007177
+
+JAQUELE MARIA  RUHOFF
+
+257009991
+
+JOSEFA ZELIA  PEREIRA SILVA
+
+257008798
+
+SUEMARA CRISTINA  SOUZA GARCIA
+
+257009867
+
+KELI VERARDI
+
+257011133
+
+ELAINE DOS PRAZERES DA SILVA
+
+257010708
+
+RAQUEL ELIANE  PORTELA DA SILVA
+
+257012730
+
+AUGUSTO MARIO DE OLIVEIRA OLIVEIRA
+
+257003679
+
+RODRIGO  DE SA PEREIRA
+
+257002487
+
+JUSSARA  FERREIRA DE SANTANA
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+AC
+
+12/02/1980
+
+PCD
+
+11/04/1991
+
+AC
+
+17/03/2000
+
+PCD
+
+18/04/1965
+
+08/02/1971
+
+07/10/1980
+
+09/09/1991
+
+02/03/2002
+
+30/05/2001
+
+09/02/1986
+
+06/06/1987
+
+03/08/1995
+
+01/10/1989
+
+08/06/1996
+
+11/02/1992
+
+05/04/1991
+
+29/11/1993
+
+02/05/1996
+
+24/06/1991
+
+06/08/2004
+
+23/09/1997
+
+15/07/2004
+
+15/01/1996
+
+16/10/1966
+
+03/11/1983
+
+10/11/1983
+
+31/10/1988
+
+07/06/1977
+
+14/11/1961
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+06/09/1999
+
+ 10.00
+
+14/03/1990
+
+ 9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+5.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+4.00
+
+4.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+22.50
+
+ 35.50
+
+22.50
+
+ 35.50
+
+24.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+22.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+24.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+18.00
+
+ 34.00
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+16.50
+
+ 33.50
+
+24.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+Situação
+
+CLASSIFICADO
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 2
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008056
+
+GRAZIANE  DOS SANTOS DE PAULA
+
+257012842
+
+ELIS RAEL  FREITAS MIRANDA
+
+257003513
+
+ANA CLEIA MOURA MOURA
+
+257011061
+
+MAYARA FERNANDA DA SILVA
+
+257002234
+
+MATHEUS MARTINELLI
+
+257004000
+
+FERNANDO  LEITAO
+
+257010040
+
+WELLINGTON  MOURA DA CRUZ
+
+257010532
+
+SUELEM SARAIVA PUDLO
+
+257004131
+
+MATEUS RIVADAVIA VITAL
+
+257002786
+
+FÁBIO GAMA MENDES
+
+257011024
+
+BRENDON MURYEL SCHEFFER BINKO
+
+257004238
+
+MARCOS JUNIOR ULLRICH CUNHA
+
+257010812
+
+LUIS MANUEL  DE ARAÚJO DE SOUSA RAMOS
+
+257013643
+
+ADRIELY  DIAS DE GODOY
+
+257005019
+
+FERNANDA  PIRES CAETANO
+
+257009188
+
+KELI FERNANDA  VIEIRA
+
+257010638
+
+POLIANA DA CRUZ MIRANDA CARVALHO
+
+257011353
+
+MARISTELA  MONTEIRO MATOS
+
+257012602
+
+GUSTAVO SILVEIRA DUARTE
+
+257004613
+
+ANA CAROLLYNA  PEREIRA CARVALHO
+
+257011863
+
+STEFANE  ARAÚJO CORRÊA
+
+257009798
+
+MARCELLE LEAL MENDES
+
+257006836
+
+FABIANA BARBOSA FERREIRA LEMES
+
+257001878
+
+DAIANE FURTADO FARIAS
+
+257004573
+
+MARIA ZILNEKELY DE OLIVEIRA ANDRADE RODRIGUES
+
+257010661
+
+NIELTON  SANTOS
+
+257010085
+
+CHRISTIAN SOUSA QUEIROZ
+
+257012225
+
+RAFAEL  FONSECA DE ARAÚJO
+
+257009392
+
+FRANCISCO JOSÉ  DA SILVA
+
+257008107
+
+MARILY NORBERTO DA SILVA
+
+257010643
+
+SILUE ARACELE  DE ALMEIDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+06/04/1982
+
+05/10/2003
+
+10/04/1985
+
+25/06/1994
+
+24/11/1999
+
+09/12/1965
+
+20/12/1983
+
+14/04/1994
+
+28/02/1996
+
+04/11/1990
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+23/10/1998
+
+ 10.00
+
+11/06/2002
+
+02/10/1961
+
+24/10/1985
+
+28/03/1988
+
+29/11/1988
+
+02/10/1993
+
+05/03/1967
+
+22/08/1977
+
+24/01/2004
+
+19/03/1987
+
+29/06/1987
+
+19/02/1988
+
+11/09/1993
+
+05/10/1986
+
+03/06/1993
+
+24/07/2004
+
+04/05/1987
+
+29/12/1971
+
+23/10/1979
+
+06/12/1979
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+1.00
+
+4.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+3.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+16.50
+
+ 32.50
+
+16.50
+
+ 32.50
+
+18.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+18.00
+
+ 32.00
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+16.50
+
+ 31.50
+
+21.00
+
+ 31.00
+
+21.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+Classificação
+
+Geral Ampla PCD
+ 61
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 62
+
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001161
+
+ANA CAROLINA FERREIRA DE CAMPOS
+
+257008243
+
+EDINALVA SILVA
+
+257005797
+
+WESLEY  GOMES DE FARIAS
+
+257008320
+
+LIDIA VALDIRENE DA CRUZ LIMA CRUZ
+
+257013898
+
+MARCELLA LAYS  KUHN
+
+257011400
+
+EMILY KUSTER DALAGNOL
+
+257002253
+
+MARIA EDUARDA BRUGNAGO FREITAS
+
+257002569
+
+GEYSLA FERNANDA PIRES XAVIER
+
+257003926
+
+GILGLESIA NEVES ABREU
+
+257007485
+
+JULIA FERREIRA DINIZ
+
+257012653
+
+ROBERTA RODRIGUES DE LIMA REIS
+
+257005105
+
+JULIO CESAR SOARES ANCEL
+
+257009956
+
+JOZIANI DE LIMA DE MEDEIROS
+
+257001646
+
+CARLOS EDUARDO  DE OLIVEIRA MELO
+
+257013484
+
+FRAGUENE GRACIANE RODRIGUES DE PAULA
+
+257004187
+
+EDSON JOSE DA COSTA FILHO COSTA
+
+257006794
+
+MAYSA MARGARIDA DOS REIS RODRIGUES
+
+257005025
+
+CAROLINA SCARPAT RODRIGUES
+
+257010482
+
+CÁSSIA CASTRO DOS REIS
+
+257007690
+
+RAFAEL WILLIAN MATEUS HOFFMANN
+
+257009992
+
+VANESSA MARIA  PALHANO DA SILVA
+
+257004411
+
+CEDIANE LUANA FAVARETTO DE ARAUJO
+
+257010521
+
+BIANCA  AGUIAR RODRIGUES
+
+257011052
+
+JOSE ANTONIO  DA ROCHA SIMOES
+
+257011893
+
+SERGIO BATISTA DA SILVA
+
+257007643
+
+JHENNIFER BEATRIZ  DA CRUZ SILVA
+
+257009349
+
+CLEUDEMI LUZ
+
+257006368
+
+ANDRÉ LUIZ  GODINHO
+
+257006299
+
+THAYANE  APARECIDA DE SOUZA
+
+257007968
+
+JAMYLLE DA SILVA SOUZA
+
+257005778
+
+NATALIA FERRER VENETZEI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/11/2001
+
+16/09/1975
+
+14/04/2004
+
+11/06/1975
+
+29/05/1988
+
+16/12/2003
+
+12/04/1999
+
+30/10/1997
+
+18/10/1999
+
+22/09/2001
+
+20/04/1985
+
+25/03/1994
+
+28/01/1989
+
+19/06/2001
+
+22/08/1983
+
+31/03/1977
+
+28/04/1994
+
+23/08/1995
+
+28/11/1997
+
+16/10/1984
+
+14/06/1995
+
+21/06/1988
+
+17/08/1993
+
+18/02/2004
+
+03/02/1980
+
+21/03/2004
+
+22/03/1997
+
+31/03/2004
+
+09/02/1988
+
+20/05/1994
+
+07/03/2004
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+18.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+19.50
+
+ 30.50
+
+19.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+21.00
+
+ 30.00
+
+21.00
+
+ 30.00
+
+21.00
+
+ 30.00
+
+21.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+15.00
+
+ 30.00
+
+15.00
+
+ 30.00
+
+15.00
+
+ 30.00
+
+15.00
+
+ 30.00
+
+19.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+Classificação
+
+Geral Ampla PCD
+ 92
+ 94
+
+ 93
+
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 30.50
+
+ 100
+
+ 30.50
+
+ 101
+
+ 30.50
+
+ 102  100
+
+ 30.50
+
+ 103  101
+
+ 30.50
+
+ 104  102
+
+ 30.50
+
+ 105  103
+
+ 30.00
+
+ 106  104
+
+ 30.00
+
+ 107  105
+
+ 30.00
+
+ 108  106
+
+ 30.00
+
+ 109  107
+
+ 30.00
+
+ 110  108
+
+ 30.00
+
+ 111  109
+
+ 30.00
+
+ 112  110
+
+ 30.00
+
+ 113  111
+
+ 30.00
+
+ 114  112
+
+ 30.00
+
+ 115  113
+
+ 30.00
+
+ 116  114
+
+ 30.00
+
+ 117  115
+
+ 30.00
+
+ 118  116
+
+ 30.00
+
+ 119  117
+
+ 29.50
+
+ 120  118
+
+ 29.50
+
+ 121  119
+
+ 29.50
+
+ 122  120
+
+ 29.50
+
+ 123  121
+
+ 29.50
+
+ 124  122
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+257002007
+
+ROSANA MARIA  BRESSANIM
+
+257001186
+
+DANIELE BRITO DE SOUSA
+
+257009335
+
+ELIELSON FERNANDES  SOUZA COSTA
+
+257010391
+
+THIALITA BRUNA  RIBEIRO DE SOUZA
+
+257011491
+
+ANDREZZA MONTEIRO DA SILVA
+
+257001771
+
+ADRIELY APARECIDA SALES OLIVEIRA
+
+257002780
+
+HARIELLY  DA SILVA MACIEL
+
+257008857
+
+DANDARA  DAYAN DE CAMPOS
+
+257001433
+
+MILENY  MARTIN GOMES
+
+257010257
+
+NEWTON DAVID MARCILIO
+
+257007631
+
+ISRAEL DOS SANTOS SILVA
+
+257009224
+
+EMANUELLY  NASCIMENTO FEITOZA
+
+257007339
+
+JOÃO VITOR FERRARINI DE MORAES
+
+257009123
+
+ITAMAR   REGIS FAZOLO
+
+257011651
+
+LARISSA  CARVALHO SOUZA
+
+257006761
+
+LEANDRO  DOS SANTOS ARRUDA
+
+257013390
+
+CRISTIANE MARIA FORSTER  FALABRETTI
+
+257005432
+
+MATEUS  DA COSTA JÚNIOR
+
+257010351
+
+DHIEFFERSON LOPES DE LIMA
+
+257001218
+
+ISADORA LEAL DE PAULA
+
+257012510
+
+TATIANE REGIS FERREIRA
+
+257011646
+
+BARBARA BRUNA DOS SANTOS JOTA
+
+257013562
+
+BRENO SILVESTRIN SILVEIRA EUBANK
+
+257013960
+
+LUAN GABRIEL DE SOUZA
+
+257009375
+
+ANTONIA ROSA  SILVA BRITO
+
+257012769
+
+RICARDO ALEXANDRE  SILVA DOS SANTOS
+
+257012321
+
+DAIANE STELA DA SILVA KLAUCK
+
+257011994
+
+ALEX  ALVES SILVA DO ROSÁRIO
+
+257007729
+
+ANTONIO CARLOS  DE LIMA OLIVEIRA
+
+257004421
+
+NAIANE DOS SANTOS SAMPAIO
+
+257004276
+
+EDUARDO BORGES PAVEI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+15/02/1983
+
+17/09/2001
+
+27/06/2004
+
+21/05/1998
+
+23/01/1996
+
+30/12/1994
+
+19/09/2003
+
+20/03/1993
+
+20/12/2002
+
+09/09/1992
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+25/12/1988
+
+ 10.00
+
+27/05/2004
+
+18/10/2000
+
+25/03/1990
+
+23/09/1998
+
+27/04/1983
+
+28/06/1980
+
+27/03/1984
+
+16/09/1991
+
+18/06/2002
+
+09/03/1987
+
+23/01/2001
+
+26/02/1986
+
+19/08/2004
+
+22/05/1969
+
+24/04/1994
+
+22/08/1986
+
+19/02/1995
+
+23/05/1978
+
+09/06/1997
+
+01/12/2002
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+4.00
+
+3.00
+
+4.00
+
+4.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+1.00
+
+5.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+13.50
+
+ 28.50
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+Classificação
+
+Geral Ampla PCD
+ 125  123
+
+ 29.50
+
+ 29.50
+
+ 126  124
+
+ 29.50
+
+ 127  125
+
+ 29.50
+
+ 128  126
+
+ 29.00
+
+ 129  127
+
+ 29.00
+
+ 130  128
+
+ 29.00
+
+ 131  129
+
+ 29.00
+
+ 132  130
+
+ 29.00
+
+ 133  131
+
+ 29.00
+
+ 134  132
+
+ 29.00
+
+ 135  133
+
+ 29.00
+
+ 136  134
+
+ 29.00
+
+ 137  135
+
+ 29.00
+
+ 138  136
+
+ 28.50
+
+ 139  137
+
+ 28.50
+
+ 140  138
+
+ 28.50
+
+ 141  139
+
+ 28.50
+
+ 142  140
+
+ 28.50
+
+ 143  141
+
+ 28.50
+
+ 144  142
+
+ 28.50
+
+ 145  143
+
+ 28.50
+
+ 146  144
+
+ 28.50
+
+ 147  145
+
+ 28.50
+
+ 148  146
+
+ 28.00
+
+ 149  147
+
+ 28.00
+
+ 150  148
+
+ 28.00
+
+ 151  149
+
+ 28.00
+
+ 152  150
+
+ 28.00
+
+ 153  151
+
+ 28.00
+
+ 154  152
+
+ 28.00
+
+ 155  153
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 5 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+257002619
+
+KARIN FERNANDA CAPRA
+
+257006608
+
+LILLIAN CRISTINA  CARDOSO DA SILVA
+
+257013617
+
+MATHEUS MARTINS SANCHES
+
+257002838
+
+ARIANE BEATRIZ  AVIZ DA SILVA
+
+257013442
+
+CAIO LUCAS BATISTA DA SILVA
+
+257006078
+
+HUELITA RODRIGUES VICENTE
+
+257009699
+
+GEIDSON  VIDAL CARNEIRO
+
+257005792
+
+ISABELA BENÍCIO DA SILVA
+
+257004137
+
+CLEVERSON LUIZ DENLISKI DE SOUZA
+
+257012193
+
+VILMA MARIA SOUZA LIMA
+
+257008872
+
+CLAUDETE  BATISTA DA SILVA
+
+257011285
+
+ANTONIA CATRINE  FERREIRA DE CASTRO
+
+257006067
+
+RAYAN NICACIO
+
+257003021
+
+TAIRINNI  SOARES INFANTINO
+
+257003944
+
+NAFTALI SERRA
+
+257011840
+
+ERICA FELIX DA SILVA OLIVEIRA
+
+257012197
+
+KARLA ADRIANA DE MELO MARINHEIRO
+
+257001515
+
+DIONICE  REIS AMORIM
+
+257001506
+
+NEILIÉLE  NASCIMENTO DOS SANTOS
+
+257010688
+
+EMERSON ROMILDO OLIVEIRA
+
+257004450
+
+FELIPE UCHOA DAS CHAGAS
+
+257009747
+
+PEDRINA SANTOS DE MELO
+
+257012241
+
+ROSEANE  PATRICIA DE LIMA
+
+257013118
+
+DANIEL TOLARI
+
+257007243
+
+LIDIA LEITE CARDOSO SILVA
+
+257003149
+
+VANESSA  SOUSA SANTANA
+
+257007632
+
+ANA FLAVIA  POZZER PIRES
+
+257009623
+
+KARINA  ALVES DA CONCEICAO
+
+257001592
+
+EDINA PIRES DE OLIVEIRA
+
+257002352
+
+TAIANE  CASSIA
+
+257008628
+
+WHELIDA IVANI DA SILVA MAXIMO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+26/11/1988
+
+07/10/1997
+
+14/02/2005
+
+08/02/1996
+
+22/09/1999
+
+22/01/1988
+
+11/08/1993
+
+03/05/2002
+
+02/10/1989
+
+09/12/1967
+
+22/08/1979
+
+15/06/1989
+
+25/09/1993
+
+08/04/1989
+
+16/12/1989
+
+05/04/1999
+
+12/02/2001
+
+22/12/1970
+
+18/04/2000
+
+16/11/1996
+
+01/04/1999
+
+29/09/2004
+
+12/08/1986
+
+07/07/2000
+
+29/10/1992
+
+20/04/1998
+
+11/07/2004
+
+19/05/1983
+
+22/11/1985
+
+08/07/1996
+
+25/06/1998
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+1.00
+
+4.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+1.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+19.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+13.50
+
+ 27.50
+
+13.50
+
+ 27.50
+
+13.50
+
+ 27.50
+
+18.00
+
+ 27.00
+
+18.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+Classificação
+
+Geral Ampla PCD
+ 156  154
+
+ 28.00
+
+ 28.00
+
+ 157  155
+
+ 28.00
+
+ 158  156
+
+ 28.00
+
+ 159  157
+
+ 28.00
+
+ 160  158
+
+ 28.00
+
+ 161  159
+
+ 28.00
+
+ 162  160
+
+ 28.00
+
+ 163  161
+
+ 28.00
+
+ 164  162
+
+ 27.50
+
+ 165  163
+
+ 27.50
+
+ 166  164
+
+ 27.50
+
+ 167  165
+
+ 27.50
+
+ 168  166
+
+ 27.50
+
+ 169  167
+
+ 27.50
+
+ 170  168
+
+ 27.50
+
+ 171  169
+
+ 27.50
+
+ 172  170
+
+ 27.50
+
+ 173  171
+
+ 27.50
+
+ 174  172
+
+ 27.50
+
+ 175  173
+
+ 27.50
+
+ 176  174
+
+ 27.50
+
+ 177  175
+
+ 27.00
+
+ 178  176
+
+ 27.00
+
+ 179  177
+
+ 27.00
+
+ 180  178
+
+ 27.00
+
+ 181  179
+
+ 27.00
+
+ 182  180
+
+ 27.00
+
+ 183  181
+
+ 27.00
+
+ 184  182
+
+ 27.00
+
+ 185  183
+
+ 27.00
+
+ 186  184
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 6 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257000682
+
+JOICY RIBEIRO DA COSTA
+
+257005160
+
+ADRIANA  CIEBRE DOS SANTOS
+
+257004341
+
+THIAGO  FELIX DE BARROS
+
+257012134
+
+KELLY ADRIANA FERREIRA  LUZZATTO
+
+257005885
+
+LEONARDO VINICIUS  MENDES DA SILVA
+
+257003260
+
+CLAUDINEI PEREIRA  SILVA
+
+257001813
+
+KENDERLLY  RODRIGUES DE MENEZES
+
+257008380
+
+MARCIA  BOSIO GOETZ
+
+257003376
+
+ANANDA GOMES SILVA
+
+257006453
+
+DANIELLY ALCÂNTARA TOMAZI
+
+257007904
+
+DANIELA CAROLINE  BARBOSA DOS SANTOS
+
+257012631
+
+ALINE MEDEIROS DE MORAES
+
+257012777
+
+GABRIELLE DA SILVA LOPES
+
+257001509
+
+AMANDA CRISTINA  ATAIDE PANIAGO
+
+257012545
+
+MEL VIEIRA DE OLIVEIRA
+
+257010032
+
+HAARY GABRIELA  SILVESTRICOURT
+
+257000714
+
+PAULO HENRIQUE
+
+257010072
+
+MAYCON KEVYN  CARDOSO ALMEIDA
+
+257010117
+
+JULIA CANTÃO MUNDIM
+
+257011812
+
+RABSAKI  DE CARVALHO OLIVEIRA
+
+257012549
+
+ANA LUIZA  STEFANELO STRINGARI
+
+257003839
+
+MARCELO PEREIRA NUNES
+
+257008961
+
+PAMELA  CRISTINA PEREIRA ZMORA
+
+257011908
+
+MONICA APARECIDA GONCALVES
+
+257010027
+
+LUCIANNA MARQUES DA SILVA
+
+257009600
+
+MARLUCE FERNANDES ROSA ROCHA
+
+257004685
+
+JULIANE  LEITE BATISTA
+
+257005471
+
+ADRIANO CORTI DOS SANTOS
+
+257009366
+
+LUZINEIA  OLIVEIRA COSTA
+
+257008066
+
+ANA DRIELLY  ALEXANDRE DE SOUZA SILVA
+
+257000862
+
+ADÃO FAGNER  MOREIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+03/04/1999
+
+11/01/1978
+
+02/10/1991
+
+21/01/1979
+
+03/06/2003
+
+25/10/1976
+
+27/08/1997
+
+PCD
+
+21/02/1987
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+24/04/1994
+
+28/03/2004
+
+13/08/1998
+
+25/06/1998
+
+21/08/1999
+
+22/08/2003
+
+10/10/2003
+
+18/10/1992
+
+08/02/2005
+
+27/08/2004
+
+08/10/2004
+
+14/10/2002
+
+25/02/2005
+
+20/10/1971
+
+14/06/1996
+
+30/07/1975
+
+05/10/1985
+
+14/10/1986
+
+07/07/1987
+
+09/02/1994
+
+30/03/1996
+
+24/11/1998
+
+01/03/1980
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+4.00
+
+5.00
+
+4.00
+
+5.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+12.00
+
+ 27.00
+
+19.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+10.50
+
+ 26.50
+
+10.50
+
+ 26.50
+
+10.50
+
+ 26.50
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 187  185
+
+ 27.00
+
+ 27.00
+
+ 188  186
+
+ 27.00
+
+ 189  187
+
+ 27.00
+
+ 190  188
+
+ 27.00
+
+ 191  189
+
+ 26.50
+
+ 192  190
+
+ 26.50
+
+ 193  191
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 26.50
+
+ 194
+
+ 3
+
+CLASSIFICADO
+
+ 26.50
+
+ 195  192
+
+ 26.50
+
+ 196  193
+
+ 26.50
+
+ 197  194
+
+ 26.50
+
+ 198  195
+
+ 26.50
+
+ 199  196
+
+ 26.50
+
+ 200  197
+
+ 26.50
+
+ 201  198
+
+ 26.50
+
+ 202  199
+
+ 26.50
+
+ 203  200
+
+ 26.50
+
+ 204  201
+
+ 26.50
+
+ 205  202
+
+ 26.50
+
+ 206  203
+
+ 26.50
+
+ 207  204
+
+ 26.00
+
+ 208  205
+
+ 26.00
+
+ 209  206
+
+ 26.00
+
+ 210  207
+
+ 26.00
+
+ 211  208
+
+ 26.00
+
+ 212  209
+
+ 26.00
+
+ 213  210
+
+ 26.00
+
+ 214  211
+
+ 26.00
+
+ 215  212
+
+ 26.00
+
+ 216  213
+
+ 26.00
+
+ 217  214
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 7 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 218  215
+
+ 26.00
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+257007699
+
+ALEX  SILVA
+
+257004905
+
+JAINE RAIZA NICACIO DA SILVA
+
+257002252
+
+ELISA VANESSA  DE OLIVEIRA MAGALHÃES
+
+257007417
+
+CAMILA  BORDINHAO
+
+257013580
+
+LUAN GABRIEL CIVA SANTOS
+
+257007967
+
+ROSENEIDE  LEMES FIGUEIREDO
+
+257011318
+
+CAMILA LASTA
+
+257000849
+
+LETYCIA APARECIDA DA SILVA
+
+257013424
+
+LORRAYNE CAROLINY
+
+257000615
+
+LARISSA SILVA DE OLIVEIRA SILVA
+
+257012260
+
+MARILIA  NOBRE DE LIMA MACIEL
+
+257012115
+
+ADRIELE MELO DOS SANTOS
+
+257003390
+
+CAROLINE  VARELA GOMES DOS SANTOS
+
+257008217
+
+EMILLI ALINI REINA
+
+257004344
+
+RAYLANE ALVES VALÉRIO GARCIA
+
+257008459
+
+ORLAINE MENDONÇA DA PAIXÃO
+
+257009990
+
+FERNANDO KAUA
+
+257013635
+
+BRUNA  THAIS GARCIA
+
+257007240
+
+ANAEL SANTOS DA SILVA
+
+257008649
+
+MARGARIDA JOSE DOS SANTOS  OLIVEIRA
+
+257003271
+
+ANA CLÁUDIA DO ESPÍRITO SANTO MACHADO
+
+257012819
+
+JEFFERSON CONSTANCI ROCHA
+
+257012139
+
+KAUIRY  SOUZA BRASIL
+
+257013630
+
+ANA JULIA  SILVA SANTOS
+
+257012951
+
+JULIANE LAUER
+
+257008699
+
+JANAINA  FERREIRA DA COSTA
+
+257003941
+
+PAULYANE BARBOSA
+
+257011403
+
+ERICK DE SOUZA RAMOS
+
+257012162
+
+KAMILA ANDROCHESKI ANTUNES
+
+257001522
+
+JULIANE  GRIEP SCHULZ
+
+257004474
+
+LUIZA  HELENA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+12/10/1991
+
+09/03/1994
+
+15/06/2001
+
+27/12/1989
+
+09/09/2002
+
+13/12/1984
+
+10/05/1994
+
+03/07/2004
+
+18/09/2001
+
+05/02/2005
+
+15/08/1985
+
+06/01/1992
+
+06/09/1994
+
+05/07/1999
+
+15/07/1986
+
+27/11/1995
+
+01/11/2002
+
+22/04/1997
+
+28/04/2003
+
+31/03/1984
+
+28/05/1989
+
+29/12/1992
+
+05/10/1995
+
+08/06/2000
+
+15/06/1980
+
+16/04/1989
+
+21/11/1994
+
+02/02/2005
+
+18/02/2002
+
+31/07/1996
+
+21/09/2003
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+5.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+4.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+12.00
+
+ 26.00
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+10.50
+
+ 25.50
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+ 26.00
+
+ 219  216
+
+ 26.00
+
+ 220  217
+
+ 25.50
+
+ 221  218
+
+ 25.50
+
+ 222  219
+
+ 25.50
+
+ 223  220
+
+ 25.50
+
+ 224  221
+
+ 25.50
+
+ 225  222
+
+ 25.50
+
+ 226  223
+
+ 25.50
+
+ 227  224
+
+ 25.50
+
+ 228  225
+
+ 25.50
+
+ 229  226
+
+ 25.50
+
+ 230  227
+
+ 25.50
+
+ 231  228
+
+ 25.50
+
+ 232  229
+
+ 25.50
+
+ 233  230
+
+ 25.50
+
+ 234  231
+
+ 25.50
+
+ 235  232
+
+ 25.50
+
+ 236  233
+
+ 25.00
+
+ 237  234
+
+ 25.00
+
+ 238  235
+
+ 25.00
+
+ 239  236
+
+ 25.00
+
+ 240  237
+
+ 25.00
+
+ 241  238
+
+ 25.00
+
+ 242  239
+
+ 25.00
+
+ 243  240
+
+ 25.00
+
+ 244  241
+
+ 25.00
+
+ 245  242
+
+ 25.00
+
+ 246  243
+
+ 25.00
+
+ 247  244
+
+ 25.00
+
+ 248  245
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 8 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Ajudante Administrativo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257002315
+
+ADELVINA  PEREIRA DOS SANTOS NEPONOCENO
+
+257010959
+
+JOICIANY  CORREA DA SILVA
+
+257012112
+
+BIANCA GALVÃO DA COSTA
+
+257004176
+
+GLEICE SUELEN DE ALMEIDA SCHONS
+
+257004880
+
+IASMIN SUELIN JESUINO TINTINO RIGOTTI
+
+257013312
+
+RODRIGO SOEIRA SILVA
+
+257009915
+
+GABRIEL DANELUZ
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+28/02/1979
+
+01/02/2004
+
+19/09/1985
+
+26/10/1988
+
+27/09/1994
+
+05/02/1999
+
+01/12/2003
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+3.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 249  246
+
+ 25.00
+
+ 25.00
+
+ 250  247
+
+ 25.00
+
+ 251  248
+
+ 25.00
+
+ 252  249
+
+ 25.00
+
+ 253  250
+
+ 25.00
+
+ 254  251
+
+ 25.00
+
+ 255  252
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 9 de 9
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente Comunitário Saúde - Macrorregião 2 - PSF I, PSF II, PSF IV, PSF VI, PSF VII, PSF X, PSF XII,  PSF XIV e PSF XVI
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001206
+
+MARCELO HENRIQUE VIANA DA SILVA
+
+257000142
+
+JORGE HENRIQUE  DE ALMEIDA GOMES
+
+257008718
+
+WEVERTON CLAY GAIA BOGEA DE OLIVEIRA
+
+257013649
+
+ADRIELE INGRIDE  SOARES ARAÚJO
+
+257001272
+
+SANDRA BEATRIS ALVES FARIAS KOVALESKI
+
+257009999
+
+MARIA DE JESUS PALHANO SILVA
+
+257011014
+
+JOSEANE  SCHEFFER BINKO
+
+257013808
+
+ZEQUIEL MARANHÃO
+
+257003589
+
+DANIEL PINHEIRO  PRIVADO
+
+257009525
+
+PATRÍCIA  DE JESUS SILVA
+
+257012399
+
+SAMUEL BRANDÃO DE SOUSA
+
+257002243
+
+ERICK DE ALMEIDA DA SILVA
+
+257008581
+
+LIRIAN SHEYELEN
+
+257009904
+
+LUIZA  MARIA SANTANA ALVES
+
+257008311
+
+CLAUDILENE  FERREIRA LEMES DA SILVA
+
+257012015
+
+ELIANE  CERQUEIRA
+
+257011867
+
+CILENE LEMOS PEREIRA
+
+257004174
+
+VALERIA LOPES SOARES
+
+257008890
+
+JOICE BORGES DE AZEVEDO
+
+257009385
+
+MIRELY ALVES DOS SANTOS  SANTOS
+
+257013266
+
+THAMIRYS ALVES
+
+257010488
+
+TAMIRES  RODRIGUES ARDENGHI
+
+257008943
+
+AMANDA TEREZA FERREIRA FIEL FIEL
+
+257005842
+
+HELISMARA  DOURADO DE SANTANA ELER
+
+257004520
+
+ANA PAULA  BATISTA DE SOUSA
+
+257011215
+
+JULIO CESAR DE LIMA MORAIS
+
+257005071
+
+EDVAL JOSÉ DE LARA JUNIOR  JÚNIOR
+
+257008117
+
+LUANA DA SILVA  JOAQUIM
+
+257011341
+
+RAIFRAN  DE MATOS VERAS
+
+257001940
+
+RAQUEL  DA SILVA
+
+257004672
+
+EDINELSON DO NASCIMENTO ESPÍNDOLA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+31/12/2002
+
+ 22.50
+
+7.00
+
+8.00
+
+02/02/2003
+
+ 19.50
+
+8.00
+
+9.00
+
+08/04/1979
+
+ 24.00
+
+3.00
+
+9.00
+
+07/11/2000
+
+ 19.50
+
+6.00
+
+9.00
+
+01/04/1976
+
+ 18.00
+
+8.00
+
+8.00
+
+20/06/1971
+
+ 19.50
+
+6.00
+
+8.00
+
+24/02/1979
+
+ 19.50
+
+6.00
+
+8.00
+
+17/08/1987
+
+ 19.50
+
+5.00
+
+7.00
+
+23/12/1989
+
+ 16.50
+
+6.00
+
+9.00
+
+21/10/1989
+
+ 16.50
+
+4.00
+
+10.00
+
+08/03/1989
+
+ 18.00
+
+3.00
+
+9.00
+
+04/10/2000
+
+ 18.00
+
+3.00
+
+9.00
+
+25/01/2001
+
+ 21.00
+
+2.00
+
+6.00
+
+15/01/1969
+
+ 18.00
+
+3.00
+
+8.00
+
+31/10/1985
+
+ 18.00
+
+3.00
+
+8.00
+
+27/05/1981
+
+ 16.50
+
+6.00
+
+6.00
+
+02/04/1986
+
+ 16.50
+
+5.00
+
+7.00
+
+23/04/1986
+
+ 16.50
+
+5.00
+
+7.00
+
+30/07/1990
+
+ 15.00
+
+5.00
+
+8.00
+
+15/10/2000
+
+ 16.50
+
+6.00
+
+5.00
+
+09/09/1989
+
+ 16.50
+
+5.00
+
+6.00
+
+01/01/1988
+
+ 13.50
+
+6.00
+
+8.00
+
+05/07/1985
+
+ 18.00
+
+4.00
+
+5.00
+
+24/06/1977
+
+ 18.00
+
+3.00
+
+6.00
+
+05/04/1989
+
+ 15.00
+
+5.00
+
+7.00
+
+23/10/1980
+
+ 15.00
+
+4.00
+
+8.00
+
+10/06/1984
+
+ 12.00
+
+6.00
+
+9.00
+
+17/02/2000
+
+ 12.00
+
+6.00
+
+9.00
+
+27/02/2000
+
+ 12.00
+
+6.00
+
+9.00
+
+05/06/1985
+
+ 16.50
+
+2.00
+
+8.00
+
+01/06/1991
+
+ 13.50
+
+4.00
+
+9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 37.50
+
+ 36.50
+
+ 36.00
+
+ 34.50
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 31.50
+
+ 31.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 37.50
+
+ 36.50
+
+ 36.00
+
+ 34.50
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 31.50
+
+ 31.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental completo
+Cargo:
+
+Agente Comunitário Saúde - Macrorregião 2 - PSF I, PSF II, PSF IV, PSF VI, PSF VII, PSF X, PSF XII,  PSF XIV e PSF XVI
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257000597
+
+MARCOS FELIPE  FERNANDES FERREIRA SAMPAIO
+
+257010187
+
+HEMANUEL RIBEIRO ARRUDA
+
+257013705
+
+NAILTON SILVA SANTOS
+
+257006777
+
+MARINA LIMA
+
+257006763
+
+GIVANILSON  GOMES DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/12/2005
+
+ 12.00
+
+7.00
+
+7.00
+
+14/03/1998
+
+ 13.50
+
+4.00
+
+8.00
+
+06/04/1996
+
+ 15.00
+
+3.00
+
+7.00
+
+21/01/1997
+
+ 15.00
+
+2.00
+
+8.00
+
+03/04/1984
+
+ 12.00
+
+4.00
+
+9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257002801
+
+THAIANA NASCIMENTO DA SILVA
+
+257008101
+
+JOEL DOS REIS SILVA
+
+257005979
+
+MICHELLY  ALVES DE SOUZA PAIXÃO
+
+257002356
+
+GISELLE  ALMEIDA DA CONCEIÇÃO
+
+257005113
+
+ELISSANDRA  ALMEIDA SANTOS
+
+257005893
+
+ANA LUCIA  RIBEIRO
+
+257004551
+
+ECIENE NUNES BARBOSA LIMA
+
+257005943
+
+MAISA MONTEIRO DE OLIVEIRA
+
+257007961
+
+SHEYLA VIVIANE  DOS SANTOS BRAGA BARROS
+
+257001011
+
+PATRÍCIA  GARBIN LEME
+
+257001581
+
+AMANDA MEIRA CORREA DE PINHO GOMES
+
+257012931
+
+JOSÉ DENILSON  PEREIRA DA SILVA
+
+257003045
+
+CIBELLE PAULA  FERREIRA MATOS CARVALHO
+
+257009617
+
+JUCIENE MIRANDA DE CERQUEIRA
+
+257009955
+
+REGINA  CONCEIÇÃO DA SILVA
+
+257006002
+
+JOSELI SILVA VIANA CRUZ
+
+257008603
+
+EUQUIMONY NATALIS  NEVES
+
+257010392
+
+ROSIANE SILVA ADORNO
+
+257005952
+
+CLAUDIA  COMARELLA
+
+257012792
+
+ALLAN  ANDRÉ DA SILVA BEZERRA
+
+257001347
+
+MARIA ZELINEIDA  ALVES LOPES SANTOS SILVA
+
+257008412
+
+KELES REGINA  MOREIRA FERRAZ
+
+257000965
+
+BENILCE CAXIAS DOS SANTOS
+
+257004115
+
+ANA PAULA DE ANDRADE VIANA
+
+257011276
+
+ALINE MAISE RODRIGUES DE SOUZA  CAVALCANTI
+
+257011985
+
+ELAINE CRISTINA  GONÇALVES ARRUDA
+
+257012563
+
+MÁRCIA MARIA DE AMORIM  SALGADO
+
+257001792
+
+MARISETE  DALLAPRIA
+
+257005460
+
+ELIANARA  LEMES DA SILVA
+
+257001752
+
+LEDA  NONATO SOUZA
+
+257010755
+
+RENATA DE OLIVEIRA  ALVES PORTES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/05/1989
+
+ 30.00
+
+9.00
+
+9.00
+
+09/04/1988
+
+ 28.50
+
+10.00
+
+9.00
+
+05/02/1994
+
+ 28.50
+
+9.00
+
+8.00
+
+26/03/1983
+
+ 27.00
+
+10.00
+
+7.00
+
+28/02/1987
+
+ 28.50
+
+8.00
+
+7.00
+
+18/06/1979
+
+ 28.50
+
+7.00
+
+8.00
+
+09/10/1989
+
+ 30.00
+
+7.00
+
+6.00
+
+14/09/1997
+
+ 28.50
+
+10.00
+
+4.00
+
+17/05/1984
+
+ 28.50
+
+7.00
+
+7.00
+
+20/03/1989
+
+ 24.00
+
+9.00
+
+9.00
+
+18/02/1982
+
+ 28.50
+
+7.00
+
+6.00
+
+21/09/1994
+
+ 28.50
+
+6.00
+
+7.00
+
+11/01/1988
+
+ 27.00
+
+6.00
+
+8.00
+
+09/04/2008
+
+ 28.50
+
+9.00
+
+3.00
+
+03/11/1985
+
+ 28.50
+
+7.00
+
+5.00
+
+27/01/1982
+
+ 30.00
+
+6.00
+
+4.00
+
+19/11/1995
+
+ 27.00
+
+8.00
+
+5.00
+
+16/11/1976
+
+ 27.00
+
+7.00
+
+6.00
+
+03/05/1969
+
+ 25.50
+
+8.00
+
+6.00
+
+23/08/1986
+
+ 22.50
+
+8.00
+
+9.00
+
+17/04/1979
+
+ 27.00
+
+5.00
+
+7.00
+
+28/01/1986
+
+ 27.00
+
+4.00
+
+8.00
+
+29/09/1988
+
+ 30.00
+
+4.00
+
+4.00
+
+08/02/1974
+
+ 27.00
+
+6.00
+
+5.00
+
+05/02/1984
+
+ 25.50
+
+7.00
+
+5.00
+
+21/03/1976
+
+ 25.50
+
+6.00
+
+6.00
+
+13/09/1977
+
+ 27.00
+
+5.00
+
+5.00
+
+08/11/1988
+
+ 24.00
+
+5.00
+
+8.00
+
+01/03/1990
+
+ 25.50
+
+5.00
+
+6.00
+
+19/07/1990
+
+ 25.50
+
+5.00
+
+6.00
+
+08/02/1988
+
+ 25.50
+
+4.00
+
+7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 48.00
+
+ 47.50
+
+ 45.50
+
+ 44.00
+
+ 43.50
+
+ 43.50
+
+ 43.00
+
+ 42.50
+
+ 42.50
+
+ 42.00
+
+ 41.50
+
+ 41.50
+
+ 41.00
+
+ 40.50
+
+ 40.50
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 48.00
+
+ 47.50
+
+ 45.50
+
+ 44.00
+
+ 43.50
+
+ 43.50
+
+ 43.00
+
+ 42.50
+
+ 42.50
+
+ 42.00
+
+ 41.50
+
+ 41.50
+
+ 41.00
+
+ 40.50
+
+ 40.50
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257006268
+
+JALDENICE  DIAS CANTOARIA
+
+257013839
+
+LARISSA FARIAS ATAIDE GOMES
+
+257003505
+
+MARCIA THAMIRES CARDEAL DA FONSECA
+
+257010507
+
+GILDERLANY  SILVA LEITAO
+
+257008452
+
+TATIANE  BESERRA MOREIRA
+
+257004373
+
+VANDRIA THAIS  BARBOSA
+
+257009713
+
+CAMILA  PAZ BRUM
+
+257011436
+
+JOSE HENRIQUE MODESTO DE MIRANDA
+
+257003922
+
+RAYSSA NEVES ABREU
+
+257011200
+
+FLUVIA ARIELY  BRILHANTE SILVA
+
+257002512
+
+LURIENE  ESTEFANY LUIZ DE SOUZA SILVA
+
+257007701
+
+ANA PAULA  DE SOUZA
+
+257008060
+
+WALLDIANNY  PIMENTEL FALCÃO
+
+257001396
+
+JUVENAL TOMAZ
+
+257002152
+
+ROSIMAR RIBEIRO DA SILVA
+
+257012940
+
+KARINA  APARECIDA MALDONADO
+
+257012157
+
+ELIEUDA FERNANDES SOUZA COSTA
+
+257009919
+
+MARIA ISAURA  DOS SANTOS FERRO
+
+257012843
+
+KEILA RAFAELA MARIANO DE SOUZA
+
+257004245
+
+MISLLAINE VIEIRA DA SILVA
+
+257008143
+
+CLARINDA  MARIA DA SILVA
+
+257008563
+
+RITA DE CASSIA DA SILVA
+
+257009628
+
+LUANA LIMA DE OLIVEIRA
+
+257006858
+
+FRANCISCA  DE SOUSA CARVALHO
+
+257001481
+
+JACIEL  COSTA DA SILVA
+
+257010073
+
+ELIZABET  MELQUIDES DA SILVA
+
+257005474
+
+PAULA BARBOZA MORAES
+
+257009918
+
+HELAINE GARCIA VIANA SIQUEIRA
+
+257001488
+
+MARILZA SILVA SOUZA
+
+257002212
+
+ALESSANDRA  DA SILVA
+
+257003437
+
+FRANCISCA MARIA AMARANTE DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/05/1985
+
+ 27.00
+
+3.00
+
+6.00
+
+11/12/1995
+
+ 27.00
+
+3.00
+
+6.00
+
+19/06/1993
+
+ 24.00
+
+7.00
+
+5.00
+
+19/07/1999
+
+ 24.00
+
+7.00
+
+5.00
+
+13/04/1986
+
+ 24.00
+
+6.00
+
+6.00
+
+03/07/1991
+
+ 24.00
+
+6.00
+
+6.00
+
+10/10/1986
+
+ 25.50
+
+7.00
+
+3.00
+
+11/09/1994
+
+ 25.50
+
+5.00
+
+5.00
+
+16/05/1992
+
+ 25.50
+
+4.00
+
+6.00
+
+13/09/1995
+
+ 25.50
+
+3.00
+
+7.00
+
+03/11/2000
+
+ 22.50
+
+8.00
+
+5.00
+
+04/06/1988
+
+ 24.00
+
+6.00
+
+5.00
+
+11/06/1982
+
+ 25.50
+
+6.00
+
+3.00
+
+24/11/1977
+
+ 25.50
+
+5.00
+
+4.00
+
+09/11/1981
+
+ 25.50
+
+4.00
+
+5.00
+
+23/02/1988
+
+ 25.50
+
+4.00
+
+5.00
+
+05/01/1978
+
+ 25.50
+
+3.00
+
+6.00
+
+12/12/1981
+
+ 22.50
+
+7.00
+
+5.00
+
+01/05/1991
+
+ 22.50
+
+6.00
+
+6.00
+
+11/06/1992
+
+ 27.00
+
+5.00
+
+2.00
+
+12/08/1967
+
+ 24.00
+
+5.00
+
+5.00
+
+26/05/1978
+
+ 24.00
+
+5.00
+
+5.00
+
+14/02/1993
+
+ 24.00
+
+5.00
+
+5.00
+
+26/09/1994
+
+ 24.00
+
+5.00
+
+5.00
+
+01/11/1994
+
+ 24.00
+
+5.00
+
+5.00
+
+25/09/1980
+
+ 24.00
+
+4.00
+
+6.00
+
+24/08/1993
+
+ 24.00
+
+4.00
+
+6.00
+
+14/10/1986
+
+ 21.00
+
+5.00
+
+8.00
+
+27/05/1994
+
+ 25.50
+
+5.00
+
+3.00
+
+03/08/1991
+
+ 25.50
+
+4.00
+
+4.00
+
+17/01/1968
+
+ 22.50
+
+6.00
+
+5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009621
+
+JUCELINA  MOREIRA MIRANDA
+
+257009164
+
+SILVANO DE ARRUDA E SILVA ARRUDA E SILVA
+
+257011519
+
+NAYARA  BONFIM FREITAS
+
+257001555
+
+MAGDA  TEIXEIRA DA SILVA
+
+257006086
+
+ILMA MIRANDA
+
+257004864
+
+ALCEMIR VALDIR DA PAIXAO GOMES
+
+257010972
+
+SUELI  PARRA DE SOUZA
+
+257002365
+
+ELIANA CRISTINA PEREIRA DA SILVA  SILVA
+
+257009705
+
+RUTHLENE  TEIXEIRA DE MELO DA SILVA
+
+257006451
+
+SUELLEM MONTEIRO GUIMARÃES ROCHA
+
+257005848
+
+APARECIDA  SALOMÃO KUPAS
+
+257004658
+
+JOSEFA VANESSA BARBOSA DA SILVA
+
+257002897
+
+SIMONE GOMES
+
+257005847
+
+ANTONIETA DIOGENES
+
+257004515
+
+JAIANE  NUNES BARBOSA DE OLIVEIRA
+
+257001589
+
+ELLEN CRISTINA  DA SILVA GUEDES
+
+257001680
+
+JULIANE DE SOUSA RODRIGUES
+
+257012795
+
+REGIANE  SOUSA LANDA
+
+257000168
+
+JANETH MARIA TRINDADE  MARIA
+
+257011059
+
+JOSILEIDE  RODRIGUES DO NASCIMENTO BARROS
+
+257005439
+
+TAISA GOVEIA PAIXÃO
+
+257008940
+
+DENILDE MARIA HARTMANN
+
+257002171
+
+ANDREIA LUCIA  LUCIA DE ALMEIDA
+
+257009615
+
+DORALICE PEDROSA PEREIRA
+
+257012983
+
+VIVIANE LEMOS PEREIRA PEREIRA
+
+257013075
+
+ELSA APARECIDA MARTINS DE LEMOS
+
+257010499
+
+VERA LUCIA ALVES DE OLIVEIRA
+
+257005246
+
+EDNA  FRANCISCO
+
+257010501
+
+FRANCIMARIA  DE MORAIS VELOSO
+
+257003064
+
+NEILA FERNANDA DE  OLIVEIRA
+
+257006861
+
+DAYANA SOUSA FRANÇA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+09/09/1977
+
+ 22.50
+
+6.00
+
+5.00
+
+28/11/1978
+
+ 22.50
+
+6.00
+
+5.00
+
+08/03/1987
+
+ 22.50
+
+6.00
+
+5.00
+
+03/02/1989
+
+ 22.50
+
+6.00
+
+5.00
+
+08/11/1989
+
+ 22.50
+
+5.00
+
+6.00
+
+12/04/1984
+
+ 19.50
+
+5.00
+
+9.00
+
+02/01/1962
+
+ 21.00
+
+5.00
+
+7.00
+
+10/12/1977
+
+ 24.00
+
+6.00
+
+3.00
+
+25/07/1973
+
+ 24.00
+
+5.00
+
+4.00
+
+11/04/1989
+
+ 24.00
+
+4.00
+
+5.00
+
+08/02/1970
+
+ 24.00
+
+3.00
+
+6.00
+
+01/10/1983
+
+ 21.00
+
+6.00
+
+6.00
+
+15/01/1970
+
+ 21.00
+
+5.00
+
+7.00
+
+20/01/1974
+
+ 21.00
+
+5.00
+
+7.00
+
+27/01/1993
+
+ 25.50
+
+3.00
+
+4.00
+
+18/03/1979
+
+ 22.50
+
+6.00
+
+4.00
+
+08/06/1993
+
+ 22.50
+
+6.00
+
+4.00
+
+13/09/1988
+
+ 22.50
+
+5.00
+
+5.00
+
+07/11/1980
+
+ 22.50
+
+4.00
+
+6.00
+
+12/11/1983
+
+ 22.50
+
+4.00
+
+6.00
+
+04/05/1988
+
+ 22.50
+
+4.00
+
+6.00
+
+26/08/1970
+
+ 21.00
+
+6.00
+
+5.00
+
+21/02/1974
+
+ 21.00
+
+6.00
+
+5.00
+
+28/06/1975
+
+ 21.00
+
+6.00
+
+5.00
+
+17/08/1988
+
+ 21.00
+
+6.00
+
+5.00
+
+20/05/1984
+
+ 18.00
+
+6.00
+
+8.00
+
+29/06/1977
+
+ 25.50
+
+3.00
+
+3.00
+
+11/05/1969
+
+ 22.50
+
+4.00
+
+5.00
+
+04/12/1981
+
+ 22.50
+
+3.00
+
+6.00
+
+04/02/1982
+
+ 22.50
+
+3.00
+
+6.00
+
+11/04/1986
+
+ 19.50
+
+5.00
+
+7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+Classificação
+
+Geral Ampla PCD
+ 63
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257006582
+
+SUELI  PEREIRA DOS SANTOS
+
+257007129
+
+JANE DE CAMPOS SILVA  SILVA
+
+257005077
+
+CLEIDIMAR APARECIDA ESTRELLÃO
+
+257009356
+
+GEISIANI MIRANDA CEBALHO
+
+257000208
+
+MARIA CRISTINA GARCIA FERNANDES
+
+257001670
+
+ALAN MARCOS  SANTANA CAMPOS
+
+257005373
+
+ERIKA DINIZ SAMPAIO
+
+257012751
+
+CICERA BATISTA GONÇALVES DE OLIVEIRA SENA  SENA
+
+257004857
+
+ROSIMERE  SOUSA DO NASCIMENTO CHIULLI
+
+257004444
+
+LUCIANA DUARTE MARQUES  DUARTE MARQUES
+
+257010833
+
+RAFAELLY  DA SILVA
+
+257006760
+
+CRISTIANE  GOMES DA SILVA
+
+257005447
+
+CLARICE PEREIRA DA SOUZA
+
+257005102
+
+JACILENE  DIAS DA COSTA
+
+257008050
+
+ELIZANGELA  LOPES DOS SANTOS
+
+257010848
+
+CAMILLA MARIA  LIMA
+
+257006411
+
+IRENE DOS SANTOS SILVA
+
+257010405
+
+GEISIANE  DOS SANTOS MEDEIROS
+
+257004718
+
+ALINE  DOS SANTOS PINTO
+
+257012891
+
+MARIA ELZITA CARVALHO  FRANÇA
+
+257013215
+
+VALÉRIA BENIGNO DE JESUS DOS SANTOS
+
+257009776
+
+MARIA SANTANA RODRIGUES PEREIRA
+
+257004138
+
+LILIANE BARROS MONTEIRO
+
+257004256
+
+SIMONE PEREIRA RUFINO  PEREIRA
+
+257011697
+
+ERICA LOURDES  KINTSCHNER DOS SANTOS
+
+257003947
+
+NECIANE SOUZA LIMA SOUZA LIMA
+
+257001721
+
+ELIANE DE OLIVEIRA
+
+257001826
+
+ODINEIA DOS ANJOS MAGALHAES RONDON
+
+257010520
+
+ROSE MARCIA SARAIVA VALADARES PUDLO
+
+257002732
+
+LUCIANA  PEREIRA
+
+257009969
+
+ROSANGELA  CARDOSO DE CASTRO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+14/01/1986
+
+ 24.00
+
+3.00
+
+4.00
+
+05/12/1991
+
+ 21.00
+
+6.00
+
+4.00
+
+25/09/1977
+
+ 21.00
+
+5.00
+
+5.00
+
+04/09/1985
+
+ 21.00
+
+5.00
+
+5.00
+
+20/06/1976
+
+ 21.00
+
+4.00
+
+6.00
+
+21/03/1993
+
+ 21.00
+
+4.00
+
+6.00
+
+10/08/1986
+
+ 22.50
+
+3.00
+
+5.00
+
+06/10/1979
+
+ 19.50
+
+6.00
+
+5.00
+
+23/12/1978
+
+ 19.50
+
+5.00
+
+6.00
+
+07/06/1969
+
+ 24.00
+
+2.00
+
+4.00
+
+02/10/1994
+
+ 21.00
+
+6.00
+
+3.00
+
+22/11/1984
+
+ 21.00
+
+4.00
+
+5.00
+
+18/08/1979
+
+ 18.00
+
+6.00
+
+6.00
+
+16/06/1974
+
+ 22.50
+
+3.00
+
+4.00
+
+02/02/1991
+
+ 22.50
+
+3.00
+
+4.00
+
+28/09/1994
+
+ 22.50
+
+3.00
+
+4.00
+
+09/06/1971
+
+ 19.50
+
+5.00
+
+5.00
+
+22/03/1987
+
+ 19.50
+
+5.00
+
+5.00
+
+03/04/2002
+
+ 19.50
+
+5.00
+
+5.00
+
+20/03/1978
+
+ 19.50
+
+4.00
+
+6.00
+
+16/04/1994
+
+ 21.00
+
+5.00
+
+3.00
+
+16/11/1981
+
+ 21.00
+
+4.00
+
+4.00
+
+06/12/1982
+
+ 21.00
+
+4.00
+
+4.00
+
+04/03/1989
+
+ 21.00
+
+3.00
+
+5.00
+
+15/05/1997
+
+ 21.00
+
+3.00
+
+5.00
+
+10/06/1978
+
+ 21.00
+
+2.00
+
+6.00
+
+10/10/1974
+
+ 18.00
+
+6.00
+
+5.00
+
+02/10/1980
+
+ 22.50
+
+2.00
+
+4.00
+
+31/08/1967
+
+ 22.50
+
+1.00
+
+5.00
+
+26/12/1980
+
+ 19.50
+
+5.00
+
+4.00
+
+20/12/1980
+
+ 19.50
+
+4.00
+
+5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+Classificação
+
+Geral Ampla PCD
+ 94
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 100  100
+
+ 30.50
+
+ 101  101
+
+ 30.50
+
+ 102  102
+
+ 30.00
+
+ 103  103
+
+ 30.00
+
+ 104  104
+
+ 30.00
+
+ 105  105
+
+ 30.00
+
+ 106  106
+
+ 29.50
+
+ 107  107
+
+ 29.50
+
+ 108  108
+
+ 29.50
+
+ 109  109
+
+ 29.50
+
+ 110  110
+
+ 29.50
+
+ 111  111
+
+ 29.50
+
+ 112  112
+
+ 29.50
+
+ 113  113
+
+ 29.00
+
+ 114  114
+
+ 29.00
+
+ 115  115
+
+ 29.00
+
+ 116  116
+
+ 29.00
+
+ 117  117
+
+ 29.00
+
+ 118  118
+
+ 29.00
+
+ 119  119
+
+ 29.00
+
+ 120  120
+
+ 28.50
+
+ 121  121
+
+ 28.50
+
+ 122  122
+
+ 28.50
+
+ 123  123
+
+ 28.50
+
+ 124  124
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 125  125
+
+ 28.50
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+257005473
+
+MARILENE  SOUSA
+
+257005408
+
+JOSIANE FERNANDA  ALBONICO
+
+257003668
+
+CASSIA BARBOSA ARAUJO
+
+257011562
+
+CAMILA  CRISTINA LIRA DE ARAÚJO
+
+257013279
+
+WANDA MARIA DO NASCIMENTO SILVA
+
+257004089
+
+ANA PAULA FERREIRA DE SANTANA
+
+257000128
+
+ELINALVA  DA SILVA ALVES MORAIS
+
+257009692
+
+PAULA VANESSA QUEIROZ  QUEIROZ
+
+257001863
+
+JANETE CARLOS IARAVI MÁXIMO DOS   SANTOS
+
+257004014
+
+SANDRA JORGE DA SILVA ALMEIDA
+
+257008440
+
+ELISANGELA  DA SILVA
+
+257005810
+
+ADA  DA SILVA ASSUNCAO
+
+257005865
+
+MARAIZA ANTONIA   BARBOSA RODRIGUES
+
+257007496
+
+FRANCIANE DA SILVA TRINDADE
+
+257002703
+
+VANUBIA  LARANJEIRA SILVA
+
+257007665
+
+GIELMA DOS PRAZERES SANTOS
+
+257006511
+
+GEISSICA  APARECIDA
+
+257005633
+
+CLAUDETE BENEDITA DA SILVA
+
+257002548
+
+CONCEICA  DE MARIA BARROS DINIZ
+
+257013478
+
+FRANCILEIDE  VIEIRA DA SILVA
+
+257010794
+
+MARCIA ALVES
+
+257009781
+
+MAIRLA  TEIXEIRA RODRIGUES
+
+257010882
+
+SUELI KRONBAUER DE SOUZA
+
+257011564
+
+NEUZA  GONCALVES DA COSTA
+
+257008093
+
+MARIA DO SOCORRO  VILHENA DOS SANTOS
+
+257000899
+
+JONILZA MERES  OLIVEIRA SILVA SOUSA
+
+257005046
+
+HELENA  AGUILERA SORILLA
+
+257012450
+
+SUZE  VERAS FERNANDES MIRANDA
+
+257011582
+
+EDUARDO MILANEZ SANTOS MILANEZ SANTOS
+
+257011931
+
+LEIDIJANE  DA SILVA SOUZA
+
+257011082
+
+CRISTIANE GONZAGA DE MELO  GONZAGA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+01/06/1981
+
+ 19.50
+
+4.00
+
+5.00
+
+14/09/1985
+
+ 19.50
+
+4.00
+
+5.00
+
+09/07/1992
+
+ 19.50
+
+4.00
+
+5.00
+
+02/12/1993
+
+ 19.50
+
+4.00
+
+5.00
+
+11/01/1973
+
+ 16.50
+
+7.00
+
+5.00
+
+04/06/1983
+
+ 16.50
+
+5.00
+
+7.00
+
+04/02/1991
+
+ 21.00
+
+4.00
+
+3.00
+
+13/02/1994
+
+ 21.00
+
+4.00
+
+3.00
+
+24/01/1981
+
+ 21.00
+
+3.00
+
+4.00
+
+20/01/1973
+
+ 18.00
+
+5.00
+
+5.00
+
+07/07/1973
+
+ 18.00
+
+5.00
+
+5.00
+
+04/05/1975
+
+ 18.00
+
+4.00
+
+6.00
+
+25/03/1987
+
+ 18.00
+
+4.00
+
+6.00
+
+29/04/1979
+
+ 18.00
+
+3.00
+
+7.00
+
+19/07/1989
+
+ 19.50
+
+2.00
+
+6.00
+
+31/01/1985
+
+ 21.00
+
+4.00
+
+2.00
+
+04/01/1990
+
+ 21.00
+
+4.00
+
+2.00
+
+18/01/1971
+
+ 18.00
+
+5.00
+
+4.00
+
+08/12/1983
+
+ 18.00
+
+5.00
+
+4.00
+
+22/08/1977
+
+ 18.00
+
+4.00
+
+5.00
+
+27/04/1980
+
+ 18.00
+
+4.00
+
+5.00
+
+19/04/1987
+
+ 18.00
+
+3.00
+
+6.00
+
+12/03/1970
+
+ 15.00
+
+6.00
+
+6.00
+
+25/08/1970
+
+ 15.00
+
+5.00
+
+7.00
+
+18/10/1975
+
+ 19.50
+
+6.00
+
+1.00
+
+16/04/1985
+
+ 19.50
+
+4.00
+
+3.00
+
+22/10/1971
+
+ 19.50
+
+3.00
+
+4.00
+
+15/08/1972
+
+ 19.50
+
+3.00
+
+4.00
+
+29/04/2004
+
+ 19.50
+
+3.00
+
+4.00
+
+09/10/1994
+
+ 16.50
+
+6.00
+
+4.00
+
+26/09/1980
+
+ 21.00
+
+4.00
+
+1.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 28.50
+
+ 126  126
+
+ 28.50
+
+ 127  127
+
+ 28.50
+
+ 128  128
+
+ 28.50
+
+ 129  129
+
+ 28.50
+
+ 130  130
+
+ 28.00
+
+ 131  131
+
+ 28.00
+
+ 132  132
+
+ 28.00
+
+ 133  133
+
+ 28.00
+
+ 134  134
+
+ 28.00
+
+ 135  135
+
+ 28.00
+
+ 136  136
+
+ 28.00
+
+ 137  137
+
+ 28.00
+
+ 138  138
+
+ 27.50
+
+ 139  139
+
+ 27.00
+
+ 140  140
+
+ 27.00
+
+ 141  141
+
+ 27.00
+
+ 142  142
+
+ 27.00
+
+ 143  143
+
+ 27.00
+
+ 144  144
+
+ 27.00
+
+ 145  145
+
+ 27.00
+
+ 146  146
+
+ 27.00
+
+ 147  147
+
+ 27.00
+
+ 148  148
+
+ 26.50
+
+ 149  149
+
+ 26.50
+
+ 150  150
+
+ 26.50
+
+ 151  151
+
+ 26.50
+
+ 152  152
+
+ 26.50
+
+ 153  153
+
+ 26.50
+
+ 154  154
+
+ 26.00
+
+ 155  155
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 5 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino fundamental Incompleto
+Cargo:
+
+Tec. Infra. Escolar - Área Alimentação
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257002907
+
+MARIA CAROLINA BALBINO DOS SANTOS  CAROLINA
+
+257007663
+
+REJANE FERNANDES DE SA
+
+257004675
+
+LILIANE CONCEIÇÃO GUIMARÃES
+
+257005766
+
+VANDELMA AMARA DA SILVA  AMARA
+
+257010342
+
+ELENICE VIEIRA DA SILVA
+
+257003311
+
+MARIA APARECIDA  VAZ PINHEIRO
+
+257012208
+
+ANDREA FERREIRA
+
+257007551
+
+ROBERTA APARECIDA BASUALDO
+
+257010194
+
+SIMONE  DOS SANTOS
+
+257003016
+
+LEIDIANE FFERNANDES DE BRITO
+
+257005339
+
+SILVANIA CRISTINA GOMES DE OLIVEIRA OLIVEIRA
+
+257005657
+
+VERA LUCIA MACEDO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/03/1991
+
+ 21.00
+
+4.00
+
+1.00
+
+01/12/1968
+
+ 18.00
+
+5.00
+
+3.00
+
+01/12/2005
+
+ 18.00
+
+5.00
+
+3.00
+
+16/03/1992
+
+ 18.00
+
+4.00
+
+4.00
+
+27/04/1974
+
+ 15.00
+
+4.00
+
+7.00
+
+17/02/1969
+
+ 19.50
+
+4.00
+
+2.00
+
+26/12/1978
+
+ 19.50
+
+4.00
+
+2.00
+
+30/10/1983
+
+ 19.50
+
+2.00
+
+4.00
+
+05/08/1982
+
+ 16.50
+
+5.00
+
+4.00
+
+02/12/1984
+
+ 16.50
+
+5.00
+
+4.00
+
+16/12/1982
+
+ 16.50
+
+4.00
+
+5.00
+
+12/11/1974
+
+ 15.00
+
+4.00
+
+6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 156  156
+
+ 26.00
+
+ 26.00
+
+ 157  157
+
+ 26.00
+
+ 158  158
+
+ 26.00
+
+ 159  159
+
+ 26.00
+
+ 160  160
+
+ 25.50
+
+ 161  161
+
+ 25.50
+
+ 162  162
+
+ 25.50
+
+ 163  163
+
+ 25.50
+
+ 164  164
+
+ 25.50
+
+ 165  165
+
+ 25.50
+
+ 166  166
+
+ 25.00
+
+ 167  167
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 6 de 6
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Auxiliar de Saúde Bucal
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001658
+
+SUELE ALDIVINA  FERREIRA COSTA
+
+257005931
+
+CAMILA  CAROLINE DOS SANTOS COSTA
+
+257010421
+
+ILKE APARECIDA CARVALHO
+
+257008808
+
+DAYANE  ELEUTERIO DOS SANTOS SILVA
+
+257004523
+
+MIRELES NAIDE NUNES BARBOSA VIDAL
+
+257007595
+
+THAMIRES  SOUZA
+
+257001546
+
+DEBORA PATRICIA CONCEIÇÃO DA SILVA
+
+257012502
+
+JAMILLY DE SOUZA PIMENTA
+
+257008272
+
+CRISTINA  BENITES DOS SANTOS
+
+257002342
+
+MARTA MARAIZA RACCOLT
+
+257007951
+
+LEILA SOUZA RAMOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+18/12/1990
+
+15/07/1989
+
+03/03/1977
+
+15/09/1994
+
+07/09/1994
+
+31/10/1990
+
+03/10/1985
+
+05/06/2003
+
+03/08/1986
+
+21/11/1984
+
+13/05/1997
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+5.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+22.50
+
+ 34.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+22.50
+
+ 31.50
+
+16.50
+
+ 28.50
+
+18.00
+
+ 28.00
+
+19.50
+
+ 27.50
+
+16.50
+
+ 26.50
+
+18.00
+
+ 26.00
+
+16.50
+
+ 25.50
+
+18.00
+
+ 25.00
+
+ 34.50
+
+ 32.50
+
+ 32.50
+
+ 31.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 26.50
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 10
+
+ 11
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Fiscal de Meio Ambiente
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001154
+
+JUCELIA  MATTIAZZI BARBOSA
+
+257007737
+
+ANDERSON SOUZA DE OLIVEIRA
+
+257008280
+
+RUBENS NICOLA LOUZADA
+
+257005643
+
+DAVI SIQUEIRA DIAS
+
+257005308
+
+JOÃO PAULO BOEK DE OLIVEIRA
+
+257007361
+
+MAYANE  CARVALHO DOS ANJOS GONCALVES
+
+257008712
+
+ALEX JUNIOR  BARBOSA DE FARIAS
+
+257013620
+
+SANDRELI   BERENICE DE OLIVEIRA SANTOS
+
+257005852
+
+DIEFERSON VILMAR DE SOUZA MACHADO
+
+257008064
+
+ANDRÉ LUIZ AZAMBUJA BULGARELLI
+
+257006217
+
+SERGIO CRISTIANO  CORREA
+
+257013441
+
+MICHEL CONSTANCIO GOMES
+
+257013062
+
+JISANDERSON DE ARRUDA LARA
+
+257013429
+
+SUED REGINA DE OLIVEIRA CONRADO
+
+257013021
+
+MATHEUS AUGUSTO DE ARRUDA CELESTINO
+
+257004222
+
+DONIZETE  SOARES DOS SANTOS
+
+257011527
+
+MARIANE  GOMES DA SILVA
+
+257006423
+
+JEVERSON  ANDRADE E SILVA
+
+257004169
+
+YASMIN FERNANDA  CORREIA FERNANDES
+
+257012945
+
+TALLES ENDRIGO BLACK
+
+257007821
+
+URBANO JOSE DO NASCIMENTO JUNIOR
+
+257005251
+
+CELIA DE SOUZA COSTA MASCARENHAS
+
+257003411
+
+FABIO CLEBSON DA SILVA
+
+257010292
+
+LEONARDO  DAMACENO DE CARVALHO
+
+257001112
+
+NATAN DE SOUZA VARELA
+
+257003951
+
+IGOR RAFAEL  DOS SANTOS
+
+257004127
+
+RITIELLI A  NOVAES CORREIA
+
+257013205
+
+MACKSUEL VALE DE LIMA
+
+257011533
+
+ALTAIR  HENRICH
+
+257008624
+
+JEFFERSON DARLEN   DE OLIVEIRA SATURNINO
+
+257009069
+
+MICHELI SOFIA  FERREIRA DE ALMEIDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+28/10/1986
+
+ 10.00
+
+03/11/1995
+
+29/05/1993
+
+11/03/1998
+
+18/07/1990
+
+06/09/1989
+
+22/11/1993
+
+12/03/1982
+
+18/12/1991
+
+30/06/1979
+
+09/08/1982
+
+22/07/1994
+
+11/07/1994
+
+03/01/1989
+
+15/03/1996
+
+07/09/1989
+
+11/03/2001
+
+02/07/1993
+
+30/10/1996
+
+26/11/1980
+
+22/01/1973
+
+27/06/1982
+
+19/07/1973
+
+02/11/1996
+
+16/01/1992
+
+04/07/1991
+
+25/08/1993
+
+22/10/2000
+
+24/04/1965
+
+03/04/1981
+
+07/08/1980
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 5.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+4.00
+
+4.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+4.00
+
+4.00
+
+4.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+4.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+22.50
+
+ 40.50
+
+21.00
+
+ 36.00
+
+22.50
+
+ 35.50
+
+22.50
+
+ 34.50
+
+21.00
+
+ 34.00
+
+19.50
+
+ 32.50
+
+19.50
+
+ 31.50
+
+16.50
+
+ 31.50
+
+15.00
+
+ 31.00
+
+19.50
+
+ 30.50
+
+19.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+18.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+13.50
+
+ 28.50
+
+13.50
+
+ 28.50
+
+18.00
+
+ 28.00
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+13.50
+
+ 27.50
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+ 40.50
+
+ 36.00
+
+ 35.50
+
+ 34.50
+
+ 34.00
+
+ 32.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 30.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Fiscal de Meio Ambiente
+Cargo:
+
+Inscrição
+
+Nome
+
+257012448
+
+JOSE  ROSA DIAS
+
+257013249
+
+MAURICIO  FERREIRA
+
+257012859
+
+JULIANO CESAR DA CUNHA VELOSO
+
+257010935
+
+LUCAS  SILVA GONCALVES
+
+257007740
+
+ADRIANO  BARBOSA SILVA
+
+257013378
+
+GIANCARLA DOS SANTOS OLIVEIRA
+
+257008730
+
+ELIS REGINA  SIGNOR
+
+257013108
+
+MONIKE TAINARA  DOS SANTOS DIAS
+
+257013458
+
+JOAO VICTOR CHENET SILVA
+
+257004654
+
+BRENA SEBASTIANA RODRIGUES CAXIAS
+
+257009974
+
+RAFAEL AUGUSTO BIRNFELD
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/07/1988
+
+31/03/1966
+
+27/03/1993
+
+05/05/1998
+
+04/08/1987
+
+21/03/1979
+
+05/01/1991
+
+26/01/1995
+
+12/06/1997
+
+08/06/1993
+
+06/01/1992
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+1.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+4.00
+
+1.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+16.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+ 26.50
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 2
+
+Nível: Ensino médio completo
+Fiscal de Obras
+Cargo:
+
+Inscrição
+
+Nome
+
+257006907
+
+MIKAELLE BARROS SANTANA
+
+257009465
+
+FABRIANO SOARES NUNES
+
+257012431
+
+ELVIS SILVA CARMO
+
+257001446
+
+OTAVIO VIEIRA
+
+257007455
+
+SANKLER SOARES DE SA
+
+257000804
+
+DJEURI  SCHMIDTS
+
+257010875
+
+JONATHAN PENTEADO
+
+257004377
+
+MARCOS NASCIMENTO
+
+257009086
+
+MATEUS SILVEIRA
+
+257003322
+
+JORGE LUIZ  PEREIRA DE SOUSA
+
+257010588
+
+LUIZ TEIXEIRA
+
+257013426
+
+ROMULO DE OLIVEIRA
+
+257005530
+
+PABLO HENRIQUE  DOS SANTOS ALMEIDA
+
+257004351
+
+AISLAN VINICIOS   BORGES DOS REIS
+
+257011914
+
+EBERSON NOVELI JORRA
+
+257003372
+
+EDUARDO HENRIQUE DE OLIVEIRA  SOUSA
+
+257011258
+
+JULIANE  SOARES ANCEL
+
+257008316
+
+WALTER OLIVEIRA    BORGES JUNIOR
+
+257012352
+
+RAIMUNDO FONTELES  DE LIMA NETO
+
+257009744
+
+ILDO LEITE DE SOUSA SOUSA
+
+257005320
+
+JACKSON CIVA FALENSKI
+
+257012896
+
+JULIANO ANTUNES
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/03/1997
+
+22/05/1984
+
+05/10/1983
+
+18/07/1988
+
+07/06/1993
+
+17/04/2001
+
+03/09/1988
+
+05/08/1996
+
+02/05/2000
+
+21/01/1994
+
+02/03/1994
+
+19/10/1995
+
+18/09/1996
+
+08/12/1990
+
+27/11/1970
+
+28/09/2002
+
+04/03/1988
+
+17/12/1993
+
+05/03/1975
+
+17/12/1971
+
+18/06/1995
+
+29/07/1985
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 4.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+5.00
+
+4.00
+
+4.00
+
+3.00
+
+4.00
+
+4.00
+
+5.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+3.00
+
+2.00
+
+5.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+5.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+21.00
+
+ 36.00
+
+19.50
+
+ 34.50
+
+16.50
+
+ 34.50
+
+16.50
+
+ 33.50
+
+18.00
+
+ 32.00
+
+15.00
+
+ 32.00
+
+16.50
+
+ 31.50
+
+18.00
+
+ 31.00
+
+13.50
+
+ 28.50
+
+15.00
+
+ 28.00
+
+12.00
+
+ 27.00
+
+13.50
+
+ 26.50
+
+10.50
+
+ 26.50
+
+15.00
+
+ 26.00
+
+12.00
+
+ 26.00
+
+12.00
+
+ 26.00
+
+12.00
+
+ 26.00
+
+12.00
+
+ 26.00
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+ 36.00
+
+ 34.50
+
+ 34.50
+
+ 33.50
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.00
+
+ 28.50
+
+ 28.00
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Fiscal de Postura
+Cargo:
+
+Inscrição
+
+Nome
+
+257004552
+
+JOAO PAULO LESEUX
+
+257008825
+
+GABRIEL SOUZA
+
+257008846
+
+JOELMA  BACKES
+
+257011884
+
+MITSON JOSE SANTOS DE ANDRADE
+
+257013800
+
+GABRIEL  HENRIQUE ROCHA ROSSI
+
+257000943
+
+LÍGIA REGINA DE OLIVEIRA FONSECA
+
+257003515
+
+VALDECIR MARQUES CARNEIRO
+
+257005897
+
+THAYNARA DE OLIVEIRA
+
+257009045
+
+MADSON ARAUJO SILVA
+
+257008654
+
+CLEONICE  PEREIRA DE ARRUDA
+
+257010379
+
+VERANICE MANFRIN BERTE
+
+257013847
+
+BRUNO  PIRES DOS SANTOS
+
+257008489
+
+ALAN PEREIRA SILVA
+
+257008238
+
+JAIRA ELAINE  JUNQUEIRA
+
+257004246
+
+RAFAEL FORTUNATO
+
+257001996
+
+ALINE EVELYN  SCHECK
+
+257000660
+
+JAQUELINE OLIVEIRA RONDON
+
+257006816
+
+SUZINEIA  MARTINS LEAL DE BARROS
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+29/04/1997
+
+09/11/1999
+
+02/09/1978
+
+08/09/1983
+
+23/01/1989
+
+08/11/1997
+
+05/01/1969
+
+18/07/2001
+
+23/11/1978
+
+05/10/1981
+
+16/04/1972
+
+03/01/1990
+
+22/07/1980
+
+16/08/1977
+
+03/08/1993
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+13/08/1987
+
+ 10.00
+
+25/05/1991
+
+30/11/1982
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+4.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+4.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+22.50
+
+ 38.50
+
+24.00
+
+ 38.00
+
+22.50
+
+ 37.50
+
+24.00
+
+ 37.00
+
+22.50
+
+ 36.50
+
+21.00
+
+ 36.00
+
+22.50
+
+ 35.50
+
+21.00
+
+ 34.00
+
+22.50
+
+ 31.50
+
+18.00
+
+ 31.00
+
+16.50
+
+ 30.50
+
+18.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 27.00
+
+12.00
+
+ 27.00
+
+15.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+ 38.50
+
+ 38.00
+
+ 37.50
+
+ 37.00
+
+ 36.50
+
+ 36.00
+
+ 35.50
+
+ 34.00
+
+ 31.50
+
+ 31.00
+
+ 30.50
+
+ 29.00
+
+ 29.00
+
+ 28.00
+
+ 27.00
+
+ 27.00
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Fiscal de Tributos
+Cargo:
+
+Inscrição
+
+Nome
+
+257002581
+
+LUIZ ANTONIO DE CARVALHO
+
+257003806
+
+ERIKA PEREIRA DOS SANTOS
+
+257009068
+
+GILSON  JOSE GOMES VIANA
+
+257006496
+
+JOSÉ GONÇALVES DE SÁ NETO FILHO
+
+257013177
+
+EDUARDO FANAYA LEAL
+
+257013731
+
+WANDERSON JOSE DE SOUZA
+
+257012906
+
+LUCIELE OLIVEIRA SOARES
+
+257010578
+
+ERISSON VALERIO DOS SANTOS
+
+257012047
+
+ROGERIO DOS SANTOS DE SOUZA
+
+257009466
+
+JAKSON LOPES DA CONCEIÇÃO
+
+257001783
+
+ESDRAS ROBERTO O. DE SOUZA
+
+257003622
+
+ROBERTO  CARLOS MOREIRA FILHO
+
+257006708
+
+GUSTAVO YURI REIS DA SILVA LIMA
+
+257003983
+
+TAINÁ DETTMER DORTA BORBA
+
+257010463
+
+MAYANE APARECIDA DE SOUZA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+15/12/1973
+
+09/03/1984
+
+28/08/1983
+
+09/11/1984
+
+ 9.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+07/07/1976
+
+ 10.00
+
+17/04/1991
+
+07/10/1993
+
+05/12/1991
+
+12/10/1976
+
+31/07/1993
+
+12/04/1992
+
+09/02/2003
+
+14/01/1988
+
+08/09/1986
+
+15/04/1996
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+1.00
+
+5.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+4.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+19.50
+
+ 33.50
+
+21.00
+
+ 33.00
+
+19.50
+
+ 32.50
+
+19.50
+
+ 31.50
+
+15.00
+
+ 31.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+13.50
+
+ 28.50
+
+18.00
+
+ 27.00
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+12.00
+
+ 26.00
+
+ 33.50
+
+ 33.00
+
+ 32.50
+
+ 31.50
+
+ 31.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 28.50
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Fiscal VISA
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004576
+
+HELDER  LUCAS DO NASCIMENTO SILVA
+
+257001759
+
+MONIQUE DOS SANTOS CERQUEIRA ABLE
+
+257002535
+
+SILVIA DORILÊO LIMA
+
+257009543
+
+WEVERTON FRANCISCO LOPES NUNES
+
+257004748
+
+CLEIDISON  CARNEIRO DE SOUZA
+
+257000519
+
+JOEL FLAVIO CALDAS
+
+257012618
+
+SAMARA CORREIA HARALA
+
+257010986
+
+RAFAEL JORGE DA SILVA
+
+257007030
+
+CARINE MOREIRA DE OLIVEIRA
+
+257008260
+
+ROBERTO JOSE PEQUENO MACIEL
+
+257001956
+
+IRAILDE  DA SILVA SANTANA
+
+257003223
+
+FELIPE  SOUSA DE CARVALHO
+
+257002883
+
+LIRIA LIRIELLY MARTINS ARAUJO
+
+257007305
+
+LUAN LUIZ  SACOMORI
+
+257012567
+
+CLEITON OLIVEIRA DE  ALMEIDA
+
+257008358
+
+FLÁVIO GUILHERME  FALCÃO DE SOUZA
+
+257009652
+
+RONIERE TELES DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+13/10/1995
+
+21/12/1993
+
+30/10/1982
+
+23/10/1998
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+27/10/1983
+
+ 10.00
+
+20/10/1993
+
+04/08/1995
+
+ 8.00
+
+ 7.00
+
+16/05/1985
+
+ 10.00
+
+06/04/1994
+
+16/04/1982
+
+24/11/1986
+
+14/10/1984
+
+30/03/1998
+
+14/04/2003
+
+14/03/1989
+
+22/06/1999
+
+24/02/1987
+
+257005204
+
+ROBSON ROQUE DE OLIVEIRA
+
+PCD
+
+07/09/1990
+
+257005923
+
+ADRIELLY PAVEZI
+
+257000401
+
+LUCILENE  ALVES DE SOUZA SANTOS
+
+257013245
+
+FLAVIA GABRIELLI  PEDRA DARON
+
+257010324
+
+ISABELLA GOMES MARTINS LEMES
+
+257007298
+
+SIMARA SOUSA LANDI
+
+257010527
+
+CLEOMAR RAMOS DA SILVA
+
+257001838
+
+JOAO DIONIZIO
+
+257012024
+
+EDYENE  OLIVEIRA VERGINIO
+
+257009138
+
+CLEYTON CAIQUE DE OLIVEIRA MATOS
+
+257005354
+
+HIROMI  TRESEL OLIVEIRA
+
+257006309
+
+FABIANA  REGINA DE SOUZA
+
+257012423
+
+THIAGO SOLETTI
+
+257008827
+
+GILMARA NOGUEIRA KAMINSKI DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+30/11/2001
+
+09/07/1988
+
+16/09/1998
+
+09/03/1998
+
+28/05/1996
+
+27/09/1984
+
+20/02/1998
+
+31/01/1988
+
+06/11/1991
+
+14/07/1995
+
+20/05/1986
+
+19/10/1987
+
+04/04/2000
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+5.00
+
+4.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+5.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+2.00
+
+4.00
+
+1.00
+
+2.00
+
+2.00
+
+5.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+4.00
+
+4.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+4.00
+
+4.00
+
+1.00
+
+4.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+28.50
+
+ 44.50
+
+27.00
+
+ 43.00
+
+28.50
+
+ 42.50
+
+28.50
+
+ 41.50
+
+25.50
+
+ 41.50
+
+24.00
+
+ 41.00
+
+28.50
+
+ 40.50
+
+25.50
+
+ 40.50
+
+25.50
+
+ 40.50
+
+27.00
+
+ 40.00
+
+27.00
+
+ 40.00
+
+27.00
+
+ 40.00
+
+27.00
+
+ 40.00
+
+24.00
+
+ 40.00
+
+25.50
+
+ 39.50
+
+30.00
+
+ 39.00
+
+24.00
+
+ 39.00
+
+25.50
+
+ 38.50
+
+25.50
+
+ 38.50
+
+25.50
+
+ 38.50
+
+27.00
+
+ 38.00
+
+27.00
+
+ 38.00
+
+24.00
+
+ 38.00
+
+25.50
+
+ 37.50
+
+25.50
+
+ 37.50
+
+22.50
+
+ 37.50
+
+22.50
+
+ 37.50
+
+27.00
+
+ 37.00
+
+24.00
+
+ 37.00
+
+24.00
+
+ 37.00
+
+24.00
+
+ 37.00
+
+ 44.50
+
+ 43.00
+
+ 42.50
+
+ 41.50
+
+ 41.50
+
+ 41.00
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Fiscal VISA
+
+Inscrição
+
+Nome
+
+257008855
+
+MIKE BRENNER
+
+257010305
+
+JÉSSICA ALVES DA COSTA
+
+257006837
+
+ROSILAINE LIMA LAUSMANN
+
+257007965
+
+MAIRON LEITE ELIZEU
+
+257012387
+
+CESAR ANILSON  ROCHA COSTA
+
+257013085
+
+NELSON ADNAN FONSECA
+
+257010372
+
+WALTER FERREIRA LEAL JUNIOR
+
+257005541
+
+LAURA APARECIDA FRAGA VILLELA SOARES
+
+257008259
+
+EMERSON DAVI ROCHA CHAVES
+
+257010123
+
+MILLENA ROSANE SOUZA FERREIRA COSTA
+
+257007194
+
+EDNILSON JOSE DE SANTANA JUNIOR
+
+257004072
+
+CARLOTA CAMILA  SIMAS ORMOND
+
+257005629
+
+VANESSA DE OLIVEIRA MOREIRA
+
+257012995
+
+LEANDRO CESAR  GEHLEN
+
+257012832
+
+LORENA  CUNHA BALDEZ
+
+257002294
+
+ZENY APARECIDA  FRANÇA DOS SANTOS
+
+257012087
+
+BONNY SHELLY  ALVES TORRES SILVA
+
+257004509
+
+JOÃO VITOR OLIVEIRA DA SILVA
+
+257010947
+
+ROMULO  BATISTA DE MATOS
+
+257000641
+
+JHENIFER  LAIS DE QUEIROZ PIMENTEL
+
+257008394
+
+CRISLAINE APARECIDA  DE SOUZA FONSECA
+
+257012905
+
+LUCAS  FROTA SILVA DE LIMA
+
+257007666
+
+FLAVIA DE OLIVEIRA ARCE
+
+257009583
+
+JOÃO VITOR  DE LIMA SILVA
+
+257005371
+
+ROSANA  FERREIRA DA SILVA
+
+257012603
+
+MARINALDO MOREIRA DE SOUSA FILHO
+
+257008133
+
+JULIO CEZAR DA SILVA
+
+257007453
+
+NADIA LOPES
+
+257006593
+
+GABRIEL  DE ARRUDA LARA
+
+257007100
+
+JAMIRO  FERNANDES DOS SANTOS
+
+257004788
+
+ALEXANDRA PEREIRA DA SILVA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/04/1996
+
+27/04/1999
+
+08/11/1989
+
+15/06/1998
+
+29/07/1986
+
+04/05/1985
+
+22/01/1994
+
+01/10/1981
+
+10/09/1989
+
+10/02/1991
+
+24/05/1993
+
+28/07/1997
+
+05/10/1985
+
+14/10/1973
+
+05/12/1981
+
+08/10/1984
+
+16/05/1993
+
+02/11/2001
+
+12/06/1995
+
+17/04/1995
+
+06/12/1990
+
+14/07/1995
+
+10/03/1996
+
+17/09/2003
+
+12/04/1992
+
+05/03/2001
+
+02/04/1984
+
+27/06/1990
+
+17/02/1998
+
+01/11/1985
+
+12/04/1988
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+1.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+1.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+24.00
+
+ 37.00
+
+25.50
+
+ 36.50
+
+25.50
+
+ 36.50
+
+25.50
+
+ 36.50
+
+25.50
+
+ 36.50
+
+22.50
+
+ 36.50
+
+24.00
+
+ 36.00
+
+25.50
+
+ 35.50
+
+25.50
+
+ 35.50
+
+22.50
+
+ 35.50
+
+22.50
+
+ 35.50
+
+24.00
+
+ 35.00
+
+24.00
+
+ 35.00
+
+24.00
+
+ 35.00
+
+24.00
+
+ 35.00
+
+24.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+21.00
+
+ 35.00
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+25.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+22.50
+
+ 34.50
+
+24.00
+
+ 34.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+Classificação
+
+Geral Ampla PCD
+ 31
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Fiscal VISA
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257012344
+
+GENILDO BENEDITO BARRETO  BARRETO
+
+257000110
+
+RAFAELA  LEITE DOS SANTOS
+
+257013126
+
+RUBENS MIGUEL DOS SANTOS
+
+257011566
+
+MARCIO APARECIDO DA SILVA
+
+257009859
+
+NETO SOUZA LARA
+
+257005082
+
+NAYARA  VIEIRA SANTOS DE SOUZA
+
+257002819
+
+ROSILDA  HONORATO DE ARRUDA
+
+257008351
+
+WILLYAN  PERICLES DE PAIVA BERTOLETI
+
+257012824
+
+DAIELLY ALINE DE AMORIM PINTO
+
+257011171
+
+EWERTON  BEZERRA DOS SANTOS
+
+257011925
+
+JONATHAM  LIMA DE OLIVEIRA
+
+257006088
+
+VANNS REINER
+
+257006331
+
+FERNANDA  NOVAES CETANO DE SOUZA
+
+257009281
+
+CAROLINE ARIELLA  DAL MAGRO RISTOW
+
+257007952
+
+NELSON  RIVADAVEA DE SOUZA
+
+257013286
+
+ELIONAI MANOEL  DA SILVA
+
+257007716
+
+OSMAR ALVES DOS REIS
+
+257012958
+
+LUCIANA  SANTOS DA SILVA
+
+257009708
+
+MARCELIA  DA SILVA SOUSA
+
+257011440
+
+FURTUNATO  TOMAZ SILVA
+
+257011274
+
+SUELEN MARIA DOS SANTOS ROCHA SILVA
+
+257005428
+
+DOUGLAS  RONALDO BORDIM
+
+257012811
+
+DIEGO DIOMEDES DA SILVA
+
+257003986
+
+ROBERSON  VARIANI
+
+257010288
+
+NICODEMOS MORAIS DA SILVA MORAIS DA SILVA
+
+257008804
+
+MARLLON BRUNO COIMBRA PESENTE
+
+257001102
+
+ANTONIO MONTEIRO DE MELO NETO
+
+257009667
+
+JOYLSON RODRIGUES ALVES
+
+257011713
+
+CRISTIANO  FERREIRA SANTANA NETO
+
+257012826
+
+REGIANE  CHAVES CARRIJO
+
+257013956
+
+YAGO RODRIGUES DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+22/08/1977
+
+13/09/1995
+
+20/12/1990
+
+14/10/1992
+
+23/08/1979
+
+08/05/1989
+
+20/04/1982
+
+29/10/1990
+
+02/05/1994
+
+09/05/1994
+
+08/09/1993
+
+23/02/1990
+
+14/12/1999
+
+17/05/1995
+
+19/03/1973
+
+28/10/1988
+
+09/08/1979
+
+05/02/1983
+
+02/06/1990
+
+17/04/1976
+
+26/05/1999
+
+09/06/1984
+
+12/04/1991
+
+03/06/1982
+
+06/05/1983
+
+21/05/1994
+
+11/05/1985
+
+27/10/1999
+
+21/02/1992
+
+19/03/1977
+
+03/08/1992
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+4.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+24.00
+
+ 34.00
+
+24.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+24.00
+
+ 33.00
+
+24.00
+
+ 33.00
+
+24.00
+
+ 33.00
+
+24.00
+
+ 33.00
+
+24.00
+
+ 33.00
+
+24.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+22.50
+
+ 32.50
+
+22.50
+
+ 32.50
+
+22.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+24.00
+
+ 32.00
+
+24.00
+
+ 32.00
+
+24.00
+
+ 32.00
+
+24.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+Classificação
+
+Geral Ampla PCD
+ 62
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Fiscal VISA
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257002039
+
+CARLOS  ANDRE OLIVEIRA DA SILVA
+
+257007246
+
+DANILO  OLIVEIRA DO ESPÍRITO SANTO
+
+257004453
+
+ANDERSON OLIVEIRA
+
+257004063
+
+EMERSON  RODRIGUES
+
+257005495
+
+MARCOS ANTONIO  CARDOSO
+
+257002864
+
+JOÃO RODRIGUES  APOLINARIO
+
+257012638
+
+NILSON CUNHA MENDONCA JUNIOR  MENDONCA
+
+257013763
+
+MATHEUS  GONCALVES
+
+257000624
+
+LUCAS CRISTIAN RAMOS FREITAS
+
+257004168
+
+LUCAS CORREA DA SILVA
+
+257006615
+
+JOSIANE DOS  ANJOS PULQUERIO
+
+257010689
+
+LAISVANI DE OLIVEIRA LIMA
+
+257002922
+
+WILLIAM  NOVAIS DA SILVA
+
+257001305
+
+ESTER  XAVIER DA SILVA SOUZA
+
+257004475
+
+DEUSENOR  FERREIRA DE ALMEIDA
+
+257003575
+
+MATHEUS BARBOSA DE OLIVEIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257006693
+
+SUELLEY MARIA CRISTINA DA COSTA MARTINS  MARTINS
+
+AC
+
+257010727
+
+EURIZAN  RODRIGUES FERNANDES
+
+257006793
+
+DILVA MARIA ZNI ZINI
+
+257008406
+
+ROBERTY RODRIGO NUNES DE ABREU
+
+257000855
+
+WANDERLEIA  GUIMARÃES ADÃO
+
+257013031
+
+MARCIELLE SILVA BORGES
+
+257008839
+
+ADAO MARCOS OTOWISKI
+
+257005976
+
+GABRIEL  FERNANDO MIQUELIN
+
+257002817
+
+JOAO GABRIEL  RODRIGUES CELUPPI TAGLIEBER
+
+257006943
+
+ROSINEIDE  FIGUEIREDO DE MENEZES
+
+257002305
+
+ANDREINA SANTOS CANDIDO SANTANA
+
+257002341
+
+ISLEY  RODRIGO
+
+257002585
+
+ADELSON TOMAZ
+
+257001375
+
+LUCAS HENRIQUE VOLMANN CARIA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+17/11/1990
+
+19/06/1987
+
+07/07/1987
+
+13/08/1990
+
+18/10/1980
+
+03/06/1982
+
+23/02/1986
+
+20/09/1998
+
+10/07/1996
+
+09/04/2003
+
+16/09/1981
+
+08/12/1995
+
+01/06/1996
+
+28/02/1986
+
+03/05/1975
+
+07/01/2003
+
+02/01/1994
+
+01/08/1988
+
+17/04/1980
+
+31/07/1996
+
+17/08/1991
+
+03/11/1993
+
+16/05/1975
+
+26/06/1991
+
+17/03/2003
+
+19/02/1992
+
+30/06/2000
+
+30/11/1994
+
+23/10/1995
+
+25/02/2000
+
+ 7.00
+
+ 6.00
+
+ 3.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+4.00
+
+4.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+3.00
+
+1.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+1.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+22.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+22.50
+
+ 30.50
+
+22.50
+
+ 30.50
+
+21.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+24.00
+
+ 29.00
+
+21.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+21.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+19.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+19.50
+
+ 26.50
+
+19.50
+
+ 26.50
+
+19.50
+
+ 26.50
+
+19.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+16.50
+
+ 25.50
+
+Classificação
+
+Geral Ampla PCD
+ 93
+ 94
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 30.50
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 30.50
+
+ 100
+
+ 30.00
+
+ 101  100
+
+ 30.00
+
+ 102  101
+
+ 30.00
+
+ 103  102
+
+ 29.50
+
+ 104  103
+
+ 29.50
+
+ 105  104
+
+ 29.50
+
+ 106  105
+
+ 29.00
+
+ 107  106
+
+ 29.00
+
+ 108  107
+
+ 29.00
+
+ 109  108
+
+ 28.00
+
+ 110  109
+
+ 28.00
+
+ 111  110
+
+ 27.50
+
+ 112  111
+
+ 27.50
+
+ 113  112
+
+ 26.50
+
+ 114  113
+
+ 26.50
+
+ 115  114
+
+ 26.50
+
+ 116  115
+
+ 26.50
+
+ 117  116
+
+ 26.50
+
+ 118  117
+
+ 26.00
+
+ 119  118
+
+ 26.00
+
+ 120  119
+
+ 26.00
+
+ 121  120
+
+ 26.00
+
+ 122  121
+
+ 25.50
+
+ 123  122
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Tec. Adm. Educacional - Área Secretaria
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010185
+
+JONATHAN DE FREITAS RAMOS
+
+257006457
+
+DAMARES LOPES GONÇALVES
+
+257010181
+
+PEDRO GABRIEL BORGES BONFIM
+
+257003799
+
+KARINA CUCOLOTTO
+
+257007443
+
+CLEBESON  ASSUNCAO LISBOA
+
+257011234
+
+SHAILA  LIMA
+
+257004264
+
+MARISLANA TAQUES QUIRINO
+
+257000545
+
+VIVIANE DOS SANTOS FERREIRA COUTINHO
+
+257013756
+
+MARIZAINE  DO NASCIMENTO NASSARDEN
+
+257005187
+
+LUCELIA SOUZA DE OLIVEIRA  CAVALCANTI
+
+257005437
+
+LEILA MICHELENE GUEDES SIQUEIRA
+
+257011987
+
+VINICIUS DE SOUZA
+
+257000956
+
+KELY DE JESUS SILVA
+
+257012715
+
+JEAN  RODRIGUES DE OLIVEIRA
+
+257008689
+
+CLEYSON DE LIMA MONTE
+
+257010591
+
+DEBORAH ALEXSANDRA COSTA DA ROCHA SILVA
+
+257012473
+
+ANA CRISTINA  RODRIGUES DA SILVA
+
+257009762
+
+FERNANDA DE SOUZA GARCIA MOLINA
+
+257008078
+
+LUCIVAL  APARECIDO ALMEIDA COSTA
+
+257005382
+
+JOICE GUIMARÃES NOGUEIRA
+
+257006653
+
+CLEÓPATRA DE SANTANA SILVA
+
+257011525
+
+SANAYRA RODRIGUES FERREIRA
+
+257011229
+
+OLIVIA NUNES DA COSTA
+
+257011612
+
+ANA CRISTINA SILVESTRINI
+
+257013209
+
+GISELE DA SILVA LINA
+
+257011241
+
+SÔNIA  LIMA
+
+257009380
+
+RENATA  ALVES TAVARES
+
+257010575
+
+ELAINE  MARIA DO COUTO
+
+257003638
+
+MARENICE CRISTINA  PIRES
+
+257010626
+
+INGRID LORRAYNE  PIRES DA CRUZ
+
+257009788
+
+SONIA  BARBOSA DO NASCIMENTO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/08/1995
+
+30/06/2002
+
+27/12/1990
+
+21/11/1987
+
+12/03/1995
+
+28/11/1996
+
+09/06/1997
+
+09/07/1992
+
+25/06/1978
+
+14/06/1981
+
+21/07/1984
+
+10/03/1998
+
+24/02/1989
+
+17/08/1992
+
+30/03/1994
+
+25/08/1992
+
+08/09/1993
+
+12/11/1984
+
+22/08/1987
+
+23/05/1988
+
+23/08/1987
+
+10/05/1984
+
+06/05/2004
+
+13/11/1991
+
+16/02/2002
+
+11/09/1974
+
+10/10/1990
+
+07/08/1985
+
+04/05/1995
+
+16/08/2000
+
+16/11/1972
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+4.00
+
+3.00
+
+1.00
+
+3.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+28.50
+
+ 41.50
+
+25.50
+
+ 39.50
+
+25.50
+
+ 38.50
+
+27.00
+
+ 38.00
+
+27.00
+
+ 38.00
+
+24.00
+
+ 38.00
+
+28.50
+
+ 37.50
+
+25.50
+
+ 37.50
+
+22.50
+
+ 37.50
+
+24.00
+
+ 37.00
+
+24.00
+
+ 37.00
+
+25.50
+
+ 36.50
+
+22.50
+
+ 36.50
+
+24.00
+
+ 36.00
+
+24.00
+
+ 36.00
+
+24.00
+
+ 36.00
+
+24.00
+
+ 36.00
+
+25.50
+
+ 35.50
+
+25.50
+
+ 35.50
+
+24.00
+
+ 35.00
+
+24.00
+
+ 35.00
+
+24.00
+
+ 34.00
+
+25.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+24.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+19.50
+
+ 32.50
+
+21.00
+
+ 32.00
+
+21.00
+
+ 32.00
+
+ 41.50
+
+ 39.50
+
+ 38.50
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Tec. Adm. Educacional - Área Secretaria
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010992
+
+KETLIM  NOETZOLD CADZERSKI
+
+257005723
+
+VALDINEI  DA  SILVA CAMPOS
+
+257013361
+
+ALBERTO  GORGES
+
+257001949
+
+BRUNA RAFAELA
+
+257011177
+
+MARINEI   SILVA DILSCHNEIDER
+
+257000928
+
+LEIDIANE  SILVA DE SOUZA
+
+257008933
+
+GABRIELA HILLARY FERREIRA  DE GODOY OLIVEIRA
+
+257012814
+
+ANDREIA MICHELI HOFFMANN
+
+257008883
+
+CLARICE CRISTINA  DE SOUZA MONTEIRO BARBOSA
+
+257010559
+
+RUBIA DE OLIVEIRA MELO
+
+257010465
+
+ANAIDE  RODRIGUES DE OLIVEIRA MAGALHAES
+
+257002157
+
+GISLAINE  BRAITBACH SANTOS
+
+257003038
+
+JULIETE LEAL  DE SOUSA DA SILVA
+
+257010664
+
+GRACIELE  FERREIRA FRANCA
+
+257009923
+
+ERICA RODRIGUES FERREIRA
+
+257011649
+
+JAMILER  MIGUEL
+
+257010361
+
+ROSENILDE  RODRIGUES PEREIRA PELICER
+
+257012461
+
+SCHAIANE  DA CRUZ LEMOS
+
+257007653
+
+AMANDA  LAVANDOSKI DE MEDEIROS DA SILVA
+
+257012705
+
+VANDERLEIA  RODRIGUES
+
+257003549
+
+DANIEL  ALVES DE SOUSA
+
+257002751
+
+ELIZEU ALEXANDRE HORN
+
+257004938
+
+TATIANE ALMEIDA
+
+257003055
+
+VIRNA MONIQUE SOBRAL LIMA
+
+257006118
+
+LETICIA ESTEFANI CABRAL DE MENDONÇA
+
+257011001
+
+LETCIA GABRIELLA SOEIRA SILVA
+
+257003900
+
+DEYSI DA SILVEIRA ACOSTA DA SILVA
+
+257002879
+
+JULIA SOUZA
+
+257001229
+
+ANGÉLICA DITADI
+
+257004036
+
+FRANCINEY LIMA MAGALHAES DE ARRUDA
+
+257013664
+
+VITOR HUGO DE OLIVEIRA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/11/1996
+
+10/07/1995
+
+05/01/1971
+
+14/05/2000
+
+10/06/1988
+
+15/01/1995
+
+01/10/1999
+
+15/05/1983
+
+20/08/2001
+
+10/03/1992
+
+11/08/1980
+
+19/08/1987
+
+27/07/1992
+
+28/04/1997
+
+12/12/1988
+
+21/03/2002
+
+06/10/1977
+
+16/12/2000
+
+18/07/1989
+
+03/06/1977
+
+31/01/2003
+
+07/12/1987
+
+08/08/1991
+
+05/01/2004
+
+27/02/1999
+
+05/02/1999
+
+06/09/1987
+
+25/06/2003
+
+09/06/1989
+
+17/12/1991
+
+15/07/2005
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 2.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+1.00
+
+1.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+3.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+21.00
+
+ 32.00
+
+19.50
+
+ 31.50
+
+21.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+22.50
+
+ 30.50
+
+19.50
+
+ 30.50
+
+19.50
+
+ 30.50
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+16.50
+
+ 29.50
+
+21.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+22.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+19.50
+
+ 27.50
+
+19.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+15.00
+
+ 27.00
+
+16.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+ 32.00
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 26.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio completo
+Cargo:
+
+Tec. Adm. Educacional - Área Secretaria
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257007901
+
+ALINE RODRIGUES MENDES PINHEIRO
+
+257011913
+
+KAREN DAIANE  KAVALEK
+
+257010317
+
+LARISSA VIUDES
+
+257008270
+
+CATIA MARIA REMOR
+
+257000669
+
+FABIELE COELHO FERREIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+29/05/2001
+
+07/12/1989
+
+21/03/1997
+
+28/02/1979
+
+08/05/2004
+
+ 3.00
+
+ 5.00
+
+ 5.00
+
+ 2.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+1.00
+
+4.00
+
+1.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+19.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+18.00
+
+ 25.00
+
+18.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+ 25.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 63
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Enfermagem
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257000674
+
+FERNANDO BEZERRA MACEDO
+
+257011401
+
+BRUNA FRANCINI DUTRA
+
+257008168
+
+ALESSANDRA VITORINO
+
+257001847
+
+EIDE LUCIO MACHADO
+
+257007180
+
+CLEITON JENDRYCZKOWSKI
+
+257003000
+
+DÁVYLLA KATRYCIA RODRIGUES DO  NASCIMENTO
+
+257013830
+
+PAULO SÉRGIO  RODRIGUES MARCOLINO
+
+257003786
+
+ALINE DA SILVA SIQUEIRA
+
+257011079
+
+CLEONICE  LEANDRO COELHO
+
+257011889
+
+HENRIKETTA  SARTOR BORGES
+
+257013517
+
+OLAIR  FERREIRA GORGES
+
+257003852
+
+ELAINE CRISTINA GONÇALVES DE SOUZA
+
+257012316
+
+ALEFE KAWAN ANJOS SILVA
+
+257005656
+
+EVERALDINA  GOLOVATI RAMOS
+
+257001627
+
+MARIA LILIANE RACCOLT
+
+257003999
+
+DRIELI REGINA CASANOVA DA SILVA
+
+257003115
+
+ALINE APARECIDA  REIS SANTOS
+
+257003057
+
+ANA JOAQUINA DE ARRUDA BOM DESPACHO
+
+257012901
+
+OCEANIRA  GOMES BARBOSA SOUSA
+
+257012917
+
+ALCILENE GUIMARÃES ADÃO
+
+257012657
+
+JOSIANE OLIVEIRA MARTINS SCALZER
+
+257001123
+
+DANIELA  SANTOS DE MATOS
+
+257009210
+
+LORENA RAIANA  DIAS DOS SANTOS
+
+257005755
+
+JACEARA KERPEL
+
+257001832
+
+JULIANE  FERREIRA TORRES
+
+257007082
+
+JAIRON  BARBOSA CAVALCANTE
+
+257006758
+
+BRUNO  ALCANTARA VALDEVIEZO
+
+257004706
+
+THAYANNE GABRIELE DA SILVA
+
+257001439
+
+GABRIELE  MORAES DE LIMA
+
+257008480
+
+JULIANA SANTOS DELMONDES
+
+257011345
+
+GESSE SILVA CUNHA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+20/09/2000
+
+16/07/1988
+
+07/03/1975
+
+06/12/1987
+
+18/10/1993
+
+11/01/1996
+
+30/05/1983
+
+01/02/2000
+
+27/07/1981
+
+25/08/1991
+
+05/05/1972
+
+04/07/1982
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+05/11/2003
+
+ 10.00
+
+28/08/1975
+
+27/02/1990
+
+10/04/1996
+
+16/01/1995
+
+01/05/1975
+
+12/07/1987
+
+03/09/1988
+
+01/01/1989
+
+16/04/1990
+
+20/03/1998
+
+01/12/1993
+
+03/02/1999
+
+16/07/1985
+
+21/05/1995
+
+26/08/1996
+
+19/08/2001
+
+13/03/1986
+
+16/11/1992
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+2.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+2.00
+
+2.00
+
+1.00
+
+2.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+4.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+3.00
+
+4.00
+
+4.00
+
+4.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+3.00
+
+5.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+25.50
+
+ 39.50
+
+27.00
+
+ 36.00
+
+24.00
+
+ 36.00
+
+22.50
+
+ 35.50
+
+22.50
+
+ 35.50
+
+22.50
+
+ 35.50
+
+19.50
+
+ 35.50
+
+22.50
+
+ 34.50
+
+24.00
+
+ 34.00
+
+21.00
+
+ 34.00
+
+25.50
+
+ 33.50
+
+22.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+19.50
+
+ 33.50
+
+21.00
+
+ 33.00
+
+21.00
+
+ 33.00
+
+18.00
+
+ 33.00
+
+22.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+16.50
+
+ 32.50
+
+24.00
+
+ 32.00
+
+18.00
+
+ 32.00
+
+18.00
+
+ 32.00
+
+22.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+ 39.50
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 5
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Enfermagem
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001526
+
+MARIA DO BOMSUCESSO  DOS SANTOS DO NASCIMENTO
+
+AC
+
+16/10/1984
+
+257002597
+
+EDMAR GONCALVES CORREA
+
+PCD
+
+13/03/1986
+
+257007020
+
+ARIANA LIMA DE OLIVEIRA DAMASCENA
+
+257001322
+
+JENNIFER  CAROLINA
+
+257002808
+
+GABRIELA DA SILVA RAMOS
+
+257010290
+
+ELLEN PATRICIA RODRIGUES AMORIM
+
+257001404
+
+ELAINE  ALMEIDA DE PAULA
+
+257001909
+
+ELISANGELA MOBS
+
+257003489
+
+ELZIVANY DE JESUS OLIVEIRA
+
+257002016
+
+ALLAN SARAIVA
+
+257001442
+
+CAROLINA  DA SILVA BARDEN
+
+257006270
+
+EMERSON RODRIGO ANTUNES
+
+257007549
+
+FRANCIANE SOUSA TEIXEIRA
+
+257005210
+
+LUÍSA AMANDA  DE  CARVALHO
+
+257008909
+
+LILLIANY FERNANDES FRANCA
+
+257008591
+
+ELIANA  PEREIRA ROCHA
+
+257011050
+
+IDELMA FERRAZ
+
+257004357
+
+ELIANA RODRIGUES DOS SANTOS
+
+257006878
+
+ROBSON GUILHERME PIANA DOS SANTOS MOURA
+
+257008286
+
+JOIRIANE  AUXILIADORA FERREIRA
+
+257001903
+
+ROZANE CRISTINA  MILAN BORBA FERREIRA
+
+257010458
+
+JESSICA DANIEL DIAS
+
+257008765
+
+RAQUEL NASCIMENTO GONÇALVES DE JESUS
+
+257012213
+
+ADANY OLIVEIRA
+
+257002700
+
+KELLEN  PRISCILA TRINDADE RESENDE
+
+257001152
+
+TAIZ REGINA BOBATO MACIEL MACIEL
+
+257010437
+
+RUBIANE  CORNELIUS
+
+257001817
+
+ROSANGELA SILVA DE OLIVEIRA OLIVEIRA
+
+257010347
+
+LUCINEIA NUNES DA SILVA MACEDO
+
+257001568
+
+MICHELE KOSTESKI FRANÇA DE OLIVEIRA
+
+257013667
+
+ADILAINE  APARECIDA DE LIMA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+30/12/1983
+
+14/10/1994
+
+10/02/1998
+
+06/04/1991
+
+14/11/1986
+
+28/02/1981
+
+05/10/1981
+
+28/04/1984
+
+11/10/1999
+
+18/08/1984
+
+27/08/1983
+
+01/03/1998
+
+03/04/1984
+
+08/02/1977
+
+04/07/1975
+
+19/06/1987
+
+08/02/1993
+
+05/01/1984
+
+14/11/1986
+
+09/09/1996
+
+23/03/1985
+
+01/06/1996
+
+11/02/1988
+
+04/08/1977
+
+30/06/1979
+
+03/11/1980
+
+27/04/1979
+
+03/06/1997
+
+15/11/1990
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 2.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+4.00
+
+2.00
+
+3.00
+
+4.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+4.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+4.00
+
+1.00
+
+3.00
+
+2.00
+
+4.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+19.50
+
+ 31.50
+
+21.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+18.00
+
+ 31.00
+
+15.00
+
+ 31.00
+
+19.50
+
+ 30.50
+
+19.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+16.50
+
+ 30.50
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+18.00
+
+ 30.00
+
+22.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+18.00
+
+ 29.00
+
+15.00
+
+ 29.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+Situação
+
+CLASSIFICADO
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 5
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Enfermagem
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257003124
+
+CLEMILDA  SOARES DA SILVA
+
+257009276
+
+ZELINDA APARECIDA  FERREIRA FANIN
+
+257011424
+
+LUCIANA  OLIVEIRA DE CARVALHO
+
+257011243
+
+RITA SIMONE  RODRIGUES DA SILVA
+
+257002791
+
+LAURENICE  LIMA
+
+257001554
+
+THAIS AMANDA  OLIVEIRA DA SILVA
+
+257002186
+
+ELISANGELA  NUNES NEGRINI
+
+257001577
+
+MAIKELINE SARTOR BORGES
+
+257003165
+
+CLADI SERPA DE LIMA DOS SANTOS
+
+257002803
+
+MARIA LIMA DA SILVA
+
+257002835
+
+ELIZENE  DA SILVA ALMEIDA
+
+257010723
+
+PAULA  DE ARAÚJO ANDRADE VIANA
+
+257007956
+
+RAFAEL SABINO GOULART LIMA
+
+257007470
+
+NALZIRA KURPEL
+
+257004737
+
+KELLY MARA  SANTIN
+
+257008397
+
+DANIELA BARROZO  PINHEIRO
+
+257004415
+
+ROSELI  RODRIGUES DE SOUZA
+
+257006096
+
+ROSA MARIA  OLIVEIRA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257006890
+
+ALESSANDRA MAYRA MORAIS DE SOUZA SANTANA MAYRA
+
+AC
+
+257011690
+
+MAIRA CRISTIANE DE  OLIVEIRA
+
+257001281
+
+MILENA EDUARDA
+
+257012495
+
+ALINE MARIA  DA SILVA
+
+257013164
+
+CLAUDENIR GOUVÊA NOGUEIRA
+
+257013070
+
+BRENDA CARMEN  PEDROSO CONCEICAO
+
+257004167
+
+TATIANE  DE OLIVEIRA
+
+257001125
+
+ELINELMA  SOUZA
+
+257001668
+
+THAIS ADRIELI RIBEIRO BASEGIO
+
+257009128
+
+GLRIA HELENA  DE SOUZA CONCEIÇÃO
+
+257007611
+
+ELZA  ROCHA DE ARAUJO DE MATOS
+
+257005589
+
+LUANA RAI NOGUEIRA DOS SANTOS
+
+257003717
+
+PEDRA ALVES DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/11/1986
+
+25/02/1982
+
+05/08/1979
+
+04/07/1984
+
+18/06/1997
+
+19/12/1989
+
+08/09/1985
+
+18/03/1993
+
+19/07/1984
+
+25/05/1968
+
+21/10/1984
+
+10/07/1990
+
+26/03/1992
+
+28/09/1988
+
+09/08/1979
+
+23/07/1985
+
+09/12/1965
+
+16/07/1978
+
+04/04/1990
+
+04/05/1979
+
+02/03/1998
+
+29/01/1995
+
+09/07/1995
+
+22/09/1997
+
+15/12/1985
+
+13/02/1987
+
+06/11/2000
+
+09/08/1971
+
+01/07/1977
+
+11/06/1991
+
+29/06/1983
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+4.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+4.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+1.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+19.50
+
+ 28.50
+
+19.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+16.50
+
+ 28.50
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+18.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+19.50
+
+ 27.50
+
+19.50
+
+ 27.50
+
+19.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+21.00
+
+ 27.00
+
+18.00
+
+ 27.00
+
+18.00
+
+ 27.00
+
+18.00
+
+ 27.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+Classificação
+
+Geral Ampla PCD
+ 62
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 5
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Enfermagem
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257003895
+
+MARIANA  PEREIRA  DE PINHO
+
+PCD
+
+08/03/1994
+
+257007587
+
+LEDIANE TAVARES HOFFMANN
+
+257005054
+
+ROSIMEIRE  DA SILVA MONTEIRO
+
+257002172
+
+ARICELMO VITAL
+
+257005972
+
+SAULO FELIPE
+
+257000194
+
+KARINNY LEAL DE SOUZA
+
+257002886
+
+FERNANDA FATIMA BRANDT UGOLINI
+
+257010628
+
+CAROLINE  ROSTIROLLA DA SILVA
+
+257002901
+
+RAKEL DA SILVA FERREIRA DINIZ
+
+257002630
+
+TATIANE  GOMES JARDIM
+
+257001234
+
+DEBORA DOMINGOS GUSMAO DE MELO
+
+257001615
+
+REBECA NASCIMENTO
+
+257006717
+
+RAIMUNDA  LIMA RIBEIRO
+
+257003406
+
+ADRIELE AVILA SOARES
+
+257002398
+
+KESIA DE SOUZA NASCIMENTO HINCHINK
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+14/11/1991
+
+17/11/1986
+
+22/10/1987
+
+17/11/2000
+
+11/11/1993
+
+11/02/1990
+
+11/07/2000
+
+31/05/1979
+
+21/11/1982
+
+12/03/1986
+
+04/03/2002
+
+21/02/1966
+
+19/06/1991
+
+21/05/1992
+
+257011500
+
+DANIELA  GREICE BARBOSA PINTO
+
+PCD
+
+13/12/1991
+
+257003428
+
+NATASHA  ALVES DE ARAÚJO
+
+257002940
+
+ROSSANA SAMILLA  AZEVEDO DA SILVA
+
+257007297
+
+ZALAINE JEIZIBEL  NOGUEIRA DOS SANTOS
+
+257009009
+
+FRANCISCO NILTON  DOS SANTOS SALAZAR
+
+257009221
+
+CLAUDIANE DE JESUS SOUSA CRUZ
+
+257004766
+
+ALINE  CRISTIE RAMOS DA CRUZ
+
+257013133
+
+SADI CORREIA DE MELLO
+
+257007934
+
+LAURA ARAUJO DE OLIVEIRA ROSA
+
+257012004
+
+ALINE  DEODATO FONSECA
+
+257007135
+
+GLAUCY KELLY  ALVES DA SILVA
+
+257011011
+
+ADRIANA  DE MAIA MOREIRA
+
+257012121
+
+JOSEFINA  TENORIO DA SILVA
+
+257005131
+
+KATIUSKA AMANCIO DA SILVA
+
+257007201
+
+LUCIANA DE OLIVEIRA GOMES
+
+257002736
+
+THIELY  BRAZ DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+23/01/2003
+
+02/06/1991
+
+23/09/1986
+
+19/01/1986
+
+06/01/1996
+
+23/06/1985
+
+15/06/1971
+
+24/04/1974
+
+30/11/1985
+
+04/10/1992
+
+25/09/1994
+
+08/03/1970
+
+15/02/1982
+
+04/07/1986
+
+27/02/1998
+
+ 3.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 6.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+2.00
+
+1.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+3.00
+
+4.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+4.00
+
+1.00
+
+3.00
+
+1.00
+
+4.00
+
+3.00
+
+4.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+18.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+15.00
+
+ 27.00
+
+19.50
+
+ 26.50
+
+19.50
+
+ 26.50
+
+19.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+16.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+13.50
+
+ 26.50
+
+21.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+18.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 2
+ 94
+
+ 93
+
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 27.00
+
+ 100
+
+ 27.00
+
+ 101
+
+ 26.50
+
+ 102  100
+
+ 26.50
+
+ 103  101
+
+ 26.50
+
+ 104  102
+
+ 26.50
+
+ 105  103
+
+ 26.50
+
+ 106  104
+
+ 26.50
+
+ 107  105
+
+ 26.50
+
+ 108  106
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 26.50
+
+ 109
+
+ 3
+
+CLASSIFICADO
+
+ 26.50
+
+ 110  107
+
+ 26.50
+
+ 111  108
+
+ 26.50
+
+ 112  109
+
+ 26.50
+
+ 113  110
+
+ 26.50
+
+ 114  111
+
+ 26.50
+
+ 115  112
+
+ 26.00
+
+ 116  113
+
+ 26.00
+
+ 117  114
+
+ 26.00
+
+ 118  115
+
+ 26.00
+
+ 119  116
+
+ 26.00
+
+ 120  117
+
+ 26.00
+
+ 121  118
+
+ 26.00
+
+ 122  119
+
+ 26.00
+
+ 123  120
+
+ 26.00
+
+ 124  121
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 5
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Enfermagem
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004775
+
+FABIANE APARECIDA SANTOS LIMA
+
+257003571
+
+THAIS  BRANDOLLI RAMOS DOS SANTOS
+
+257007145
+
+MARIA  MAYESKI
+
+257010874
+
+MARCIA VENANCIO DE  ARRUDA
+
+257009149
+
+MICHELLE  PANTOJA SOARES
+
+257010019
+
+APARECIDA PEREIRA  DA SILVA SOUZA
+
+257012720
+
+LUANA SILVA BISPO
+
+257005677
+
+ALMIR DA CRUZ SILVA
+
+257001677
+
+RAYSSA DHAYANNE FERREIRA DA SILVA MARTINS
+
+257011247
+
+MAGDA PEREIRA SOUZA DA CRUZ
+
+257000980
+
+PAMELLA DE CASSIA SOUZA  VIANA
+
+257013323
+
+JOSIANE ANTUNES DE SOUZA
+
+257012640
+
+RICARDO  LUCIO DA COSTA
+
+257002419
+
+MARIA   DO CARMO FERREIRA DA SILVA
+
+257001876
+
+MARIA SUELANE  DELGADO GOMES BARROS
+
+257012154
+
+ALINE  APARECIDA DA CRUZ LEITE
+
+257002434
+
+AMANDA CAROLINE  NASCIMENTO DE OLIVEIRA
+
+257005263
+
+CRISTIANARA  FERREIRA LOPES
+
+257003521
+
+ANTONIA  CORREIA
+
+257008959
+
+MARCIELI  MULHBEIER
+
+257001885
+
+KEYLA RAYSA SILVA MATEUS
+
+257008627
+
+CLEITON DE SOUZA TELES
+
+257001507
+
+NEIDE DA SILVA PALMA
+
+257001538
+
+JOSIANE  RUFATTO RAMOS
+
+257001097
+
+ROSIMARA ANTONIA DE ALMEIDA
+
+257001927
+
+ELEN DO SOCORRO VASCONCELOS BARBOSA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/03/1994
+
+22/12/2004
+
+05/05/1973
+
+03/11/1983
+
+12/10/1990
+
+01/12/1971
+
+14/09/1998
+
+04/07/1990
+
+25/04/1999
+
+16/07/1992
+
+29/09/1995
+
+25/11/1980
+
+16/04/1994
+
+26/04/1986
+
+05/03/1973
+
+09/05/1975
+
+19/11/1996
+
+31/03/1979
+
+26/12/1986
+
+23/12/1990
+
+26/02/1999
+
+08/05/1997
+
+04/09/1963
+
+12/11/1995
+
+17/05/1995
+
+23/03/1995
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+2.00
+
+4.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+4.00
+
+1.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+4.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+1.00
+
+2.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+3.00
+
+3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+16.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+13.50
+
+ 25.50
+
+18.00
+
+ 25.00
+
+18.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+15.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+12.00
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 125  122
+
+ 26.00
+
+ 26.00
+
+ 126  123
+
+ 25.50
+
+ 127  124
+
+ 25.50
+
+ 128  125
+
+ 25.50
+
+ 129  126
+
+ 25.50
+
+ 130  127
+
+ 25.50
+
+ 131  128
+
+ 25.50
+
+ 132  129
+
+ 25.50
+
+ 133  130
+
+ 25.50
+
+ 134  131
+
+ 25.50
+
+ 135  132
+
+ 25.00
+
+ 136  133
+
+ 25.00
+
+ 137  134
+
+ 25.00
+
+ 138  135
+
+ 25.00
+
+ 139  136
+
+ 25.00
+
+ 140  137
+
+ 25.00
+
+ 141  138
+
+ 25.00
+
+ 142  139
+
+ 25.00
+
+ 143  140
+
+ 25.00
+
+ 144  141
+
+ 25.00
+
+ 145  142
+
+ 25.00
+
+ 146  143
+
+ 25.00
+
+ 147  144
+
+ 25.00
+
+ 148  145
+
+ 25.00
+
+ 149  146
+
+ 25.00
+
+ 150  147
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 5 de 5
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico de Laboratório em Análises Clínicas
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010503
+
+REINALDO ALMEIDA OLIVEIRA
+
+257002085
+
+MICHELLI NATALI DA SILVA
+
+257003953
+
+DAYANE  DOURADO AMORIM
+
+257013550
+
+KELLY KAROLINE FANDARUFF
+
+257013637
+
+JENAINA SCALZER
+
+257009971
+
+MAYARA PATRICIA  SILVA SANTOS
+
+257011452
+
+DÉBORA GALLIOTTE MOIA VICINI
+
+257001094
+
+CYNARA  COELHO LUZ PINTO
+
+257007103
+
+LUCIANA PATRICIA  AFONSO RODRIGUES
+
+257008010
+
+GISELLE MACIEL MACHADO LEAL
+
+257003965
+
+EDMAYRA JACKELINE DE CAMPOS PAES
+
+257006237
+
+KARYNA  CARNELOS
+
+257009214
+
+LUCINEIA MARQUES DE ARRUDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/10/1984
+
+01/12/1994
+
+09/02/1997
+
+09/12/1995
+
+05/09/1979
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+09/07/1989
+
+ 10.00
+
+28/09/1995
+
+28/07/1985
+
+09/11/1988
+
+05/04/1986
+
+07/04/1996
+
+13/10/1995
+
+26/11/1991
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+3.00
+
+4.00
+
+3.00
+
+5.00
+
+3.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+2.00
+
+2.00
+
+1.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+3.00
+
+3.00
+
+5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+25.50
+
+ 40.50
+
+21.00
+
+ 37.00
+
+18.00
+
+ 33.00
+
+21.00
+
+ 31.00
+
+21.00
+
+ 31.00
+
+15.00
+
+ 30.00
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+19.50
+
+ 28.50
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+13.50
+
+ 25.50
+
+9.00
+
+ 25.00
+
+ 40.50
+
+ 37.00
+
+ 33.00
+
+ 31.00
+
+ 31.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 28.50
+
+ 27.50
+
+ 27.50
+
+ 25.50
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico em Radiologia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008949
+
+ELISANGELA BISPO MACIEL
+
+257007736
+
+DANILO MORAES  DE ARRUDA
+
+257003697
+
+ADRIEIS GUIDO DE OLIVEIRA
+
+257002542
+
+ROSILENE  BRUMATI
+
+257003954
+
+CLEIVISON  CESAR DE SOUSA
+
+257004075
+
+RODRIGO  ALVES DE ANDRADE
+
+257003924
+
+DAVID RAMOS LUZ
+
+257005138
+
+FABIANA  SCHERZOVSKI
+
+257013409
+
+ESTEVAM ARAGÃO
+
+257001283
+
+THALYTA AMANDA PEREIRA LIMA
+
+257002326
+
+MARCOS  AURÉLIO FERREIRA
+
+257001880
+
+CIRLENE  LEMES AGUIAR DA COSTA
+
+257011457
+
+ELCIO SOUZA DE ALMEIDA
+
+257013683
+
+VALMERES EUGENIA  PANTOJA DIAS DA SILVA
+
+257000366
+
+FABIANO  ORTEGA TELLES
+
+257012834
+
+GENNY HELLEM  MAGALHAES
+
+257007748
+
+AUGUSTO  DOUGLAS SILVA
+
+257009727
+
+ELIZETE MARIA DOS SANTOS SANTANA SANTANA
+
+257007941
+
+RAQUEL DOS SANTOS DE CARVALHO
+
+257010042
+
+ANTONIO HENRIQUE  DE ALMEIDA GONCALVES
+
+257009006
+
+GELSON  PIRES MACIEL
+
+257001124
+
+LENI  BALBINO DE SOUZA
+
+257001859
+
+JAIME BARROS CAVALHEIRO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/11/1980
+
+09/08/1994
+
+ 7.00
+
+ 7.00
+
+21/11/1995
+
+ 10.00
+
+27/09/1990
+
+29/05/2001
+
+22/03/1984
+
+03/07/1986
+
+08/01/1995
+
+29/01/1989
+
+16/09/1986
+
+22/10/1993
+
+12/10/1982
+
+06/04/1989
+
+02/03/1987
+
+25/01/2000
+
+01/09/1992
+
+23/01/1993
+
+14/08/1980
+
+08/02/2000
+
+19/03/1985
+
+08/04/1990
+
+15/11/1975
+
+18/03/1991
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+4.00
+
+3.00
+
+4.00
+
+2.00
+
+5.00
+
+3.00
+
+4.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+2.00
+
+1.00
+
+5.00
+
+3.00
+
+3.00
+
+3.00
+
+2.00
+
+4.00
+
+1.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+3.00
+
+3.00
+
+4.00
+
+1.00
+
+3.00
+
+1.00
+
+4.00
+
+2.00
+
+1.00
+
+2.00
+
+2.00
+
+1.00
+
+4.00
+
+2.00
+
+5.00
+
+3.00
+
+3.00
+
+3.00
+
+4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+28.50
+
+ 40.50
+
+24.00
+
+ 38.00
+
+19.50
+
+ 35.50
+
+21.00
+
+ 35.00
+
+19.50
+
+ 33.50
+
+22.50
+
+ 32.50
+
+19.50
+
+ 32.50
+
+21.00
+
+ 32.00
+
+15.00
+
+ 32.00
+
+21.00
+
+ 31.00
+
+21.00
+
+ 31.00
+
+19.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+18.00
+
+ 28.00
+
+15.00
+
+ 28.00
+
+16.50
+
+ 27.50
+
+16.50
+
+ 27.50
+
+18.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+15.00
+
+ 26.00
+
+16.50
+
+ 25.50
+
+12.00
+
+ 25.00
+
+ 40.50
+
+ 38.00
+
+ 35.50
+
+ 35.00
+
+ 33.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 31.00
+
+ 31.00
+
+ 29.50
+
+ 29.50
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico em Saúde Bucal
+
+Inscrição
+
+Nome
+
+257012658
+
+WILLIAN  PEREIRA DANTAS
+
+257009296
+
+LUCI NILDES  DE CARVALHO DA SILVA
+
+257010977
+
+VALDINEIA MORAIS
+
+257006654
+
+TAIZA MILENA  POMMER DE SOUSA
+
+257008850
+
+FERNANDA LUIZA  CANDIDO STINGHIN
+
+257007628
+
+ANA CAROLINA  PEREIRA COSTA PERES
+
+257001617
+
+TAYNARA SANTANA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+23/09/1995
+
+06/03/1977
+
+18/05/1985
+
+23/03/1999
+
+23/08/1981
+
+04/03/1995
+
+07/01/1988
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 5.00
+
+ 7.00
+
+ 4.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+2.00
+
+3.00
+
+1.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+1.00
+
+2.00
+
+1.00
+
+4.00
+
+1.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+24.00
+
+ 37.00
+
+25.50
+
+ 36.50
+
+24.00
+
+ 36.00
+
+22.50
+
+ 35.50
+
+22.50
+
+ 33.50
+
+22.50
+
+ 29.50
+
+19.50
+
+ 29.50
+
+ 37.00
+
+ 36.50
+
+ 36.00
+
+ 35.50
+
+ 33.50
+
+ 29.50
+
+ 29.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino médio técnico
+Cargo:
+
+Técnico em Topografia
+
+Inscrição
+
+Nome
+
+257006785
+
+JOAMILSON  DA SILVA LIMA
+
+257000963
+
+DESIDERIO DA CONCEIÇÃO
+
+257011323
+
+ADAIL JANUARIO DA SILVA JUNIOR
+
+257001113
+
+ALEXSANDRO  BELONI MENDES
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+05/07/1987
+
+23/05/1962
+
+20/07/1992
+
+20/02/1993
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+2.00
+
+4.00
+
+4.00
+
+3.00
+
+2.00
+
+2.00
+
+-
+
+-
+
+-
+
+-
+
+18.00
+
+ 30.00
+
+18.00
+
+ 28.00
+
+12.00
+
+ 27.00
+
+16.50
+
+ 26.50
+
+ 30.00
+
+ 28.00
+
+ 27.00
+
+ 26.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 2
+
+ 3
+
+ 4
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Arquiteto
+Cargo:
+
+Inscrição
+
+Nome
+
+257004119
+
+AMANDA  MORAES PRADO
+
+257002115
+
+ANDREIA VENTURINI
+
+257009104
+
+EVELYN  CRISTHIANE DE ALMEIDA
+
+257002197
+
+ALLISSON TAYLOR MORAGA CARDOSO
+
+257000446
+
+THALITA FERNANDA BARBOSA JUIZ
+
+257001687
+
+IGOR ATAIDES PEDRO
+
+257007226
+
+LETICIA OLIANA MARTINI GIACOMELLI DELLA GIUSTINA
+
+257005998
+
+ANA CAROLINA BAPTISTA DE OLIVEIRA
+
+257009712
+
+RAFAELA DEPINÉ GROTTO
+
+257008155
+
+LUANA BÁRBARA FONTINI
+
+257000251
+
+LARA RITA ASCARI SALVALAGGIO
+
+257013480
+
+ARIEL PINTO
+
+257006898
+
+DIEGO  GONÇALVES POMPERMAYER
+
+257011209
+
+GIOVANE  PEREIRA ALVES
+
+257013067
+
+STEFFANY  BARBOSA DOS SANTOS
+
+257010515
+
+BIANCA  AGUIAR RODRIGUES
+
+257007970
+
+GEYSA SHINKADO SILVA
+
+257010457
+
+GEORGE LUCAS  OLIVEIRA SANTOS
+
+257008109
+
+LIGIA  MOTA LORENZZI
+
+257005362
+
+LETICIA TAIS TEWS
+
+257010814
+
+THIAGO LEMES DE OLIVEIRA
+
+257005429
+
+ALICIA MARIA DALASTRA
+
+257006699
+
+JULIA MENDES
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+26/02/1997
+
+ 10.00
+
+27/05/1984
+
+12/10/1993
+
+28/11/1996
+
+20/08/1993
+
+26/12/1990
+
+09/09/1994
+
+09/05/1997
+
+11/04/1995
+
+02/08/1989
+
+17/12/1998
+
+02/02/1993
+
+13/03/1985
+
+26/06/1972
+
+14/07/1997
+
+17/08/1993
+
+17/07/1986
+
+11/06/1997
+
+08/04/1993
+
+12/03/1994
+
+18/08/1985
+
+22/07/2001
+
+06/02/1999
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+4.00
+
+24.00
+
+ 42.00
+
+4.00
+
+4.00
+
+21.00
+
+ 38.00
+
+2.00
+
+4.00
+
+19.50
+
+ 33.50
+
+3.00
+
+3.00
+
+19.50
+
+ 33.50
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+3.00
+
+5.00
+
+18.00
+
+ 33.00
+
+3.00
+
+3.00
+
+18.00
+
+ 31.00
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+3.00
+
+4.00
+
+15.00
+
+ 31.00
+
+4.00
+
+5.00
+
+15.00
+
+ 31.00
+
+3.00
+
+3.00
+
+15.00
+
+ 28.00
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+2.00
+
+3.00
+
+16.50
+
+ 29.50
+
+2.00
+
+4.00
+
+16.50
+
+ 29.50
+
+2.00
+
+4.00
+
+16.50
+
+ 29.50
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+3.00
+
+1.00
+
+18.00
+
+ 29.00
+
+1.00
+
+1.00
+
+21.00
+
+ 28.00
+
+2.00
+
+1.00
+
+18.00
+
+ 28.00
+
+2.00
+
+4.00
+
+15.00
+
+ 28.00
+
+TIT
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 42.00
+
+ 40.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 33.00
+
+ 32.00
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Assistente Social
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257010868
+
+ADILSON DA SILVA SANTOS
+
+257003484
+
+SAMARA  SILVA DE OLIVEIRA
+
+257008677
+
+JANE CARLA  NEVES DE SOUZA
+
+257010790
+
+AFONSO  RODRIGUES SOUZA SÁ
+
+257011753
+
+BRUNA CAMILA  ANDRADE ALVES
+
+257008941
+
+GABRIELE  PONCIANO DA SILVA
+
+257007374
+
+ROSENILDA  ALVES DE SOUZA
+
+257011702
+
+LEONARDO  AGUIAR MERLIN
+
+257009987
+
+RAIRANA  GOMES DOS REIS
+
+257007673
+
+FELIPE HENRIQUE MARTINS
+
+257009304
+
+LETICIA  ALMEIDA ROCHA
+
+257008373
+
+MARCIA HELENA MILESI RETIZ
+
+257012415
+
+VANESSA  PINHEIRO SAMPAIO
+
+257007215
+
+GISLENE ANASTACIO DA SILVA NEGOCEKI
+
+257011480
+
+ELAINE MARTINELLI DANZI
+
+257009724
+
+HELIDA IVANNA FERREIRA DA SILVA
+
+257008516
+
+JOSE WANDERSON  SILVA DO NASCIMENTO
+
+257007560
+
+TATIANE  DE LIMA CAMPOS
+
+257000151
+
+SHEILA MAYRI  DA SILVA WILL
+
+257006479
+
+REVELINO CARDOSO SANTOS
+
+257006709
+
+CECÍLIA STEPHLLAY  MARANGONI
+
+257005252
+
+EDILAINE  PEREIRA DO NASCIMENTO
+
+257010220
+
+MONIZE  RODRIGUES MIRANDA
+
+257000201
+
+PAULIANA  MENEZES DE FARIAS
+
+257004539
+
+FRANCISCA GRACINETE  RODRIGUES PAZ
+
+257000064
+
+PATRICIA  SA CRUZ SANTOS
+
+257007906
+
+DEVAIR  JOSÉ DA SILVA
+
+257000214
+
+THALIA APARECIDA  MONTEIRO MILANEZ
+
+257006016
+
+ANDREIA XAVIER RIBEIRO BOZA
+
+257011427
+
+CARLA CRISTINA DOS REIS DA SILVA DA SILVA
+
+257012329
+
+VIVIANI SOUSA BARROS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/07/1988
+
+ 10.00
+
+02/10/1987
+
+09/07/1994
+
+25/06/1996
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+20/07/1995
+
+ 10.00
+
+19/04/1993
+
+13/02/1982
+
+05/03/1989
+
+05/05/1990
+
+05/10/1985
+
+16/08/1997
+
+30/01/1976
+
+17/07/1993
+
+11/02/1994
+
+10/07/1985
+
+26/09/1974
+
+03/12/1991
+
+30/04/1990
+
+17/09/1990
+
+11/03/1973
+
+16/03/1989
+
+16/02/1994
+
+04/12/1991
+
+04/01/1993
+
+31/07/1977
+
+26/09/1989
+
+25/05/1986
+
+27/11/1998
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+PCD
+
+09/05/1984
+
+AC
+
+AC
+
+28/02/1985
+
+21/03/1995
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+4.00
+
+27.00
+
+ 45.00
+
+5.00
+
+4.00
+
+24.00
+
+ 42.00
+
+2.00
+
+4.00
+
+25.50
+
+ 40.50
+
+1.00
+
+4.00
+
+27.00
+
+ 40.00
+
+3.00
+
+4.00
+
+22.50
+
+ 39.50
+
+4.00
+
+5.00
+
+21.00
+
+ 38.00
+
+3.00
+
+5.00
+
+24.00
+
+ 41.00
+
+2.00
+
+4.00
+
+25.50
+
+ 38.50
+
+3.00
+
+5.00
+
+21.00
+
+ 38.00
+
+4.00
+
+5.00
+
+19.50
+
+ 37.50
+
+3.00
+
+4.00
+
+25.50
+
+ 39.50
+
+2.00
+
+3.00
+
+19.50
+
+ 33.50
+
+2.00
+
+3.00
+
+25.50
+
+ 36.50
+
+5.00
+
+3.00
+
+25.50
+
+ 38.50
+
+3.00
+
+5.00
+
+21.00
+
+ 38.00
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+3.00
+
+5.00
+
+21.00
+
+ 35.00
+
+3.00
+
+5.00
+
+21.00
+
+ 35.00
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+2.00
+
+4.00
+
+19.50
+
+ 33.50
+
+3.00
+
+3.00
+
+19.50
+
+ 33.50
+
+4.00
+
+4.00
+
+21.00
+
+ 36.00
+
+2.00
+
+4.00
+
+19.50
+
+ 33.50
+
+4.00
+
+4.00
+
+19.50
+
+ 35.50
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+3.00
+
+4.00
+
+21.00
+
+ 35.00
+
+4.00
+
+3.00
+
+19.50
+
+ 32.50
+
+3.00
+
+5.00
+
+16.50
+
+ 32.50
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+TIT
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+3.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+5.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+5.00
+
+3.00
+
+3.00
+
+3.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+Nota
+
+ 45.00
+
+ 44.00
+
+ 42.50
+
+ 42.00
+
+ 41.50
+
+ 41.00
+
+ 41.00
+
+ 40.50
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.00
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Assistente Social
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257004833
+
+JESSYCA LARYSSA  SOARES SILVA
+
+257012016
+
+APARECIDA MARIA FERREIRA
+
+257001121
+
+ANA PAULA  SILVA
+
+257002785
+
+ISABEL DE OLIVEIRA LEÃO
+
+257006579
+
+KASSYA LANUSE  DE OLIVEIRA LELES
+
+257010853
+
+MARINEZIA LUZIA  DE SOUZA SILVA
+
+257008085
+
+DANIELY  HURTADO DE ARRUDA
+
+257007728
+
+ENILCE  OLIVEIRA PEREIRA DA SILVA
+
+257006992
+
+ANA MEL  MARQUES DE SOUZA SILVA
+
+257004709
+
+ELIANE  DIAS
+
+257013386
+
+ELIETE DE AMORIM SILVA
+
+257000517
+
+JORDANA DO AMARAL MATOS
+
+257001573
+
+DALLANA SOARES DA SILVA
+
+257007008
+
+SELMA  BARBOSA DOS SANTOS
+
+257002175
+
+ANGELICA  BORTOLUSSI DOS SANTOS
+
+257010705
+
+FABIANA ANEZI ALMEIDA
+
+257010601
+
+ELOISA MARIA AGOSTINI ANDRETTA
+
+257006493
+
+ELAINE  MAGALHÃES DE OLIVEIRA
+
+257013338
+
+PAULO ROBERTO RODRIGUES
+
+257011664
+
+GISLANE FERREIRA ANGIL
+
+257012155
+
+GENI DE SOUZA ASSIS ASSIS
+
+257007276
+
+ANA PAULA  MONTEIRO TOLEDO
+
+257007279
+
+RENATA MARIA DA CONCEIÇÃO DE FREITAS
+
+257009484
+
+ CLAUDEMIR DA SILVA FERREIRA
+
+257009657
+
+JUCIANY OJEDA ROJAS FERREIRA
+
+257003151
+
+GONÇALINA  MARIA LISZMAN
+
+257005222
+
+ALINE ARAUJO MARTINS
+
+257008542
+
+FRANCIELDA  VIEIRA DA SILVA
+
+257012398
+
+JAQUELINE ANTUNES  STRAPASSÃO
+
+257012369
+
+JULIANO  DA SILVA SANTOS
+
+257011303
+
+MARLENE RODRIGUES DA SILVA COELHO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+24/12/1990
+
+29/01/1986
+
+04/04/1976
+
+14/08/1988
+
+31/12/1997
+
+02/02/1966
+
+25/11/1994
+
+21/02/1978
+
+15/10/1988
+
+13/05/1981
+
+16/03/1980
+
+28/07/1987
+
+30/04/1988
+
+25/04/1984
+
+06/02/1975
+
+19/10/1981
+
+22/02/1990
+
+13/02/1991
+
+06/10/1982
+
+25/03/1986
+
+31/12/1971
+
+12/07/1983
+
+24/04/1992
+
+05/08/1980
+
+06/01/1980
+
+14/05/1964
+
+02/05/1987
+
+21/07/1997
+
+29/11/1985
+
+24/07/1997
+
+20/11/1981
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 2.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+19.50
+
+ 34.50
+
+5.00
+
+5.00
+
+16.50
+
+ 34.50
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+3.00
+
+5.00
+
+18.00
+
+ 34.00
+
+4.00
+
+4.00
+
+18.00
+
+ 34.00
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+5.00
+
+4.00
+
+16.50
+
+ 33.50
+
+3.00
+
+2.00
+
+21.00
+
+ 31.00
+
+2.00
+
+3.00
+
+18.00
+
+ 31.00
+
+1.00
+
+3.00
+
+21.00
+
+ 33.00
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+3.00
+
+5.00
+
+16.50
+
+ 30.50
+
+1.00
+
+5.00
+
+19.50
+
+ 32.50
+
+4.00
+
+3.00
+
+16.50
+
+ 32.50
+
+1.00
+
+3.00
+
+18.00
+
+ 30.00
+
+3.00
+
+4.00
+
+15.00
+
+ 30.00
+
+4.00
+
+5.00
+
+12.00
+
+ 30.00
+
+1.00
+
+4.00
+
+21.00
+
+ 32.00
+
+1.00
+
+5.00
+
+21.00
+
+ 32.00
+
+3.00
+
+3.00
+
+18.00
+
+ 32.00
+
+3.00
+
+4.00
+
+18.00
+
+ 32.00
+
+2.00
+
+5.00
+
+22.50
+
+ 31.50
+
+4.00
+
+4.00
+
+19.50
+
+ 31.50
+
+1.00
+
+4.00
+
+18.00
+
+ 29.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+3.00
+
+3.00
+
+18.00
+
+ 31.00
+
+2.00
+
+5.00
+
+18.00
+
+ 31.00
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+3.00
+
+3.00
+
+19.50
+
+ 28.50
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+Nota
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 33.50
+
+ 33.50
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 31.00
+
+ 30.50
+
+Classificação
+
+Geral Ampla PCD
+ 31
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Assistente Social
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257005166
+
+RAFAELA APARECIDA MARTINS SELEGUIM
+
+257002781
+
+JULLIANA OLIVEIRA DE  SANTANA
+
+257004198
+
+SUELI DE ANDRADE SILVA
+
+257004068
+
+DEBORA FERREIRA DE CARVALHO
+
+257001428
+
+ANTONIO LUIZ DE LIMA
+
+257011631
+
+DAYANE CAROLINA BEZERRA DA SILVA
+
+257007012
+
+CLAUDIA REGINA  PEREIRA PANIAGUA DE OLIVEIRA
+
+257006840
+
+SÍLVIA KAROLINA FERREIRA  DE PAULA
+
+257006850
+
+FABIANA LOPES MARINHO
+
+257008930
+
+MARIA EMILIA DE DEUS DA SILVA
+
+257003276
+
+SUSANI  PETINI
+
+257010773
+
+ADELAIDE DOS SANTOS DAS NEVES
+
+257005388
+
+YEDA  CAMPOS FERNANDES
+
+257003274
+
+MYRELA GONÇALVES PINHEIRO
+
+257007310
+
+LARA  REIZ BASILIO ANDRADE
+
+257008321
+
+ROSANGELA APARECIDA ROTHMUND
+
+257011009
+
+MARLEY   SECHENEL PIRES BARROS
+
+257000386
+
+JANETE MARIA DE JESUS
+
+257010223
+
+JOELMA  MELONE DA COSTA SILVA
+
+257010371
+
+CARLA GRACIELE  CARDOSO
+
+257009560
+
+SIDNEIA DA SILVA
+
+257004079
+
+LETICIA  DA SILVA SANTOS
+
+257007902
+
+MARIA ROMANA  SILVA
+
+257013161
+
+ELIZABETE MENDES BORGES PEDROSO
+
+257007791
+
+SONIA MARIA DE OLIVEIRA SOUZA LIMA  LIMA
+
+257006137
+
+ERICA DE OLIVEIRA VIEIRA
+
+257001609
+
+QUESIA CRISTINA SOARES ROSA ROSA
+
+257003677
+
+ANGÉLICA  CONTI ROSSETO
+
+257012521
+
+ANDRE LUIZ  SOUSA DE SOUSA
+
+257012123
+
+DEBORA CRISTINA  CARNEIRO
+
+257012234
+
+GERCIANA BISPO GONÇALVES NASCIMENTO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+23/04/1989
+
+04/03/1979
+
+05/08/1976
+
+08/08/1990
+
+14/11/1986
+
+15/09/1986
+
+15/12/1988
+
+07/11/1995
+
+20/03/1992
+
+26/08/1965
+
+21/07/1980
+
+06/11/1988
+
+09/03/1982
+
+23/07/1997
+
+30/03/1985
+
+11/03/1974
+
+01/02/1984
+
+26/05/1981
+
+15/07/1992
+
+28/08/1984
+
+23/01/1981
+
+15/01/1991
+
+02/11/1964
+
+27/11/1970
+
+16/12/1980
+
+08/11/1983
+
+09/01/1987
+
+29/07/1983
+
+30/03/1998
+
+05/02/1978
+
+18/06/1993
+
+ 5.00
+
+ 9.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+5.00
+
+16.50
+
+ 28.50
+
+2.00
+
+4.00
+
+13.50
+
+ 28.50
+
+2.00
+
+4.00
+
+19.50
+
+ 30.50
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+1.00
+
+4.00
+
+18.00
+
+ 30.00
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+3.00
+
+4.00
+
+18.00
+
+ 30.00
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+5.00
+
+2.00
+
+13.50
+
+ 27.50
+
+3.00
+
+3.00
+
+16.50
+
+ 29.50
+
+2.00
+
+5.00
+
+15.00
+
+ 27.00
+
+2.00
+
+4.00
+
+15.00
+
+ 29.00
+
+3.00
+
+5.00
+
+15.00
+
+ 29.00
+
+1.00
+
+3.00
+
+16.50
+
+ 26.50
+
+2.00
+
+4.00
+
+13.50
+
+ 26.50
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+2.00
+
+4.00
+
+16.50
+
+ 28.50
+
+3.00
+
+4.00
+
+16.50
+
+ 28.50
+
+3.00
+
+5.00
+
+13.50
+
+ 28.50
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+1.00
+
+4.00
+
+18.00
+
+ 28.00
+
+3.00
+
+4.00
+
+15.00
+
+ 28.00
+
+3.00
+
+4.00
+
+15.00
+
+ 28.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+4.00
+
+2.00
+
+16.50
+
+ 27.50
+
+3.00
+
+4.00
+
+13.50
+
+ 27.50
+
+TIT
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 30.50
+
+ 30.50
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+ 29.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+ 27.50
+
+Classificação
+
+Geral Ampla PCD
+ 62
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Assistente Social
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257007222
+
+CASSIANA TURCATO RODRIGUES MORETO
+
+257000345
+
+ANA FLAVIA RODRIGUES CAETANO
+
+257008951
+
+FLAVIO HENRIQUE  CORDEIRO PIEDADE
+
+257010206
+
+ELIANE CRISTINA MARTINS DA SILVA
+
+257009763
+
+MARIA PAULA PETINI
+
+257009913
+
+ELINALVA  ALVES DO COUTO
+
+257012551
+
+LUCIANA  CARMEN DA SILVA
+
+257004106
+
+DIVANETE ALVES DA SILVA GURGEL DIVA
+
+257013531
+
+EDIONE  ZUFFO
+
+257006748
+
+CAMILA  BATISTA AMARAL
+
+257003976
+
+IRISVANDA  DA SILVA CONCEIÇÃO
+
+257007364
+
+CLAUDETE DE FATIMA DA SILVA  SARTORI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+14/05/1979
+
+22/04/1993
+
+28/02/1981
+
+30/05/1979
+
+24/02/1999
+
+20/09/1980
+
+08/07/1976
+
+07/10/1978
+
+13/03/1978
+
+19/12/1991
+
+22/09/1990
+
+03/04/1974
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1.00
+
+2.00
+
+18.00
+
+ 27.00
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+1.00
+
+5.00
+
+15.00
+
+ 27.00
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+3.00
+
+4.00
+
+15.00
+
+ 27.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+2.00
+
+3.00
+
+13.50
+
+ 26.50
+
+2.00
+
+3.00
+
+13.50
+
+ 26.50
+
+1.00
+
+5.00
+
+13.50
+
+ 26.50
+
+3.00
+
+3.00
+
+12.00
+
+ 25.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Classificação
+
+Geral Ampla PCD
+ 93
+ 94
+
+Nota
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 27.00
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 26.50
+
+ 100
+
+ 26.50
+
+ 101  100
+
+ 26.50
+
+ 102  101
+
+ 26.50
+
+ 103  102
+
+ 26.50
+
+ 104  103
+
+ 25.00
+
+ 105  104
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 4
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Bioquímico
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257001965
+
+DANIELA ESPINDULA DE QUADROS
+
+257011339
+
+RAFAEL EITEL NANI
+
+257010505
+
+REINALDO ALMEIDA OLIVEIRA
+
+257003003
+
+JEAN RAUL HEMANN
+
+257002841
+
+SIDINEI  CELESTINO DA SILVA
+
+257004134
+
+THAIS  PALMA GONZALES DORN
+
+257011054
+
+ANA PAULA  CARDOSO INÊS DE ALMEIDA BERNINI
+
+257001179
+
+IAGO  RANAKOSKI SPANHOLI
+
+257003027
+
+JULIANA  LOPES
+
+257004289
+
+JULIANA DE MELLO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+26/10/1977
+
+31/12/1974
+
+ 8.00
+
+ 5.00
+
+19/10/1984
+
+ 10.00
+
+08/07/1997
+
+21/02/1984
+
+15/01/1979
+
+05/02/1977
+
+20/05/1993
+
+26/11/1982
+
+22/07/1992
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 8.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+24.00
+
+ 38.00
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+4.00
+
+4.00
+
+18.00
+
+ 36.00
+
+3.00
+
+2.00
+
+24.00
+
+ 36.00
+
+3.00
+
+4.00
+
+15.00
+
+ 30.00
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+2.00
+
+4.00
+
+15.00
+
+ 29.00
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+3.00
+
+2.00
+
+12.00
+
+ 25.00
+
+4.00
+
+4.00
+
+13.50
+
+ 25.50
+
+TIT
+
+2.00
+
+5.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+Nota
+
+ 40.00
+
+ 38.00
+
+ 38.00
+
+ 36.00
+
+ 30.00
+
+ 29.00
+
+ 29.00
+
+ 28.50
+
+ 27.00
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 25.50
+
+ 10
+
+ 10
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Dentista
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257002770
+
+GIORGIO ALDIGUERI TRENTIN
+
+257001707
+
+ISABELA MARIA  FINGER
+
+257007427
+
+JEOVANIA MARCIA DE  OLIVEIRA
+
+257008446
+
+CLAUDIA DALVANA  CONCILIO ALVES
+
+257005249
+
+FELIPE SIRAVEGNA
+
+257004773
+
+KARINA  ANDRIANI ARDENGHI
+
+257003273
+
+CAIQUE ANDRIANI ARDENGHI
+
+257001472
+
+KAROLLAYNE  MARTINS DOS SANTOS
+
+257007425
+
+LUCAS HENRIQUE DE SOUZA  TEIXEIRA
+
+257011624
+
+MARIA EDUARDA COLLA DOS SANTOS
+
+257000269
+
+NATHAN DELFINO EICH
+
+257005483
+
+VITORIA  TEIXEIRA BALDO
+
+257009910
+
+MARCELO CORREIA DE MAGALHAES
+
+257001474
+
+JUSSIMAR OLIVEIRA LIMA
+
+257000450
+
+RAYLLA MICHELLI  DE MELO SCHMIDT
+
+257003827
+
+GLEYCIANE FATIMA DO PRADO  QUERUBINO
+
+257001465
+
+ADALBERTO  SEBOLD
+
+257011138
+
+POLIANA BATTISTI DAHMER
+
+257008620
+
+ADRIANA DE CASSIA  BANDEIRA GOMES
+
+257001252
+
+LUIZ ALBERTO  PEREIRA DE FRANÇA
+
+257011221
+
+HIAGO MOACYR PIRES LEME MORELI
+
+257003297
+
+VITOR HUGO  BIGOLIN
+
+257012391
+
+MAIARA SOARES DE SOUZA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+01/09/1995
+
+ 9.00
+
+17/09/1998
+
+ 10.00
+
+17/03/1981
+
+04/08/1992
+
+19/12/1986
+
+28/11/1996
+
+27/03/1998
+
+26/03/1997
+
+11/01/1993
+
+05/09/2000
+
+ 8.00
+
+ 9.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+19/02/2001
+
+ 10.00
+
+25/06/1996
+
+20/02/1987
+
+ 7.00
+
+ 9.00
+
+10/07/1976
+
+ 10.00
+
+31/12/1997
+
+30/03/1989
+
+31/03/1982
+
+07/12/1989
+
+16/06/1971
+
+03/03/1995
+
+22/06/1997
+
+21/02/1998
+
+06/04/1994
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+4.00
+
+27.00
+
+ 45.00
+
+3.00
+
+4.00
+
+27.00
+
+ 44.00
+
+3.00
+
+4.00
+
+28.50
+
+ 43.50
+
+4.00
+
+5.00
+
+27.00
+
+ 45.00
+
+2.00
+
+5.00
+
+28.50
+
+ 41.50
+
+3.00
+
+4.00
+
+25.50
+
+ 41.50
+
+3.00
+
+4.00
+
+28.50
+
+ 43.50
+
+5.00
+
+4.00
+
+24.00
+
+ 41.00
+
+3.00
+
+4.00
+
+28.50
+
+ 41.50
+
+2.00
+
+4.00
+
+25.50
+
+ 40.50
+
+2.00
+
+4.00
+
+24.00
+
+ 40.00
+
+3.00
+
+2.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+22.50
+
+ 37.50
+
+1.00
+
+4.00
+
+24.00
+
+ 39.00
+
+2.00
+
+2.00
+
+25.50
+
+ 36.50
+
+2.00
+
+4.00
+
+25.50
+
+ 38.50
+
+3.00
+
+3.00
+
+25.50
+
+ 38.50
+
+3.00
+
+2.00
+
+25.50
+
+ 37.50
+
+3.00
+
+3.00
+
+24.00
+
+ 37.00
+
+4.00
+
+4.00
+
+21.00
+
+ 37.00
+
+2.00
+
+3.00
+
+25.50
+
+ 36.50
+
+2.00
+
+3.00
+
+25.50
+
+ 36.50
+
+3.00
+
+2.00
+
+25.50
+
+ 36.50
+
+TIT
+
+5.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 50.00
+
+ 46.00
+
+ 45.50
+
+ 45.00
+
+ 43.50
+
+ 43.50
+
+ 43.50
+
+ 43.00
+
+ 41.50
+
+ 40.50
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Enfermeiro para Atenção Primária em Saúde
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257007975
+
+MARIANGELA MALAQUIAS DE PAULA
+
+257008146
+
+DEBORAH MERTZ OLIVEIRA
+
+257012518
+
+IVAIR LUIZ JUNIOR CUNICO
+
+257001744
+
+RAFAELA MARTINS DA SILVA MAZIERO
+
+257003199
+
+MARCIO HENRIQUE DE  SOUZA
+
+257008635
+
+JESSICA ORHANA  RONDON DE ALMEIDA
+
+257004722
+
+CLEITON PARDINHO SANTOS
+
+257005164
+
+ZENOBIA  QUINDERE BARRETO
+
+257006531
+
+CLAUDIA  FIDELCINA DOS SANTOS
+
+257008230
+
+MARAISA FERNANDA BENTO SOUZA
+
+257001849
+
+TAISA AMANDA MEDOLAGO JACO
+
+257004042
+
+PATRYCIA  ABADIA DA SILVA MONTAGNER
+
+257013217
+
+THALISON FERNANDES PINHEIRO
+
+257012696
+
+MARCIA DANIELA TRENTIN
+
+257010748
+
+BRENDA EVELYN MOTA FERREIRA
+
+257004114
+
+TAÍS FERNANDA  GARCEZ DE MARCO
+
+257010998
+
+JULIANA DA SILVEIRA MINUCELI
+
+257008333
+
+JULIANA DE LIMA CUNHA
+
+257010177
+
+LILIAN ORTEGA FERREIRA
+
+257005569
+
+ELAINE CRISTINA  OENNING LUZ PINHO
+
+257000854
+
+PAULO SÉRGIO  RODRIGUES MARCOLINO
+
+257011952
+
+THAYNA  SANTOS SILVA
+
+257009979
+
+MARA JACKELINE  ALMEIDA DOS SANTOS
+
+257004798
+
+FERNANDA  TROMBETTA PEDRAÇA
+
+257013846
+
+RITA DE CASSIA SANTOS LOBATO
+
+257009643
+
+ELISA MONTALVÃO ROCHA PIMENTEL
+
+257011390
+
+NAARA  MASCARDO DA SILVA
+
+257010115
+
+ÉLIDA  JOSÉ DA SILVA MENEZES SANTOS
+
+257006978
+
+DAYANA MARQUES
+
+257003405
+
+FERNANDA  PEREIRA AGUIAR
+
+257001829
+
+EIDE LUCIO MACHADO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/12/1986
+
+ 10.00
+
+11/08/1995
+
+29/08/1987
+
+21/10/1988
+
+17/10/1985
+
+28/05/1995
+
+02/09/1982
+
+01/06/1982
+
+20/04/1977
+
+27/02/1993
+
+13/05/1985
+
+08/07/1991
+
+27/07/1990
+
+22/08/1982
+
+27/12/1997
+
+15/04/1992
+
+01/08/1985
+
+09/02/1988
+
+29/03/1981
+
+23/10/1990
+
+30/05/1983
+
+22/04/1997
+
+15/09/1988
+
+12/11/1993
+
+18/03/1983
+
+02/12/1992
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+29/06/1999
+
+ 10.00
+
+14/08/1984
+
+19/07/1995
+
+28/05/1994
+
+06/12/1987
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+5.00
+
+27.00
+
+ 45.00
+
+2.00
+
+4.00
+
+27.00
+
+ 41.00
+
+4.00
+
+4.00
+
+25.50
+
+ 40.50
+
+4.00
+
+4.00
+
+24.00
+
+ 40.00
+
+2.00
+
+4.00
+
+22.50
+
+ 36.50
+
+2.00
+
+4.00
+
+27.00
+
+ 39.00
+
+2.00
+
+4.00
+
+24.00
+
+ 39.00
+
+4.00
+
+4.00
+
+24.00
+
+ 39.00
+
+2.00
+
+3.00
+
+25.50
+
+ 38.50
+
+2.00
+
+4.00
+
+24.00
+
+ 38.00
+
+3.00
+
+4.00
+
+24.00
+
+ 38.00
+
+2.00
+
+5.00
+
+24.00
+
+ 40.00
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+5.00
+
+4.00
+
+22.50
+
+ 37.50
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+2.00
+
+3.00
+
+27.00
+
+ 39.00
+
+2.00
+
+4.00
+
+25.50
+
+ 36.50
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+4.00
+
+3.00
+
+22.50
+
+ 36.50
+
+3.00
+
+5.00
+
+22.50
+
+ 38.50
+
+2.00
+
+3.00
+
+24.00
+
+ 36.00
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+3.00
+
+3.00
+
+21.00
+
+ 36.00
+
+3.00
+
+4.00
+
+21.00
+
+ 36.00
+
+4.00
+
+4.00
+
+21.00
+
+ 36.00
+
+2.00
+
+2.00
+
+24.00
+
+ 38.00
+
+2.00
+
+2.00
+
+25.50
+
+ 35.50
+
+3.00
+
+3.00
+
+22.50
+
+ 35.50
+
+3.00
+
+2.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+25.50
+
+ 37.50
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+5.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+3.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+Nota
+
+ 47.00
+
+ 43.00
+
+ 42.50
+
+ 42.00
+
+ 41.50
+
+ 41.00
+
+ 41.00
+
+ 41.00
+
+ 40.50
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Enfermeiro para Atenção Primária em Saúde
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257006063
+
+JESSICA  DA SILVA PANDOLFI
+
+257011798
+
+LUCIMARA  DOMINGUES FRANCO
+
+257007778
+
+SALETE  BARBOSA DOS SANTOS
+
+257004614
+
+VANESSA ALVES DE LIMA
+
+257012464
+
+FERNANDA DALBOSCO
+
+257007307
+
+LILIANE PASSOS DOS SANTOS
+
+257004776
+
+ELY ANE  CARNEIRO MARTINS
+
+257009362
+
+MARILENE NASCIMENTO RODRIGUES
+
+257000982
+
+ADRIANA  SANTOS DE LIMA SILVA
+
+257002789
+
+SANDRA  PIRES NOGUEIRA SCAQUETTI
+
+257006009
+
+ANA CLAUDIA FURTUNATO DE SOUZA
+
+257001480
+
+IZABEL CRISTINA  LEITE
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+28/09/1997
+
+22/10/1985
+
+30/06/1997
+
+10/07/1993
+
+16/11/1985
+
+02/04/1994
+
+30/08/1972
+
+04/04/1968
+
+19/08/1986
+
+18/03/1982
+
+11/09/1991
+
+24/11/1991
+
+257001523
+
+MARIANA  PEREIRA  DE PINHO
+
+PCD
+
+08/03/1994
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 3.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+257002290
+
+HERIKA  FAGANELLO GONZALES
+
+257013767
+
+BRUNA EDUARDA ZDRADEK DE LIMA
+
+257010530
+
+LUIZA SANDRI KUSTER
+
+257010406
+
+WALLACE HENRIQUE  MACIEL MONTEIRO
+
+257004991
+
+ESLEY RIBEIRO SANTOS
+
+257003153
+
+JESSICA  TONIN
+
+257009194
+
+CARLA SIRLENE GROSS
+
+257009133
+
+ALINE DE SOUZA COELHO
+
+257009434
+
+ELOÊNIA  DE ANDRADE CARVALHO
+
+257010070
+
+LAISA KARINE  SILVA
+
+257001922
+
+FERNANDA CAROLINA MAIA MENEGHEL
+
+257003898
+
+ARIELI  FREIER LEÃES
+
+257005021
+
+PATRICIA  CAROLINA ANTUNES DE ARRUDA
+
+257013160
+
+NIEWTON  MENDES DE SOUZA
+
+257009549
+
+LETÍCIA  MARA DA SILVA BOABAID REGIS
+
+257013265
+
+WELITON  PORFIRIO DE CAMARGO
+
+257013632
+
+JULIANA KOVALSKI COUTO
+
+257004019
+
+LAURA PATRÍCIA  NOGUEIRA
+
+28/02/1989
+
+ 10.00
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+11/12/1997
+
+08/02/1998
+
+02/06/1996
+
+14/07/1988
+
+26/08/1993
+
+PCD
+
+20/09/1980
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+15/09/1994
+
+28/08/1999
+
+12/05/1992
+
+09/02/1989
+
+29/09/1988
+
+05/09/1994
+
+29/07/1986
+
+17/09/1988
+
+21/07/1990
+
+20/02/2000
+
+29/10/1983
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+22.50
+
+ 37.50
+
+3.00
+
+5.00
+
+22.50
+
+ 37.50
+
+4.00
+
+4.00
+
+22.50
+
+ 37.50
+
+5.00
+
+3.00
+
+22.50
+
+ 37.50
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+4.00
+
+4.00
+
+24.00
+
+ 35.00
+
+3.00
+
+5.00
+
+24.00
+
+ 37.00
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+4.00
+
+3.00
+
+19.50
+
+ 34.50
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+3.00
+
+3.00
+
+21.00
+
+ 36.00
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+1.00
+
+2.00
+
+22.50
+
+ 35.50
+
+2.00
+
+3.00
+
+22.50
+
+ 35.50
+
+3.00
+
+2.00
+
+22.50
+
+ 35.50
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+3.00
+
+3.00
+
+22.50
+
+ 35.50
+
+4.00
+
+2.00
+
+22.50
+
+ 35.50
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+2.00
+
+2.00
+
+24.00
+
+ 35.00
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+4.00
+
+3.00
+
+21.00
+
+ 35.00
+
+3.00
+
+5.00
+
+21.00
+
+ 35.00
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+3.00
+
+4.00
+
+19.50
+
+ 34.50
+
+4.00
+
+4.00
+
+19.50
+
+ 34.50
+
+5.00
+
+4.00
+
+19.50
+
+ 34.50
+
+2.00
+
+1.00
+
+24.00
+
+ 34.00
+
+2.00
+
+3.00
+
+24.00
+
+ 34.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.00
+
+ 34.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 2
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Enfermeiro para Atenção Primária em Saúde
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257006669
+
+CAMILA  CARREIRO DE OLIVEIRA VIEIRA
+
+257011928
+
+PATRICIA PRAZERES DA SILVA BARBOSA
+
+257003443
+
+JULIANA GABRIELE  BAGINI
+
+257006799
+
+MARILIA BEATRIZ  SILVA DOS SANTOS
+
+257012056
+
+CLAUDINEIA SANTOS LEMES PASSOS
+
+257002976
+
+NOELI SIMAO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/04/1991
+
+28/07/1989
+
+01/10/1997
+
+25/05/1993
+
+08/06/1985
+
+19/10/1976
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+1.00
+
+24.00
+
+ 34.00
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+2.00
+
+3.00
+
+18.00
+
+ 26.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 34.00
+
+ 28.50
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 61
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 62
+
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Engenheiro Agrônomo
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257012421
+
+RODRIGO TRABACHIN ROCHA
+
+257003430
+
+FELIPE  MOURA PONTES
+
+257001983
+
+TAIGUER CERUTTI
+
+257003804
+
+JEAN  PIERRE CORREIA COSTA
+
+257011395
+
+ISRAEL ROVARI DE SOUZA
+
+257008864
+
+RODRIGO  FERNANDES DAROS
+
+257005908
+
+ALMIR PINTO SANTOS  NETO
+
+257004892
+
+GIOVANI MUNIN ZIMMERMANN
+
+257009351
+
+WAGNER ORMOND MATTIOLI
+
+257005385
+
+AVELINE DE PAULA KUYAT BONETTI
+
+257003116
+
+LEONARDO BROLL DUTRA
+
+257012217
+
+TATIANE  ROSA DA SILVA
+
+257010996
+
+TIAGO VINICIOS STROJAKI
+
+257012690
+
+QUELI RUCHEL
+
+257007379
+
+JEAN AFONSO PINHO
+
+257010364
+
+ANDERSON  DA SILVA RODRIGUES
+
+257009052
+
+MAYCON BIEGER
+
+257011019
+
+WEDER  SOUZA LOPES
+
+257010152
+
+JULHERME  BRITO CANAN
+
+257001624
+
+CAROLINE RODRIGUES POLIZEL
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/07/1990
+
+ 10.00
+
+22/04/1985
+
+02/05/1988
+
+15/02/1975
+
+01/02/1985
+
+12/08/1987
+
+31/03/1997
+
+03/01/1995
+
+25/04/1984
+
+13/01/1990
+
+23/06/1994
+
+19/01/1998
+
+08/04/1992
+
+18/10/1989
+
+09/03/1992
+
+17/08/1992
+
+20/08/1995
+
+16/09/1993
+
+15/04/1992
+
+02/02/1996
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+25.50
+
+ 42.50
+
+4.00
+
+4.00
+
+19.50
+
+ 36.50
+
+4.00
+
+4.00
+
+22.50
+
+ 38.50
+
+3.00
+
+4.00
+
+18.00
+
+ 34.00
+
+3.00
+
+5.00
+
+24.00
+
+ 39.00
+
+2.00
+
+4.00
+
+19.50
+
+ 33.50
+
+3.00
+
+4.00
+
+21.00
+
+ 36.00
+
+2.00
+
+3.00
+
+24.00
+
+ 36.00
+
+3.00
+
+5.00
+
+19.50
+
+ 33.50
+
+5.00
+
+5.00
+
+15.00
+
+ 32.00
+
+3.00
+
+2.00
+
+24.00
+
+ 35.00
+
+3.00
+
+3.00
+
+24.00
+
+ 35.00
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+4.00
+
+3.00
+
+21.00
+
+ 33.00
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+2.00
+
+5.00
+
+19.50
+
+ 32.50
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+4.00
+
+5.00
+
+15.00
+
+ 32.00
+
+TIT
+
+2.00
+
+5.00
+
+3.00
+
+5.00
+
+0.00
+
+5.00
+
+2.00
+
+0.00
+
+2.00
+
+3.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 44.50
+
+ 41.50
+
+ 41.50
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.00
+
+ 36.00
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 34.00
+
+ 33.00
+
+ 33.00
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 32.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Engenheiro Ambiental
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257006426
+
+EDUARDA  DA CONCEIÇÃO OLIVEIRA
+
+257011198
+
+VAGNER  DANIEL PINTO
+
+257005636
+
+LETICIA FREIRE DE ALMEIDA
+
+257001586
+
+FLAVIA MAIRA FRASSON
+
+257001471
+
+TIAGO BIAZOTO DA SILVA
+
+257007697
+
+ELESSANDRA BECKMANN LANG
+
+257013592
+
+IVAN  DE SOUZA DONATO
+
+257003504
+
+LARISSA BEGOSSO
+
+257009844
+
+PATRICIA GROTH ALVES
+
+257009513
+
+FATIMA APARECIDA DE LIMA ARRUDA
+
+257006901
+
+MÔNICA MENDONCA DE OLIVEIRA
+
+257005114
+
+LUDIMILA DIEL BOBRZYK
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/06/1991
+
+27/06/1989
+
+02/07/1993
+
+14/06/1998
+
+04/06/1994
+
+24/10/1988
+
+10/07/1995
+
+23/09/1984
+
+02/09/1991
+
+14/11/1970
+
+08/10/1992
+
+23/12/1992
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+5.00
+
+24.00
+
+ 42.00
+
+5.00
+
+4.00
+
+22.50
+
+ 40.50
+
+5.00
+
+3.00
+
+18.00
+
+ 33.00
+
+3.00
+
+4.00
+
+19.50
+
+ 32.50
+
+3.00
+
+3.00
+
+16.50
+
+ 27.50
+
+3.00
+
+3.00
+
+16.50
+
+ 29.50
+
+3.00
+
+4.00
+
+15.00
+
+ 29.00
+
+5.00
+
+4.00
+
+12.00
+
+ 29.00
+
+2.00
+
+4.00
+
+15.00
+
+ 26.00
+
+3.00
+
+4.00
+
+10.50
+
+ 25.50
+
+2.00
+
+3.00
+
+13.50
+
+ 26.50
+
+3.00
+
+3.00
+
+13.50
+
+ 25.50
+
+TIT
+
+3.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+Nota
+
+ 45.00
+
+ 42.50
+
+ 33.00
+
+ 32.50
+
+ 29.50
+
+ 29.50
+
+ 29.00
+
+ 29.00
+
+ 28.00
+
+ 27.50
+
+ 26.50
+
+ 25.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 10
+
+ 11
+
+ 12
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Engenheiro Eletricista
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257000340
+
+EDIVAN QUEIROZ PEREIRA REGIS
+
+257004428
+
+GUILHERME YUJI KUME
+
+257013723
+
+GUILHERME ALEXANDRE SOARES DA SILVA
+
+257012895
+
+RAFFAEL FREIRE TIRAPELLE
+
+257004060
+
+JOAO LUCAS DELLA SILVA
+
+257004417
+
+PEDRO  MARTINS MARACCINI
+
+257011377
+
+GABRIEL ALMEIDA DE AGUIAR
+
+257005040
+
+MARCOS APARECIDO  FERNANDES DA COSTA
+
+257012253
+
+ROGER NUNES TAVARES
+
+257007705
+
+ALEXANDRE MACIEL NUNES
+
+257003329
+
+ELLYAKIN JESSE SANTOS FIGUEIREDO
+
+257013908
+
+JOHN HEBERT PAIXAO
+
+257008744
+
+ERICK HENRIQUE  FERREIRA
+
+257013543
+
+MARCIANO VOSS
+
+257013865
+
+RODRIGO BRUSCO BORDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/05/1987
+
+ 7.00
+
+26/12/1995
+
+ 10.00
+
+16/01/1997
+
+ 7.00
+
+08/05/1991
+
+ 10.00
+
+28/03/1996
+
+10/10/1995
+
+15/12/1999
+
+30/11/1972
+
+30/11/1988
+
+12/07/2000
+
+04/10/1996
+
+25/02/2000
+
+04/04/2002
+
+03/08/1983
+
+29/12/1996
+
+ 9.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+4.00
+
+13.50
+
+ 28.50
+
+4.00
+
+2.00
+
+13.50
+
+ 29.50
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+3.00
+
+4.00
+
+15.00
+
+ 32.00
+
+4.00
+
+3.00
+
+12.00
+
+ 28.00
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+3.00
+
+3.00
+
+15.00
+
+ 28.00
+
+3.00
+
+5.00
+
+15.00
+
+ 28.00
+
+3.00
+
+4.00
+
+13.50
+
+ 27.50
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+5.00
+
+4.00
+
+9.00
+
+ 26.00
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+3.00
+
+2.00
+
+13.50
+
+ 25.50
+
+4.00
+
+5.00
+
+12.00
+
+ 25.00
+
+TIT
+
+5.00
+
+3.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 33.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 30.00
+
+ 28.50
+
+ 28.00
+
+ 28.00
+
+ 27.50
+
+ 26.50
+
+ 26.00
+
+ 26.00
+
+ 25.50
+
+ 25.50
+
+ 25.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Engenheiro Sanitarista
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257008612
+
+GERSON DE GUSMÃO FERNANDES JUNIOR
+
+257000173
+
+NAIRA  DE RESENDE OLIVEIRA
+
+257004240
+
+DANIELLE  DE ASSIS CARVALHO
+
+257003810
+
+CASSIO DE OLIVEIRA SILVA FILHO
+
+257013768
+
+CINTHYA  SILVA DE SOUSA
+
+257001327
+
+GRAZIELA SOARES MENDES DA SILVEIRA
+
+257009272
+
+EDER DAMASCENO  GOMES
+
+257008976
+
+MATHEUS ANDRE SOARES DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+12/11/1994
+
+18/05/1991
+
+30/11/1991
+
+12/05/1976
+
+28/06/1992
+
+29/10/1991
+
+27/01/1981
+
+12/07/1999
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+27.00
+
+ 40.00
+
+4.00
+
+4.00
+
+22.50
+
+ 36.50
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+3.00
+
+4.00
+
+22.50
+
+ 35.50
+
+2.00
+
+3.00
+
+24.00
+
+ 34.00
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+TIT
+
+0.00
+
+2.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 40.00
+
+ 38.50
+
+ 37.50
+
+ 37.00
+
+ 36.50
+
+ 35.50
+
+ 34.00
+
+ 34.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Farmacêutico
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257005963
+
+ENEIAS  MARCELINO DA ROCHA
+
+257002014
+
+JULIANA CUNHA HOFFMANN
+
+257006205
+
+IRIS  SANTANA DE OLIVEIRA
+
+257010200
+
+SONIA FRANCIELI  MAIA DA SILVA
+
+257006975
+
+ANIELY LOIZA PEDROZO
+
+257007579
+
+NADIELLE PATRICIA DA SILVA  CRUZ
+
+257003636
+
+RAQUEL APARECIDA NOGUEIRA SANTOS
+
+257009183
+
+LUCAS DE BRITO SILVA
+
+257005143
+
+ALINE  DE SOUZA RODRIGUES
+
+257009735
+
+DIOLAN  TENORIO CAVALCANTE
+
+257006774
+
+HAYSLLA MIKAELLA DO COUTO ARAÚJO
+
+257008693
+
+JESSICA WANESSA ROCHINSKI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257009011
+
+CRISTYANE SOLANGE AZAMBUJA CAVALCANTE GODINHO
+
+AC
+
+257005785
+
+MARIA ANTONIA ALVES ANDRADE DE OLIVEIRA
+
+257004543
+
+NATALIA  DALL AGNOL MEINERZ
+
+257013954
+
+FABIANE RODRIGUES
+
+257011660
+
+JULIANA YZZE FANALLI XAVIER
+
+257009570
+
+CAMILA ALESSANDRA RONDON
+
+257004664
+
+SANDRA MARA DE ARAUJO
+
+257006218
+
+VINICIUS TEIXEIRA GASPAROTO SANTOS
+
+257000642
+
+LETICIA ESTEFANI  DE OLIVEIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/09/1987
+
+05/06/1987
+
+02/07/1981
+
+02/05/1978
+
+14/01/1991
+
+13/05/1989
+
+22/10/1996
+
+02/03/1998
+
+03/02/1997
+
+27/04/1994
+
+19/10/1998
+
+29/07/1993
+
+30/12/1977
+
+16/12/1999
+
+05/07/1998
+
+27/12/1990
+
+08/02/1999
+
+04/11/1990
+
+12/12/1978
+
+25/01/1999
+
+01/07/1998
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 9.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+5.00
+
+25.50
+
+ 39.50
+
+4.00
+
+4.00
+
+22.50
+
+ 39.50
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+4.00
+
+4.00
+
+21.00
+
+ 36.00
+
+3.00
+
+4.00
+
+18.00
+
+ 34.00
+
+5.00
+
+4.00
+
+18.00
+
+ 34.00
+
+4.00
+
+4.00
+
+19.50
+
+ 35.50
+
+4.00
+
+4.00
+
+18.00
+
+ 35.00
+
+3.00
+
+5.00
+
+19.50
+
+ 32.50
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+2.00
+
+4.00
+
+18.00
+
+ 33.00
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+3.00
+
+4.00
+
+16.50
+
+ 31.50
+
+4.00
+
+3.00
+
+16.50
+
+ 31.50
+
+3.00
+
+1.00
+
+18.00
+
+ 31.00
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+1.00
+
+3.00
+
+18.00
+
+ 30.00
+
+2.00
+
+2.00
+
+18.00
+
+ 30.00
+
+3.00
+
+4.00
+
+18.00
+
+ 30.00
+
+TIT
+
+5.00
+
+2.00
+
+5.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 44.50
+
+ 41.50
+
+ 38.50
+
+ 38.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 35.00
+
+ 34.50
+
+ 34.00
+
+ 33.00
+
+ 33.00
+
+ 33.00
+
+ 31.50
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Fonoaudiólogo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257010991
+
+JOELMA DA COSTA BARBOSA OLIVEIRA
+
+257013165
+
+RITA DE CASSIA DOS SANTOS ARINOS LEAL
+
+257003851
+
+VANESSA  CHICONI SEGATTI
+
+257010036
+
+ANA HELENA BRITO MORAES
+
+257001651
+
+ISABELE  MACIEL FEITOSA DE VASCONCELOS
+
+257012650
+
+SABRINA ISIS DE ALMEIDA OLIVEIRA
+
+257006497
+
+MEURI ANE  LIMA DA SILVA
+
+257001420
+
+ROBERTA BOTINI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257013264
+
+GABRIELLY KAREN  DA CRUZ MARQUES FONTES BARBOSA
+
+AC
+
+257010832
+
+GLENDA TALITA  CONDE DE SOUSA
+
+257010835
+
+IANDRA  MATOS CARNEIRO
+
+257003532
+
+ELIAS FERREIRA DA COSTA
+
+257013715
+
+MAYARA DE SOUSA DA MARCENA
+
+257001021
+
+EULAIO THIAGO  CRUZ
+
+257009827
+
+RAFAEL VINICIUS SOUSA VON MUHLEN
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/05/1986
+
+02/02/1976
+
+28/02/1980
+
+05/07/1980
+
+18/09/1988
+
+19/08/1989
+
+04/01/1988
+
+05/12/1992
+
+11/05/1995
+
+17/02/1987
+
+26/06/1990
+
+02/02/1988
+
+12/08/1989
+
+18/05/1995
+
+30/04/1991
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+4.00
+
+25.50
+
+ 42.50
+
+4.00
+
+4.00
+
+25.50
+
+ 41.50
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+1.00
+
+4.00
+
+22.50
+
+ 35.50
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+5.00
+
+5.00
+
+18.00
+
+ 34.00
+
+2.00
+
+2.00
+
+21.00
+
+ 33.00
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+2.00
+
+3.00
+
+15.00
+
+ 28.00
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 44.50
+
+ 43.50
+
+ 36.00
+
+ 35.50
+
+ 35.50
+
+ 34.00
+
+ 33.00
+
+ 33.00
+
+ 30.50
+
+ 29.00
+
+ 28.50
+
+ 28.00
+
+ 27.50
+
+ 26.50
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Médico Especialista em Medicina de Família e Comunidade com ênfase a preceptoria Médica
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257006470
+
+ANA FLAVIA DOS SANTOS BOA SORTE
+
+257002345
+
+JOHN HEBERT GOMES DA SILVA
+
+257005498
+
+MARLON FABIAN MOREIRA
+
+257006575
+
+BRYAM FRANCOIS CONTRERAS MENDOZA
+
+257007214
+
+RAYANNE  DA SILVA MALDONADO
+
+257010983
+
+LAURA BEATRIZ  MENDONÇA DE AMORIM
+
+257007445
+
+ANA CAROLINA RIBEIRO PEREIRA
+
+257011641
+
+ANDRESSA FABRIZIO
+
+257007762
+
+GUSTAVO LUIZ  SILVA CAMPOS
+
+257009879
+
+MARIA ROZILENE  MENDES CARDOSO
+
+257009703
+
+KELVIN ALVES DE SOUSA
+
+257009888
+
+DIEGO FERNANDO MERCHAN RODRIGUEZ
+
+257005242
+
+MIKAELLA MARINA TORRES MIRANDA
+
+257010219
+
+JESSIKA STHEFANE SANTOS RODRIGUES CANABARRO
+
+257008157
+
+MAYARA REBOLHO DE BRITO
+
+257001172
+
+DEBORA  FALEIRO MARTINS
+
+257012669
+
+FERNANDO TIARAJU QUINTANA
+
+257006555
+
+ALESSANDRA   CAMARGO DOS SANTOS
+
+257011986
+
+MICHELLE DA SILVA ESPÍRITO SANTO
+
+257006044
+
+LAIS BEZERRA DO NASCIMENTO MATOS
+
+257013111
+
+ISABELLA  VICTORIO
+
+257008709
+
+MARIA FERNANDA  TOLEDO BRANDÃO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+15/04/1994
+
+21/08/1995
+
+19/11/1979
+
+14/06/1984
+
+12/12/1990
+
+30/04/1991
+
+18/02/1988
+
+31/08/1991
+
+22/04/1993
+
+09/05/1986
+
+03/11/1994
+
+01/01/1991
+
+21/08/1991
+
+28/11/1990
+
+17/02/1989
+
+22/02/1995
+
+02/02/1983
+
+02/04/1987
+
+12/01/1985
+
+27/01/1992
+
+10/05/1992
+
+10/06/1993
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+27.00
+
+ 42.00
+
+3.00
+
+3.00
+
+28.50
+
+ 41.50
+
+4.00
+
+5.00
+
+22.50
+
+ 37.50
+
+1.00
+
+4.00
+
+24.00
+
+ 37.00
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+1.00
+
+3.00
+
+21.00
+
+ 34.00
+
+3.00
+
+2.00
+
+21.00
+
+ 34.00
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+3.00
+
+2.00
+
+22.50
+
+ 35.50
+
+2.00
+
+4.00
+
+19.50
+
+ 31.50
+
+3.00
+
+1.00
+
+19.50
+
+ 30.50
+
+2.00
+
+4.00
+
+16.50
+
+ 30.50
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+2.00
+
+5.00
+
+18.00
+
+ 30.00
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+3.00
+
+2.00
+
+19.50
+
+ 31.50
+
+2.00
+
+4.00
+
+15.00
+
+ 29.00
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+3.00
+
+2.00
+
+21.00
+
+ 30.00
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+4.00
+
+2.00
+
+12.00
+
+ 27.00
+
+2.00
+
+2.00
+
+15.00
+
+ 26.00
+
+TIT
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 42.00
+
+ 41.50
+
+ 39.50
+
+ 39.00
+
+ 37.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+ 33.50
+
+ 32.50
+
+ 32.50
+
+ 32.00
+
+ 32.00
+
+ 31.50
+
+ 31.50
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 29.50
+
+ 27.00
+
+ 26.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+Situação
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Nutricionista
+
+Inscrição
+
+Nome
+
+257008642
+
+KELLY DA SILVA PAZZINATTO
+
+257009056
+
+ALINNE BODENSTEIN
+
+257010212
+
+JERUSA COPPIETERS VIDRIK
+
+257003745
+
+JANAINA  DE LIMA MOTA WOICICHOSKI
+
+257008958
+
+ANY ELLEN  RODRIGUES
+
+257001975
+
+JOYCE APARECIDA DA CRUZ FERREIRA
+
+257006041
+
+ANNE CAROLINE GONÇALVES PANAZZOLO
+
+257000455
+
+BRUNA DE BRITO SIQUEIRA
+
+257000664
+
+TAIS  RODRIGUES BARALDI
+
+257013789
+
+CAROLINA NOVACK
+
+257008548
+
+WENDER JUNIOR DE DEUS SILVA
+
+257002980
+
+VIVIANR DA CRUZ LIMA
+
+257008199
+
+ANA PAULA  DA SILVA NEVES ROCHA
+
+257005781
+
+MARIA DO SOCORRO ALVES DE SOUSA  CARVALHO
+
+257012426
+
+SALIM SOARES DA SILVA
+
+257010791
+
+ISABELA  ALVES FERREIRA
+
+257002729
+
+TATIANE DUTRA DO NASCIMENTO
+
+257009948
+
+MONIQUE LENZ
+
+257006502
+
+HELIARA  FURLAN DA SILVA
+
+257002385
+
+FLÁVIA MOREIRA
+
+257009028
+
+GEOVANA GABRIELA  MOREIRA DE SOUZA
+
+257013238
+
+FLAVIA GABRIELLI  PEDRA DARON
+
+257010729
+
+LOURENE PATRICIA DA SILVA  ROSA
+
+257003210
+
+SAMARA PAULA  DA COSTA
+
+257009135
+
+ERICA  TANISE ALVES DOS SANTOS
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+26/05/1993
+
+18/05/1996
+
+10/12/1984
+
+31/05/1985
+
+28/02/1992
+
+08/02/1997
+
+08/06/1993
+
+02/09/1991
+
+06/08/2001
+
+04/02/1987
+
+27/03/1998
+
+22/11/1987
+
+28/10/1979
+
+20/09/1996
+
+23/10/1971
+
+23/06/1995
+
+27/03/1989
+
+19/05/1999
+
+19/04/1991
+
+04/11/1984
+
+11/07/1997
+
+16/09/1998
+
+21/09/1986
+
+15/04/1994
+
+20/09/1993
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+5.00
+
+28.50
+
+ 44.50
+
+4.00
+
+5.00
+
+27.00
+
+ 44.00
+
+4.00
+
+3.00
+
+24.00
+
+ 38.00
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+3.00
+
+3.00
+
+22.50
+
+ 37.50
+
+4.00
+
+2.00
+
+25.50
+
+ 39.50
+
+1.00
+
+3.00
+
+27.00
+
+ 37.00
+
+4.00
+
+4.00
+
+21.00
+
+ 37.00
+
+3.00
+
+3.00
+
+24.00
+
+ 39.00
+
+1.00
+
+3.00
+
+25.50
+
+ 36.50
+
+3.00
+
+2.00
+
+24.00
+
+ 36.00
+
+1.00
+
+4.00
+
+24.00
+
+ 35.00
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+3.00
+
+2.00
+
+24.00
+
+ 37.00
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+3.00
+
+2.00
+
+25.50
+
+ 35.50
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+2.00
+
+1.00
+
+24.00
+
+ 35.00
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+2.00
+
+2.00
+
+22.50
+
+ 34.50
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+257001888
+
+THALES HENRIQUE  DE BRITO
+
+PCD
+
+18/09/1990
+
+TIT
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 46.50
+
+ 44.00
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 35.50
+
+ 35.50
+
+ 35.00
+
+ 35.00
+
+ 35.00
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 34.50
+
+ 26.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+Página 1 de 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Pedagogo Social
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257003414
+
+LEANDRO SANTOS DOS REIS
+
+257008051
+
+THAISA FERNANDA  DOS REIS E SILVA
+
+257012601
+
+ELIZIANE  ALVES DE SOUZA
+
+257008098
+
+PAULO HELDER MARTINS LEITE
+
+257012959
+
+ANDERSON GERCIO PAES
+
+257008084
+
+MONALISA SORAIA  ROESE
+
+257009865
+
+FRANCIELE LIMA MAGALHÃES DE ARRUDA
+
+257012430
+
+UESLEI  TOMAZ MIRANDA
+
+257010572
+
+ARIANE ASSUNÇÃO RAMOS
+
+257003266
+
+ISMENIA AGNES  SOUSA SARAIVA
+
+257008088
+
+SIDILEIA CHAVES DE SOUZA
+
+257000695
+
+JOSIVAL  BERNARDO DOS SANTOS
+
+257006403
+
+JOAO RAMOS DE OLIVEIRA
+
+257011758
+
+MARIA LUCIANA  REZENDE
+
+257010202
+
+ANGELA VIVIANE  SCARATTI BOYASKI
+
+257002183
+
+JOCIELMA DE AGUILAR VIDAL
+
+257013109
+
+AUGUSTO CESAR  FRANCELINO DA SILVA
+
+257006786
+
+ELIZANE SOUZA DOS SANTOS
+
+257004336
+
+ELIAS DO NASCIMENTO SILVA
+
+257013953
+
+ANTHONY CHRISTINO DUTRA RODRIGUES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/07/1988
+
+14/02/1991
+
+ 8.00
+
+ 9.00
+
+20/03/1993
+
+ 10.00
+
+29/11/1982
+
+13/11/1992
+
+24/09/1974
+
+20/03/1993
+
+10/08/1989
+
+05/04/1983
+
+13/07/1998
+
+29/08/1982
+
+21/04/1989
+
+29/01/1964
+
+17/05/1979
+
+28/09/1978
+
+08/05/1984
+
+07/05/1998
+
+24/09/1991
+
+02/07/1983
+
+03/09/1988
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+5.00
+
+27.00
+
+ 45.00
+
+2.00
+
+4.00
+
+28.50
+
+ 43.50
+
+3.00
+
+4.00
+
+27.00
+
+ 44.00
+
+3.00
+
+4.00
+
+25.50
+
+ 41.50
+
+3.00
+
+4.00
+
+25.50
+
+ 39.50
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+24.00
+
+ 37.00
+
+3.00
+
+3.00
+
+24.00
+
+ 37.00
+
+4.00
+
+5.00
+
+24.00
+
+ 39.00
+
+2.00
+
+2.00
+
+24.00
+
+ 36.00
+
+3.00
+
+2.00
+
+25.50
+
+ 37.50
+
+3.00
+
+4.00
+
+22.50
+
+ 37.50
+
+5.00
+
+4.00
+
+22.50
+
+ 37.50
+
+2.00
+
+2.00
+
+27.00
+
+ 35.00
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+3.00
+
+5.00
+
+21.00
+
+ 35.00
+
+3.00
+
+3.00
+
+24.00
+
+ 37.00
+
+1.00
+
+4.00
+
+24.00
+
+ 36.00
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+TIT
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 47.00
+
+ 45.50
+
+ 44.00
+
+ 43.50
+
+ 41.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 39.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.00
+
+ 36.00
+
+ 35.50
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Educação Física
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008267
+
+LUIZ EDUARDO DIAZ DE CARVALHO
+
+257001755
+
+ROBSON  MORAES ARAÚJO DA SILVA
+
+257004629
+
+ADEMIR  LENTZ
+
+257004236
+
+HUANA CAROLINA  ALVES DA SILVA
+
+257011299
+
+MAHYARA ESPINDOLA
+
+257002237
+
+CÁSSIA CASTRO DOS REIS
+
+257013155
+
+IZAIAS ALVES DA CRUZ
+
+257011145
+
+JESSIKA  BARBOSA BELEM
+
+257008680
+
+RENILDA ALVES DE ALMEIDA
+
+257006393
+
+RITA DE CASSIA  OLIVEIRA DE ALMEIDA
+
+257011686
+
+MICHEL  SERGIO DE PINHO CORDOVIL
+
+257000947
+
+CAIQUE DOS SANTOS SILVA
+
+257006614
+
+ERIKSEN CARPES
+
+257007814
+
+ANDRE  DOS SANTOS
+
+257008852
+
+GEILSON  ALVES DE SOUZA
+
+257008202
+
+ROBISON  LUCAS DO NASCIMENTO
+
+257009516
+
+EDSON  GEANINY
+
+257005749
+
+AMANDA RODRIGUES MATOS
+
+257009041
+
+LEURI GIOMBELLI JÚNIOR
+
+257013759
+
+EMERSON  SEBASTIÃO DOS SANTOS OLIVEIRA
+
+257004678
+
+CLAUDINEI  ALVES DA SILVA
+
+257001387
+
+TIMÓTEO JANUÁRIO DA SILVA NETO
+
+257006800
+
+ANDERSON GUSTAVO  BRAUN
+
+257003109
+
+GEOVANE  VIANA
+
+257013466
+
+ROSANGELA DOS SANTOS
+
+257013552
+
+SERGIO  SILVA QUINTANILHA
+
+257003076
+
+MURILO PIMENTA E SILVA
+
+257007769
+
+NADIA ESTER OHLWEILER
+
+257012140
+
+MARCOS ANTÔNIO APARECIDO MORAES
+
+257006734
+
+CREVERSON LUAM DE  OLIVEIRA
+
+257011343
+
+CAIQUE JAMIEL MARQUES PEREIRA GAMA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+15/09/1966
+
+04/07/1981
+
+12/07/1983
+
+02/09/1996
+
+01/12/1988
+
+28/11/1997
+
+08/01/1991
+
+28/06/1989
+
+ 9.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+28/11/1973
+
+ 10.00
+
+22/12/1997
+
+22/05/1996
+
+15/10/1993
+
+PCD
+
+04/07/1991
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+28/05/1988
+
+02/10/1983
+
+07/06/1983
+
+24/08/1992
+
+26/02/1997
+
+10/04/1987
+
+17/04/1997
+
+01/10/1984
+
+15/09/1981
+
+25/01/1988
+
+08/07/1996
+
+27/05/1994
+
+07/08/1964
+
+31/05/1994
+
+13/02/1979
+
+17/07/1989
+
+26/05/1990
+
+05/01/1994
+
+ 8.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 9.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+21.00
+
+ 36.00
+
+90.00
+
+3.00
+
+ 129.00
+
+2.00
+
+4.00
+
+19.50
+
+ 29.50
+
+95.00
+
+2.00
+
+ 126.50
+
+4.00
+
+3.00
+
+24.00
+
+ 39.00
+
+85.00
+
+2.00
+
+ 126.00
+
+3.00
+
+2.00
+
+19.50
+
+ 32.50
+
+90.00
+
+2.00
+
+ 124.50
+
+4.00
+
+3.00
+
+19.50
+
+ 32.50
+
+90.00
+
+2.00
+
+ 124.50
+
+2.00
+
+3.00
+
+18.00
+
+ 31.00
+
+90.00
+
+2.00
+
+ 123.00
+
+2.00
+
+3.00
+
+19.50
+
+ 32.50
+
+90.00
+
+0.00
+
+ 122.50
+
+4.00
+
+3.00
+
+22.50
+
+ 36.50
+
+80.00
+
+5.00
+
+ 121.50
+
+3.00
+
+4.00
+
+15.00
+
+ 32.00
+
+85.00
+
+2.00
+
+ 119.00
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+90.00
+
+0.00
+
+ 118.50
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+85.00
+
+5.00
+
+ 118.00
+
+4.00
+
+4.00
+
+21.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+3.00
+
+5.00
+
+18.00
+
+ 33.00
+
+85.00
+
+0.00
+
+ 118.00
+
+2.00
+
+2.00
+
+22.50
+
+ 32.50
+
+85.00
+
+0.00
+
+ 117.50
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+85.00
+
+0.00
+
+ 117.00
+
+3.00
+
+4.00
+
+13.50
+
+ 28.50
+
+85.00
+
+2.00
+
+ 115.50
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+80.00
+
+0.00
+
+ 115.00
+
+3.00
+
+2.00
+
+15.00
+
+ 28.00
+
+85.00
+
+0.00
+
+ 113.00
+
+3.00
+
+2.00
+
+15.00
+
+ 28.00
+
+85.00
+
+0.00
+
+ 113.00
+
+3.00
+
+3.00
+
+24.00
+
+ 37.00
+
+75.00
+
+0.00
+
+ 112.00
+
+2.00
+
+4.00
+
+19.50
+
+ 34.50
+
+75.00
+
+2.00
+
+ 111.50
+
+2.00
+
+4.00
+
+13.50
+
+ 26.50
+
+85.00
+
+0.00
+
+ 111.50
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+80.00
+
+0.00
+
+ 111.00
+
+4.00
+
+3.00
+
+18.00
+
+ 31.00
+
+80.00
+
+0.00
+
+ 111.00
+
+2.00
+
+4.00
+
+18.00
+
+ 32.00
+
+75.00
+
+3.00
+
+ 110.00
+
+2.00
+
+4.00
+
+18.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+2.00
+
+1.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+3.00
+
+2.00
+
+15.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+1.00
+
+3.00
+
+19.50
+
+ 28.50
+
+75.00
+
+5.00
+
+ 108.50
+
+2.00
+
+3.00
+
+16.50
+
+ 30.50
+
+75.00
+
+2.00
+
+ 107.50
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Educação Física
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009810
+
+MONICA  DAIANE DOS SANTOS BAUER
+
+257008692
+
+CARLA  CRISTINA SOARES AVANZINI
+
+257011977
+
+REINALDO  RODRIGUES MAGALHÃES
+
+257008884
+
+EDVAM  GOMES DA SILVA JUNIOR
+
+257003973
+
+LUCAS DANIEL DA SILVA CARDOSO  CARDOSO
+
+257012671
+
+SAULO BONFIM DE OLIVEIRA
+
+257009835
+
+FLÁVIA MICHELY FRANCO DO ESPIRITO SANTO
+
+257009622
+
+MARIA RITA DE ABREU
+
+257001466
+
+AUREO MICHELS
+
+257009393
+
+LILIAN KELI  CAMPOS
+
+257001183
+
+JAQUELINE  FERREIRA DE SOUZA
+
+257010585
+
+VANDRESSA  ZATTA
+
+257000206
+
+ELENA  NASCIMENTO NUNES
+
+257010829
+
+AMANDA  FREITAS ARAUJO RESENDE MENDONCA
+
+257008150
+
+MAYCON JONHNE MARQUES
+
+257012127
+
+ANDERSON DE ASSUNCAO  TEIXEIRA
+
+257010861
+
+IDAIANE  SOUZA
+
+257005993
+
+EDINEY ANTÔNIO DE ASSIS
+
+257008773
+
+LEOMAR  DIAS BODDENBERG
+
+257005753
+
+AILTON  INÁCIO DOS SANTOS JUNIOR
+
+257011084
+
+MARLON HENRICK  BARBOSA GUIMARÃES
+
+257013780
+
+VALBER HEBERTT  DE SOUZA
+
+257008142
+
+VANUSA SILVA LOPES
+
+257011350
+
+RICARDO CHAVES DOS SANTOS
+
+257010250
+
+CAMILA  HENTGES
+
+257010013
+
+LINDOMAR  COSTA GARCIA
+
+257008659
+
+RODRIGO  SIGNORI
+
+257004643
+
+ALESSANDRA  DOS SANTOS MEIRA
+
+257003678
+
+ROBSON QUINZANI LIMA
+
+257008221
+
+MARCELO  FERNANDES DE BARROS
+
+257000098
+
+DANIELE  DOS SANTOS ALMEIDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/08/1990
+
+07/05/1996
+
+05/12/1973
+
+05/10/1996
+
+12/07/1994
+
+05/04/1987
+
+03/03/1996
+
+29/01/1970
+
+23/05/1971
+
+18/09/1989
+
+07/08/1989
+
+04/03/1992
+
+14/02/2003
+
+20/03/1990
+
+05/04/1993
+
+29/10/1992
+
+01/05/1993
+
+05/07/1987
+
+13/08/1997
+
+01/12/1998
+
+06/08/1997
+
+29/07/2000
+
+07/10/1993
+
+15/08/1989
+
+12/04/1992
+
+26/09/1992
+
+27/03/1979
+
+02/07/1977
+
+26/05/1985
+
+29/12/1985
+
+08/05/1997
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 5.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+3.00
+
+1.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+3.00
+
+5.00
+
+15.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+3.00
+
+5.00
+
+15.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+75.00
+
+2.00
+
+ 103.50
+
+1.00
+
+3.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+1.00
+
+5.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+2.00
+
+1.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+2.00
+
+4.00
+
+15.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+3.00
+
+2.00
+
+16.50
+
+ 28.50
+
+70.00
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+65.00
+
+2.00
+
+1.00
+
+18.00
+
+ 27.00
+
+70.00
+
+4.00
+
+1.00
+
+18.00
+
+ 27.00
+
+70.00
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+3.00
+
+4.00
+
+18.00
+
+ 29.00
+
+65.00
+
+3.00
+
+4.00
+
+15.00
+
+ 30.00
+
+65.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+65.00
+
+3.00
+
+2.00
+
+15.00
+
+ 27.00
+
+65.00
+
+2.00
+
+1.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 31.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+60.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+ 98.50
+
+ 97.00
+
+ 97.00
+
+ 97.00
+
+ 97.00
+
+ 96.50
+
+ 96.00
+
+ 95.00
+
+ 92.50
+
+ 92.00
+
+ 91.50
+
+ 91.50
+
+ 91.00
+
+ 90.00
+
+ 90.00
+
+Classificação
+
+Geral Ampla PCD
+ 31
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Educação Física
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257012960
+
+WANDERSON ALMEIDA DA CUNHA
+
+257004563
+
+JOSÉ IVANILDO  THEODORO DA SILVA
+
+AC
+
+AC
+
+30/03/1985
+
+07/07/1990
+
+ 6.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+60.00
+
+3.00
+
+4.00
+
+13.50
+
+ 27.50
+
+60.00
+
+TIT
+
+0.00
+
+0.00
+
+Nota
+
+ 87.50
+
+Classificação
+
+Geral Ampla PCD
+ 62
+ 63
+
+ 87.50
+
+ 64
+
+ 63
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Ensino Religioso
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257013362
+
+DANILO CESAR DA SILVA DOS SANTOS
+
+257009036
+
+ILDO  CORRÊA DA SILVA NETO
+
+257007578
+
+JONATA  MARTINS DA SILVA
+
+257011874
+
+ELIZAURA MARIA ALVES DA SILVA RIHBANE
+
+257011372
+
+FRANCISCO  JOSIVAN BATISTA FERREIRA
+
+257003950
+
+MARCO ANDRE FREITAS HIPOLITO
+
+257012511
+
+MYCHELLY RAYANNY DE MORAIS  MONTEIRO
+
+257011309
+
+KALIL DE OLIVEIRA
+
+257008047
+
+FLAVIO  VINICIUS SANTOS
+
+257007650
+
+VITOR M MARQUES
+
+257007953
+
+CLEONICE GOMES DE CARVALHO
+
+257007683
+
+JOSUEDSON DA SILVA PEREIRA  PEREIRA
+
+257008541
+
+QUEZIA  NUNES JUNKES DE SOUZA KIENEN
+
+257010687
+
+CLAUDELEIA  ALVES DA SILVA SELINGER
+
+257006153
+
+SILVANIA  ALVES DA CRUZ
+
+257012746
+
+SILVIO  JOSÉ DE OLIVEIRA
+
+257009038
+
+MARCELO DE SOUZA MORAES JUNIOR
+
+257007702
+
+CARLOS ADENIR MODESTO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+13/01/1995
+
+08/03/1988
+
+07/07/1994
+
+18/10/1986
+
+17/06/1993
+
+25/04/1967
+
+20/12/1991
+
+27/01/1978
+
+30/05/1994
+
+11/11/1977
+
+07/09/1979
+
+03/06/1989
+
+08/10/2000
+
+16/12/1973
+
+05/05/1977
+
+21/03/1982
+
+10/03/1987
+
+08/07/1972
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 3.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+2.00
+
+28.50
+
+ 42.50
+
+95.00
+
+2.00
+
+ 139.50
+
+3.00
+
+2.00
+
+25.50
+
+ 39.50
+
+95.00
+
+2.00
+
+ 136.50
+
+2.00
+
+3.00
+
+25.50
+
+ 39.50
+
+90.00
+
+0.00
+
+ 129.50
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+85.00
+
+3.00
+
+ 125.00
+
+2.00
+
+5.00
+
+22.50
+
+ 35.50
+
+80.00
+
+2.00
+
+ 117.50
+
+3.00
+
+1.00
+
+16.50
+
+ 27.50
+
+90.00
+
+0.00
+
+ 117.50
+
+1.00
+
+4.00
+
+21.00
+
+ 32.00
+
+85.00
+
+0.00
+
+ 117.00
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+80.00
+
+2.00
+
+ 116.50
+
+1.00
+
+4.00
+
+15.00
+
+ 25.00
+
+90.00
+
+0.00
+
+ 115.00
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+75.00
+
+0.00
+
+ 109.50
+
+ 10
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+75.00
+
+2.00
+
+ 108.50
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+3.00
+
+2.00
+
+19.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+70.00
+
+0.00
+
+ 104.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+2.00
+
+2.00
+
+22.50
+
+ 31.50
+
+70.00
+
+0.00
+
+ 101.50
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+70.00
+
+0.00
+
+ 97.00
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+APROVADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Língua Inglesa
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257005058
+
+ELIANA MOREIRA DOS SANTOS
+
+257003744
+
+ADRIANY   OLIVEIRA DE MIRANDA
+
+257009701
+
+ANNE KAROLLYNE MICHELON BETIN
+
+257001089
+
+THAINÁ KARINE ARAÚJO ALVES
+
+257003263
+
+JANE LEMOS RAVAGNANI
+
+257011682
+
+ELVIS DE ASSIS RODRIGUES FERREIRA
+
+257009894
+
+MIRIAN  CARNEIRO WOLSKI RAMPON
+
+257013140
+
+MARIA LUIZA DE MEDEIROS MONTEIRO
+
+257000274
+
+JANAINA  MATTOS BERNARDI
+
+257003236
+
+HELOISA SCHMITT ALVES
+
+257002019
+
+MARTA   VIEIRA BATISTA FIGUEIREDO GOMES
+
+257000294
+
+MARIANE FATIMA  MENDES DOS SANTOS
+
+257011294
+
+KAREN GRITTI SUTIL
+
+257010779
+
+MAIRY ANY  MARQUES AMORIM
+
+257000551
+
+MESSIAS KENNEDY DA  CONCEIÇÃO
+
+257011357
+
+MILENA SANT ANA DO PRADO
+
+257002136
+
+SUZANE COIMBRA PONTES
+
+257006559
+
+MIRIAN DIAS
+
+257011396
+
+NATHÁLIA ZANELLA KIRST SANTOS
+
+257007709
+
+ANGELA CLAUDIA SCHMIDT
+
+257010908
+
+ANDREIA  MARIA DA SILVA
+
+257010743
+
+HELDER  ALBERTO NASCIMENTO
+
+257009709
+
+BARBARA SELINGER
+
+257011573
+
+WALASON  SILVA CARNEIRO
+
+257011632
+
+DARCÍLIA LOPES LEBRON VARGAS  VARGAS
+
+257007979
+
+MARJORY  DE JESUS PONTES
+
+257013079
+
+SULAMITA SILVA LEAO  VOLLMERHAUSEN
+
+257005721
+
+CARLA GERMANO DOURADO CAMPOS
+
+257002119
+
+LUANNA FREITAS
+
+257012081
+
+MARIA IVETE CHAMISKI
+
+257011187
+
+TERESA FÁTIMA  DIAS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+10/10/1999
+
+20/03/1997
+
+29/01/1990
+
+18/01/2001
+
+01/05/1965
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+21/06/1990
+
+ 10.00
+
+18/11/1984
+
+29/04/1991
+
+23/05/1991
+
+17/01/1999
+
+24/10/1983
+
+14/02/1991
+
+02/04/1992
+
+22/07/1992
+
+01/04/1990
+
+21/05/1994
+
+25/05/1989
+
+16/11/1993
+
+05/03/1997
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+02/05/1975
+
+ 10.00
+
+12/05/1988
+
+30/06/1988
+
+25/12/1987
+
+11/11/1985
+
+03/09/1972
+
+01/03/2007
+
+09/03/1965
+
+27/05/1997
+
+16/06/1996
+
+25/04/1961
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+10/08/1965
+
+ 10.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+25.50
+
+ 38.50
+
+100.00
+
+0.00
+
+ 138.50
+
+4.00
+
+4.00
+
+24.00
+
+ 41.00
+
+95.00
+
+2.00
+
+ 138.00
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+100.00
+
+2.00
+
+ 130.50
+
+2.00
+
+3.00
+
+19.50
+
+ 32.50
+
+95.00
+
+2.00
+
+ 129.50
+
+2.00
+
+3.00
+
+22.50
+
+ 35.50
+
+90.00
+
+2.00
+
+ 127.50
+
+3.00
+
+3.00
+
+16.50
+
+ 32.50
+
+95.00
+
+0.00
+
+ 127.50
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+95.00
+
+2.00
+
+ 125.50
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+90.00
+
+0.00
+
+ 125.00
+
+3.00
+
+3.00
+
+19.50
+
+ 33.50
+
+90.00
+
+0.00
+
+ 123.50
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+2.00
+
+1.00
+
+22.50
+
+ 32.50
+
+90.00
+
+0.00
+
+ 122.50
+
+ 10
+
+2.00
+
+2.00
+
+18.00
+
+ 30.00
+
+90.00
+
+2.00
+
+ 122.00
+
+2.00
+
+2.00
+
+18.00
+
+ 31.00
+
+90.00
+
+0.00
+
+ 121.00
+
+2.00
+
+4.00
+
+16.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+2.00
+
+5.00
+
+10.50
+
+ 25.50
+
+90.00
+
+2.00
+
+ 117.50
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+0.00
+
+ 117.50
+
+2.00
+
+1.00
+
+21.00
+
+ 32.00
+
+85.00
+
+0.00
+
+ 117.00
+
+3.00
+
+5.00
+
+18.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+1.00
+
+1.00
+
+21.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+1.00
+
+2.00
+
+21.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+1.00
+
+3.00
+
+19.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+3.00
+
+2.00
+
+12.00
+
+ 25.00
+
+90.00
+
+0.00
+
+ 115.00
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+80.00
+
+0.00
+
+ 114.50
+
+3.00
+
+1.00
+
+18.00
+
+ 29.00
+
+85.00
+
+0.00
+
+ 114.00
+
+2.00
+
+2.00
+
+21.00
+
+ 33.00
+
+80.00
+
+0.00
+
+ 113.00
+
+3.00
+
+1.00
+
+22.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+1.00
+
+2.00
+
+15.00
+
+ 27.00
+
+85.00
+
+0.00
+
+ 112.00
+
+1.00
+
+2.00
+
+15.00
+
+ 26.00
+
+85.00
+
+0.00
+
+ 111.00
+
+2.00
+
+3.00
+
+12.00
+
+ 26.00
+
+85.00
+
+0.00
+
+ 111.00
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+1.00
+
+2.00
+
+19.50
+
+ 32.50
+
+75.00
+
+0.00
+
+ 107.50
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Língua Inglesa
+
+Inscrição
+
+Nome
+
+257010633
+
+ROSINELI  CASSINI
+
+257001376
+
+ANDRESSA FARIAS NISGOSKI
+
+257009231
+
+ARIELE BRANÍCIO DE SOUZA LEMES
+
+257012355
+
+THIAGO WINDISON  SOUSA PINTO
+
+257002354
+
+ELIVALDO  DA SILVEIRA ROSA
+
+257002967
+
+ROSECLEIA PEREIRA SANTOS
+
+257002846
+
+HELENA DE FATIMA  ASTOLFO
+
+257004334
+
+SIDINEY  SEVERIANO COELHO
+
+257006108
+
+EBER  SILVA
+
+257008441
+
+MARIA LUCIA DE JESUS SILVA VOGADO
+
+257007232
+
+PATRICIA  CRUZ SANTOS
+
+257009268
+
+SILVANA MARIA BROCH
+
+257002799
+
+ENILDA SABINO  PEREIRA
+
+257010128
+
+JOAO BATISTA FERREIRA NUNES
+
+257013674
+
+JOSE VALBER   ALVES PEREIRA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+25/08/1975
+
+23/06/1994
+
+08/01/1989
+
+10/07/2002
+
+21/06/1996
+
+17/01/1985
+
+01/04/1963
+
+04/11/1991
+
+12/09/1988
+
+08/09/1980
+
+25/05/1993
+
+07/10/1978
+
+28/06/1976
+
+23/06/1984
+
+31/08/1966
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+13.50
+
+ 25.50
+
+80.00
+
+0.00
+
+ 105.50
+
+1.00
+
+1.00
+
+22.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+3.00
+
+4.00
+
+13.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+3.00
+
+5.00
+
+12.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+70.00
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+70.00
+
+3.00
+
+3.00
+
+12.00
+
+ 27.00
+
+70.00
+
+3.00
+
+4.00
+
+15.00
+
+ 29.00
+
+65.00
+
+3.00
+
+2.00
+
+13.50
+
+ 25.50
+
+65.00
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+65.00
+
+2.00
+
+3.00
+
+13.50
+
+ 27.50
+
+60.00
+
+3.00
+
+5.00
+
+9.00
+
+ 26.00
+
+60.00
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+50.00
+
+1.00
+
+4.00
+
+15.00
+
+ 25.00
+
+50.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+ 97.50
+
+ 97.00
+
+ 97.00
+
+ 96.00
+
+ 90.50
+
+ 90.00
+
+ 87.50
+
+ 86.00
+
+ 85.50
+
+ 75.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 2
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257007730
+
+HERBERT  DE SOUZA
+
+257006135
+
+VANESSA  DE JESUS NERI
+
+257007655
+
+VALDEMIR MELO DOS ANJOS
+
+AC
+
+AC
+
+AC
+
+257000149
+
+AC
+CLEIDIANE MARQUES SANTOS ALMADA  MARQUES SANTOS
+
+257003928
+
+MAYCON RODRIGUES DE OLIVEIRA DIAS
+
+257008809
+
+JOICE CRISTINA  HIRT
+
+257008451
+
+IGOR GABRIEL  BORGES VIEIRA
+
+257006899
+
+ALINE  NUNES SAMPAIO LOPES
+
+257007937
+
+TACIANE DE CONTO ARAUJO DALMAGRO
+
+257003729
+
+ANDREIA  BASSO STEFANELLO
+
+257010370
+
+GISLAINE FARDIN DA CONCEIÇÃO
+
+257006519
+
+HUGA MAGALI  ANTONIO DOS SANTOS
+
+257007982
+
+ROSEMAR MERTZ DOS SANTOS
+
+257001567
+
+EDIZONIA PATRICIA LEITE  ARAUJO
+
+257012319
+
+ISMAEL  PINHEIRO LOPES
+
+257005903
+
+VAGNER VAINER TEIXEIRA BRAZ
+
+257007763
+
+SAMELA SIQUEIRA OLIVEIRA
+
+257001193
+
+GUSTAVO DOS SANTOS ESTRELA
+
+257004715
+
+JULIANA SCHNEIDER MOREIRA
+
+257003009
+
+GEORGIA CORDEIRO DOS SANTOS
+
+257009696
+
+VANESSA  DE CARVALHO FIGUEIRA
+
+257004945
+
+JEANE  DA COSTA AREA LEAO
+
+257007939
+
+EDNA MARQUES SOARES MARQUES SOARES
+
+257012509
+
+RAYANA SILVA FROTA
+
+257011355
+
+EDLEIA NOVAIS DE SOUZA
+
+257011773
+
+KAREN LETICIA TATIM
+
+257004869
+
+LEILANE  ALVES DE OLIVEIRA
+
+257007721
+
+ANTONIO CARLOS  DE LIMA OLIVEIRA
+
+257004290
+
+FABIO BETINI  DE LANA
+
+257005982
+
+ANDRESSA  SANTOS COSTA
+
+257004822
+
+ANDRÉIA RAMOS SÉLES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+05/04/1989
+
+ 10.00
+
+21/05/1987
+
+09/12/1985
+
+06/06/1987
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+31/07/1989
+
+ 10.00
+
+15/01/1988
+
+23/11/1997
+
+01/04/1995
+
+11/01/1994
+
+30/01/1977
+
+29/09/1990
+
+27/08/1981
+
+10/09/1970
+
+22/07/1985
+
+12/07/1993
+
+03/07/1992
+
+10/07/1988
+
+25/06/1989
+
+15/06/1980
+
+28/02/1989
+
+10/03/1993
+
+23/11/1980
+
+02/07/1973
+
+13/01/1987
+
+23/10/1992
+
+02/10/1990
+
+12/10/1988
+
+23/05/1978
+
+16/12/1985
+
+23/04/1987
+
+26/02/1980
+
+ 9.00
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+5.00
+
+25.50
+
+ 43.50
+
+100.00
+
+0.00
+
+ 143.50
+
+3.00
+
+5.00
+
+24.00
+
+ 41.00
+
+100.00
+
+2.00
+
+ 143.00
+
+3.00
+
+3.00
+
+21.00
+
+ 36.00
+
+100.00
+
+5.00
+
+ 141.00
+
+2.00
+
+2.00
+
+27.00
+
+ 39.00
+
+100.00
+
+0.00
+
+ 139.00
+
+4.00
+
+4.00
+
+25.50
+
+ 43.50
+
+90.00
+
+5.00
+
+ 138.50
+
+3.00
+
+4.00
+
+25.50
+
+ 41.50
+
+95.00
+
+2.00
+
+ 138.50
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+95.00
+
+5.00
+
+ 137.50
+
+4.00
+
+4.00
+
+25.50
+
+ 42.50
+
+95.00
+
+0.00
+
+ 137.50
+
+3.00
+
+3.00
+
+27.00
+
+ 42.00
+
+95.00
+
+0.00
+
+ 137.00
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+3.00
+
+2.00
+
+27.00
+
+ 39.00
+
+95.00
+
+2.00
+
+ 136.00
+
+ 10
+
+3.00
+
+4.00
+
+27.00
+
+ 39.00
+
+95.00
+
+2.00
+
+ 136.00
+
+2.00
+
+4.00
+
+24.00
+
+ 39.00
+
+95.00
+
+2.00
+
+ 136.00
+
+3.00
+
+4.00
+
+24.00
+
+ 39.00
+
+95.00
+
+2.00
+
+ 136.00
+
+4.00
+
+4.00
+
+24.00
+
+ 39.00
+
+95.00
+
+2.00
+
+ 136.00
+
+2.00
+
+4.00
+
+25.50
+
+ 38.50
+
+95.00
+
+2.00
+
+ 135.50
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+95.00
+
+5.00
+
+ 135.00
+
+5.00
+
+5.00
+
+21.00
+
+ 38.00
+
+95.00
+
+2.00
+
+ 135.00
+
+2.00
+
+4.00
+
+25.50
+
+ 37.50
+
+95.00
+
+2.00
+
+ 134.50
+
+4.00
+
+4.00
+
+18.00
+
+ 34.00
+
+95.00
+
+5.00
+
+ 134.00
+
+2.00
+
+1.00
+
+25.50
+
+ 36.50
+
+95.00
+
+2.00
+
+ 133.50
+
+3.00
+
+5.00
+
+22.50
+
+ 36.50
+
+95.00
+
+2.00
+
+ 133.50
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+95.00
+
+2.00
+
+ 133.00
+
+4.00
+
+5.00
+
+21.00
+
+ 36.00
+
+95.00
+
+2.00
+
+ 133.00
+
+3.00
+
+4.00
+
+27.00
+
+ 41.00
+
+90.00
+
+2.00
+
+ 133.00
+
+2.00
+
+4.00
+
+24.00
+
+ 38.00
+
+95.00
+
+0.00
+
+ 133.00
+
+3.00
+
+5.00
+
+24.00
+
+ 38.00
+
+95.00
+
+0.00
+
+ 133.00
+
+2.00
+
+2.00
+
+22.50
+
+ 32.50
+
+95.00
+
+5.00
+
+ 132.50
+
+4.00
+
+4.00
+
+22.50
+
+ 35.50
+
+95.00
+
+2.00
+
+ 132.50
+
+3.00
+
+5.00
+
+19.50
+
+ 35.50
+
+95.00
+
+2.00
+
+ 132.50
+
+3.00
+
+4.00
+
+25.50
+
+ 40.50
+
+90.00
+
+2.00
+
+ 132.50
+
+4.00
+
+3.00
+
+25.50
+
+ 40.50
+
+90.00
+
+2.00
+
+ 132.50
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+Página 1 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257012718
+
+ALESSANDRO  ARZANI
+
+257006220
+
+ADRIELI SCORTEGAGNA CORREA
+
+257007497
+
+GERLAINE  RIBEIRO DE MELO
+
+257004969
+
+ANTONIO GILAILSON SANTOS DE ALENCAR
+
+257008448
+
+KATYANY ARAUJO LOPES MACHADO ROSA  ROSA
+
+257013099
+
+KAL MARX PEREIRA
+
+257008492
+
+VALQUIRIA MARIANO TAVARES
+
+257005719
+
+DIRCE  DA SILVA
+
+257002810
+
+MARCIA DOS SANTOS   ANDREOTH
+
+257007418
+
+KAROLINE LIMA  ARAUJO
+
+257009317
+
+ADRIANA BOTELHO ALVES
+
+257008353
+
+ANA PAULA WINK
+
+257001316
+
+ALESSANDRA  LEMOS DE PAULA
+
+257010126
+
+DAIANE  CEZARIO DE SOUZA PERUZZO
+
+257007084
+
+ANDERSON  DO CARMO LIMA
+
+257010183
+
+SKIVIA CKAREN GONÇALVES D´AVILA CANHETE
+
+257009115
+
+SILVANA CARVALHO BARBOSA
+
+257002298
+
+CLEBERSON ONORIO CORREIA
+
+257011896
+
+LARISSA CRISTINA FACCIO
+
+257003512
+
+MATHEUS  DAMICO SOTOLANI
+
+257006443
+
+ELISA  PENHAVEL MARMOS
+
+257012738
+
+NATIELI SANTANA
+
+257007954
+
+POLLYANE KESSIA COSTA SILVA
+
+257006173
+
+UANDERSON DA SILVA LIMA
+
+257001043
+
+RAQUEL DE CASTRO LIMA ROCHA
+
+257003673
+
+DEIZIANI  RODRIGUES NOVAIS
+
+257002391
+
+KEDMA  ISIS ARAÚJO DE OLIVEIRA SOUZA
+
+257002357
+
+MARIA HELENA  PADILHA FRANÇA
+
+257004394
+
+CAMILA CRISTINA DE MELO CASSIMIRO BARBOSA
+
+257008772
+
+ALEX BONFIM SIQUEIRA
+
+257004258
+
+TEREZINHA  RODRIGUES DE SOUZA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+10/12/1986
+
+ 9.00
+
+03/11/1986
+
+ 10.00
+
+13/12/1986
+
+12/09/1990
+
+17/03/1982
+
+16/01/1997
+
+16/01/1985
+
+14/03/1983
+
+02/01/1995
+
+06/01/1993
+
+16/03/1979
+
+15/04/1984
+
+27/06/1976
+
+19/06/1989
+
+11/01/1996
+
+22/12/1988
+
+07/04/1975
+
+17/07/1983
+
+13/02/1996
+
+12/10/1994
+
+04/11/1972
+
+22/02/1993
+
+22/05/1986
+
+28/12/1996
+
+12/07/1983
+
+19/02/1990
+
+21/04/1990
+
+07/07/1993
+
+24/08/1988
+
+05/06/1996
+
+23/03/1977
+
+ 9.00
+
+ 9.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 9.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+22.50
+
+ 37.50
+
+95.00
+
+0.00
+
+ 132.50
+
+2.00
+
+4.00
+
+24.00
+
+ 40.00
+
+90.00
+
+2.00
+
+ 132.00
+
+3.00
+
+2.00
+
+18.00
+
+ 32.00
+
+100.00
+
+0.00
+
+ 132.00
+
+3.00
+
+4.00
+
+21.00
+
+ 37.00
+
+95.00
+
+0.00
+
+ 132.00
+
+1.00
+
+3.00
+
+24.00
+
+ 34.00
+
+95.00
+
+2.00
+
+ 131.00
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+95.00
+
+2.00
+
+ 131.00
+
+3.00
+
+2.00
+
+27.00
+
+ 39.00
+
+90.00
+
+2.00
+
+ 131.00
+
+2.00
+
+4.00
+
+27.00
+
+ 39.00
+
+90.00
+
+2.00
+
+ 131.00
+
+4.00
+
+2.00
+
+24.00
+
+ 36.00
+
+95.00
+
+0.00
+
+ 131.00
+
+3.00
+
+5.00
+
+24.00
+
+ 36.00
+
+95.00
+
+0.00
+
+ 131.00
+
+2.00
+
+3.00
+
+19.50
+
+ 33.50
+
+95.00
+
+2.00
+
+ 130.50
+
+5.00
+
+3.00
+
+22.50
+
+ 38.50
+
+90.00
+
+2.00
+
+ 130.50
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+95.00
+
+0.00
+
+ 130.50
+
+2.00
+
+5.00
+
+22.50
+
+ 35.50
+
+95.00
+
+0.00
+
+ 130.50
+
+2.00
+
+3.00
+
+24.00
+
+ 33.00
+
+95.00
+
+2.00
+
+ 130.00
+
+2.00
+
+3.00
+
+24.00
+
+ 38.00
+
+90.00
+
+2.00
+
+ 130.00
+
+2.00
+
+4.00
+
+24.00
+
+ 38.00
+
+90.00
+
+2.00
+
+ 130.00
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+90.00
+
+2.00
+
+ 130.00
+
+2.00
+
+3.00
+
+21.00
+
+ 35.00
+
+95.00
+
+0.00
+
+ 130.00
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+95.00
+
+0.00
+
+ 130.00
+
+3.00
+
+1.00
+
+19.50
+
+ 32.50
+
+95.00
+
+2.00
+
+ 129.50
+
+4.00
+
+2.00
+
+19.50
+
+ 32.50
+
+95.00
+
+2.00
+
+ 129.50
+
+2.00
+
+4.00
+
+25.50
+
+ 37.50
+
+90.00
+
+2.00
+
+ 129.50
+
+2.00
+
+4.00
+
+25.50
+
+ 37.50
+
+90.00
+
+2.00
+
+ 129.50
+
+2.00
+
+4.00
+
+22.50
+
+ 37.50
+
+90.00
+
+2.00
+
+ 129.50
+
+2.00
+
+4.00
+
+22.50
+
+ 37.50
+
+90.00
+
+2.00
+
+ 129.50
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+95.00
+
+0.00
+
+ 129.50
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+95.00
+
+0.00
+
+ 129.50
+
+3.00
+
+4.00
+
+18.00
+
+ 32.00
+
+95.00
+
+2.00
+
+ 129.00
+
+4.00
+
+3.00
+
+24.00
+
+ 37.00
+
+90.00
+
+2.00
+
+ 129.00
+
+4.00
+
+5.00
+
+24.00
+
+ 37.00
+
+90.00
+
+2.00
+
+ 129.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+Página 2 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257007116
+
+VANESSA  FRIZZERA DAS CHAGAS
+
+257010717
+
+NADIA CRISTINA  GARCIA MENDES
+
+257009456
+
+RENATA VANUSA  CRESPIM DA ROSA
+
+257008517
+
+IVANIR  GOMES DE CARVALHO
+
+257002189
+
+ROSILAINE  DA SILVA GARCIA SANTOS
+
+257003458
+
+OZENI  SOUZA DE OLIVEIRA
+
+257011109
+
+ADRIANA DE DEUS CORDEIRO
+
+257005325
+
+FRANCIELE  DE ALMEIDA RODRIGUES
+
+257002682
+
+LETÍCIA  CARVALHO SILVA MARQUES
+
+257004588
+
+ZAINE  DA SILVA XAVES
+
+257000290
+
+KAREN JOANA GOMES SILVA RODRIGUES
+
+257003407
+
+SAMIRA DIVIE  GOMES BRANDAO
+
+257009761
+
+VERA XAVIER
+
+257006745
+
+ANA CLAUDIA  DA SILVA
+
+257005580
+
+IOLITA ALVES DE CARVALHO
+
+257001427
+
+MARIA APARECIDA DE MIRANDA
+
+257001455
+
+MOACIR  JULIANI
+
+257007830
+
+ATAIDE DA COSTA JUNIOR
+
+257005485
+
+IVONE SALETE ZAMPEZE ZAMPEZE
+
+257004602
+
+LIBIA MARCIA ALMEIDA
+
+257002599
+
+SIMONE DE OLIVEIRA MATTEI
+
+257007853
+
+ORMEZINDA CELIA  DIAS
+
+257013301
+
+JUCELIA TANIA CANAVERDE
+
+257003177
+
+EVANDRO SILVA LIMA
+
+257006229
+
+DIVANIRA  APARECIDA MACHADO DOS DAMBROSO
+
+257002543
+
+THAIS DALTO ALVES
+
+257003590
+
+WANDA  SILVA MONTEIRO
+
+257005192
+
+ADRIANA ROSSATO YANAGU
+
+257010339
+
+CARLA CAROLINA DOS SANTOS
+
+257006989
+
+KAREM ADRIANA LUCAS
+
+257005360
+
+ROSENIL GONÇALINA DOS REIS E SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/05/1999
+
+18/02/1986
+
+06/04/1985
+
+07/07/1984
+
+18/12/1983
+
+12/03/1979
+
+19/07/1981
+
+28/06/1989
+
+30/11/1993
+
+31/10/1986
+
+01/03/1994
+
+21/02/1990
+
+21/05/1980
+
+04/08/1985
+
+13/09/1981
+
+03/04/1900
+
+08/12/1966
+
+02/06/1992
+
+25/03/1984
+
+25/12/1990
+
+31/01/1979
+
+05/11/1980
+
+03/12/2001
+
+19/03/1985
+
+03/05/1981
+
+20/01/1993
+
+10/04/1978
+
+19/09/1970
+
+02/03/1999
+
+30/07/1990
+
+ 9.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 5.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+17/06/1965
+
+ 10.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+24.00
+
+ 39.00
+
+90.00
+
+0.00
+
+ 129.00
+
+4.00
+
+2.00
+
+19.50
+
+ 31.50
+
+95.00
+
+2.00
+
+ 128.50
+
+4.00
+
+4.00
+
+22.50
+
+ 36.50
+
+90.00
+
+2.00
+
+ 128.50
+
+1.00
+
+4.00
+
+25.50
+
+ 38.50
+
+90.00
+
+0.00
+
+ 128.50
+
+4.00
+
+4.00
+
+22.50
+
+ 38.50
+
+90.00
+
+0.00
+
+ 128.50
+
+4.00
+
+5.00
+
+22.50
+
+ 38.50
+
+90.00
+
+0.00
+
+ 128.50
+
+2.00
+
+3.00
+
+24.00
+
+ 38.00
+
+85.00
+
+5.00
+
+ 128.00
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+90.00
+
+2.00
+
+ 128.00
+
+4.00
+
+3.00
+
+21.00
+
+ 36.00
+
+90.00
+
+2.00
+
+ 128.00
+
+4.00
+
+4.00
+
+21.00
+
+ 36.00
+
+90.00
+
+2.00
+
+ 128.00
+
+2.00
+
+4.00
+
+27.00
+
+ 41.00
+
+85.00
+
+2.00
+
+ 128.00
+
+2.00
+
+2.00
+
+25.50
+
+ 35.50
+
+90.00
+
+2.00
+
+ 127.50
+
+2.00
+
+4.00
+
+25.50
+
+ 40.50
+
+85.00
+
+2.00
+
+ 127.50
+
+4.00
+
+3.00
+
+25.50
+
+ 40.50
+
+85.00
+
+2.00
+
+ 127.50
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+95.00
+
+0.00
+
+ 127.50
+
+4.00
+
+2.00
+
+24.00
+
+ 37.00
+
+90.00
+
+0.00
+
+ 127.00
+
+3.00
+
+4.00
+
+21.00
+
+ 37.00
+
+85.00
+
+5.00
+
+ 127.00
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+95.00
+
+2.00
+
+ 127.00
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+90.00
+
+2.00
+
+ 127.00
+
+2.00
+
+3.00
+
+21.00
+
+ 35.00
+
+90.00
+
+2.00
+
+ 127.00
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+90.00
+
+2.00
+
+ 127.00
+
+3.00
+
+3.00
+
+27.00
+
+ 40.00
+
+85.00
+
+2.00
+
+ 127.00
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+95.00
+
+0.00
+
+ 127.00
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+95.00
+
+2.00
+
+ 126.50
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+95.00
+
+2.00
+
+ 126.50
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+90.00
+
+2.00
+
+ 126.50
+
+2.00
+
+3.00
+
+25.50
+
+ 39.50
+
+85.00
+
+2.00
+
+ 126.50
+
+3.00
+
+2.00
+
+19.50
+
+ 31.50
+
+95.00
+
+0.00
+
+ 126.50
+
+2.00
+
+2.00
+
+25.50
+
+ 36.50
+
+90.00
+
+0.00
+
+ 126.50
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+85.00
+
+5.00
+
+ 126.00
+
+1.00
+
+4.00
+
+18.00
+
+ 33.00
+
+90.00
+
+3.00
+
+ 126.00
+
+Classificação
+
+Geral Ampla PCD
+ 63
+ 63
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+ 64
+
+ 65
+
+ 66
+
+ 67
+
+ 68
+
+ 69
+
+ 70
+
+ 71
+
+ 72
+
+ 73
+
+ 74
+
+ 75
+
+ 76
+
+ 77
+
+ 78
+
+ 79
+
+ 80
+
+ 81
+
+ 82
+
+ 83
+
+ 84
+
+ 85
+
+ 86
+
+ 87
+
+ 88
+
+ 89
+
+ 90
+
+ 91
+
+ 92
+
+ 93
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 3 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257004697
+
+JAQUELINE  SOUZA XAVIER
+
+257007848
+
+MARIA DA GUIA  DE CAMPOS
+
+257008995
+
+GEISIANE  GOMES DE ABREU
+
+257001604
+
+JÉSSICA  RODRIGUES DE SOUZA
+
+257001476
+
+ALESSANDRA  ALMEIDA CAVALCANTE VARELLA
+
+257003002
+
+SUELEN CRISTINA VOLMANN
+
+257007826
+
+LUIZA DORILIA MELO FUZARI
+
+257007514
+
+EDISERA ROCHA
+
+257008079
+
+ANELIZE   MARASCHI ALBUQUERQUE
+
+257002137
+
+JANAINA APARECIDA BOTELHO
+
+257007061
+
+SÉRGIO APARECIDO  DOS SANTOS VIEIRA
+
+257009597
+
+LETICIA   APARECIDA DA SILVA
+
+257009256
+
+ELAINE GAIVA LEAL
+
+257005863
+
+DANIELE ADRIANA  BITTENCOURT DIAS
+
+257000051
+
+RUI LUIZ MAGALHAES PINTO
+
+257003215
+
+ELISÂNGELA FERREIRA DE OLIVEIRA
+
+257010000
+
+MARIA DE JESUS PALHANO SILVA
+
+257004322
+
+ANA CRISTINA PINHEIRO DE AVIZ
+
+257005707
+
+ROZANA MORAIS LOPES FEITOSA
+
+257001954
+
+PATRICIA DAIANE  BRANDALIZZI
+
+257006054
+
+MARTA APARECIDA ABRAAO BATISTELLA
+
+257004939
+
+CRISTIANE  QUADRO DA SILVEIRA GARCIA
+
+257007872
+
+EDIMARA  MIRANDA DE OLIVEIRA
+
+257010971
+
+VALÉRIA CARLA  GALBIATTI NUNES DE OLIVEIRA
+
+257012013
+
+JESSICA CRISTINA  ROSSETTO
+
+257009641
+
+IVONE INES BRUNHERA
+
+257003559
+
+ANDRIELLY SOUSA CABRAL
+
+257010703
+
+LUCIEDE ALMEIDA DE SIQUEIRA
+
+257013964
+
+JUCINETE BONDESPACHO ARRUDA  DA MATA
+
+257002664
+
+VALQUÍRIA  PEREIRA DA SILVA
+
+257008524
+
+RENATA LUCIA MALUF
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/11/1981
+
+20/04/1977
+
+29/01/1980
+
+24/06/1992
+
+25/02/1992
+
+20/05/1996
+
+25/04/1995
+
+23/08/1995
+
+29/08/1980
+
+15/02/1993
+
+22/12/1978
+
+11/09/1990
+
+25/02/1976
+
+27/10/1988
+
+23/08/1986
+
+02/03/1975
+
+20/06/1971
+
+13/01/1979
+
+10/03/1973
+
+12/11/1996
+
+30/11/1980
+
+26/10/1972
+
+29/07/1993
+
+03/07/1982
+
+15/09/1991
+
+03/05/1956
+
+09/01/1992
+
+14/03/1972
+
+16/10/1969
+
+23/07/1983
+
+27/12/1974
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 2.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 5.00
+
+ 6.00
+
+ 9.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 4.00
+
+ 3.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+90.00
+
+2.00
+
+ 126.00
+
+3.00
+
+4.00
+
+21.00
+
+ 34.00
+
+90.00
+
+2.00
+
+ 126.00
+
+4.00
+
+3.00
+
+21.00
+
+ 34.00
+
+90.00
+
+2.00
+
+ 126.00
+
+3.00
+
+2.00
+
+27.00
+
+ 39.00
+
+85.00
+
+2.00
+
+ 126.00
+
+4.00
+
+3.00
+
+27.00
+
+ 39.00
+
+85.00
+
+2.00
+
+ 126.00
+
+3.00
+
+3.00
+
+24.00
+
+ 39.00
+
+85.00
+
+2.00
+
+ 126.00
+
+Classificação
+
+Geral Ampla PCD
+ 94
+ 94
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+ 95
+
+ 96
+
+ 97
+
+ 98
+
+ 99
+
+3.00
+
+4.00
+
+24.00
+
+ 39.00
+
+85.00
+
+2.00
+
+ 126.00
+
+ 100  100
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+95.00
+
+2.00
+
+ 125.50
+
+ 101  101
+
+2.00
+
+2.00
+
+22.50
+
+ 33.50
+
+90.00
+
+2.00
+
+ 125.50
+
+ 102  102
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+90.00
+
+2.00
+
+ 125.50
+
+ 103  103
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+90.00
+
+2.00
+
+ 125.50
+
+ 104  104
+
+4.00
+
+5.00
+
+22.50
+
+ 33.50
+
+90.00
+
+2.00
+
+ 125.50
+
+ 105  105
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+90.00
+
+2.00
+
+ 125.50
+
+ 106  106
+
+2.00
+
+3.00
+
+25.50
+
+ 38.50
+
+85.00
+
+2.00
+
+ 125.50
+
+ 107  107
+
+4.00
+
+4.00
+
+22.50
+
+ 38.50
+
+85.00
+
+2.00
+
+ 125.50
+
+ 108  108
+
+2.00
+
+5.00
+
+28.50
+
+ 43.50
+
+80.00
+
+2.00
+
+ 125.50
+
+ 109  109
+
+2.00
+
+3.00
+
+22.50
+
+ 35.50
+
+90.00
+
+0.00
+
+ 125.50
+
+ 110  110
+
+3.00
+
+3.00
+
+22.50
+
+ 35.50
+
+90.00
+
+0.00
+
+ 125.50
+
+ 111  111
+
+2.00
+
+1.00
+
+18.00
+
+ 30.00
+
+90.00
+
+5.00
+
+ 125.00
+
+ 112  112
+
+3.00
+
+1.00
+
+24.00
+
+ 33.00
+
+90.00
+
+2.00
+
+ 125.00
+
+ 113  113
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+90.00
+
+2.00
+
+ 125.00
+
+ 114  114
+
+2.00
+
+3.00
+
+24.00
+
+ 38.00
+
+85.00
+
+2.00
+
+ 125.00
+
+ 115  115
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+95.00
+
+0.00
+
+ 125.00
+
+ 116  116
+
+4.00
+
+2.00
+
+21.00
+
+ 35.00
+
+90.00
+
+0.00
+
+ 125.00
+
+ 117  117
+
+5.00
+
+2.00
+
+21.00
+
+ 35.00
+
+90.00
+
+0.00
+
+ 125.00
+
+ 118  118
+
+4.00
+
+3.00
+
+22.50
+
+ 37.50
+
+85.00
+
+2.00
+
+ 124.50
+
+ 119  119
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+95.00
+
+2.00
+
+ 124.50
+
+ 120  120
+
+3.00
+
+2.00
+
+19.50
+
+ 27.50
+
+95.00
+
+2.00
+
+ 124.50
+
+ 121  121
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+95.00
+
+2.00
+
+ 124.50
+
+ 122  122
+
+3.00
+
+2.00
+
+22.50
+
+ 32.50
+
+90.00
+
+2.00
+
+ 124.50
+
+ 123  123
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+90.00
+
+2.00
+
+ 124.50
+
+ 124  124
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 4 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 125  125
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008871
+
+MIRIAM  GUIMARÃES THOMAZ SOUSA
+
+257012757
+
+ALINE KELLY LOPES SILVA
+
+257008900
+
+CLEYCI ROSANGELA GONÇALVES FERREIRA
+
+257006543
+
+ELLEN  THAÍS ALMEIDA BATISTA DA SILVA
+
+257004301
+
+NAYARA  RODRIGUES GODOIS PERON
+
+257002292
+
+ADRIANA  FERREIRA CAMILO SOL
+
+257012168
+
+FABIANA  CRISTINA NOBRE DE OLIVEIRA
+
+257008007
+
+CAROLINA  DOS SANTOS SILVA
+
+257000231
+
+ADRIANA SILVA
+
+257006170
+
+TAMIRES ARRAIS MENDES
+
+257007013
+
+ALCIONE DA SILVA
+
+257013320
+
+DEILIANE  SOARES PINHEIRO
+
+257009200
+
+RAQUEL  DE GODOIS
+
+257004818
+
+MAELY  PINHEIRO DA SILVA CRUZ
+
+257007724
+
+FLAVIA MICHELLE  FERREIRA OLIVEIRA
+
+257011927
+
+SARA  VIEIRA DA SILVA
+
+257007197
+
+DINARA LOURDES FALCHETTI
+
+257012242
+
+JENIFFER MORAIS DE SOUZA
+
+257004659
+
+OLIVIA REIS SILVA
+
+257005221
+
+JOSIAS PEREIRA DE SOUZA
+
+257000028
+
+KATILLYN SUZANY  CLAUDINO LIMA
+
+257009177
+
+AGDA  ALVES DA SILVA DE ARRUDA
+
+257005107
+
+MARLI  DIAS DA COSTA
+
+257011139
+
+CAROLINE  TAFERNABERRY DE MIRANDA
+
+257007456
+
+ROSANGELA  GOMES DE SOUZA
+
+257006465
+
+VANESSA LIMA DE ARAUJO MORAES
+
+257003469
+
+NARLANE KEYLLA
+
+257011453
+
+CARLOS JOSE DA COSTA NOVAK
+
+257005623
+
+GEZIEL  FIGUEIREDO GOMES
+
+257006123
+
+EDSON  GARCIA DA SILVA
+
+257006514
+
+JULIANI CRISTINA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+10/05/1977
+
+12/11/1984
+
+15/12/1994
+
+08/09/1992
+
+07/10/1987
+
+24/05/1986
+
+29/06/1990
+
+17/01/1996
+
+20/11/1980
+
+11/08/1987
+
+06/07/1987
+
+08/03/1995
+
+22/07/1993
+
+19/10/1981
+
+22/01/1983
+
+02/06/1982
+
+02/11/1988
+
+03/10/1991
+
+15/01/1996
+
+29/04/1986
+
+12/12/2000
+
+29/07/1978
+
+28/04/1984
+
+09/02/1994
+
+21/09/1976
+
+07/01/1981
+
+05/02/1989
+
+06/03/1995
+
+18/10/1977
+
+14/05/1982
+
+24/06/1976
+
+ 6.00
+
+ 8.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+25.50
+
+ 37.50
+
+85.00
+
+2.00
+
+ 124.50
+
+3.00
+
+4.00
+
+22.50
+
+ 37.50
+
+85.00
+
+2.00
+
+ 124.50
+
+ 126  126
+
+2.00
+
+3.00
+
+28.50
+
+ 42.50
+
+80.00
+
+2.00
+
+ 124.50
+
+ 127  127
+
+3.00
+
+5.00
+
+19.50
+
+ 34.50
+
+90.00
+
+0.00
+
+ 124.50
+
+ 128  128
+
+1.00
+
+4.00
+
+21.00
+
+ 32.00
+
+90.00
+
+2.00
+
+ 124.00
+
+ 129  129
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+2.00
+
+ 124.00
+
+ 130  130
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+2.00
+
+ 124.00
+
+ 131  131
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+2.00
+
+ 124.00
+
+ 132  132
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+90.00
+
+2.00
+
+ 124.00
+
+ 133  133
+
+2.00
+
+2.00
+
+27.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 134  134
+
+1.00
+
+4.00
+
+27.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 135  135
+
+2.00
+
+2.00
+
+24.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 136  136
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 137  137
+
+3.00
+
+3.00
+
+24.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 138  138
+
+4.00
+
+2.00
+
+24.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 139  139
+
+3.00
+
+4.00
+
+24.00
+
+ 37.00
+
+85.00
+
+2.00
+
+ 124.00
+
+ 140  140
+
+1.00
+
+2.00
+
+21.00
+
+ 29.00
+
+95.00
+
+0.00
+
+ 124.00
+
+ 141  141
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+95.00
+
+0.00
+
+ 124.00
+
+ 142  142
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+95.00
+
+0.00
+
+ 124.00
+
+ 143  143
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+90.00
+
+0.00
+
+ 124.00
+
+ 144  144
+
+4.00
+
+2.00
+
+21.00
+
+ 34.00
+
+90.00
+
+0.00
+
+ 124.00
+
+ 145  145
+
+2.00
+
+5.00
+
+21.00
+
+ 34.00
+
+90.00
+
+0.00
+
+ 124.00
+
+ 146  146
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+95.00
+
+2.00
+
+ 123.50
+
+ 147  147
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+90.00
+
+2.00
+
+ 123.50
+
+ 148  148
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+90.00
+
+2.00
+
+ 123.50
+
+ 149  149
+
+3.00
+
+2.00
+
+19.50
+
+ 31.50
+
+90.00
+
+2.00
+
+ 123.50
+
+ 150  150
+
+4.00
+
+2.00
+
+19.50
+
+ 31.50
+
+90.00
+
+2.00
+
+ 123.50
+
+ 151  151
+
+2.00
+
+4.00
+
+16.50
+
+ 31.50
+
+90.00
+
+2.00
+
+ 123.50
+
+ 152  152
+
+2.00
+
+4.00
+
+25.50
+
+ 36.50
+
+85.00
+
+2.00
+
+ 123.50
+
+ 153  153
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+85.00
+
+2.00
+
+ 123.50
+
+ 154  154
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+90.00
+
+0.00
+
+ 123.50
+
+ 155  155
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 5 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 156  156
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257000567
+
+WALACI MAIK CASTRO DE JESUS
+
+257004011
+
+GLAUCIENE LEITE RODRIGUES BARRETO
+
+257009154
+
+CLARICE  JUVER SCHERER
+
+257008474
+
+KENIA REGINA STEFFEN
+
+257002962
+
+LIGIANE  FERREIRA CUNHA
+
+257001570
+
+SOLANGE EUGENIA  MENESES DE SOUZA
+
+257004389
+
+NATYLA DAYANA DIAS CARNEIRO SATURNINO
+
+257010134
+
+JACI  COSTA SOUSA JUNIOR
+
+257008731
+
+FERNANDA  ALVES FERREIRA
+
+257006006
+
+WENDY KAROLINE ROSA DA SILVA
+
+257007777
+
+HELEN NUNES DE CARVALHO
+
+257006522
+
+LARISSA CRISTINA
+
+257008543
+
+SUESLLEM  MARQUES DA SILVA
+
+257000562
+
+LETICIA  CORSINO GALBERO
+
+257007850
+
+CLEIDE OLIVEIRA SOUZA ALVES
+
+257003017
+
+MAISE OLIVEIRA SILVA
+
+257010143
+
+MONICA  MACHADO DOS SANTOS
+
+257003712
+
+JANAINA MARLENE  PIRES LEAL MATTEI
+
+257006343
+
+FERNANDA DANIELLE DOS REIS MONTEIRO
+
+257006736
+
+ELIANE FATIMA MARIN
+
+257008310
+
+MARI LUCIA PASQUALON
+
+257011421
+
+HALERSON CRISTHIAN SANTANA SILVA
+
+257009626
+
+MANOEL AUGUSTO STAHLSCHMIDT
+
+257002587
+
+LUCINEIA MARQUES DE ARRUDA
+
+257004078
+
+LEILA  SCHLINDVEIN BACK
+
+257006287
+
+LILIANE MOFARDINI
+
+257004363
+
+CRISTIANE  MEINEN
+
+257008182
+
+UESLEI  VILA DA SILVA
+
+257009930
+
+KAREN CRISTINA  DA COSTA RAMOS
+
+257007819
+
+ANDRESSA  DOMINICK CLARINDO COELHO
+
+257009255
+
+KAREN CRISTINE  MACHADO BARBOSA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/11/1993
+
+10/03/1986
+
+20/08/1968
+
+29/07/1987
+
+10/09/1986
+
+21/12/1992
+
+29/11/1994
+
+19/07/1975
+
+17/12/1985
+
+23/07/1994
+
+20/01/1986
+
+17/10/1999
+
+17/01/1991
+
+16/04/1999
+
+12/10/1981
+
+12/04/1992
+
+25/06/1994
+
+29/07/1996
+
+07/04/1986
+
+08/09/1974
+
+04/11/1974
+
+03/11/1993
+
+12/11/1974
+
+26/11/1991
+
+08/07/1998
+
+19/08/1991
+
+06/01/1981
+
+15/08/1989
+
+31/08/1985
+
+19/02/1999
+
+29/03/1997
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 9.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+85.00
+
+5.00
+
+ 123.00
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+90.00
+
+2.00
+
+ 123.00
+
+ 157  157
+
+2.00
+
+4.00
+
+21.00
+
+ 31.00
+
+90.00
+
+2.00
+
+ 123.00
+
+ 158  158
+
+3.00
+
+2.00
+
+24.00
+
+ 36.00
+
+85.00
+
+2.00
+
+ 123.00
+
+ 159  159
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+85.00
+
+2.00
+
+ 123.00
+
+ 160  160
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+85.00
+
+2.00
+
+ 123.00
+
+ 161  161
+
+4.00
+
+2.00
+
+24.00
+
+ 36.00
+
+85.00
+
+2.00
+
+ 123.00
+
+ 162  162
+
+2.00
+
+5.00
+
+21.00
+
+ 36.00
+
+85.00
+
+2.00
+
+ 123.00
+
+ 163  163
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+95.00
+
+0.00
+
+ 123.00
+
+ 164  164
+
+2.00
+
+3.00
+
+24.00
+
+ 38.00
+
+85.00
+
+0.00
+
+ 123.00
+
+ 165  165
+
+2.00
+
+4.00
+
+19.50
+
+ 30.50
+
+90.00
+
+2.00
+
+ 122.50
+
+ 166  166
+
+5.00
+
+3.00
+
+16.50
+
+ 30.50
+
+90.00
+
+2.00
+
+ 122.50
+
+ 167  167
+
+3.00
+
+1.00
+
+25.50
+
+ 35.50
+
+85.00
+
+2.00
+
+ 122.50
+
+ 168  168
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+95.00
+
+0.00
+
+ 122.50
+
+ 169  169
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+95.00
+
+0.00
+
+ 122.50
+
+ 170  170
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+90.00
+
+0.00
+
+ 122.50
+
+ 171  171
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+90.00
+
+2.00
+
+ 122.00
+
+ 172  172
+
+2.00
+
+2.00
+
+24.00
+
+ 35.00
+
+85.00
+
+2.00
+
+ 122.00
+
+ 173  173
+
+2.00
+
+5.00
+
+21.00
+
+ 35.00
+
+85.00
+
+2.00
+
+ 122.00
+
+ 174  174
+
+2.00
+
+4.00
+
+27.00
+
+ 40.00
+
+80.00
+
+2.00
+
+ 122.00
+
+ 175  175
+
+3.00
+
+3.00
+
+27.00
+
+ 40.00
+
+80.00
+
+2.00
+
+ 122.00
+
+ 176  176
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+0.00
+
+ 122.00
+
+ 177  177
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+0.00
+
+ 122.00
+
+ 178  178
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+90.00
+
+0.00
+
+ 122.00
+
+ 179  179
+
+3.00
+
+3.00
+
+18.00
+
+ 32.00
+
+90.00
+
+0.00
+
+ 122.00
+
+ 180  180
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+90.00
+
+2.00
+
+ 121.50
+
+ 181  181
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+90.00
+
+2.00
+
+ 121.50
+
+ 182  182
+
+3.00
+
+4.00
+
+19.50
+
+ 29.50
+
+90.00
+
+2.00
+
+ 121.50
+
+ 183  183
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+85.00
+
+2.00
+
+ 121.50
+
+ 184  184
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+85.00
+
+2.00
+
+ 121.50
+
+ 185  185
+
+4.00
+
+2.00
+
+22.50
+
+ 34.50
+
+85.00
+
+2.00
+
+ 121.50
+
+ 186  186
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 6 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257011337
+
+RENATA  DA CRUZ LOPES
+
+257011984
+
+VINICIUS DE SOUZA
+
+257012667
+
+DHAYANNE  DA SILVA THEMOTEO LEONARDO
+
+257010066
+
+EDINAURA  HOLPPERS
+
+257007346
+
+RACHEL  DE MORAIS BORGES PEROBELLI
+
+257013153
+
+NATASHA  DA COSTA CAJAZEIRAS
+
+257000355
+
+JOSE ROBERTO  PEREIRA LIMA
+
+257001673
+
+ENOCH  RODRIGUES DUARTE
+
+257009678
+
+LUCIANA  NOGUEIRA MARTINS
+
+257010819
+
+LUCIANA  JOSE DE OLIVEIRA
+
+257005399
+
+MARIELI  APARECIDA ACKER
+
+257005838
+
+MARIA ALEXANDRA SANTOS DE SOUSA  SOUSA
+
+257008704
+
+BRUNA RAFAELLA  FERTONANI
+
+257008198
+
+MARISTER  GRUTZMANN
+
+257012335
+
+JENIFER CANDIDO DE MEDEIROS SOEIRO
+
+257012350
+
+DEISY ALVES DE SOUSA
+
+257007532
+
+JESSICA FABRICIA SANTA
+
+257010326
+
+ELISÂNGELA  DO LIVRAMENTO AMORIM LIMA ALMEIDA
+
+257004572
+
+MICHELLY LIMA GABRIELCZYK
+
+257009279
+
+CARLA NUNES DOS REIS
+
+257003168
+
+JOSIANE MARIA  DE FRANÇA ROSA
+
+257013398
+
+DAIANY  DE OLIVEIRA.
+
+257010420
+
+LAURA RAQUEL SCHUVARTZ
+
+257007831
+
+ANA CECILIA MAGARINO PINILLOS
+
+257006803
+
+FERNANDA  ABREU WANDERLLEY SANTOS
+
+257010517
+
+DELOISE ANGELA  AMORIM DE LIMA
+
+257008094
+
+KETTLLEY STEFANIA MELO SILVA
+
+257002279
+
+VANESSA  MOREIRA DOMINGUES FREIRE
+
+257009515
+
+ANA PAULA  RODRIGUES DO NASCIMENTO
+
+257001639
+
+FABIANO ALVES DE SOUZA
+
+257007895
+
+DAIANE SOUZA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 187  187
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+14/06/1985
+
+10/03/1998
+
+29/03/1990
+
+19/05/1979
+
+22/09/1969
+
+04/09/1990
+
+12/02/1970
+
+19/02/1985
+
+13/10/1981
+
+08/11/1991
+
+11/12/1986
+
+28/04/1981
+
+12/05/1998
+
+15/01/1983
+
+11/11/1996
+
+25/01/1991
+
+13/07/1993
+
+29/11/1979
+
+13/08/1994
+
+02/09/1987
+
+26/07/1993
+
+13/01/1995
+
+13/09/1993
+
+06/09/1989
+
+06/10/1994
+
+12/08/1980
+
+22/03/1989
+
+20/09/1991
+
+26/08/1986
+
+23/04/1986
+
+30/04/1993
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 9.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+22.50
+
+ 34.50
+
+85.00
+
+2.00
+
+ 121.50
+
+2.00
+
+5.00
+
+25.50
+
+ 39.50
+
+80.00
+
+2.00
+
+ 121.50
+
+ 188  188
+
+3.00
+
+4.00
+
+25.50
+
+ 39.50
+
+80.00
+
+2.00
+
+ 121.50
+
+ 189  189
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+90.00
+
+0.00
+
+ 121.50
+
+ 190  190
+
+3.00
+
+4.00
+
+21.00
+
+ 36.00
+
+80.00
+
+5.00
+
+ 121.00
+
+ 191  191
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+90.00
+
+2.00
+
+ 121.00
+
+ 192  192
+
+3.00
+
+4.00
+
+21.00
+
+ 34.00
+
+85.00
+
+2.00
+
+ 121.00
+
+ 193  193
+
+3.00
+
+4.00
+
+21.00
+
+ 34.00
+
+85.00
+
+2.00
+
+ 121.00
+
+ 194  194
+
+3.00
+
+5.00
+
+21.00
+
+ 34.00
+
+85.00
+
+2.00
+
+ 121.00
+
+ 195  195
+
+1.00
+
+3.00
+
+21.00
+
+ 31.00
+
+90.00
+
+0.00
+
+ 121.00
+
+ 196  196
+
+4.00
+
+1.00
+
+21.00
+
+ 31.00
+
+90.00
+
+0.00
+
+ 121.00
+
+ 197  197
+
+2.00
+
+4.00
+
+21.00
+
+ 31.00
+
+90.00
+
+0.00
+
+ 121.00
+
+ 198  198
+
+3.00
+
+2.00
+
+18.00
+
+ 31.00
+
+90.00
+
+0.00
+
+ 121.00
+
+ 199  199
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+85.00
+
+0.00
+
+ 121.00
+
+ 200  200
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+85.00
+
+0.00
+
+ 121.00
+
+ 201  201
+
+4.00
+
+2.00
+
+21.00
+
+ 36.00
+
+85.00
+
+0.00
+
+ 121.00
+
+ 202  202
+
+3.00
+
+5.00
+
+21.00
+
+ 36.00
+
+85.00
+
+0.00
+
+ 121.00
+
+ 203  203
+
+2.00
+
+2.00
+
+22.50
+
+ 33.50
+
+85.00
+
+2.00
+
+ 120.50
+
+ 204  204
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+85.00
+
+2.00
+
+ 120.50
+
+ 205  205
+
+3.00
+
+3.00
+
+22.50
+
+ 33.50
+
+85.00
+
+2.00
+
+ 120.50
+
+ 206  206
+
+2.00
+
+3.00
+
+19.50
+
+ 33.50
+
+85.00
+
+2.00
+
+ 120.50
+
+ 207  207
+
+2.00
+
+3.00
+
+19.50
+
+ 33.50
+
+85.00
+
+2.00
+
+ 120.50
+
+ 208  208
+
+4.00
+
+3.00
+
+25.50
+
+ 38.50
+
+80.00
+
+2.00
+
+ 120.50
+
+ 209  209
+
+2.00
+
+3.00
+
+22.50
+
+ 35.50
+
+85.00
+
+0.00
+
+ 120.50
+
+ 210  210
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+85.00
+
+0.00
+
+ 120.50
+
+ 211  211
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+85.00
+
+3.00
+
+ 120.00
+
+ 212  212
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+85.00
+
+2.00
+
+ 120.00
+
+ 213  213
+
+2.00
+
+4.00
+
+24.00
+
+ 38.00
+
+80.00
+
+2.00
+
+ 120.00
+
+ 214  214
+
+3.00
+
+1.00
+
+21.00
+
+ 30.00
+
+90.00
+
+0.00
+
+ 120.00
+
+ 215  215
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+90.00
+
+0.00
+
+ 120.00
+
+ 216  216
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+90.00
+
+2.00
+
+ 119.50
+
+ 217  217
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 7 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 218  218
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257010830
+
+KETLLYN TAWANY  DO CARMO SANTOS ZUCARELLI
+
+257002475
+
+CLEIA ANDRADE DE QUEIROZ
+
+257002566
+
+SOLANGE  GAMA
+
+257009594
+
+TAMARA SILVA
+
+257002733
+
+CRISTIANE  SANABRIA LOPES AIVY
+
+257009664
+
+ELISSAYDE  DOS SANTOS REIS
+
+257002079
+
+IVONETE  DA SILVA SANTOS
+
+257011597
+
+MARTHA WILIAN VICENTE DE ALMEIDA
+
+257009647
+
+RONILDO  SILVA BARROS
+
+257002275
+
+NADIA VANESSA MENEZES VERAS
+
+257011846
+
+ANDRÉIA FERREIRA NOGUEIRA
+
+257003077
+
+ANGELA GABRIELA MORSCHBERGER DE OLIVEIRA
+
+257002519
+
+AMANDA  BORGES ESTEVES
+
+257001141
+
+CLAUDIA CAROLYNE ALVES LEÃO
+
+257007317
+
+MARIA EDVANIA DOS SANTOS
+
+257001208
+
+PATRICIA  FRANZIN DA SILVA CAMPOS
+
+257005653
+
+ROSELAINE  DOS SANTOS GAMA
+
+257009803
+
+JESSICA  CARVALHO BARBOZA
+
+257004862
+
+DEISI GABRIELA  SCHNEIDER
+
+257006524
+
+IARA  FRANCISCA DOS SANTOS OLIVERIA
+
+257012888
+
+VANESSA APARECIDA  MENOSSI PETINI
+
+257006781
+
+RAQUEL  CARLOTTO PETERS MIELKE
+
+257003925
+
+JESSICA CAROLINA  DA COSTA
+
+257011002
+
+LETCIA GABRIELLA SOEIRA SILVA
+
+257007444
+
+ISADORA PAGNUSSATTI
+
+257006077
+
+SIMONE  PEREIRA FERREIRA FREIRE
+
+257010051
+
+LUCIANA FALKOSKI
+
+257008686
+
+JOYCE RIBEIRO GONÇALVES
+
+257003732
+
+VANIA  FONTES TEIXEIRA
+
+257009481
+
+ARIANE FERREIRA DE SOUSA FERREIRA DE SOUSA
+
+257009577
+
+DENISE CRISTINA DE SOUZA OLIVEIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/05/1991
+
+06/09/1983
+
+11/11/1982
+
+24/04/1991
+
+03/07/1985
+
+11/07/1986
+
+12/07/1981
+
+04/04/1982
+
+14/02/1983
+
+01/10/1991
+
+05/02/1990
+
+06/09/2000
+
+23/05/1978
+
+04/07/1985
+
+25/03/1977
+
+11/06/1985
+
+02/04/1992
+
+13/08/1991
+
+27/12/1983
+
+07/07/1982
+
+18/01/1986
+
+06/03/1986
+
+03/11/1990
+
+05/02/1999
+
+05/06/1996
+
+02/07/1998
+
+20/05/1985
+
+18/03/1983
+
+11/12/1980
+
+29/01/1982
+
+26/12/1983
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 4.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 3.00
+
+ 3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+13.50
+
+ 27.50
+
+90.00
+
+2.00
+
+ 119.50
+
+2.00
+
+2.00
+
+22.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 219  219
+
+3.00
+
+2.00
+
+22.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 220  220
+
+2.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 221  221
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 222  222
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 223  223
+
+4.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+2.00
+
+ 119.50
+
+ 224  224
+
+3.00
+
+3.00
+
+25.50
+
+ 37.50
+
+80.00
+
+2.00
+
+ 119.50
+
+ 225  225
+
+3.00
+
+5.00
+
+22.50
+
+ 37.50
+
+80.00
+
+2.00
+
+ 119.50
+
+ 226  226
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+90.00
+
+0.00
+
+ 119.50
+
+ 227  227
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+85.00
+
+0.00
+
+ 119.50
+
+ 228  228
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+85.00
+
+0.00
+
+ 119.50
+
+ 229  229
+
+1.00
+
+4.00
+
+18.00
+
+ 27.00
+
+90.00
+
+2.00
+
+ 119.00
+
+ 230  230
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+90.00
+
+2.00
+
+ 119.00
+
+ 231  231
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+90.00
+
+2.00
+
+ 119.00
+
+ 232  232
+
+2.00
+
+2.00
+
+24.00
+
+ 32.00
+
+85.00
+
+2.00
+
+ 119.00
+
+ 233  233
+
+2.00
+
+3.00
+
+18.00
+
+ 32.00
+
+85.00
+
+2.00
+
+ 119.00
+
+ 234  234
+
+4.00
+
+2.00
+
+18.00
+
+ 32.00
+
+85.00
+
+2.00
+
+ 119.00
+
+ 235  235
+
+3.00
+
+4.00
+
+18.00
+
+ 32.00
+
+85.00
+
+2.00
+
+ 119.00
+
+ 236  236
+
+2.00
+
+4.00
+
+24.00
+
+ 37.00
+
+80.00
+
+2.00
+
+ 119.00
+
+ 237  237
+
+3.00
+
+4.00
+
+24.00
+
+ 37.00
+
+80.00
+
+2.00
+
+ 119.00
+
+ 238  238
+
+3.00
+
+5.00
+
+21.00
+
+ 37.00
+
+80.00
+
+2.00
+
+ 119.00
+
+ 239  239
+
+3.00
+
+5.00
+
+21.00
+
+ 37.00
+
+80.00
+
+2.00
+
+ 119.00
+
+ 240  240
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+90.00
+
+0.00
+
+ 119.00
+
+ 241  241
+
+5.00
+
+4.00
+
+15.00
+
+ 29.00
+
+90.00
+
+0.00
+
+ 119.00
+
+ 242  242
+
+2.00
+
+2.00
+
+24.00
+
+ 34.00
+
+85.00
+
+0.00
+
+ 119.00
+
+ 243  243
+
+3.00
+
+3.00
+
+24.00
+
+ 34.00
+
+85.00
+
+0.00
+
+ 119.00
+
+ 244  244
+
+2.00
+
+5.00
+
+19.50
+
+ 33.50
+
+80.00
+
+5.00
+
+ 118.50
+
+ 245  245
+
+2.00
+
+2.00
+
+22.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 246  246
+
+2.00
+
+4.00
+
+22.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 247  247
+
+2.00
+
+4.00
+
+22.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 248  248
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 8 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004049
+
+ESLEIA ARAUJO DA SILVA ROCHA ARAUJO
+
+257007428
+
+ELAINE POQUIVIQUI NUNES
+
+257011446
+
+CAMILA DE CARLI ANHAIA
+
+257003043
+
+TAIS NAIARA ALVES  GUIDO
+
+257008248
+
+NEUSA  DA SILVA
+
+257012948
+
+TATIANA  SKOVRONSKI CELLA
+
+257002439
+
+CARLOS HENRIQUE  LEGUISAMON
+
+257007387
+
+NILZZETTEH SANTANA CAMARGGO DOS SANTTOS
+
+257012440
+
+ROSIANE  CAMPOS DE ALMEIDA
+
+257004422
+
+OSCALINA CAVALCANTE DE SOUZA BITENCOURT
+
+257003797
+
+LIGIA MARA ORMOND PEREIRA
+
+257012326
+
+MARISA  BRITO NUNES SILVA
+
+257006571
+
+CLAILTON  IBIRE ENVANGELISTA
+
+257009378
+
+ANTONIO FERNANDO DE  PAIVA
+
+257005183
+
+MARINETE  CAMPOS ALVES
+
+257005372
+
+CARLA REGINA SCHNEIDER
+
+257006043
+
+EDINARA SIMAS DA SILVA  VASUM
+
+257007110
+
+SIMONE  CAMPOS KAPPEL
+
+257006971
+
+NEULIANE ALVES DA SILVA
+
+257002944
+
+JOSANE RITA   ANTUNES DO NASCIMENTO
+
+257008169
+
+VILMA DO CARMO DOS ANJOS FRIEDRICH
+
+257012203
+
+MARISA BERNARDELLI
+
+257009565
+
+TEMES   HERTAL MOREIRA DOS SANTOS JOVINO
+
+257013170
+
+ZILMARA CONSUELO  TERUEL DE ALMEIDA
+
+257010706
+
+NUBIA REGIS FRANCISCA DA SILVA
+
+257008921
+
+ROSILENE  DE ALMEIDA GOMES
+
+257006873
+
+ROSIANA DA SILVA OLIVEIRA
+
+257005859
+
+ELIENE JESUS DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+31/12/1985
+
+11/04/1983
+
+08/05/1988
+
+05/06/1993
+
+PCD
+
+15/04/1971
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+12/03/1989
+
+28/09/1987
+
+01/02/1985
+
+12/06/1983
+
+21/04/1995
+
+16/08/1989
+
+03/09/1982
+
+23/07/1961
+
+31/07/1989
+
+12/11/1989
+
+21/08/1990
+
+16/07/1984
+
+04/09/1990
+
+03/09/1991
+
+29/12/1983
+
+20/05/1976
+
+14/06/1976
+
+12/08/1974
+
+02/03/1978
+
+07/02/1974
+
+17/11/1985
+
+23/08/1985
+
+22/10/1986
+
+257005078
+
+IZABEL PEREIRA DE CAMPOS FILHA PEREIRA DE CAMPOS FILHA
+
+AC
+
+22/01/1976
+
+257003313
+
+NILZA GUEDES MARTINS DE OLIVEIRA
+
+257006613
+
+CELIA  APARECIDA THIEMES NUNES
+
+AC
+
+AC
+
+25/11/1976
+
+10/10/1993
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1.00
+
+4.00
+
+19.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 250  250
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 251  251
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+85.00
+
+2.00
+
+ 118.50
+
+ 252  252
+
+Classificação
+
+Geral Ampla PCD
+ 249  249
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+2.00
+
+4.00
+
+22.50
+
+ 36.50
+
+80.00
+
+2.00
+
+ 118.50
+
+ 253
+
+ 1
+
+APROVADO
+
+4.00
+
+3.00
+
+22.50
+
+ 36.50
+
+80.00
+
+2.00
+
+ 118.50
+
+ 254  253
+
+5.00
+
+3.00
+
+22.50
+
+ 36.50
+
+80.00
+
+2.00
+
+ 118.50
+
+ 255  254
+
+5.00
+
+4.00
+
+25.50
+
+ 41.50
+
+75.00
+
+2.00
+
+ 118.50
+
+ 256  255
+
+2.00
+
+1.00
+
+19.50
+
+ 28.50
+
+90.00
+
+0.00
+
+ 118.50
+
+ 257  256
+
+4.00
+
+3.00
+
+16.50
+
+ 28.50
+
+90.00
+
+0.00
+
+ 118.50
+
+ 258  257
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+85.00
+
+0.00
+
+ 118.50
+
+ 259  258
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+85.00
+
+0.00
+
+ 118.50
+
+ 260  259
+
+3.00
+
+5.00
+
+24.00
+
+ 38.00
+
+80.00
+
+0.00
+
+ 118.00
+
+ 261  260
+
+3.00
+
+1.00
+
+21.00
+
+ 30.00
+
+85.00
+
+3.00
+
+ 118.00
+
+ 262  261
+
+1.00
+
+2.00
+
+21.00
+
+ 31.00
+
+85.00
+
+2.00
+
+ 118.00
+
+ 263  262
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+85.00
+
+2.00
+
+ 118.00
+
+ 264  263
+
+1.00
+
+4.00
+
+24.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 265  264
+
+2.00
+
+3.00
+
+24.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 266  265
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 267  266
+
+4.00
+
+2.00
+
+24.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 268  267
+
+3.00
+
+4.00
+
+24.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 269  268
+
+4.00
+
+5.00
+
+21.00
+
+ 36.00
+
+80.00
+
+2.00
+
+ 118.00
+
+ 270  269
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+85.00
+
+0.00
+
+ 118.00
+
+ 271  270
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+85.00
+
+0.00
+
+ 118.00
+
+ 272  271
+
+3.00
+
+4.00
+
+24.00
+
+ 38.00
+
+80.00
+
+0.00
+
+ 118.00
+
+ 273  272
+
+4.00
+
+4.00
+
+24.00
+
+ 38.00
+
+80.00
+
+0.00
+
+ 118.00
+
+ 274  273
+
+2.00
+
+2.00
+
+22.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 275  274
+
+1.00
+
+3.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 276  275
+
+2.00
+
+2.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 277  276
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 278  277
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 279  278
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 9 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 280  279
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257004704
+
+JULIANA MAZETTO ANTONELLO NODARI
+
+257010335
+
+EUCILENE GUSMAO DE LARA
+
+257003289
+
+JEIZA PEREIRA DE SOUZA
+
+257003242
+
+MESSILENITA DE  ALBUQUERQUE DA SILVA
+
+257009752
+
+IVANA CASTRO DE CARVALHO
+
+257008003
+
+JOSEANE CASTRO DE CARVALHO
+
+257012357
+
+VALERIA PACHECO MACEDO MORAIS
+
+257003781
+
+CAROLINE SIQUEIRA NASCIMENTO
+
+257009110
+
+JOSSELENE MARIA  KRAMER
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257012469
+
+AC
+CEILYMARA VAZ GOMES DOS SANTOS GOMES DOS SANTOS
+
+257010096
+
+KEYTYNY FAYFER  SILVA DE OLIVEIRA ARANDA
+
+257004152
+
+ERICA PATRICIA  DA SILVA
+
+257013354
+
+VANESSA GONÇALVES  DE LUCCA
+
+257007966
+
+PATRICIA DRAILLE  DOS SANTOS
+
+257009060
+
+LILIAN DOS SANTOS
+
+257011062
+
+WESLENE DA SILVA SANTOS
+
+257003013
+
+FABIANE  GONCALVES ALMEIDA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257011316
+
+REGIANE PATRICIA  DE OLIVEIRA SEGHETTO SMANIOTTO
+
+AC
+
+257005928
+
+ORLANDO MORAES NASCIMENTO
+
+257007960
+
+ADRIANA  ARAUJO LEITE
+
+257005499
+
+SILMARA TEREZA  PRIMON MATIAS
+
+257009163
+
+NARA CAPTRINE  REZENDE GUTIÉRREZ
+
+257002110
+
+THIAGO  APARECIDO CAVALCANTE
+
+257003219
+
+ROSINAYRE  PEDROSO DE LIMA
+
+257002046
+
+DANILDES SILVA CARNEIRO
+
+257002089
+
+ELLEN RENATA  MONTALVAO OLIVEIRA PEDROSA
+
+257006040
+
+NAYARA CAROLINE ANDERLE
+
+257011137
+
+LIANE MARIA  OLIZAVOSKI
+
+257010285
+
+MARCIANE ALVES DE PAULA ALVES
+
+257013261
+
+DAYANE  JACQUELINE DA SILVA
+
+257005876
+
+DJALMA MARCELO DO VALE
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+30/10/1984
+
+03/03/1990
+
+03/08/1982
+
+04/02/1986
+
+09/10/1989
+
+15/09/1992
+
+07/01/1988
+
+25/09/1995
+
+17/12/1985
+
+17/05/1979
+
+21/11/1992
+
+01/08/1981
+
+13/05/1989
+
+28/07/1991
+
+10/06/1980
+
+20/03/1990
+
+28/06/1984
+
+03/05/1989
+
+07/05/1982
+
+07/09/1981
+
+23/06/1971
+
+17/03/1982
+
+20/12/1989
+
+01/09/1965
+
+19/05/1976
+
+29/08/1985
+
+01/08/1991
+
+27/07/1976
+
+12/01/1982
+
+31/08/1986
+
+30/05/1978
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+85.00
+
+2.00
+
+ 117.50
+
+ 281  280
+
+3.00
+
+2.00
+
+25.50
+
+ 35.50
+
+80.00
+
+2.00
+
+ 117.50
+
+ 282  281
+
+3.00
+
+4.00
+
+22.50
+
+ 35.50
+
+80.00
+
+2.00
+
+ 117.50
+
+ 283  282
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+90.00
+
+0.00
+
+ 117.50
+
+ 284  283
+
+3.00
+
+2.00
+
+19.50
+
+ 32.50
+
+85.00
+
+0.00
+
+ 117.50
+
+ 285  284
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+0.00
+
+ 117.50
+
+ 286  285
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+85.00
+
+0.00
+
+ 117.50
+
+ 287  286
+
+2.00
+
+1.00
+
+21.00
+
+ 30.00
+
+85.00
+
+2.00
+
+ 117.00
+
+ 288  287
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+85.00
+
+2.00
+
+ 117.00
+
+ 289  288
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+85.00
+
+2.00
+
+ 117.00
+
+ 290  289
+
+4.00
+
+4.00
+
+15.00
+
+ 30.00
+
+85.00
+
+2.00
+
+ 117.00
+
+ 291  290
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+80.00
+
+2.00
+
+ 117.00
+
+ 292  291
+
+2.00
+
+4.00
+
+21.00
+
+ 35.00
+
+80.00
+
+2.00
+
+ 117.00
+
+ 293  292
+
+3.00
+
+5.00
+
+24.00
+
+ 40.00
+
+75.00
+
+2.00
+
+ 117.00
+
+ 294  293
+
+4.00
+
+1.00
+
+18.00
+
+ 27.00
+
+90.00
+
+0.00
+
+ 117.00
+
+ 295  294
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+90.00
+
+0.00
+
+ 117.00
+
+ 296  295
+
+4.00
+
+4.00
+
+18.00
+
+ 32.00
+
+85.00
+
+0.00
+
+ 117.00
+
+ 297  296
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+85.00
+
+2.00
+
+ 116.50
+
+ 298  297
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+85.00
+
+2.00
+
+ 116.50
+
+ 299  298
+
+2.00
+
+4.00
+
+16.50
+
+ 29.50
+
+85.00
+
+2.00
+
+ 116.50
+
+ 300  299
+
+2.00
+
+4.00
+
+16.50
+
+ 29.50
+
+85.00
+
+2.00
+
+ 116.50
+
+ 301  300
+
+3.00
+
+3.00
+
+16.50
+
+ 29.50
+
+85.00
+
+2.00
+
+ 116.50
+
+ 302  301
+
+2.00
+
+4.00
+
+22.50
+
+ 34.50
+
+80.00
+
+2.00
+
+ 116.50
+
+ 303  302
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+80.00
+
+2.00
+
+ 116.50
+
+ 304  303
+
+2.00
+
+5.00
+
+22.50
+
+ 34.50
+
+80.00
+
+2.00
+
+ 116.50
+
+ 305  304
+
+3.00
+
+4.00
+
+19.50
+
+ 34.50
+
+80.00
+
+2.00
+
+ 116.50
+
+ 306  305
+
+2.00
+
+5.00
+
+25.50
+
+ 39.50
+
+75.00
+
+2.00
+
+ 116.50
+
+ 307  306
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+90.00
+
+0.00
+
+ 116.50
+
+ 308  307
+
+3.00
+
+1.00
+
+16.50
+
+ 26.50
+
+90.00
+
+0.00
+
+ 116.50
+
+ 309  308
+
+2.00
+
+3.00
+
+13.50
+
+ 26.50
+
+90.00
+
+0.00
+
+ 116.50
+
+ 310  309
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 10 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 311  310
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257005750
+
+CELINA OLIVEIRA NASCIMENTO
+
+257003202
+
+HÉLIDA INGRID  VIEIRA SILVA BARBOSA
+
+257009828
+
+EDILÉIA DUARTE DOS SANTOS SILVA
+
+257004843
+
+MARINES JUCELIA  BECKER
+
+257004285
+
+ROSILEIDE DA SILVA CARDOSO
+
+257003473
+
+KACIA  ALVES MIRA
+
+257000799
+
+ANDRESSA TAINÁ DA GAMA MARTINS GAMA
+
+257009834
+
+DAIANE  DE ALMEIDA
+
+257013675
+
+JOZIELE  BECKER MAYER PELISSARI
+
+257006162
+
+FRANCIELE  APARECIDA FIORINI GOMES DA SILVA
+
+257012048
+
+LUCIANA CRISTINA  MOREIRA DA CONCEIÇÃO
+
+257001836
+
+ADIANE MARIA  PEREIRA
+
+257013330
+
+REGIANE SALES  RIBEIRO
+
+257002070
+
+BELMIRA  PEREIRA DA SILVA
+
+257002937
+
+BRUNO STEFANO VIEIRA ARAUJO
+
+257006633
+
+IVANIL  FERNANDES DA SILVA
+
+257007580
+
+ELENILDE  NASCIMENTO SANTOS
+
+257004230
+
+AMANDA ALMEIDA ALBUQUERQUE
+
+257001459
+
+KARLA  FERREIRA MENDES
+
+257009150
+
+LETÍCIA  ANDREZA LARA
+
+257006586
+
+PAULO CESAR  ANGELI
+
+257012708
+
+DANIELE AMORIM DOS SANTOS
+
+257002010
+
+ELAYNE  BARBOSA DA SILVA
+
+257001187
+
+PAMELA LUZIA DOS SANTOS DUTRA LECHETA
+
+257002816
+
+MARCIELI MOREIRA PAULINO DOS SANTOS
+
+257010811
+
+DAIANE FATIMA DE GODOIS
+
+257006634
+
+EDINECIR OLIVEIRA MIRANDA
+
+257000174
+
+GEANE WYNGRIT DE OLIVEIRA FIGUEIREDO SILVA
+
+257005064
+
+ELDA FLAVIA DA SILVA
+
+257009801
+
+LUANA  JACQUES TORRES
+
+257013753
+
+ROSIMEIRE DA SILVA DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+30/10/1964
+
+21/06/1986
+
+04/10/1980
+
+23/05/1985
+
+11/01/1993
+
+27/08/1983
+
+19/02/1996
+
+07/12/1991
+
+11/02/1986
+
+17/02/1988
+
+06/10/1988
+
+04/10/1988
+
+03/07/1982
+
+26/11/1986
+
+23/05/1991
+
+03/07/1973
+
+04/07/1981
+
+20/03/1993
+
+11/04/1992
+
+08/05/1999
+
+02/09/1970
+
+19/03/1999
+
+04/04/1983
+
+19/07/1997
+
+29/06/1994
+
+15/05/1985
+
+02/07/1990
+
+11/04/1994
+
+10/10/1976
+
+29/03/1989
+
+04/03/1992
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 9.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 8.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+3.00
+
+13.50
+
+ 26.50
+
+90.00
+
+0.00
+
+ 116.50
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+85.00
+
+0.00
+
+ 116.50
+
+ 312  311
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+85.00
+
+0.00
+
+ 116.50
+
+ 313  312
+
+2.00
+
+3.00
+
+25.50
+
+ 36.50
+
+80.00
+
+0.00
+
+ 116.50
+
+ 314  313
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+80.00
+
+0.00
+
+ 116.50
+
+ 315  314
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 316  315
+
+3.00
+
+1.00
+
+21.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 317  316
+
+2.00
+
+3.00
+
+21.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 318  317
+
+3.00
+
+1.00
+
+18.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 319  318
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 320  319
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+85.00
+
+2.00
+
+ 116.00
+
+ 321  320
+
+2.00
+
+2.00
+
+24.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+ 322  321
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+ 323  322
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+ 324  323
+
+3.00
+
+2.00
+
+21.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+ 325  324
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+80.00
+
+2.00
+
+ 116.00
+
+ 326  325
+
+3.00
+
+3.00
+
+24.00
+
+ 39.00
+
+75.00
+
+2.00
+
+ 116.00
+
+ 327  326
+
+2.00
+
+2.00
+
+15.00
+
+ 26.00
+
+90.00
+
+0.00
+
+ 116.00
+
+ 328  327
+
+3.00
+
+2.00
+
+21.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+ 329  328
+
+4.00
+
+1.00
+
+21.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+ 330  329
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+ 331  330
+
+1.00
+
+3.00
+
+18.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+ 332  331
+
+3.00
+
+3.00
+
+18.00
+
+ 31.00
+
+85.00
+
+0.00
+
+ 116.00
+
+ 333  332
+
+3.00
+
+2.00
+
+27.00
+
+ 36.00
+
+80.00
+
+0.00
+
+ 116.00
+
+ 334  333
+
+2.00
+
+3.00
+
+24.00
+
+ 36.00
+
+80.00
+
+0.00
+
+ 116.00
+
+ 335  334
+
+2.00
+
+3.00
+
+19.50
+
+ 32.50
+
+80.00
+
+3.00
+
+ 115.50
+
+ 336  335
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+85.00
+
+2.00
+
+ 115.50
+
+ 337  336
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+2.00
+
+ 115.50
+
+ 338  337
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+2.00
+
+ 115.50
+
+ 339  338
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 340  339
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 341  340
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 11 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 342  341
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257008803
+
+ROSANGELA DA COSTA MORAIS
+
+257002240
+
+MARINES  CAITANO
+
+257010698
+
+KARLENE  GOMES DE REZENDE
+
+257004098
+
+SIRLENE SERVERIANO COELHO
+
+257007335
+
+ELIANE  DE SOUZA HILARIO ROJAS
+
+257006446
+
+SOILI ELIZABETE VATER SCHLINDWEIN
+
+257009843
+
+LETICIA DA SILVA COSTA
+
+257008777
+
+MARIA DEISE TORINO
+
+257003163
+
+INACIA MARIA DE OLIVEIRA MARIM
+
+257004328
+
+MARCIA FATIMA DEMARCHI  CORREA
+
+257009389
+
+TATIANA OLIVEIRA JUSTINO DA SILVA
+
+257005075
+
+MARISA  FERREIRA DE MELO
+
+257009220
+
+ADEMERCINDA SILVA XAVIER
+
+257007635
+
+MARCIA  PEREIRA MIRANDA RIBEIRO
+
+257003497
+
+DEBORA  MORAES DE OLIVEIRA
+
+257012490
+
+RODRIGO FERNANDES RODRIGUES
+
+257007776
+
+LILIAN ARRUDA DO NASCIMENTO VELASCO
+
+257003207
+
+CELMA  DOS SANTOS DOURADO
+
+257005244
+
+RODRIGO BORDINHÃO
+
+257005669
+
+CLAUDINÉIA  GOUVÊA NOGUEIRA MORETTI
+
+257003374
+
+ROSANGELA DE OLIVEIRA FERNANDES
+
+257013100
+
+JULIANA DE OLIVEIRA
+
+257007856
+
+KATIA SILENE ELISIARIO FAGUNDES
+
+257008114
+
+MARIA DO CARMO  BISPO DE SOUSA
+
+257009377
+
+NAIARA  ARAUJO FREIRE
+
+257001967
+
+SONIA MARIA  PEREIRA
+
+257004107
+
+ANA PAULA DE ANDRADE VIANA
+
+257008074
+
+ROSELY  PRADO NASCIMENTO DE CAMPOS
+
+257009642
+
+ELDA VASNI  TAVARES CAMARA
+
+257001017
+
+ALINE PIRES MACIEL
+
+257012302
+
+IVANIR  GOMES DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+08/05/1993
+
+23/02/1975
+
+01/01/1978
+
+22/12/1992
+
+08/12/1976
+
+01/07/1971
+
+15/03/1997
+
+02/04/1964
+
+21/08/1993
+
+13/10/1977
+
+05/04/1979
+
+23/12/1978
+
+15/04/1987
+
+13/02/1989
+
+14/01/1992
+
+09/11/1979
+
+27/05/1987
+
+07/07/1983
+
+16/05/1994
+
+15/05/1993
+
+11/11/1974
+
+12/05/1977
+
+18/04/1977
+
+28/05/1978
+
+14/03/1999
+
+17/08/1973
+
+08/02/1974
+
+09/04/1976
+
+19/08/1978
+
+18/08/1990
+
+14/09/1982
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 2.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 3.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 343  342
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 344  343
+
+4.00
+
+2.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 345  344
+
+2.00
+
+5.00
+
+22.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 346  345
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+80.00
+
+2.00
+
+ 115.50
+
+ 347  346
+
+4.00
+
+3.00
+
+16.50
+
+ 30.50
+
+85.00
+
+0.00
+
+ 115.50
+
+ 348  347
+
+1.00
+
+5.00
+
+25.50
+
+ 40.50
+
+75.00
+
+0.00
+
+ 115.50
+
+ 349  348
+
+1.00
+
+4.00
+
+21.00
+
+ 28.00
+
+85.00
+
+2.00
+
+ 115.00
+
+ 350  349
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+85.00
+
+2.00
+
+ 115.00
+
+ 351  350
+
+3.00
+
+2.00
+
+24.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 352  351
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 353  352
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 354  353
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 355  354
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 356  355
+
+4.00
+
+4.00
+
+18.00
+
+ 33.00
+
+80.00
+
+2.00
+
+ 115.00
+
+ 357  356
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+85.00
+
+0.00
+
+ 115.00
+
+ 358  357
+
+3.00
+
+3.00
+
+24.00
+
+ 35.00
+
+80.00
+
+0.00
+
+ 115.00
+
+ 359  358
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+ 360  359
+
+2.00
+
+3.00
+
+19.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+ 361  360
+
+2.00
+
+1.00
+
+16.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+ 362  361
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+ 363  362
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+85.00
+
+2.00
+
+ 114.50
+
+ 364  363
+
+2.00
+
+1.00
+
+22.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 365  364
+
+2.00
+
+2.00
+
+22.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 366  365
+
+4.00
+
+3.00
+
+22.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 367  366
+
+3.00
+
+1.00
+
+19.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 368  367
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 369  368
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+80.00
+
+2.00
+
+ 114.50
+
+ 370  369
+
+1.00
+
+3.00
+
+25.50
+
+ 37.50
+
+75.00
+
+2.00
+
+ 114.50
+
+ 371  370
+
+3.00
+
+5.00
+
+22.50
+
+ 37.50
+
+75.00
+
+2.00
+
+ 114.50
+
+ 372  371
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 12 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 373  372
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257012034
+
+GRACIELE SILVA ALMEIDA DA LUZ
+
+257008020
+
+LUANNY HELENA  DE MIRANDA SILVA
+
+257006473
+
+CLEIDE MARCIA  FABIANE
+
+257007037
+
+RACHEL  FERREIRA SALTARIN
+
+257010217
+
+FLAVIA CARINE THIEL PREVEDELLO
+
+257000073
+
+ALINE REGINA DOS REIS
+
+257011878
+
+SAMARA MARIA  MELO MOURA CUNHA
+
+257000247
+
+CLAUDIANE ALVES DE CARVALHO
+
+257008776
+
+DAISY CRISTINA  BANDEIRA HOMA
+
+257005231
+
+ARIEL  SILVA COSTA
+
+257002451
+
+ANA CLAUDIA  CASTANHEIRA DE OLIVEIRA QUEIROZ
+
+257008538
+
+LAIS BECKER
+
+257008332
+
+ALINE  CORREIA DOS SANTOS PEREIRA
+
+257011937
+
+CLENILDA  RIBEIRO DE SOUSA MELO
+
+257013610
+
+ALINE LISBOA WENZKE
+
+257006428
+
+ISABELLA  LEMES BAIA
+
+257003061
+
+LUCILENE  LUIZ GOMES SILVA
+
+257003237
+
+TIÉSLLY  GOVEIA PAIXÃO
+
+257007594
+
+ANDRESSA  BERLANDA FONTANARI
+
+257009676
+
+CLEIDE  GOMES BRAGA
+
+257011047
+
+CARLIZE MARIA  SCHNEIDER
+
+257000036
+
+RODOLFO  ESCODELER SANDRIM
+
+257012059
+
+DAGMAR ROSANA PEREIRA
+
+257012312
+
+FRANTTIELI  CORRÊA PEREIRA
+
+257011930
+
+GIOVANE  LAMPUGNANI
+
+257011589
+
+KÁTIA REGINA  MELO SANTOS
+
+257000998
+
+JAIRO ANTONIO DE  LIRA
+
+257008553
+
+ALDICEA  SENA DO NASCIMENTO
+
+257009590
+
+JOSEANE  FELIX DE MELO
+
+257010948
+
+FRANCINEIDE  DA SILVA SOUSA
+
+257013511
+
+CAMILA DA COSTA BIZERAA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+03/06/1999
+
+30/06/2001
+
+22/11/1977
+
+16/05/1991
+
+04/10/1985
+
+17/03/1985
+
+10/05/1980
+
+14/03/1984
+
+13/02/1988
+
+06/06/1978
+
+06/09/1974
+
+05/10/1994
+
+28/06/1998
+
+14/04/1986
+
+13/01/1988
+
+04/06/1999
+
+31/08/1988
+
+06/09/1986
+
+22/06/1990
+
+28/01/1988
+
+27/02/1989
+
+30/12/1991
+
+02/03/1973
+
+09/10/1987
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 3.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+25/09/1974
+
+ 10.00
+
+14/02/1988
+
+25/03/1969
+
+24/09/1980
+
+10/08/1998
+
+08/02/1986
+
+23/10/1993
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+80.00
+
+0.00
+
+ 114.50
+
+3.00
+
+2.00
+
+22.50
+
+ 34.50
+
+80.00
+
+0.00
+
+ 114.50
+
+ 374  373
+
+2.00
+
+5.00
+
+25.50
+
+ 39.50
+
+75.00
+
+0.00
+
+ 114.50
+
+ 375  374
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+85.00
+
+2.00
+
+ 114.00
+
+ 376  375
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 377  376
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 378  377
+
+2.00
+
+3.00
+
+18.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 379  378
+
+2.00
+
+4.00
+
+18.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 380  379
+
+3.00
+
+4.00
+
+18.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 381  380
+
+3.00
+
+5.00
+
+18.00
+
+ 32.00
+
+80.00
+
+2.00
+
+ 114.00
+
+ 382  381
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+75.00
+
+2.00
+
+ 114.00
+
+ 383  382
+
+2.00
+
+1.00
+
+18.00
+
+ 29.00
+
+85.00
+
+0.00
+
+ 114.00
+
+ 384  383
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+85.00
+
+0.00
+
+ 114.00
+
+ 385  384
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+85.00
+
+0.00
+
+ 114.00
+
+ 386  385
+
+4.00
+
+2.00
+
+18.00
+
+ 29.00
+
+85.00
+
+0.00
+
+ 114.00
+
+ 387  386
+
+3.00
+
+2.00
+
+21.00
+
+ 34.00
+
+80.00
+
+0.00
+
+ 114.00
+
+ 388  387
+
+3.00
+
+1.00
+
+19.50
+
+ 26.50
+
+85.00
+
+2.00
+
+ 113.50
+
+ 389  388
+
+1.00
+
+1.00
+
+22.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 390  389
+
+2.00
+
+3.00
+
+22.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 391  390
+
+3.00
+
+2.00
+
+19.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 392  391
+
+2.00
+
+4.00
+
+19.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 393  392
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 394  393
+
+2.00
+
+5.00
+
+16.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 395  394
+
+3.00
+
+5.00
+
+16.50
+
+ 31.50
+
+80.00
+
+2.00
+
+ 113.50
+
+ 396  395
+
+2.00
+
+2.00
+
+22.50
+
+ 36.50
+
+75.00
+
+2.00
+
+ 113.50
+
+ 397  396
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+75.00
+
+2.00
+
+ 113.50
+
+ 398  397
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+75.00
+
+2.00
+
+ 113.50
+
+ 399  398
+
+4.00
+
+4.00
+
+22.50
+
+ 36.50
+
+75.00
+
+2.00
+
+ 113.50
+
+ 400  399
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+85.00
+
+0.00
+
+ 113.50
+
+ 401  400
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+0.00
+
+ 113.50
+
+ 402  401
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+0.00
+
+ 113.50
+
+ 403  402
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 13 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 404  403
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257005709
+
+MARIA LUCIENE  FRANCISCA DE MELO
+
+257007507
+
+DOUGLAS VINICIUS SOUSA ARAÚJO DA SILVA
+
+257002226
+
+EVANEIDE  CRISTINA BATISTA DA SILVA
+
+257005853
+
+JESSICA  NEPOMUCENO DE OLIVEIRA
+
+257013211
+
+DIANIFER COSTA
+
+257006318
+
+ADRIANA  PINHEIRO DA MATA
+
+257011484
+
+ADRIANA FERNANDA CORREA ALVES ALVES
+
+257003892
+
+RAIANE  ALVES DE SOUZA
+
+257010436
+
+ELIAS  RODRIGUES EDUARDO NETO
+
+257011407
+
+HANNA PEREIRA LIMA
+
+257003706
+
+TATIANE  BORGES DA SILVA
+
+257009941
+
+ALINE RODRIGUES ARDENGHI
+
+257002273
+
+DANIELA REIS DALMOLIM RODRIGUES
+
+257008806
+
+FRANCIELE TEREZINHA JOHANN
+
+257010763
+
+GESICA DE SOUZA
+
+257008106
+
+ADRIELE DE FRANCA OLIVEIRA MIOTTO
+
+257005987
+
+RENATA  PEREIRA SECONELLI BOSSI
+
+257011677
+
+VALDEANE  DIAS VIEIRA DE ARAUJO SOUZA
+
+257004870
+
+ANGELICA ALVES DA SILVA
+
+257009175
+
+LARISSA  CARVALHO COSTA
+
+257009734
+
+POLIANA  DE SOUSA RODRIGUES
+
+257007751
+
+LUCELIA  ALVES CORREA
+
+257004510
+
+JULIQUELE  DA SILVA LIMA
+
+257009404
+
+ANTONIA GLEIVIA  E SILVA MARTINS
+
+257003221
+
+JULIANA  CASTRO DA SILVA
+
+257007505
+
+KEZIA CHRISTINA RODRIGUES
+
+257012816
+
+LISABETE MARIA MENUZZI
+
+257011419
+
+DANIELLE GERALDES CRUZ
+
+257008826
+
+MARIA DO CARMO APARECIDA OLIVEIRA
+
+257005946
+
+TAYNA  OLIVEIRA CHINAIDER
+
+257005812
+
+JORDIEL  PEREIRA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+05/11/1993
+
+22/01/1999
+
+07/09/1990
+
+12/11/1993
+
+10/11/1988
+
+15/04/1980
+
+08/01/1990
+
+22/12/1994
+
+28/01/1983
+
+07/09/1996
+
+10/01/1991
+
+27/10/1983
+
+15/01/1988
+
+13/06/1997
+
+15/09/1993
+
+25/03/1988
+
+08/04/1991
+
+22/01/1985
+
+09/08/1992
+
+30/09/1994
+
+27/03/1989
+
+24/04/1980
+
+16/11/1995
+
+03/05/1979
+
+10/11/1991
+
+17/11/1978
+
+18/01/1980
+
+31/07/1983
+
+29/01/1984
+
+28/05/1993
+
+16/08/1993
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 3.00
+
+ 9.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+0.00
+
+ 113.50
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+85.00
+
+0.00
+
+ 113.50
+
+ 405  404
+
+2.00
+
+1.00
+
+18.00
+
+ 26.00
+
+85.00
+
+2.00
+
+ 113.00
+
+ 406  405
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+80.00
+
+2.00
+
+ 113.00
+
+ 407  406
+
+2.00
+
+3.00
+
+18.00
+
+ 31.00
+
+80.00
+
+2.00
+
+ 113.00
+
+ 408  407
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+80.00
+
+2.00
+
+ 113.00
+
+ 409  408
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+80.00
+
+2.00
+
+ 113.00
+
+ 410  409
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+75.00
+
+2.00
+
+ 113.00
+
+ 411  410
+
+3.00
+
+4.00
+
+21.00
+
+ 36.00
+
+75.00
+
+2.00
+
+ 113.00
+
+ 412  411
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+85.00
+
+0.00
+
+ 113.00
+
+ 413  412
+
+3.00
+
+3.00
+
+15.00
+
+ 28.00
+
+85.00
+
+0.00
+
+ 113.00
+
+ 414  413
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+80.00
+
+0.00
+
+ 113.00
+
+ 415  414
+
+2.00
+
+4.00
+
+18.00
+
+ 33.00
+
+80.00
+
+0.00
+
+ 113.00
+
+ 416  415
+
+4.00
+
+3.00
+
+18.00
+
+ 33.00
+
+80.00
+
+0.00
+
+ 113.00
+
+ 417  416
+
+1.00
+
+4.00
+
+24.00
+
+ 38.00
+
+75.00
+
+0.00
+
+ 113.00
+
+ 418  417
+
+2.00
+
+3.00
+
+22.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 419  418
+
+1.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 420  419
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 421  420
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 422  421
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 423  422
+
+3.00
+
+2.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 424  423
+
+4.00
+
+4.00
+
+19.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 425  424
+
+2.00
+
+3.00
+
+16.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 426  425
+
+3.00
+
+4.00
+
+16.50
+
+ 30.50
+
+80.00
+
+2.00
+
+ 112.50
+
+ 427  426
+
+1.00
+
+4.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 428  427
+
+3.00
+
+2.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 429  428
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 430  429
+
+2.00
+
+4.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 431  430
+
+3.00
+
+3.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 432  431
+
+3.00
+
+3.00
+
+22.50
+
+ 35.50
+
+75.00
+
+2.00
+
+ 112.50
+
+ 433  432
+
+2.00
+
+1.00
+
+19.50
+
+ 27.50
+
+85.00
+
+0.00
+
+ 112.50
+
+ 434  433
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 14 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 435  434
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257002082
+
+LUCÉLIA RODRIGUES DOS REIS  SOARES
+
+257004887
+
+WELLITON MENDES
+
+257007760
+
+GISELLE PIPPER GARGHETTI
+
+257006560
+
+JOSE FELIPE PEREIRA DO NASCIMENTO
+
+257011465
+
+MARINÊS  LOPES BORGES
+
+257004705
+
+LUCIENE PAMELA  COELHO ROSSETTI
+
+257001485
+
+CASSIA SIMONE  FONSECA FERREIRA
+
+257004302
+
+MARIA APARECIDA  ALVES REIS
+
+257012306
+
+FRANCISCO JOSE GOMES PEREIRA
+
+257012299
+
+JOSIELE  PIREZ DOS SANTOS DUARTE
+
+257009547
+
+JESSICA LUNA  DE CARVALHO
+
+257008512
+
+VANESSA  ALVES DE OLIVEIRA
+
+257003466
+
+EDRIMARA WELTER
+
+257009524
+
+ELIANE FERREIRA DA SILVA  SILVA
+
+257009345
+
+LORAINE FERREIRA DA SILVA
+
+257008521
+
+LOENE SOUZA JULIO
+
+257007818
+
+GLAYSE  DE JESUS GERMANO
+
+257008065
+
+ALESSANDRA ALBURQUERQUE  DA SILVA
+
+257013006
+
+ANA PATRÍCIA  COMIN
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/05/1979
+
+13/10/1994
+
+24/08/1986
+
+07/06/1963
+
+05/06/1980
+
+25/06/1989
+
+25/03/1984
+
+12/10/1987
+
+26/10/1984
+
+17/04/1985
+
+03/02/1993
+
+23/06/1990
+
+11/03/1988
+
+21/11/1972
+
+13/08/1991
+
+11/03/1987
+
+02/07/1992
+
+02/11/1978
+
+17/04/1986
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 4.00
+
+257010112
+
+PAULA THEREZA FREIRE DO NASCIMENTO DANZICOURT
+
+AC
+
+27/09/1983
+
+ 10.00
+
+257009451
+
+MANFREDO PINHEIRO
+
+257003345
+
+CLAUDETE LOPES DE CARVALHO
+
+257006673
+
+JOSEANE  LOPES PEREIRA
+
+257007829
+
+PAULA MARIANA DA SILVA
+
+257012468
+
+DENISE  LOURENÇO PONCIO
+
+257010768
+
+ADALTO   LEONEL KREUSCH TIEGS
+
+257003012
+
+GUILHERME FREITAS DE LIMA HERCOS
+
+257006362
+
+EDMARA DE JESUS SILVA
+
+257005095
+
+JORDANA PAOLA DA SILVA FERNANDES
+
+257005790
+
+LUCIENE DE  MEDEIROS
+
+257003683
+
+IVETE LUDMILA PSCEIDT
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/05/1979
+
+09/11/1984
+
+28/01/1983
+
+06/05/1993
+
+07/03/1997
+
+12/07/1980
+
+06/07/1999
+
+10/03/1982
+
+19/03/1989
+
+20/02/1993
+
+04/07/1962
+
+ 8.00
+
+ 7.00
+
+ 2.00
+
+ 6.00
+
+ 5.00
+
+ 3.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+85.00
+
+0.00
+
+ 112.50
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+85.00
+
+0.00
+
+ 112.50
+
+ 436  435
+
+2.00
+
+4.00
+
+13.50
+
+ 27.50
+
+85.00
+
+0.00
+
+ 112.50
+
+ 437  436
+
+1.00
+
+2.00
+
+22.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 438  437
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 439  438
+
+3.00
+
+3.00
+
+22.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 440  439
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 441  440
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 442  441
+
+3.00
+
+5.00
+
+16.50
+
+ 32.50
+
+80.00
+
+0.00
+
+ 112.50
+
+ 443  442
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+85.00
+
+2.00
+
+ 112.00
+
+ 444  443
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+85.00
+
+2.00
+
+ 112.00
+
+ 445  444
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+85.00
+
+2.00
+
+ 112.00
+
+ 446  445
+
+2.00
+
+1.00
+
+21.00
+
+ 30.00
+
+80.00
+
+2.00
+
+ 112.00
+
+ 447  446
+
+1.00
+
+4.00
+
+18.00
+
+ 30.00
+
+80.00
+
+2.00
+
+ 112.00
+
+ 448  447
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+80.00
+
+2.00
+
+ 112.00
+
+ 449  448
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+80.00
+
+2.00
+
+ 112.00
+
+ 450  449
+
+4.00
+
+3.00
+
+18.00
+
+ 30.00
+
+80.00
+
+2.00
+
+ 112.00
+
+ 451  450
+
+2.00
+
+2.00
+
+24.00
+
+ 35.00
+
+75.00
+
+2.00
+
+ 112.00
+
+ 452  451
+
+3.00
+
+4.00
+
+24.00
+
+ 35.00
+
+75.00
+
+2.00
+
+ 112.00
+
+ 453  452
+
+3.00
+
+1.00
+
+21.00
+
+ 35.00
+
+75.00
+
+2.00
+
+ 112.00
+
+ 454  453
+
+3.00
+
+3.00
+
+21.00
+
+ 35.00
+
+75.00
+
+2.00
+
+ 112.00
+
+ 455  454
+
+2.00
+
+5.00
+
+21.00
+
+ 35.00
+
+75.00
+
+2.00
+
+ 112.00
+
+ 456  455
+
+2.00
+
+2.00
+
+21.00
+
+ 27.00
+
+85.00
+
+0.00
+
+ 112.00
+
+ 457  456
+
+2.00
+
+1.00
+
+18.00
+
+ 27.00
+
+85.00
+
+0.00
+
+ 112.00
+
+ 458  457
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+85.00
+
+0.00
+
+ 112.00
+
+ 459  458
+
+3.00
+
+3.00
+
+18.00
+
+ 27.00
+
+85.00
+
+0.00
+
+ 112.00
+
+ 460  459
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+80.00
+
+0.00
+
+ 112.00
+
+ 461  460
+
+3.00
+
+3.00
+
+18.00
+
+ 32.00
+
+80.00
+
+0.00
+
+ 112.00
+
+ 462  461
+
+3.00
+
+3.00
+
+18.00
+
+ 32.00
+
+80.00
+
+0.00
+
+ 112.00
+
+ 463  462
+
+3.00
+
+4.00
+
+24.00
+
+ 37.00
+
+75.00
+
+0.00
+
+ 112.00
+
+ 464  463
+
+2.00
+
+4.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 465  464
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 15 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 466  465
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257009162
+
+JULIANA PERTILE
+
+257008154
+
+IARA APARECIDA  DEBASTIANI MARTINS
+
+257013154
+
+DINISA  FALCHETTI
+
+257005701
+
+FABIANA FERNANDES
+
+257005225
+
+RAFAELA  MELO DA SILVA
+
+257013315
+
+HINDIANARA KAROLINE BELING
+
+257001355
+
+IRACI ZOTTIS
+
+257008569
+
+SOLANGE DE CAMPOS FIRMINO TERHORST
+
+257010097
+
+GRACIELA MARIA DE OLIVEIRA OLIVEIRA
+
+257010438
+
+ELIANE DE SOUSA SILVA
+
+257002190
+
+ALINE  MARIA DE JESUS
+
+257013754
+
+ALEXSANDRA BRUNA  DE ASSIS CAMPOS
+
+257010548
+
+CARMEN LUCIA DE OLIVEIRA MELO
+
+257007803
+
+TEREZINHA DE FATIMA DA SILVA NASCIMENTO NASCIMENT
+
+AC
+
+257013549
+
+BRUNA  GARCIA RODRIGUES
+
+257005705
+
+DIANA CAMILA DE  SOUZA
+
+257008912
+
+LISIANE FERREIRA DE SOUZA
+
+257003655
+
+ALCIONE  DA SILVA DE ALMEIDA
+
+257013738
+
+QUELLI CRISTINA LEITE DA CRUZ TEIXEIRA
+
+257003664
+
+JÉSSICA  HENRIQUE DE SOUZA FARIAS
+
+257005104
+
+JOSITA  DOS SANTOS FREITAS
+
+257010538
+
+FERNANDA  SANTANA DE JESUS
+
+257001149
+
+DANIELA  PAIVA DIDONI
+
+257003516
+
+SELIANE DA SILVA BARROS
+
+257004432
+
+JEANE FREITAS DE ALMEIDA VIEIRA
+
+257004182
+
+VALERIA LOPES SOARES
+
+257010785
+
+SUELY  PEREIRA DE SOUSA
+
+257011086
+
+MAIARA CRISTINA  GOMES DE OLIVEIRA
+
+257003378
+
+ELISMAR  QUIRINO MACHADO ARAUJO
+
+257011726
+
+LETÍCIA  VERA DE LOYOLA
+
+257006817
+
+AMANDA GARVÃO DE MELO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+14/02/1983
+
+28/04/1973
+
+05/10/1990
+
+30/03/1975
+
+29/07/1993
+
+27/05/1989
+
+09/02/1975
+
+04/05/1982
+
+02/03/1985
+
+03/12/1983
+
+14/12/1989
+
+19/06/1996
+
+21/04/1960
+
+15/04/1966
+
+04/06/1985
+
+02/09/1995
+
+18/06/1987
+
+01/09/1985
+
+21/12/1987
+
+07/09/1997
+
+30/01/1974
+
+27/06/1984
+
+18/06/1992
+
+14/05/1981
+
+01/05/1987
+
+23/04/1986
+
+24/01/1974
+
+18/06/1987
+
+22/10/1986
+
+14/11/1995
+
+21/07/1992
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1.00
+
+3.00
+
+22.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 467  466
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 468  467
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 469  468
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 470  469
+
+1.00
+
+5.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 471  470
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+80.00
+
+2.00
+
+ 111.50
+
+ 472  471
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+75.00
+
+2.00
+
+ 111.50
+
+ 473  472
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+75.00
+
+2.00
+
+ 111.50
+
+ 474  473
+
+3.00
+
+4.00
+
+22.50
+
+ 34.50
+
+75.00
+
+2.00
+
+ 111.50
+
+ 475  474
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+80.00
+
+0.00
+
+ 111.50
+
+ 476  475
+
+4.00
+
+2.00
+
+19.50
+
+ 31.50
+
+80.00
+
+0.00
+
+ 111.50
+
+ 477  476
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 478  477
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 479  478
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 480  479
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 481  480
+
+1.00
+
+5.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 482  481
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 483  482
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 484  483
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 485  484
+
+2.00
+
+5.00
+
+15.00
+
+ 29.00
+
+80.00
+
+2.00
+
+ 111.00
+
+ 486  485
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+75.00
+
+2.00
+
+ 111.00
+
+ 487  486
+
+4.00
+
+3.00
+
+21.00
+
+ 34.00
+
+75.00
+
+2.00
+
+ 111.00
+
+ 488  487
+
+2.00
+
+4.00
+
+27.00
+
+ 39.00
+
+70.00
+
+2.00
+
+ 111.00
+
+ 489  488
+
+3.00
+
+5.00
+
+24.00
+
+ 39.00
+
+70.00
+
+2.00
+
+ 111.00
+
+ 490  489
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+85.00
+
+0.00
+
+ 111.00
+
+ 491  490
+
+1.00
+
+3.00
+
+21.00
+
+ 31.00
+
+80.00
+
+0.00
+
+ 111.00
+
+ 492  491
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+80.00
+
+0.00
+
+ 111.00
+
+ 493  492
+
+2.00
+
+4.00
+
+21.00
+
+ 31.00
+
+80.00
+
+0.00
+
+ 111.00
+
+ 494  493
+
+3.00
+
+2.00
+
+24.00
+
+ 36.00
+
+75.00
+
+0.00
+
+ 111.00
+
+ 495  494
+
+1.00
+
+3.00
+
+19.50
+
+ 28.50
+
+80.00
+
+2.00
+
+ 110.50
+
+ 496  495
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 16 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 497  496
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257013372
+
+MARIA DA CONCEIÇÃO PEREIRA
+
+257006019
+
+JOSELIA DE MATOS VIEIRA
+
+257007700
+
+JANAINA  DE SOUZA PINTO
+
+257006897
+
+LIGIANE  FERMIANO MARIN
+
+257010325
+
+ANA  CAROLINA LIMA BENEVIDES SANTOS
+
+257012221
+
+MARIA FLORIZETE DA SILVA
+
+257001120
+
+TATIANE ELUISA  SCHWINN NEIVERTH
+
+257002163
+
+CRISTIANE  DE PAULA
+
+257011551
+
+MARIA JOSÉ   DA SILVA
+
+257001030
+
+FERNANDA AMORIM DE OLIVEIRA
+
+257009903
+
+TATIANE  RODRIGUES DE SOUZA
+
+257007807
+
+LEILA APARECIDA BISPO
+
+257006458
+
+NEUILTON  MESSIAS BEZERRA JUNIOR
+
+257009439
+
+MARILEI FÁTIMA  MOREIRA
+
+257003884
+
+LUANA CRISTHIAN  ALVES DE LIMA
+
+257007439
+
+LUCILENE  GUEDES DA SILVA
+
+257006404
+
+KELLY INES HEBERLE
+
+257008176
+
+ANDRIELY FERREIRA FERRAZ
+
+257008745
+
+EUDILANE CRUZ COSTA CARVALHO
+
+257010686
+
+GILZA MARIA DOS SANTOS
+
+257010095
+
+GENIFER MONTEIRO  DE MELO
+
+257004404
+
+KATIUSCIA DOS PASSOS MARTINS
+
+257008896
+
+LETICIA  JURKOSKI TEIXEIRA
+
+257008013
+
+NELSINO CELESTINO DA SILVA
+
+257001342
+
+JULIANA DE OLIVEIRA SILVA DE ALMEIDA
+
+257010221
+
+DAYANNE POLYANNA MORANTI
+
+257002112
+
+SARA RABELO DA SILVA
+
+257012444
+
+NAYARA  RODRIGUES MADRUGA
+
+257006618
+
+EVERSON ANDRE PEREIRA SCHUTZE SCHUTZE
+
+257008476
+
+MARIA JUSTINA   ARRUDA E ARRUDA
+
+257002416
+
+MARIA DO SOCORRO  DA SILVA TENÓRIO DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+01/12/1972
+
+13/09/1967
+
+28/07/1997
+
+06/12/1992
+
+26/04/1995
+
+19/11/1970
+
+04/04/1981
+
+29/10/1983
+
+20/07/1974
+
+10/02/1986
+
+27/08/1981
+
+13/05/1982
+
+17/09/2002
+
+04/01/1986
+
+28/03/1993
+
+26/08/1988
+
+21/01/1984
+
+13/04/1999
+
+05/11/1990
+
+29/04/1972
+
+17/06/1985
+
+11/01/1979
+
+11/08/1996
+
+19/05/1969
+
+25/08/1995
+
+18/07/1984
+
+09/11/1988
+
+16/03/1993
+
+12/03/1984
+
+09/03/1971
+
+11/03/1980
+
+ 5.00
+
+ 3.00
+
+ 8.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+80.00
+
+2.00
+
+ 110.50
+
+2.00
+
+4.00
+
+19.50
+
+ 28.50
+
+80.00
+
+2.00
+
+ 110.50
+
+ 498  497
+
+2.00
+
+2.00
+
+16.50
+
+ 28.50
+
+80.00
+
+2.00
+
+ 110.50
+
+ 499  498
+
+3.00
+
+4.00
+
+16.50
+
+ 28.50
+
+80.00
+
+2.00
+
+ 110.50
+
+ 500  499
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 501  500
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 502  501
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 503  502
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 504  503
+
+3.00
+
+3.00
+
+22.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 505  504
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 506  505
+
+4.00
+
+4.00
+
+19.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 507  506
+
+4.00
+
+4.00
+
+19.50
+
+ 33.50
+
+75.00
+
+2.00
+
+ 110.50
+
+ 508  507
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+85.00
+
+0.00
+
+ 110.50
+
+ 509  508
+
+3.00
+
+3.00
+
+16.50
+
+ 25.50
+
+85.00
+
+0.00
+
+ 110.50
+
+ 510  509
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+85.00
+
+0.00
+
+ 110.50
+
+ 511  510
+
+3.00
+
+2.00
+
+13.50
+
+ 25.50
+
+85.00
+
+0.00
+
+ 110.50
+
+ 512  511
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+0.00
+
+ 110.50
+
+ 513  512
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+80.00
+
+0.00
+
+ 110.50
+
+ 514  513
+
+4.00
+
+2.00
+
+19.50
+
+ 30.50
+
+80.00
+
+0.00
+
+ 110.50
+
+ 515  514
+
+3.00
+
+4.00
+
+16.50
+
+ 30.50
+
+80.00
+
+0.00
+
+ 110.50
+
+ 516  515
+
+4.00
+
+3.00
+
+16.50
+
+ 30.50
+
+80.00
+
+0.00
+
+ 110.50
+
+ 517  516
+
+2.00
+
+1.00
+
+21.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 518  517
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 519  518
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 520  519
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 521  520
+
+3.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 522  521
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 523  522
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 524  523
+
+2.00
+
+5.00
+
+18.00
+
+ 28.00
+
+80.00
+
+2.00
+
+ 110.00
+
+ 525  524
+
+1.00
+
+2.00
+
+24.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+ 526  525
+
+2.00
+
+3.00
+
+24.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+ 527  526
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 17 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 528  527
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257009405
+
+LUANA  TEIXEIRA ALVES
+
+257000436
+
+TAMIRYS EMANUELLE  BARBOSA DA CUNHA
+
+257003155
+
+LUZIA RIBEIRO DA SILVA MONTEIRO
+
+257006934
+
+KEYLLA SUELLEN DO NASCIMENTO  DE ALMEIDA
+
+257010031
+
+JURCILENE APARECIDA DA SILVA
+
+257006620
+
+LAURA DA SILVA AUGUSTO
+
+257003051
+
+VALDETE  BRASIL DA SILVA
+
+257000638
+
+EVA MARQUES
+
+257004763
+
+MANOEL DA VERA CRUZ GOMES NETO
+
+257006959
+
+KATHIERE BOTH DE ALMEIDA
+
+257003811
+
+TAMIRES CAVALCANTE DA SILVA ANDRADE
+
+257012287
+
+SILMÁRIA FERREIRA SANTANA
+
+257007027
+
+EMANOELLY  DE FATIMA DE SOUZA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+24/10/1987
+
+09/10/1987
+
+19/12/1971
+
+16/04/1985
+
+23/10/1985
+
+02/07/1981
+
+27/07/1974
+
+03/08/1993
+
+16/10/1996
+
+03/01/1986
+
+04/08/1993
+
+26/08/1985
+
+19/12/1996
+
+257011328
+
+ANNA KAROLINA  RAMALHO MARGATTO
+
+PCD
+
+01/04/1198
+
+257007971
+
+JESSICA KEROLEM GARCIA BRAGANCA
+
+257006925
+
+PABOLA FICAGNA
+
+257013640
+
+QUELEN  REZENDE BARBOSA SILVA
+
+257013136
+
+ARILCILENE  LEMES DE ALMEIDA
+
+257003367
+
+MARIA PATRÍCIA SOARES  DOS SANTOS
+
+257009817
+
+ADRIANA  ANDRESSA SILVA DE OLIVEIRA QUADROS
+
+257009400
+
+BEATRIZ  BEKER DA CRUZ
+
+257004771
+
+TAYNA  DA SILVA FERREIRA
+
+257006409
+
+CRISTIANE  BARBOSA DOS SANTOS
+
+257011774
+
+VALDIRENE  DA HORA BORGES
+
+257003482
+
+TAINARA  CAMILO DE ARRUDA
+
+257004649
+
+VANESSA  LUIZ DE MELO
+
+257003446
+
+DEILIANE  SANTOS LIMA
+
+257005419
+
+MIRIAM LIMA DE LIRA COSTA
+
+257008607
+
+CAMILA RODRIGUES
+
+257008608
+
+KARINE HOFFMANN FERREIRA
+
+257008111
+
+RUBIA  DA COSTA E SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/06/1994
+
+30/01/1993
+
+09/05/1980
+
+17/06/1985
+
+02/12/1986
+
+07/07/1994
+
+17/12/1991
+
+08/09/1994
+
+02/03/1984
+
+31/07/1980
+
+16/11/1995
+
+04/06/1990
+
+08/04/1993
+
+14/04/1978
+
+22/08/1997
+
+24/11/1996
+
+14/01/1983
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 3.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+24.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+1.00
+
+4.00
+
+21.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+ 529  528
+
+2.00
+
+4.00
+
+21.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+ 530  529
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+75.00
+
+2.00
+
+ 110.00
+
+ 531  530
+
+3.00
+
+4.00
+
+27.00
+
+ 38.00
+
+70.00
+
+2.00
+
+ 110.00
+
+ 532  531
+
+5.00
+
+3.00
+
+24.00
+
+ 38.00
+
+70.00
+
+2.00
+
+ 110.00
+
+ 533  532
+
+5.00
+
+4.00
+
+21.00
+
+ 38.00
+
+70.00
+
+2.00
+
+ 110.00
+
+ 534  533
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+85.00
+
+0.00
+
+ 110.00
+
+ 535  534
+
+1.00
+
+2.00
+
+21.00
+
+ 30.00
+
+80.00
+
+0.00
+
+ 110.00
+
+ 536  535
+
+3.00
+
+3.00
+
+21.00
+
+ 30.00
+
+80.00
+
+0.00
+
+ 110.00
+
+ 537  536
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+80.00
+
+0.00
+
+ 110.00
+
+ 538  537
+
+3.00
+
+5.00
+
+15.00
+
+ 30.00
+
+80.00
+
+0.00
+
+ 110.00
+
+ 539  538
+
+2.00
+
+3.00
+
+24.00
+
+ 35.00
+
+75.00
+
+0.00
+
+ 110.00
+
+ 540  539
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+1.00
+
+2.00
+
+22.50
+
+ 32.50
+
+75.00
+
+2.00
+
+ 109.50
+
+ 541
+
+ 2
+
+APROVADO
+
+1.00
+
+2.00
+
+19.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 542  540
+
+2.00
+
+1.00
+
+19.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 543  541
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 544  542
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 545  543
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 546  544
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 547  545
+
+4.00
+
+1.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 548  546
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 549  547
+
+4.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 550  548
+
+3.00
+
+4.00
+
+13.50
+
+ 27.50
+
+80.00
+
+2.00
+
+ 109.50
+
+ 551  549
+
+1.00
+
+2.00
+
+22.50
+
+ 32.50
+
+75.00
+
+2.00
+
+ 109.50
+
+ 552  550
+
+1.00
+
+3.00
+
+19.50
+
+ 32.50
+
+75.00
+
+2.00
+
+ 109.50
+
+ 553  551
+
+4.00
+
+2.00
+
+19.50
+
+ 32.50
+
+75.00
+
+2.00
+
+ 109.50
+
+ 554  552
+
+4.00
+
+5.00
+
+16.50
+
+ 32.50
+
+75.00
+
+2.00
+
+ 109.50
+
+ 555  553
+
+1.00
+
+1.00
+
+22.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 556  554
+
+2.00
+
+1.00
+
+19.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 557  555
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 558  556
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 18 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 559  557
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001591
+
+ROSANGELA APARECIDA  CARDOSO
+
+257005641
+
+ANA CELIA VIEIRA DOS SANTOS
+
+257009339
+
+MARISVANIA OLIVEIRA SILVA
+
+257002783
+
+LUNA LAINE  FONTES FERREIRA SOUZA
+
+257005855
+
+JESSICA IRACI  RODRIGUES RIBAS
+
+257003028
+
+IVANILDA  FREIRE DE ALMEIDA SILVA
+
+257003887
+
+CRISLAINE  DOS SANTOS COSTA SOARES
+
+257004102
+
+ALINE CASSIA  MAZUTTI MARCILIO
+
+257005694
+
+VIVIAN  GONÇALVES DE SOUZA COSTA
+
+257007652
+
+CÁSSIA ADRIANA  PENHA SANTOS
+
+257008807
+
+ALINE  SANTOS DE LIMA
+
+257003503
+
+EDILEIA FATIMA  DE PINHO
+
+257006574
+
+LEUCIMAR  GALVÃO SOUSA
+
+257008398
+
+REGIANE CÁSSIA  PEREIRA CASTILHEIRO
+
+257000061
+
+GILMAR SANTANA NEVES
+
+257011289
+
+DAIANA RUBIA OLIVEIRA DE ALMEIDA
+
+257010136
+
+PRISCILA  COSTA OLIVEIRA DE ALMEIDA
+
+257001991
+
+MICHELY APARECIDA DA SILVA DELUQUI
+
+257005582
+
+JORGE ALVES FERNANDES FERNANDES
+
+257009758
+
+VANESSA LANHI
+
+257001182
+
+JESSICA CAUANE DA PATAT
+
+257003227
+
+ADRIANA KELLY BANDEIRA DE ARAUJO
+
+257009980
+
+ANA CRISTINA  CAVALCANTE SOUSA
+
+257012094
+
+TATIANE SILVA DO CARMO SILVA DO CARMO
+
+257012487
+
+BEATRIZ APARECIDA GROTH RODRIGUES
+
+257000826
+
+VERIDIANA  DE ARAÚJO SOBRINHO
+
+257001273
+
+IVANIA JUVINA DE OLIVEIRA  MACEDO
+
+257011976
+
+ANA LUCIA  DE SOUZA
+
+257007883
+
+EDNA ADRIANA  DA SILVA
+
+257005935
+
+JAIRO DOS SANTOS NUNES
+
+257006580
+
+ALINE GRACIELA  PEREIRA SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+13/03/1986
+
+27/09/1982
+
+18/05/1990
+
+20/08/1991
+
+02/08/1991
+
+22/06/1972
+
+04/09/1988
+
+27/07/1993
+
+12/03/1985
+
+30/12/1988
+
+17/03/1983
+
+27/12/1987
+
+10/05/1979
+
+20/09/1985
+
+17/09/1984
+
+15/11/1989
+
+28/02/1985
+
+19/10/1984
+
+22/09/1974
+
+28/07/1987
+
+28/08/1990
+
+31/12/1987
+
+14/12/1987
+
+23/01/1985
+
+29/09/1985
+
+01/01/1990
+
+13/10/1983
+
+31/12/1981
+
+22/09/1980
+
+08/01/1994
+
+04/08/1980
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+3.00
+
+1.00
+
+19.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 560  558
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 561  559
+
+2.00
+
+4.00
+
+16.50
+
+ 29.50
+
+80.00
+
+0.00
+
+ 109.50
+
+ 562  560
+
+1.00
+
+3.00
+
+22.50
+
+ 34.50
+
+75.00
+
+0.00
+
+ 109.50
+
+ 563  561
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+75.00
+
+0.00
+
+ 109.50
+
+ 564  562
+
+3.00
+
+3.00
+
+22.50
+
+ 34.50
+
+75.00
+
+0.00
+
+ 109.50
+
+ 565  563
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 566  564
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 567  565
+
+1.00
+
+4.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 568  566
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 569  567
+
+2.00
+
+4.00
+
+18.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 570  568
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 571  569
+
+3.00
+
+2.00
+
+15.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 572  570
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 573  571
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 574  572
+
+3.00
+
+4.00
+
+12.00
+
+ 27.00
+
+80.00
+
+2.00
+
+ 109.00
+
+ 575  573
+
+3.00
+
+2.00
+
+21.00
+
+ 32.00
+
+75.00
+
+2.00
+
+ 109.00
+
+ 576  574
+
+2.00
+
+4.00
+
+18.00
+
+ 32.00
+
+75.00
+
+2.00
+
+ 109.00
+
+ 577  575
+
+4.00
+
+2.00
+
+18.00
+
+ 32.00
+
+75.00
+
+2.00
+
+ 109.00
+
+ 578  576
+
+3.00
+
+5.00
+
+18.00
+
+ 32.00
+
+75.00
+
+2.00
+
+ 109.00
+
+ 579  577
+
+4.00
+
+2.00
+
+24.00
+
+ 37.00
+
+70.00
+
+2.00
+
+ 109.00
+
+ 580  578
+
+3.00
+
+2.00
+
+21.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 581  579
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 582  580
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 583  581
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 584  582
+
+1.00
+
+5.00
+
+18.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 585  583
+
+4.00
+
+2.00
+
+18.00
+
+ 29.00
+
+80.00
+
+0.00
+
+ 109.00
+
+ 586  584
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+75.00
+
+0.00
+
+ 109.00
+
+ 587  585
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+75.00
+
+0.00
+
+ 109.00
+
+ 588  586
+
+4.00
+
+3.00
+
+21.00
+
+ 34.00
+
+75.00
+
+0.00
+
+ 109.00
+
+ 589  587
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 19 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 590  588
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257012372
+
+PAULA KAROLAYNNE JOCASTA ALVES BORGES
+
+257009157
+
+MARLISE  CERATTI SCHWAB
+
+257001925
+
+LUSANY  DA SILVA BRAGA
+
+257006870
+
+PATRICIA  ALVES LORIN
+
+257008246
+
+CARMEN CRISTINA FREITAS  COSTA LIMA
+
+257007987
+
+GLEICE QUELE LUCCHETTI
+
+257002471
+
+YOLANDA  TRINDADE AZAMBUJA
+
+257004263
+
+ALZIRA REIS ANDRADE
+
+257006545
+
+CLADIANE  BUBLITZ
+
+257011807
+
+ELUISA ROMANCINI
+
+257004215
+
+JULIANA  JUSTI RODRIGUES
+
+257007097
+
+VERA GLEICIELE RIBEIRO SANTIAGO
+
+257006419
+
+EDILMA  PEDRINA DAMACENO
+
+257003307
+
+GREIZIELLY NICACIO DA SILVA
+
+257007817
+
+ALENICE GOMES CLARINDO COELHO
+
+257001453
+
+THAIS KAWANY ARAÚJO ALVES
+
+257008328
+
+CLAUDETE REX MORLIN
+
+257006390
+
+CRISTINA  HENRIQUE SIMÃO
+
+257001403
+
+ELAINE  BARBOSA SILVA
+
+257007493
+
+ADRIANA DE MORAES
+
+257001535
+
+GLEICIVANE CARDOSO
+
+257010797
+
+EDNA REGINA MARCOSKI SILVA
+
+257010353
+
+JOYCE  SEAWRIGHT ROWE
+
+257012053
+
+JULIANA SILVA
+
+257008288
+
+EVA SIMONE  SILVA DOS SANTOS
+
+257003818
+
+SAVIANE SILVA DE ALMEIDA
+
+257002763
+
+ANA  TOME RODRIGUES
+
+257013306
+
+ALEQUIS  FERNANDES DE BARROS
+
+257005386
+
+ILMA  MARTINS
+
+257009805
+
+DEBORA  LEITE DA SILVA
+
+257008175
+
+VANIA APARECIDA SOUZA XAVIER
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+02/06/1997
+
+04/03/1982
+
+21/07/1987
+
+18/01/1989
+
+12/07/1993
+
+17/07/1983
+
+27/05/1973
+
+02/06/1974
+
+15/01/1984
+
+26/03/1982
+
+10/05/1985
+
+05/04/1986
+
+29/06/1980
+
+20/07/1987
+
+27/06/1982
+
+27/05/1999
+
+01/12/1977
+
+30/04/1985
+
+21/02/1997
+
+17/01/1980
+
+13/03/1989
+
+15/01/1963
+
+09/05/1982
+
+23/04/1978
+
+25/08/1977
+
+25/01/1995
+
+12/08/1986
+
+11/08/1982
+
+06/04/1972
+
+02/01/1989
+
+11/06/1969
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 8.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+4.00
+
+18.00
+
+ 34.00
+
+75.00
+
+0.00
+
+ 109.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 591  589
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 592  590
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 593  591
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 594  592
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 595  593
+
+3.00
+
+4.00
+
+16.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 596  594
+
+2.00
+
+5.00
+
+13.50
+
+ 26.50
+
+80.00
+
+2.00
+
+ 108.50
+
+ 597  595
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+75.00
+
+2.00
+
+ 108.50
+
+ 598  596
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+75.00
+
+2.00
+
+ 108.50
+
+ 599  597
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+75.00
+
+2.00
+
+ 108.50
+
+ 600  598
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+70.00
+
+2.00
+
+ 108.50
+
+ 601  599
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+70.00
+
+2.00
+
+ 108.50
+
+ 602  600
+
+2.00
+
+1.00
+
+19.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 603  601
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 604  602
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 605  603
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 606  604
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 607  605
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 608  606
+
+3.00
+
+2.00
+
+16.50
+
+ 28.50
+
+80.00
+
+0.00
+
+ 108.50
+
+ 609  607
+
+3.00
+
+4.00
+
+22.50
+
+ 33.50
+
+75.00
+
+0.00
+
+ 108.50
+
+ 610  608
+
+4.00
+
+3.00
+
+19.50
+
+ 33.50
+
+75.00
+
+0.00
+
+ 108.50
+
+ 611  609
+
+2.00
+
+3.00
+
+25.50
+
+ 38.50
+
+70.00
+
+0.00
+
+ 108.50
+
+ 612  610
+
+3.00
+
+1.00
+
+18.00
+
+ 26.00
+
+80.00
+
+2.00
+
+ 108.00
+
+ 613  611
+
+2.00
+
+3.00
+
+18.00
+
+ 26.00
+
+80.00
+
+2.00
+
+ 108.00
+
+ 614  612
+
+2.00
+
+3.00
+
+18.00
+
+ 26.00
+
+80.00
+
+2.00
+
+ 108.00
+
+ 615  613
+
+1.00
+
+2.00
+
+15.00
+
+ 26.00
+
+80.00
+
+2.00
+
+ 108.00
+
+ 616  614
+
+2.00
+
+1.00
+
+21.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 617  615
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 618  616
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 619  617
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 620  618
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 20 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 621  619
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257007809
+
+LUCIMAR  PADILHA DE MORAES
+
+257001058
+
+GIZELLE  CARDOSO
+
+257008027
+
+CAMILA  MARQUES NEVES
+
+257003042
+
+JOSSIELI WEITBRECHT
+
+257005274
+
+MICHELLE BARBOSA DA SILVA DOS SANTOS
+
+257004677
+
+VIVIANE RAFAELA  TEIXEIRA
+
+257013383
+
+JOCASTA MARIA SCANDIUSSI
+
+257003471
+
+GISLAINE ALVES DA SILVA ALVES DA SILVA
+
+257003553
+
+ECILDA MARTA CHAVES NOGUEIRA  NOGUEIRA
+
+257013104
+
+VALDIRENE  ROMUALDO DA SILVA SOUZA
+
+257010130
+
+MARLY  FERREIRA DA SILVA
+
+257011481
+
+KARINA CELINE  LOPES BIAZOTO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257006141
+
+ROZENIL GONCALVES DE ARAUJO GONÇALVES DE ARAUJO
+
+AC
+
+257003847
+
+CLAUDIA  REGINA GOMES DE SOUZA
+
+257009997
+
+KAMILA DA SILVA SANTOS
+
+257007208
+
+DELCINA  FIDENCIO MARTINS
+
+257008540
+
+SUELLEN APARECIDA  VIANA RIBEIRO
+
+257007875
+
+NELI HOFFMANN
+
+257000329
+
+FERNANDA  PANTOJA DOS SANTOS
+
+257013669
+
+VANESSA ALESSANDRA  COPATTI
+
+257005515
+
+FERNANDA EDWIGES DE ALMEIDA
+
+257008292
+
+WALESKA KAROLINY  FARIAS DE LIMA
+
+257005253
+
+ANA PAULA  DE SOUZA
+
+257009943
+
+ANI GRACIELE GONCALVES DA CRUZ SANTOS
+
+257005980
+
+REGIANE LEITE MURJI
+
+257004172
+
+ALCIONE  DELIBERALLI
+
+257007313
+
+ANDREZA APARECIDA BERTACINI BERTACINI
+
+257001788
+
+RAIANE  DA SILVA PLÁCIDO
+
+257009899
+
+JOSÉ  NILVAMAR SILVA DE SOUZA
+
+257011675
+
+ANDRIELY  IMIDIO VIEIRA
+
+257010541
+
+IDALINA MONTEIRO MARCOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+06/12/1978
+
+07/07/1983
+
+19/06/1995
+
+26/06/1991
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+23/01/1992
+
+ 10.00
+
+10/05/1996
+
+10/10/1987
+
+08/11/1986
+
+08/06/1987
+
+25/02/1985
+
+23/05/1978
+
+22/06/1997
+
+12/02/1969
+
+29/08/1972
+
+05/06/1993
+
+26/03/1979
+
+13/05/1985
+
+04/11/1983
+
+25/10/1990
+
+15/05/1995
+
+17/11/1994
+
+05/06/1998
+
+30/05/1988
+
+06/07/1991
+
+04/01/1984
+
+01/02/1983
+
+04/06/1984
+
+07/02/1989
+
+24/11/1984
+
+07/09/1992
+
+12/10/1967
+
+ 6.00
+
+ 2.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 5.00
+
+ 4.00
+
+ 5.00
+
+ 5.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 622  620
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 623  621
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 624  622
+
+3.00
+
+3.00
+
+15.00
+
+ 31.00
+
+75.00
+
+2.00
+
+ 108.00
+
+ 625  623
+
+4.00
+
+2.00
+
+24.00
+
+ 36.00
+
+70.00
+
+2.00
+
+ 108.00
+
+ 626  624
+
+2.00
+
+3.00
+
+21.00
+
+ 28.00
+
+80.00
+
+0.00
+
+ 108.00
+
+ 627  625
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+0.00
+
+ 108.00
+
+ 628  626
+
+3.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+0.00
+
+ 108.00
+
+ 629  627
+
+4.00
+
+2.00
+
+18.00
+
+ 28.00
+
+80.00
+
+0.00
+
+ 108.00
+
+ 630  628
+
+3.00
+
+2.00
+
+15.00
+
+ 28.00
+
+80.00
+
+0.00
+
+ 108.00
+
+ 631  629
+
+4.00
+
+4.00
+
+24.00
+
+ 38.00
+
+70.00
+
+0.00
+
+ 108.00
+
+ 632  630
+
+1.00
+
+1.00
+
+16.50
+
+ 25.50
+
+80.00
+
+2.00
+
+ 107.50
+
+ 633  631
+
+1.00
+
+1.00
+
+16.50
+
+ 25.50
+
+80.00
+
+2.00
+
+ 107.50
+
+ 634  632
+
+3.00
+
+3.00
+
+13.50
+
+ 25.50
+
+80.00
+
+2.00
+
+ 107.50
+
+ 635  633
+
+3.00
+
+4.00
+
+16.50
+
+ 30.50
+
+75.00
+
+2.00
+
+ 107.50
+
+ 636  634
+
+2.00
+
+3.00
+
+22.50
+
+ 35.50
+
+70.00
+
+2.00
+
+ 107.50
+
+ 637  635
+
+3.00
+
+4.00
+
+25.50
+
+ 40.50
+
+65.00
+
+2.00
+
+ 107.50
+
+ 638  636
+
+2.00
+
+1.00
+
+19.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+ 639  637
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+ 640  638
+
+3.00
+
+3.00
+
+16.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+ 641  639
+
+4.00
+
+2.00
+
+16.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+ 642  640
+
+3.00
+
+2.00
+
+13.50
+
+ 27.50
+
+80.00
+
+0.00
+
+ 107.50
+
+ 643  641
+
+4.00
+
+2.00
+
+19.50
+
+ 32.50
+
+75.00
+
+0.00
+
+ 107.50
+
+ 644  642
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+80.00
+
+2.00
+
+ 107.00
+
+ 645  643
+
+3.00
+
+4.00
+
+12.00
+
+ 25.00
+
+80.00
+
+2.00
+
+ 107.00
+
+ 646  644
+
+2.00
+
+1.00
+
+21.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 647  645
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 648  646
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 649  647
+
+2.00
+
+3.00
+
+21.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 650  648
+
+2.00
+
+2.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 651  649
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 21 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257004807
+
+PATRICIA DE FATIMA TOME
+
+257005832
+
+VANESA  CHAVES DE SANTANA SILVA
+
+257010524
+
+LUCIANA RODRIGUES DA SILVA  ALBACETTE
+
+257008835
+
+DAIANI CRISTINA  KARCZMARSKI DA SILVA
+
+257004954
+
+GISLAINE  PIZZARRO DE MORAES
+
+257008931
+
+ALICE BRITO DE SOUZA
+
+257006060
+
+ANGELICA  CARNEIRO DE CARVALHO
+
+257001085
+
+LEIDE ANE  DE JESUS LIMA
+
+257009223
+
+BETHANIA FREITAS MAMEDE
+
+257005737
+
+ALANA  MIKAELA SANTOS RODRIGUES
+
+257002722
+
+CLAUDIA  DA SILVA MENDES
+
+257011733
+
+LILIAN REJANE  DA MOTA SILVA
+
+257001210
+
+KELLI  MARQUES DOS SANTOS SILVA
+
+257007333
+
+FERNANDA  FERREIRA MARTINS
+
+257003765
+
+WELLISON  SANCHES CAMPOS PINTO
+
+257009601
+
+VAGNER VINICIUS DOS REIS  FIGUEREDO
+
+257004591
+
+MONICA FERREIRA DA SILVA
+
+257006427
+
+NEIDE LANFREDI
+
+257006441
+
+ELIETI  GUILHERMETTI KRUGER
+
+257001157
+
+NICOLLE KENNYA  VIEIRA FERRO
+
+257006414
+
+LUCIENE   PEREIRA DA SILVA
+
+257008556
+
+THAIS  CORREIA CARVALHO
+
+257003555
+
+MONICA MARIA  DA SILVA
+
+257013497
+
+SANDRA   FERREIRA DE ALMEIDA
+
+257010890
+
+EDILENE   FERNANDA   GOMES DE MATOS
+
+257012691
+
+IVONE  HENRIQUE SOARES
+
+257010870
+
+ROSEMEIRE  DA SILVA BEZERRA
+
+257009419
+
+CARLOS VICTOR  SANTOS RODRIGUES
+
+257010802
+
+ROSEMARI  DA SILVA LIMA
+
+257000663
+
+VALDIRENE EBERHARDT
+
+257012617
+
+TÂNIA  LOTICI
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 652  650
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/02/1986
+
+19/02/1993
+
+02/10/1974
+
+05/01/1990
+
+19/08/1976
+
+05/06/1983
+
+24/03/1991
+
+18/11/1986
+
+22/01/1979
+
+06/09/1995
+
+29/03/1974
+
+11/01/1984
+
+15/02/1993
+
+11/02/1988
+
+13/11/1991
+
+16/01/1992
+
+11/03/1989
+
+13/01/1969
+
+15/02/1967
+
+23/08/1991
+
+15/02/1982
+
+15/02/1993
+
+08/03/1980
+
+05/09/1979
+
+03/05/1989
+
+02/11/1977
+
+12/07/1987
+
+03/11/1998
+
+15/11/1967
+
+24/05/1977
+
+23/09/1988
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 8.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 653  651
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 654  652
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+2.00
+
+ 107.00
+
+ 655  653
+
+1.00
+
+4.00
+
+24.00
+
+ 35.00
+
+70.00
+
+2.00
+
+ 107.00
+
+ 656  654
+
+1.00
+
+4.00
+
+24.00
+
+ 35.00
+
+70.00
+
+2.00
+
+ 107.00
+
+ 657  655
+
+3.00
+
+3.00
+
+24.00
+
+ 35.00
+
+70.00
+
+2.00
+
+ 107.00
+
+ 658  656
+
+3.00
+
+5.00
+
+24.00
+
+ 40.00
+
+65.00
+
+2.00
+
+ 107.00
+
+ 659  657
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 660  658
+
+3.00
+
+1.00
+
+18.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 661  659
+
+3.00
+
+3.00
+
+18.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 662  660
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 663  661
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 664  662
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 665  663
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 666  664
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+80.00
+
+0.00
+
+ 107.00
+
+ 667  665
+
+2.00
+
+2.00
+
+24.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 668  666
+
+2.00
+
+2.00
+
+21.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 669  667
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 670  668
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 671  669
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 672  670
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 673  671
+
+3.00
+
+4.00
+
+18.00
+
+ 32.00
+
+75.00
+
+0.00
+
+ 107.00
+
+ 674  672
+
+3.00
+
+2.00
+
+24.00
+
+ 37.00
+
+70.00
+
+0.00
+
+ 107.00
+
+ 675  673
+
+2.00
+
+2.00
+
+22.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 676  674
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 677  675
+
+1.00
+
+4.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 678  676
+
+4.00
+
+1.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 679  677
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 680  678
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 681  679
+
+3.00
+
+3.00
+
+16.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 682  680
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 22 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 683  681
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009707
+
+ANA CRISTINA PEREIRA BARBOSA DE ARRUDA GARCIA
+
+257010821
+
+PATRICIA  RONKOSKI
+
+257007907
+
+ANA CAROLINA  DE ARAUJO BESERRA
+
+257007813
+
+IDERLENE FURTADO
+
+257009067
+
+KARLA DA SILVA BARBOSA FERREIRA GOMES
+
+257002851
+
+EUZIKELLI  CARVALHO DOS SANTOS
+
+257009860
+
+RAÍCE  DE JESUS SENA
+
+257002904
+
+DILVA  SILVA
+
+257000720
+
+ROSANGELA  DE OLIVEIRA ROCHA
+
+257006528
+
+CAMILA DA COSTA SILVA
+
+257005917
+
+ADRIANA SANTOS DE ANDRADE
+
+257010275
+
+TEREZINHA NUNES BARBOSA
+
+257013180
+
+JÉZICA  ALVES LUCAS
+
+257004267
+
+MARCIANA SANTOS DA COSTA
+
+257004166
+
+QUELI  NERIS AMBRÓZIO
+
+257006480
+
+CRISTIANE APARECIDA DUARTE MENDES
+
+257010839
+
+JOSIANE  DOS SANTOS REIS CHAVES
+
+257003362
+
+WYNDIANARA SANGALETI DOS SANTOS
+
+257007259
+
+NETANIA DE SALES
+
+257008971
+
+JULIANA FREIXO ALVES
+
+257011108
+
+ADRIANA  DA SILVA PERES
+
+257003930
+
+ALZERINA DA SILVA FERREIRA AGUIAR ALZERINA
+
+257009627
+
+EDINEIA MARIANA  BRESSANIM
+
+257008346
+
+LUZIANE FANINI ATAIDES BERTOLETI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257003579
+
+AC
+ANTONIA VASCONCELOS MEDEIRO MORAES  VASCONCELOS
+
+257007227
+
+FACIONE BORGES
+
+257010780
+
+CARLOS  SILVA DE PAULA
+
+257007220
+
+ANA PAULA  FERREIRA
+
+257008769
+
+PATRICIA  RODRIGUES SILVA
+
+257008880
+
+NALDEIR SILVA SANTOS OLIVEIRA
+
+257008174
+
+NELDA CRISTINA MARQUES TEIXEIRA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+03/08/1977
+
+23/02/1995
+
+22/05/1994
+
+05/04/1973
+
+19/07/1984
+
+12/11/1986
+
+18/04/1991
+
+26/04/1979
+
+22/08/1977
+
+11/11/1994
+
+11/12/1979
+
+26/12/1985
+
+19/07/1997
+
+13/01/1981
+
+29/04/1986
+
+14/12/1982
+
+06/03/1988
+
+18/10/1995
+
+27/06/1977
+
+09/07/1985
+
+27/05/1989
+
+08/11/1954
+
+25/07/1990
+
+31/08/1986
+
+14/06/1989
+
+22/07/1966
+
+04/06/1982
+
+17/06/1984
+
+17/02/1995
+
+22/12/1982
+
+01/05/1976
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+16.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+4.00
+
+3.00
+
+16.50
+
+ 29.50
+
+75.00
+
+2.00
+
+ 106.50
+
+ 684  682
+
+2.00
+
+2.00
+
+25.50
+
+ 34.50
+
+70.00
+
+2.00
+
+ 106.50
+
+ 685  683
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+70.00
+
+2.00
+
+ 106.50
+
+ 686  684
+
+1.00
+
+5.00
+
+22.50
+
+ 34.50
+
+70.00
+
+2.00
+
+ 106.50
+
+ 687  685
+
+4.00
+
+4.00
+
+19.50
+
+ 34.50
+
+70.00
+
+2.00
+
+ 106.50
+
+ 688  686
+
+2.00
+
+1.00
+
+19.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 689  687
+
+1.00
+
+2.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 690  688
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 691  689
+
+3.00
+
+1.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 692  690
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 693  691
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 694  692
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 695  693
+
+2.00
+
+4.00
+
+16.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 696  694
+
+4.00
+
+1.00
+
+13.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 697  695
+
+4.00
+
+3.00
+
+13.50
+
+ 26.50
+
+80.00
+
+0.00
+
+ 106.50
+
+ 698  696
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+75.00
+
+0.00
+
+ 106.50
+
+ 699  697
+
+1.00
+
+4.00
+
+19.50
+
+ 31.50
+
+75.00
+
+0.00
+
+ 106.50
+
+ 700  698
+
+3.00
+
+2.00
+
+19.50
+
+ 31.50
+
+75.00
+
+0.00
+
+ 106.50
+
+ 701  699
+
+2.00
+
+4.00
+
+19.50
+
+ 31.50
+
+75.00
+
+0.00
+
+ 106.50
+
+ 702  700
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+70.00
+
+0.00
+
+ 106.50
+
+ 703  701
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 704  702
+
+2.00
+
+1.00
+
+21.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 705  703
+
+1.00
+
+3.00
+
+21.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 706  704
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 707  705
+
+1.00
+
+2.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 708  706
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 709  707
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 710  708
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 711  709
+
+1.00
+
+4.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 712  710
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 713  711
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 23 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257002263
+
+JANE  GUIMARÃES DA SILVA
+
+257009780
+
+LUCIANA RIBEIRO COSTA
+
+257007539
+
+DIENE MARCIA SILVA
+
+257003607
+
+LEANDRO DIAS DA SILVA
+
+257001378
+
+NELI FREITAS
+
+257006045
+
+MARIA JANAÍNA  SOARES DE MATOS
+
+257007406
+
+MARIA NILZETH  SOUZA DIAMANTINO DE SOUSA
+
+257010150
+
+CLEIDINALVA  BARROS CAMARA
+
+257004400
+
+ALEILDO MARTINS ALMEIDA
+
+257010614
+
+MARINILZA  FRANCISCATTI SANTOS
+
+257011862
+
+GISLAINE  OLIVEIRA CARVALHO
+
+257007692
+
+LEIDIMAR  BRITO DA SILVA CUNHA
+
+257011642
+
+ANGELA BORGO
+
+257008180
+
+DJALMA DE ALMEIDA FONSECA FONSECA
+
+257009440
+
+THAYNA CRISTINA SCHOENINGER
+
+257007230
+
+KLENIA MUNIZ
+
+257002917
+
+ODAISE FLORIANA DA SILVA
+
+257004279
+
+FELIPE DUARTE AMORIM
+
+257013220
+
+ANDERSON JOSE DE GOUVEA SANTOS
+
+257009346
+
+CINTIA MATOS DIAS
+
+257003490
+
+SELMA  RODRIGUES
+
+257002250
+
+FERNANDA PRUSSAK
+
+257001843
+
+RUTI ALVES DE SOUZA FREITAS
+
+257005514
+
+CLAUDINEIA  VICENTE RIBEIRO
+
+257007059
+
+CLÉIA  CARDOSO GONÇALVES
+
+257007383
+
+MARCIA ERICA LOPES DE SOUZA
+
+257005284
+
+LILIANE  POLO
+
+257002989
+
+DANIELA VASSELAI LOPES DE SOUZA
+
+257012562
+
+ADRIANA  ALVES ARAUJO
+
+257007857
+
+SILVIO RAMAO CUEVAS FAGUNDES
+
+257008042
+
+MARINEIDE  DA SILVA
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 714  712
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/09/1985
+
+03/08/1986
+
+03/11/1990
+
+15/07/1985
+
+29/10/1970
+
+07/04/1989
+
+03/12/1980
+
+19/03/1984
+
+11/12/1985
+
+16/10/1965
+
+14/05/1988
+
+11/03/1982
+
+29/07/1995
+
+25/09/1974
+
+06/04/1998
+
+22/11/1979
+
+30/05/1980
+
+05/04/1997
+
+18/08/1987
+
+08/05/1980
+
+10/08/1973
+
+30/09/1989
+
+08/01/1987
+
+08/01/1989
+
+16/02/1981
+
+29/11/1986
+
+03/07/1988
+
+17/03/1992
+
+04/09/1983
+
+16/09/1972
+
+21/12/1972
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 3.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 715  713
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 716  714
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 717  715
+
+4.00
+
+3.00
+
+15.00
+
+ 29.00
+
+75.00
+
+2.00
+
+ 106.00
+
+ 718  716
+
+3.00
+
+4.00
+
+24.00
+
+ 34.00
+
+70.00
+
+2.00
+
+ 106.00
+
+ 719  717
+
+2.00
+
+3.00
+
+21.00
+
+ 34.00
+
+70.00
+
+2.00
+
+ 106.00
+
+ 720  718
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+70.00
+
+2.00
+
+ 106.00
+
+ 721  719
+
+2.00
+
+4.00
+
+21.00
+
+ 34.00
+
+70.00
+
+2.00
+
+ 106.00
+
+ 722  720
+
+4.00
+
+3.00
+
+21.00
+
+ 34.00
+
+70.00
+
+2.00
+
+ 106.00
+
+ 723  721
+
+1.00
+
+3.00
+
+15.00
+
+ 26.00
+
+80.00
+
+0.00
+
+ 106.00
+
+ 724  722
+
+1.00
+
+2.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 725  723
+
+2.00
+
+2.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 726  724
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 727  725
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 728  726
+
+2.00
+
+5.00
+
+21.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 729  727
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 730  728
+
+2.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 731  729
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 732  730
+
+4.00
+
+4.00
+
+18.00
+
+ 31.00
+
+75.00
+
+0.00
+
+ 106.00
+
+ 733  731
+
+3.00
+
+2.00
+
+22.50
+
+ 30.50
+
+70.00
+
+5.00
+
+ 105.50
+
+ 734  732
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 735  733
+
+1.00
+
+3.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 736  734
+
+1.00
+
+3.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 737  735
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 738  736
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 739  737
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 740  738
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 741  739
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 742  740
+
+3.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 743  741
+
+3.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 744  742
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 24 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 745  743
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257007834
+
+ELIENE FERREIRA DA SILVA
+
+257003332
+
+VANDA MARIA  PEREIRA DOS SANTOS
+
+257004330
+
+LARIZA APARECIDA  PIMENTEL
+
+257006133
+
+ALTEMAR  BEZERRA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+257008573
+
+NEUSA CATARINA POLETTO MARZINOTTO  MARZINOTTO
+
+AC
+
+257000039
+
+CHARLES MULLER  PEREIRA CARDOSO
+
+257007836
+
+ADRIANA ANTONIA ORTEGA MANFRIN
+
+257011602
+
+VALÉRIA  DA CRUZ LIMA ALVAREZ
+
+257008863
+
+DAIANE  ALVES CARDOSO
+
+257007977
+
+JANETE MERTZ
+
+257008144
+
+CAMILA ALMEIDA BARBOSA MILDEBERG
+
+257005681
+
+BENEDITA  MAYARA DO PRADO FREITAS
+
+257007986
+
+QUEILA  MEIRA DA COSTA
+
+257012279
+
+GLEISON JOSÉ DE SOUSA XAVIER
+
+257013074
+
+ALANA  REGINA RUIZ DA SILVA
+
+257009796
+
+KAILA RAIANE COSTA DOS SANTOS
+
+257011282
+
+SHEILLA PARREIRA DIAS
+
+257009471
+
+BEATRIZ  BERNARDES DA SILVA
+
+257003244
+
+LEILDE MAXIMO DA SILVA
+
+257013384
+
+BENEDITA DE ANDRADE BARBOZA
+
+257012425
+
+KILZA DA SILVA SOUSA
+
+257003905
+
+SANDRA MARI DE SOUZA DA COSTA
+
+257003713
+
+LUCIANE APARECIDA VALKARENGHI
+
+257007747
+
+ANDRA  SANTANA DA SILVA
+
+257013638
+
+ELIANA GOMES DA SILVA RANZULLA RANZULLA
+
+257007324
+
+GRAZIELI  PACHE ALBUQUERQUE TAKAHASHI
+
+257009332
+
+MIRELI  VITOR FERNANDES
+
+257012117
+
+SILVANI  MENDONÇA SOL
+
+257006154
+
+LINDONESIA  LUIZ DE ANDRADE
+
+257009181
+
+SELMA  DE OLIVEIRA FERNANDES
+
+257011549
+
+NEIVA MARIA ALVES DE ABREU
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/05/1979
+
+24/10/1989
+
+23/03/1985
+
+20/10/1980
+
+31/01/1965
+
+02/02/1997
+
+13/06/1981
+
+14/10/1996
+
+13/04/1988
+
+15/01/1979
+
+17/08/1996
+
+18/10/1999
+
+29/09/1989
+
+10/11/1979
+
+03/08/1999
+
+21/10/1991
+
+23/09/1979
+
+25/09/1983
+
+29/10/1987
+
+16/03/1967
+
+11/04/1977
+
+13/04/1974
+
+01/04/1986
+
+12/11/1989
+
+22/03/1976
+
+27/12/1976
+
+01/11/1987
+
+03/04/1979
+
+18/01/1971
+
+24/11/1968
+
+12/06/1990
+
+ 4.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 9.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 9.00
+
+ 4.00
+
+ 6.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 8.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+4.00
+
+2.00
+
+16.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 746  744
+
+4.00
+
+2.00
+
+13.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 747  745
+
+3.00
+
+4.00
+
+13.50
+
+ 28.50
+
+75.00
+
+2.00
+
+ 105.50
+
+ 748  746
+
+1.00
+
+4.00
+
+19.50
+
+ 33.50
+
+70.00
+
+2.00
+
+ 105.50
+
+ 749  747
+
+3.00
+
+3.00
+
+19.50
+
+ 33.50
+
+70.00
+
+2.00
+
+ 105.50
+
+ 750  748
+
+3.00
+
+5.00
+
+19.50
+
+ 33.50
+
+70.00
+
+2.00
+
+ 105.50
+
+ 751  749
+
+1.00
+
+3.00
+
+16.50
+
+ 25.50
+
+80.00
+
+0.00
+
+ 105.50
+
+ 752  750
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+80.00
+
+0.00
+
+ 105.50
+
+ 753  751
+
+3.00
+
+2.00
+
+16.50
+
+ 25.50
+
+80.00
+
+0.00
+
+ 105.50
+
+ 754  752
+
+1.00
+
+4.00
+
+13.50
+
+ 25.50
+
+80.00
+
+0.00
+
+ 105.50
+
+ 755  753
+
+1.00
+
+1.00
+
+22.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+ 756  754
+
+3.00
+
+2.00
+
+19.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+ 757  755
+
+2.00
+
+4.00
+
+19.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+ 758  756
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+ 759  757
+
+2.00
+
+3.00
+
+16.50
+
+ 30.50
+
+75.00
+
+0.00
+
+ 105.50
+
+ 760  758
+
+3.00
+
+3.00
+
+25.50
+
+ 35.50
+
+70.00
+
+0.00
+
+ 105.50
+
+ 761  759
+
+4.00
+
+3.00
+
+22.50
+
+ 35.50
+
+70.00
+
+0.00
+
+ 105.50
+
+ 762  760
+
+1.00
+
+2.00
+
+21.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 763  761
+
+2.00
+
+1.00
+
+21.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 764  762
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 765  763
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 766  764
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 767  765
+
+2.00
+
+4.00
+
+18.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 768  766
+
+2.00
+
+5.00
+
+18.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 769  767
+
+3.00
+
+2.00
+
+15.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 770  768
+
+3.00
+
+4.00
+
+15.00
+
+ 28.00
+
+75.00
+
+2.00
+
+ 105.00
+
+ 771  769
+
+2.00
+
+3.00
+
+24.00
+
+ 33.00
+
+70.00
+
+2.00
+
+ 105.00
+
+ 772  770
+
+1.00
+
+4.00
+
+21.00
+
+ 33.00
+
+70.00
+
+2.00
+
+ 105.00
+
+ 773  771
+
+2.00
+
+3.00
+
+21.00
+
+ 33.00
+
+70.00
+
+2.00
+
+ 105.00
+
+ 774  772
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+80.00
+
+0.00
+
+ 105.00
+
+ 775  773
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 25 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 776  774
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009429
+
+EVA  BILHALBA VARELA
+
+257002414
+
+DEBORRA FERREIRA DA SILVA
+
+257008204
+
+MARISA   ALVES QUEVEDO
+
+257003915
+
+ROSICLEIA SILVEIRA MONTALVÃO KONRAD
+
+257006210
+
+DEBORA VALÉRIO BULGARELLI
+
+257009874
+
+CARLOS HENRIQUE PEREIRA DEODESTES DEODESTES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257011593
+
+FRANCISCA NAYRANA MILANEZ SANTOS MILANEZ SANTOS
+
+AC
+
+257013537
+
+ANECY  LEMES NASCIMENTO MATIAS
+
+257001763
+
+MONICA  ASSIS DO NASCIMENTO
+
+257002092
+
+SIMONE  BELLO
+
+257009141
+
+LUANA DAMACENA
+
+257007641
+
+IRACILDA PEREIRA TRINDADE
+
+257007851
+
+JANAÍNA ANA RODRIGUES  RODRIGUES
+
+257001910
+
+SILVANIA MONASKI
+
+257005715
+
+ITAMARA GADINI
+
+257003416
+
+FRANCIELE LOPES DOS SANTOS
+
+257003775
+
+CAROLINA DELA JUSTINA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257009717
+
+GUIDIANE DO CARMO FERNANDES LAROCCA  LAROCCA
+
+AC
+
+257004683
+
+LUCIANA APARECIDA  MOCELIN
+
+257005243
+
+ROSANIA DA SILVA
+
+257006704
+
+REUZA MARIA  MORAIS OLIVEIRA
+
+257004635
+
+GLAUCILEIDE  ALMEIDA
+
+257011327
+
+TEREZA BARBARA DA SILVA
+
+257001630
+
+ADNALVA  DO CARMO AUGUSTO CORTEZ
+
+257008977
+
+GISELE CARVALHO ALVES DA SILVA
+
+257005921
+
+SANDY LUARA DE OLIVEIRA
+
+257000716
+
+ROSA MONICA  DE SOUZA
+
+257009820
+
+MARIA   CAVALCANTE SILVA SANTOS MACHADO
+
+257007284
+
+IVANILDA ARSENIO DOS REIS
+
+257002184
+
+PATRÍCIA  AZEREDO
+
+257001713
+
+CLEIDE BOTELHO DE AZEVEDO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/01/1985
+
+20/06/1987
+
+06/05/1979
+
+28/11/1984
+
+27/02/1981
+
+04/10/1988
+
+22/06/1983
+
+26/01/1990
+
+02/09/1973
+
+17/10/1977
+
+13/04/1999
+
+24/12/1970
+
+11/04/1989
+
+05/05/1978
+
+20/01/1968
+
+03/12/1988
+
+07/02/1993
+
+13/06/1977
+
+07/07/1986
+
+25/04/1973
+
+04/12/1977
+
+18/11/1986
+
+27/12/1980
+
+27/04/1986
+
+24/03/1992
+
+08/11/1991
+
+27/11/1972
+
+12/07/1978
+
+08/05/1991
+
+22/06/1981
+
+25/01/1987
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+3.00
+
+15.00
+
+ 25.00
+
+80.00
+
+0.00
+
+ 105.00
+
+2.00
+
+3.00
+
+21.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 777  775
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 778  776
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 779  777
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 780  778
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 781  779
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 782  780
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 783  781
+
+4.00
+
+2.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 784  782
+
+3.00
+
+4.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 785  783
+
+4.00
+
+3.00
+
+18.00
+
+ 30.00
+
+75.00
+
+0.00
+
+ 105.00
+
+ 786  784
+
+2.00
+
+4.00
+
+24.00
+
+ 35.00
+
+70.00
+
+0.00
+
+ 105.00
+
+ 787  785
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 788  786
+
+3.00
+
+1.00
+
+19.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 789  787
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 790  788
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 791  789
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 792  790
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 793  791
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 794  792
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 795  793
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 796  794
+
+4.00
+
+4.00
+
+13.50
+
+ 27.50
+
+75.00
+
+2.00
+
+ 104.50
+
+ 797  795
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 798  796
+
+2.00
+
+4.00
+
+22.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 799  797
+
+2.00
+
+4.00
+
+22.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 800  798
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 801  799
+
+3.00
+
+4.00
+
+19.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 802  800
+
+3.00
+
+4.00
+
+19.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 803  801
+
+4.00
+
+4.00
+
+19.50
+
+ 32.50
+
+70.00
+
+2.00
+
+ 104.50
+
+ 804  802
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 805  803
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 806  804
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 26 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 807  805
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257001195
+
+ANDREIA CARLA CAVALCANTI SILVA  SILVA
+
+257009083
+
+ALESSANDRA PERPETUA NOVELO
+
+257011865
+
+KAROLYNE ANDRADE FIALHO
+
+257003805
+
+FRANCISCA RAFAELA DA SILVA  SANTANA
+
+257003663
+
+ELESSANDRO DE OLIVEIRA
+
+257011069
+
+DEUZIRA MALVINA DA BRAZAO
+
+257004460
+
+ELISANGELA LIMA DE MORAES LOPES  MORAES LOPES
+
+257008531
+
+RITA DE CASSIA  RODRIGUES GONÇALVES
+
+257000432
+
+MONICA  PEGORARO
+
+257004468
+
+APARECIDA ELIZANGELA  CESAR
+
+257011295
+
+MARIVONE  SILVA DO NASCIMENTO COSTA
+
+257000677
+
+SIMONE CRISTINA RODRIGUES DE MORAES CORRÊA
+
+257006532
+
+WIGNA RAFAELLA MARTINS DE FRANÇA
+
+257006200
+
+KEITIANA  ALVES DE ARAUJO
+
+257005469
+
+LUCIANA  MOREIRA
+
+257008683
+
+VIVIANE CARANHATTO
+
+257004638
+
+BRUNA JULIANA BASTIANI
+
+257006421
+
+SUELLEM CAMPOS DO NASCIMENTO
+
+257009262
+
+APARECIDA HELENA OLIVEIRA
+
+257007869
+
+ISABELA  CARNEIRO NUNES
+
+257002788
+
+MIRIAM SOUZA CUNICO
+
+257009908
+
+DIANE  DOS SANTOS SILVA FERREIRA
+
+257009442
+
+MARILICE DE LIMA
+
+257011228
+
+LIBNA TAYANE SILVA
+
+257008429
+
+ANA CLAUDIA DOS SANTOS
+
+257012158
+
+ELIANE PEREIRA
+
+257008518
+
+KATIA SILVANA FERNANDES
+
+257000596
+
+JEFERSON  DOS SANTOS
+
+257003054
+
+JUNIA  MARA DE CAMPOS
+
+257007976
+
+OSINALVA DUARTE FREITAS
+
+257005648
+
+REGISLAINE  NEVES RUIZ
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+23/07/1979
+
+31/05/1973
+
+19/06/1981
+
+10/01/1993
+
+01/02/1984
+
+08/03/1980
+
+23/06/1979
+
+02/07/1990
+
+19/12/1979
+
+09/06/1978
+
+18/05/1980
+
+20/08/1974
+
+13/08/1983
+
+01/07/1986
+
+09/03/1980
+
+05/03/1996
+
+27/11/1990
+
+30/05/1982
+
+15/05/1978
+
+13/01/1994
+
+25/07/1979
+
+30/10/1987
+
+25/09/1989
+
+09/10/1989
+
+27/02/1986
+
+13/10/1981
+
+17/09/1982
+
+23/11/1997
+
+13/08/1985
+
+03/08/1986
+
+07/11/1991
+
+ 6.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+2.00
+
+3.00
+
+16.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 808  806
+
+3.00
+
+2.00
+
+16.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 809  807
+
+3.00
+
+3.00
+
+16.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 810  808
+
+2.00
+
+5.00
+
+16.50
+
+ 29.50
+
+75.00
+
+0.00
+
+ 104.50
+
+ 811  809
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 812  810
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 813  811
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 814  812
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 815  813
+
+2.00
+
+4.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 816  814
+
+2.00
+
+4.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 817  815
+
+3.00
+
+3.00
+
+18.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 818  816
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 819  817
+
+3.00
+
+2.00
+
+15.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 820  818
+
+3.00
+
+4.00
+
+15.00
+
+ 27.00
+
+75.00
+
+2.00
+
+ 104.00
+
+ 821  819
+
+2.00
+
+2.00
+
+21.00
+
+ 32.00
+
+70.00
+
+2.00
+
+ 104.00
+
+ 822  820
+
+3.00
+
+3.00
+
+21.00
+
+ 32.00
+
+70.00
+
+2.00
+
+ 104.00
+
+ 823  821
+
+1.00
+
+2.00
+
+21.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 824  822
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 825  823
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 826  824
+
+3.00
+
+1.00
+
+21.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 827  825
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 828  826
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 829  827
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 830  828
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 831  829
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 832  830
+
+3.00
+
+4.00
+
+15.00
+
+ 29.00
+
+75.00
+
+0.00
+
+ 104.00
+
+ 833  831
+
+3.00
+
+3.00
+
+21.00
+
+ 34.00
+
+70.00
+
+0.00
+
+ 104.00
+
+ 834  832
+
+1.00
+
+2.00
+
+19.50
+
+ 26.50
+
+75.00
+
+2.00
+
+ 103.50
+
+ 835  833
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+75.00
+
+2.00
+
+ 103.50
+
+ 836  834
+
+1.00
+
+4.00
+
+16.50
+
+ 26.50
+
+75.00
+
+2.00
+
+ 103.50
+
+ 837  835
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 27 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009047
+
+ELLEN CRISTINA DAVID DE OLIVEIRA
+
+257007384
+
+HELLEN KARINE ZACQUI  DEBASTIANI
+
+257012892
+
+ELISÂNGELA  MARINHO
+
+257008927
+
+EUNICE  BRITO DE SOUZA
+
+257002287
+
+EULINA  DE ALMEIDA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257006537
+
+EDNALVA MARQUES RODRIGUES MARQUES RODRIGUES
+
+AC
+
+27/10/1995
+
+27/06/1984
+
+26/05/1980
+
+19/03/1982
+
+12/04/1984
+
+20/05/1979
+
+257010156
+
+ALINE  CRISTIANE DA SILVA MARINHO
+
+257001133
+
+RENATA  GOMES RIBEIRO
+
+257007928
+
+CLEILDA  SOUSA RIBEIRO
+
+257007877
+
+CAMILA OLIVEIRA DOS SANTOS RIEDIGER
+
+257004564
+
+SILVANA  SILVA DE PAULA  PAULA
+
+257001369
+
+WILMA ALINE MESA AYALA
+
+257001162
+
+LISSANDRA CAMILA FERREIRA DA SILVA
+
+257011191
+
+JULIENE   GODOI DE OLIVEIRA
+
+257007772
+
+CLEMILDA  CORREIA SANTOS
+
+257013407
+
+TAMYRIS CARVALHO DE SOUZA
+
+257002180
+
+DINA DE OLIVEIRA SILVA
+
+257005026
+
+LUCIANA CRISTINA SCHUSTER BARANZELLI BARANZELLI
+
+AC
+
+257007362
+
+TEREZINHA  SOUZA DE OLIVEIRA MACIEL
+
+257011727
+
+PATRICIA FREITAS ARAUJO CARDOSO
+
+257006603
+
+ELIVELTON  FARIA DA SILVA
+
+257006955
+
+NEIVA REGINA  MAGALHAES DE FIGUEIREDO
+
+257009634
+
+ANDREIA VILELA NEVES
+
+257010907
+
+IVANA MARCIA  PEDON
+
+257006938
+
+ELAINE  JULIÃO
+
+257006145
+
+ISAURA  MOREIRA
+
+257013304
+
+ARIADINE  RUTH DA SILVA
+
+257007998
+
+ALYSON SABINO GOES
+
+257012950
+
+JAQUELINE GUEDES RUSSO PAES
+
+257010964
+
+MARLI PROGETE
+
+257001034
+
+LETICIA MICHELE RAABE LUCAS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 3.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 9.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+AC
+
+03/06/1985
+
+PCD
+
+08/04/1979
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/10/1988
+
+26/07/1992
+
+03/09/1986
+
+26/11/1986
+
+12/04/1987
+
+24/10/1978
+
+14/10/1980
+
+19/08/1996
+
+11/01/1995
+
+16/04/1984
+
+27/07/1982
+
+04/08/1985
+
+18/08/1992
+
+22/08/1981
+
+26/02/1990
+
+10/02/1980
+
+17/10/1984
+
+27/06/1975
+
+12/09/1994
+
+16/02/1995
+
+10/01/1995
+
+19/06/1969
+
+12/01/1994
+
+Classificação
+
+Geral Ampla PCD
+ 838  836
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+75.00
+
+2.00
+
+ 103.50
+
+2.00
+
+1.00
+
+22.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 839  837
+
+2.00
+
+3.00
+
+22.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 840  838
+
+2.00
+
+2.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 841  839
+
+1.00
+
+4.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 842  840
+
+2.00
+
+4.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 843  841
+
+2.00
+
+4.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 844  842
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 845
+
+ 3
+
+APROVADO
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 846  843
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 847  844
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+70.00
+
+2.00
+
+ 103.50
+
+ 848  845
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 849  846
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 850  847
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 851  848
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 852  849
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 853  850
+
+3.00
+
+2.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 854  851
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 855  852
+
+3.00
+
+4.00
+
+16.50
+
+ 28.50
+
+75.00
+
+0.00
+
+ 103.50
+
+ 856  853
+
+3.00
+
+3.00
+
+22.50
+
+ 33.50
+
+70.00
+
+0.00
+
+ 103.50
+
+ 857  854
+
+3.00
+
+4.00
+
+19.50
+
+ 33.50
+
+70.00
+
+0.00
+
+ 103.50
+
+ 858  855
+
+3.00
+
+2.00
+
+18.00
+
+ 26.00
+
+75.00
+
+2.00
+
+ 103.00
+
+ 859  856
+
+3.00
+
+3.00
+
+15.00
+
+ 26.00
+
+75.00
+
+2.00
+
+ 103.00
+
+ 860  857
+
+2.00
+
+2.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 861  858
+
+2.00
+
+2.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 862  859
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 863  860
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 864  861
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 865  862
+
+4.00
+
+3.00
+
+21.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 866  863
+
+2.00
+
+2.00
+
+18.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 867  864
+
+1.00
+
+4.00
+
+18.00
+
+ 31.00
+
+70.00
+
+2.00
+
+ 103.00
+
+ 868  865
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 28 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 869  866
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009142
+
+DANYELLE LUIZA PEREIRA  MELO
+
+257003762
+
+KAUE DAMASIO
+
+257010895
+
+NEUZIAN  CARME DA SILVA NOETZOLD
+
+257010077
+
+LAURA CRISTINA SILVA  SOARES
+
+257012231
+
+SERGIANE  PEREIRA DA SILVA DIAS
+
+257009490
+
+MICHELE SCHANES REIS DE OLIVEIRA
+
+257007510
+
+SIMONE  DE CAMPOS OLIVEIRA DE SOUSA RIOS
+
+257006576
+
+TAMARA ARAÚJO BELÉM
+
+257004820
+
+PATRICIA  LOPES AUGUSTO DE MACENA
+
+257012988
+
+NGILA BRENDA CORSI DE SÁ
+
+257001812
+
+WALTER FERREIRA LEAL
+
+257002050
+
+ROSILENE FELIX DE SOUZA FELIX  DE SOUZA
+
+257008237
+
+GISELE SOUZA MATOS
+
+257008327
+
+ELY REGINA ARRUDA
+
+257004668
+
+MARINALVA BARROS MACEDO
+
+257005002
+
+ANDERLIZE ORTENILA MUHL PASQUALI
+
+257002368
+
+NUBIA MARINHO DE CARVALHO
+
+257000966
+
+SUZANA  SOARES CABRAL
+
+257010740
+
+JOSIMARA  SOUZA GOMES
+
+257002174
+
+MARIA RITA DE CASSIA  ARAUJO
+
+257008583
+
+GISLAINE HENRIQUE OLIVEIRA
+
+257007798
+
+ROSANA  OLIVEIRA DA SILVA
+
+257005708
+
+DAYANA KAROLINA DE SOUZA
+
+257002185
+
+RITA MARIA DO NASCIMENTO SILVA
+
+257005475
+
+ANDRESSA CRISTIANE  SULZBACH
+
+257013507
+
+FERNANDA  MOTA GASPAR
+
+257004143
+
+JANAELEN LEAL LIMA SANTOS
+
+257009170
+
+SANDEVANIA DO NASCIMENTO  LIMA SILVA
+
+257013273
+
+FRANSUIZA  FRANCA DA SILVA
+
+257007908
+
+LIGIA MARIA RODRIGUES DA SILVA SANTOS
+
+257012642
+
+TAISA KAIPPERS DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+09/12/1984
+
+28/08/2001
+
+02/02/1979
+
+14/01/1984
+
+08/05/1986
+
+09/08/1980
+
+15/04/1990
+
+15/04/1986
+
+09/06/1988
+
+07/10/1993
+
+07/01/1971
+
+05/08/1987
+
+16/11/1986
+
+27/07/1979
+
+09/01/1980
+
+15/12/1990
+
+24/04/1984
+
+10/01/1985
+
+12/04/1989
+
+26/02/1983
+
+14/05/1990
+
+01/03/1988
+
+30/03/2001
+
+22/01/1978
+
+03/04/1998
+
+22/04/1987
+
+25/01/1999
+
+02/08/1974
+
+14/09/1994
+
+03/11/1969
+
+22/08/1993
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 3.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 9.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+1.00
+
+18.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+2.00
+
+1.00
+
+18.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 870  867
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 871  868
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 872  869
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 873  870
+
+2.00
+
+4.00
+
+15.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 874  871
+
+4.00
+
+2.00
+
+15.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 875  872
+
+3.00
+
+4.00
+
+15.00
+
+ 28.00
+
+75.00
+
+0.00
+
+ 103.00
+
+ 876  873
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+70.00
+
+0.00
+
+ 103.00
+
+ 877  874
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+70.00
+
+0.00
+
+ 103.00
+
+ 878  875
+
+3.00
+
+5.00
+
+18.00
+
+ 33.00
+
+70.00
+
+0.00
+
+ 103.00
+
+ 879  876
+
+1.00
+
+2.00
+
+19.50
+
+ 25.50
+
+75.00
+
+2.00
+
+ 102.50
+
+ 880  877
+
+1.00
+
+4.00
+
+16.50
+
+ 25.50
+
+75.00
+
+2.00
+
+ 102.50
+
+ 881  878
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+75.00
+
+2.00
+
+ 102.50
+
+ 882  879
+
+2.00
+
+4.00
+
+16.50
+
+ 25.50
+
+75.00
+
+2.00
+
+ 102.50
+
+ 883  880
+
+3.00
+
+3.00
+
+16.50
+
+ 25.50
+
+75.00
+
+2.00
+
+ 102.50
+
+ 884  881
+
+2.00
+
+1.00
+
+19.50
+
+ 30.50
+
+70.00
+
+2.00
+
+ 102.50
+
+ 885  882
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+70.00
+
+2.00
+
+ 102.50
+
+ 886  883
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+70.00
+
+2.00
+
+ 102.50
+
+ 887  884
+
+4.00
+
+4.00
+
+19.50
+
+ 30.50
+
+70.00
+
+2.00
+
+ 102.50
+
+ 888  885
+
+2.00
+
+3.00
+
+16.50
+
+ 30.50
+
+70.00
+
+2.00
+
+ 102.50
+
+ 889  886
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 890  887
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 891  888
+
+2.00
+
+1.00
+
+16.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 892  889
+
+3.00
+
+1.00
+
+16.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 893  890
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 894  891
+
+3.00
+
+3.00
+
+16.50
+
+ 27.50
+
+75.00
+
+0.00
+
+ 102.50
+
+ 895  892
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+70.00
+
+0.00
+
+ 102.50
+
+ 896  893
+
+3.00
+
+3.00
+
+22.50
+
+ 32.50
+
+70.00
+
+0.00
+
+ 102.50
+
+ 897  894
+
+3.00
+
+2.00
+
+19.50
+
+ 32.50
+
+70.00
+
+0.00
+
+ 102.50
+
+ 898  895
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+70.00
+
+0.00
+
+ 102.50
+
+ 899  896
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 29 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257013565
+
+JANETE OLIVEIRA ROSSI
+
+257004819
+
+LUCIANE MORAES DA SILVA
+
+257005584
+
+PAULO SILVA SANTOS  SILVA SANTOS
+
+257010860
+
+JAQUELINE SEAWRIGHT ROWE DEPONTI  DEPONTI
+
+257002265
+
+BETINA  COELHO DA COSTA
+
+257006026
+
+PATRÍCIA  ALVES FELICIANO
+
+257008780
+
+TATIANE  AULER POLO
+
+257006584
+
+EVA SOUZA
+
+257010900
+
+ADRIANA  LOPES SILVA
+
+257001061
+
+SUELI  MENDES DE SÁ VIEIRA
+
+257009034
+
+DANIEL  DIAS DA SILVA
+
+257012453
+
+ANGELA RODRIGUES DE SOUZA
+
+257006449
+
+ANTONIA  FERREIRA MESQUITA COELHO
+
+257005890
+
+MARIA APARECIDA  DOS SANTOS SILVA CARVALHO
+
+257007889
+
+LAERCIO APARECIDO  DA COSTA
+
+257007375
+
+MAIKOL  GONÇALVES DE SOUZA
+
+257000250
+
+ALELUIA DANTAS LEITE
+
+257007644
+
+JANE ANTONIA  DA CRUZ
+
+257003479
+
+DANTIELE  KUPAS ANGELO PANTA
+
+257002457
+
+ROMEILTO SOARES DE OLIVEIRA  DE OLIVEIRA
+
+257010692
+
+CATIELI  ZAATREH CENTURION
+
+257006001
+
+CLAUDINEIA AUGUSTO DE MIRANDA
+
+257008725
+
+AMANDA NADIA  VULPINI
+
+257007136
+
+MARCILENE  SOARES DOS REIS
+
+257011132
+
+ANGELA MARIA  DA COSTA DOS SANTOS
+
+257010522
+
+ANTÔNIA DA SILVA MENDES HOFFMAN
+
+257006433
+
+SANDRA MARIA  SANTOS TELES
+
+257013298
+
+DANIELE SOBRINHO DA SILVA
+
+257001613
+
+JOELMA CONCEICAO   DO NASCIMENTO
+
+257005421
+
+LEIDY DAIANNY  DA SILVA FERREIRA
+
+257005975
+
+MICHELLY  ALVES DE SOUZA PAIXÃO
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 900  897
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+20/11/1988
+
+07/05/1990
+
+19/08/1968
+
+27/10/1969
+
+17/06/1993
+
+03/10/1982
+
+15/02/1983
+
+07/11/1982
+
+17/04/1977
+
+07/01/1976
+
+13/03/1967
+
+09/06/1973
+
+13/02/1976
+
+14/11/1988
+
+14/09/1974
+
+11/07/1985
+
+24/03/1989
+
+20/07/1983
+
+18/02/1995
+
+16/08/1987
+
+15/05/1993
+
+16/09/1986
+
+23/07/1979
+
+16/04/1979
+
+20/12/1985
+
+02/05/1993
+
+02/11/1978
+
+10/09/1990
+
+10/12/1983
+
+23/06/1991
+
+05/02/1994
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 9.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 9.00
+
+ 4.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+75.00
+
+2.00
+
+ 102.00
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 901  898
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 902  899
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 903  900
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 904  901
+
+3.00
+
+3.00
+
+21.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 905  902
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 906  903
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 907  904
+
+4.00
+
+2.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 908  905
+
+3.00
+
+4.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 909  906
+
+4.00
+
+3.00
+
+18.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 910  907
+
+3.00
+
+3.00
+
+15.00
+
+ 30.00
+
+70.00
+
+2.00
+
+ 102.00
+
+ 911  908
+
+3.00
+
+4.00
+
+21.00
+
+ 35.00
+
+65.00
+
+2.00
+
+ 102.00
+
+ 912  909
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+ 913  910
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+ 914  911
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+ 915  912
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+ 916  913
+
+3.00
+
+4.00
+
+15.00
+
+ 27.00
+
+75.00
+
+0.00
+
+ 102.00
+
+ 917  914
+
+2.00
+
+2.00
+
+21.00
+
+ 32.00
+
+70.00
+
+0.00
+
+ 102.00
+
+ 918  915
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+70.00
+
+0.00
+
+ 102.00
+
+ 919  916
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+70.00
+
+0.00
+
+ 102.00
+
+ 920  917
+
+4.00
+
+4.00
+
+18.00
+
+ 32.00
+
+70.00
+
+0.00
+
+ 102.00
+
+ 921  918
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+5.00
+
+ 101.50
+
+ 922  919
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 923  920
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 924  921
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 925  922
+
+2.00
+
+4.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 926  923
+
+1.00
+
+4.00
+
+16.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 927  924
+
+3.00
+
+4.00
+
+13.50
+
+ 29.50
+
+70.00
+
+2.00
+
+ 101.50
+
+ 928  925
+
+1.00
+
+4.00
+
+25.50
+
+ 34.50
+
+65.00
+
+2.00
+
+ 101.50
+
+ 929  926
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+65.00
+
+2.00
+
+ 101.50
+
+ 930  927
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 30 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257003803
+
+MICHELE DA SILVA DIAS
+
+257003573
+
+ROSILDA  SOARES NUNES
+
+257003500
+
+ANGELA MARA BRUGNAGO AYALA
+
+257006315
+
+MARIA DAS GRAÇAS  SOUZA ARRUDA LIMA
+
+257005960
+
+IVANILDA DE SOUZA SOUZA
+
+257004420
+
+AMOJACY  CAMPOS DE JESUS
+
+257002087
+
+REGIANE ABREU LUIZ
+
+257000857
+
+JANE MARCIA DA SILVA
+
+257013267
+
+RAQUEL VERGINIA DE PAIVA ANTUNES
+
+257005691
+
+DICLA VALERIA  DE ARAUJO BASTOS
+
+257008081
+
+LUZIA DO AMARAL
+
+257002916
+
+PAMELA CRISTIANE CADZERSKI
+
+257001674
+
+JANAYNA  FERREIRA DE SOUZA
+
+257009502
+
+THATYANNA ELLEN VIEIRA BRITO
+
+257005456
+
+FERNANDA  SANTOS MELO DA SILVA
+
+257003026
+
+ROSELY DE OLIVEIRA
+
+257009532
+
+CARLA WALESKA LIMA ZAMPARONE ZAMPARONE
+
+257005162
+
+FERNANDA DE SOUZA GARCIA MOLINA
+
+257001628
+
+LAILSON  SILVA SANTOS
+
+257004708
+
+DÉBORA  SEGOBIA LOURENÇO MUNIZ
+
+257010137
+
+ALVINA  FARIAS SOUSA
+
+257008277
+
+HELLEN KEILI  RODRIGUES LEITE
+
+257007770
+
+LARISSA DE ARAUJO SA
+
+257007269
+
+MARIA DE FATIMA SILVA SOUZA
+
+257011445
+
+RAIENE  FERREIRA DA SILVEIRA DE LIMA
+
+257008823
+
+RAIMUNDA MONICA LEITAO DE ASSUNCAO ASSUNÇÃO
+
+257012192
+
+LAERCIO FERREIRA
+
+257007824
+
+JESSICA FALCONI GARCIA
+
+257005919
+
+GENIVALDO  PEREIRA DA ROCHA
+
+257006431
+
+FABIANA  SOUSA DA CRUZ
+
+257006887
+
+ANA PAULA LUIZ DO NASCIMENTO MACHADO
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+Classificação
+
+Geral Ampla PCD
+ 931  928
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/01/1994
+
+13/10/1964
+
+12/10/1978
+
+09/09/1979
+
+04/01/1970
+
+03/05/1985
+
+24/02/1992
+
+01/03/1980
+
+30/08/1975
+
+08/11/1973
+
+14/03/1970
+
+02/05/1992
+
+20/06/1992
+
+20/10/1983
+
+10/09/1985
+
+10/08/1982
+
+29/01/1978
+
+12/11/1984
+
+08/12/1989
+
+11/05/1994
+
+09/07/1980
+
+28/02/1991
+
+04/12/1997
+
+28/10/1994
+
+10/11/1992
+
+09/05/1975
+
+13/04/1972
+
+23/12/1990
+
+10/01/1984
+
+18/07/1990
+
+20/09/1987
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 2.00
+
+ 1.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+22.50
+
+ 34.50
+
+65.00
+
+2.00
+
+ 101.50
+
+3.00
+
+4.00
+
+22.50
+
+ 34.50
+
+65.00
+
+2.00
+
+ 101.50
+
+ 932  929
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+ 933  930
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+ 934  931
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+ 935  932
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+ 936  933
+
+4.00
+
+2.00
+
+16.50
+
+ 26.50
+
+75.00
+
+0.00
+
+ 101.50
+
+ 937  934
+
+2.00
+
+2.00
+
+22.50
+
+ 31.50
+
+70.00
+
+0.00
+
+ 101.50
+
+ 938  935
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+70.00
+
+0.00
+
+ 101.50
+
+ 939  936
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+70.00
+
+0.00
+
+ 101.50
+
+ 940  937
+
+1.00
+
+4.00
+
+25.50
+
+ 36.50
+
+65.00
+
+0.00
+
+ 101.50
+
+ 941  938
+
+1.00
+
+2.00
+
+21.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 942  939
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 943  940
+
+3.00
+
+3.00
+
+21.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 944  941
+
+5.00
+
+2.00
+
+21.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 945  942
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 946  943
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 947  944
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 948  945
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 949  946
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+ 101.00
+
+ 950  947
+
+3.00
+
+2.00
+
+18.00
+
+ 26.00
+
+75.00
+
+0.00
+
+ 101.00
+
+ 951  948
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+75.00
+
+0.00
+
+ 101.00
+
+ 952  949
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+75.00
+
+0.00
+
+ 101.00
+
+ 953  950
+
+3.00
+
+2.00
+
+15.00
+
+ 26.00
+
+75.00
+
+0.00
+
+ 101.00
+
+ 954  951
+
+2.00
+
+2.00
+
+21.00
+
+ 31.00
+
+70.00
+
+0.00
+
+ 101.00
+
+ 955  952
+
+1.00
+
+4.00
+
+18.00
+
+ 31.00
+
+70.00
+
+0.00
+
+ 101.00
+
+ 956  953
+
+3.00
+
+4.00
+
+18.00
+
+ 31.00
+
+70.00
+
+0.00
+
+ 101.00
+
+ 957  954
+
+4.00
+
+3.00
+
+21.00
+
+ 36.00
+
+65.00
+
+0.00
+
+ 101.00
+
+ 958  955
+
+5.00
+
+4.00
+
+19.50
+
+ 32.50
+
+65.00
+
+3.00
+
+ 100.50
+
+ 959  956
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+70.00
+
+2.00
+
+ 100.50
+
+ 960  957
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+70.00
+
+2.00
+
+ 100.50
+
+ 961  958
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 31 de 49
+
+Classificação
+
+Geral Ampla PCD
+ 962  959
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009300
+
+ALLANA SILMARA  ALVES PINTO
+
+257002335
+
+ALEXANDRA RODRIGUES DE ARRUDA
+
+257004139
+
+JACKELINE  DA SILVA SIRQUEIRA SOUZA
+
+257005872
+
+LILIANE  BARBOZA BONFIM
+
+257011334
+
+ROSANA  DE ANDRADE MOURA DE TOLEDO
+
+257006048
+
+ADRIELE DIANA  DA COSTA
+
+257009203
+
+JAQUELINE  BARROS DE SOUZA
+
+257000572
+
+SIMONE  SOUZA BARBOSA
+
+257013457
+
+GILBERTO HIPÓLITO ASSUNÇÃO
+
+257012133
+
+EDILAINE  PEREIRA DE JESUS
+
+257008264
+
+LUANA PRISCILA  ALVES DA SILVA LAZZERI
+
+257010129
+
+VITORIA CORSINO DA SILVA
+
+257008805
+
+FRANCIELI BOJARSKI MARTINS DE OLIVEIRA
+
+257008902
+
+ODILEIA APARECIDA DOS SOUZA
+
+257005250
+
+IZA NORBERTO DA SILVA
+
+257010730
+
+EDINEIA  ESTELITA RIBEIRO NEVES CAVALCANTE
+
+257009684
+
+ELIANE  CRISTINA SANTOS
+
+257001191
+
+ANA SAVELLI  VILA REAL COSTA SANTOS
+
+257007181
+
+GREICI KELLI MENDES LIMA
+
+257012076
+
+ROSIANE CAMELO DA SILVA SILVA
+
+257009147
+
+RENATA CAMILA  SILVA
+
+257011730
+
+ERENIL LUIZA OLIVEIRA DA SILVA OLIVEIRA SILVA
+
+257004410
+
+ROSIANE  DA SILVA FRAZÃO
+
+257011041
+
+ROSINEI APARECIDA DA SILVA
+
+257008942
+
+JOSENARA TEREZINHA LEVANDOSKI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257002348
+
+SILVANA SEBASTIANA FERREIRA DE CAMPOS  FERREIRA
+
+AC
+
+257012565
+
+KACILENE ALVES TORRES DE AZEVEDO DE  ALMEIDA
+
+257007132
+
+FATIMA DE NAZARE BORGES DE SOUZA
+
+257006388
+
+APARECIDA GOMES OLIVEIRA
+
+257009550
+
+CELINA APARECIDA DE  SOUZA
+
+257007473
+
+CRISTIANE MARIA DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+24/11/1995
+
+15/12/1985
+
+17/07/1986
+
+12/03/1984
+
+08/05/1988
+
+25/10/1988
+
+04/03/1994
+
+27/03/1984
+
+05/05/1986
+
+08/05/1987
+
+29/01/1991
+
+24/02/1999
+
+22/02/2000
+
+12/01/1976
+
+20/03/1981
+
+06/12/1981
+
+22/05/1988
+
+18/03/1992
+
+28/11/1997
+
+18/10/1975
+
+17/05/1984
+
+28/06/1965
+
+25/07/1981
+
+23/10/1982
+
+25/01/1973
+
+17/08/1981
+
+05/09/1988
+
+11/06/1963
+
+29/03/1982
+
+09/10/1975
+
+30/06/1981
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 8.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+70.00
+
+2.00
+
+ 100.50
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+70.00
+
+2.00
+
+ 100.50
+
+ 963  960
+
+1.00
+
+2.00
+
+22.50
+
+ 33.50
+
+65.00
+
+2.00
+
+ 100.50
+
+ 964  961
+
+1.00
+
+3.00
+
+22.50
+
+ 33.50
+
+65.00
+
+2.00
+
+ 100.50
+
+ 965  962
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+65.00
+
+2.00
+
+ 100.50
+
+ 966  963
+
+1.00
+
+1.00
+
+19.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 967  964
+
+1.00
+
+1.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 968  965
+
+1.00
+
+3.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 969  966
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 970  967
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 971  968
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 972  969
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 973  970
+
+3.00
+
+2.00
+
+13.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 974  971
+
+3.00
+
+4.00
+
+13.50
+
+ 25.50
+
+75.00
+
+0.00
+
+ 100.50
+
+ 975  972
+
+2.00
+
+3.00
+
+22.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 976  973
+
+2.00
+
+2.00
+
+19.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 977  974
+
+2.00
+
+2.00
+
+19.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 978  975
+
+3.00
+
+2.00
+
+19.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 979  976
+
+3.00
+
+2.00
+
+19.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 980  977
+
+3.00
+
+4.00
+
+19.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 981  978
+
+3.00
+
+3.00
+
+16.50
+
+ 30.50
+
+70.00
+
+0.00
+
+ 100.50
+
+ 982  979
+
+1.00
+
+2.00
+
+21.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 983  980
+
+1.00
+
+2.00
+
+21.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 984  981
+
+2.00
+
+2.00
+
+21.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 985  982
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 986  983
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 987  984
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 988  985
+
+1.00
+
+4.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 989  986
+
+1.00
+
+4.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 990  987
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 991  988
+
+3.00
+
+2.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 992  989
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 32 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+257009850
+
+ROSIMAR PASTORIO DA COSTA LEITE
+
+257001934
+
+RODILENO DE OLIVEIRA  FREITAS
+
+257010258
+
+ALESSANDRA DA ROSA FERREIRA DOS SANTOS
+
+257008381
+
+JOICE MARIA NICOLAU FRASSON
+
+AC
+
+AC
+
+AC
+
+AC
+
+257001692
+
+CRISTINA ROSANGELA RODRIGUES SACOMORI  SACOMORI
+
+AC
+
+257010462
+
+MARINALVA  DE SOUZA FERREIRA
+
+257013156
+
+NILVA  TEIXEIRA DA COSTA
+
+257011554
+
+RAFAEL  BUSTILLO JUY
+
+257005434
+
+BEATRIZ  SOUZA CAMILO DE ARAÚJO
+
+257000994
+
+MARIA FERNANDA  DA SILVA
+
+257007302
+
+GESSICA  MARIA PETEA DO PRADO
+
+257000024
+
+JAINE RAMOS
+
+257011936
+
+ANA PRISCILA  ALVES PEREIRA
+
+257006143
+
+CRISTINA  GERMANA DA MATA
+
+257010063
+
+PRICILA MARTINS DE LIMA
+
+257005761
+
+WESLAINE  VICENTE SILVA
+
+257001340
+
+CLAUDINEI DA SILVA LARA
+
+257010483
+
+MARISA  RUTE ABRAÃO
+
+257002564
+
+HELLEN DAIANE  RODRIGUES DE GOIS
+
+257009088
+
+SUELLEN  MARA
+
+257005599
+
+EDIVANE  JOENCK
+
+257008847
+
+KELE  ALVES
+
+257001000
+
+SIMONE MARIA DA SILVA
+
+257002900
+
+JOSELINA MARIA DE MACENA DA SILVA
+
+257008207
+
+VANESSA DE SOUZA MARION WAGNER
+
+257002370
+
+LECILDA  DE ABREU CARDOSO
+
+257004208
+
+ELEANE INÊS  BRAUN
+
+257012050
+
+CRISTINA  SOUZA RODRIGUES MORAES
+
+257011741
+
+VALDINEI  MONTALVAO
+
+257012987
+
+ROBSON  MOREIRA DA SILVA
+
+257012428
+
+BARBARA KRISTIANE  SILVA SOSSAI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/09/1979
+
+29/09/1984
+
+07/04/1982
+
+24/07/1982
+
+25/11/1978
+
+03/07/1977
+
+16/10/1986
+
+13/07/1986
+
+17/04/1995
+
+06/08/1991
+
+04/05/1993
+
+08/06/1982
+
+17/09/1986
+
+14/11/1982
+
+01/10/1987
+
+09/12/1992
+
+28/02/1990
+
+27/02/1993
+
+29/08/1995
+
+05/07/1986
+
+31/10/1986
+
+18/05/1979
+
+15/01/1977
+
+01/08/1976
+
+13/10/1994
+
+25/04/1979
+
+25/01/1975
+
+22/04/1984
+
+19/08/1983
+
+05/09/1985
+
+23/06/1989
+
+ 4.00
+
+ 9.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 6.00
+
+ 8.00
+
+ 4.00
+
+ 2.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Classificação
+
+Geral Ampla PCD
+ 993  990
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+1.00
+
+3.00
+
+15.00
+
+ 28.00
+
+70.00
+
+2.00
+
+ 100.00
+
+ 994  991
+
+2.00
+
+2.00
+
+24.00
+
+ 33.00
+
+65.00
+
+2.00
+
+ 100.00
+
+ 995  992
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+65.00
+
+2.00
+
+ 100.00
+
+ 996  993
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+75.00
+
+0.00
+
+ 100.00
+
+ 997  994
+
+2.00
+
+2.00
+
+18.00
+
+ 25.00
+
+75.00
+
+0.00
+
+ 100.00
+
+ 998  995
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+75.00
+
+0.00
+
+ 100.00
+
+ 999  996
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+75.00
+
+0.00
+
+ 100.00
+
+ 1.000  997
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+75.00
+
+0.00
+
+ 100.00
+
+ 1.001  998
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.002  999
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.003  1.000
+
+2.00
+
+3.00
+
+21.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.004  1.001
+
+2.00
+
+2.00
+
+18.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.005  1.002
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.006  1.003
+
+2.00
+
+4.00
+
+18.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.007  1.004
+
+4.00
+
+3.00
+
+15.00
+
+ 30.00
+
+70.00
+
+0.00
+
+ 100.00
+
+ 1.008  1.005
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+3.00
+
+1.00
+
+19.50
+
+ 27.50
+
+70.00
+
+3.00
+
+3.00
+
+19.50
+
+ 27.50
+
+70.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+70.00
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+70.00
+
+3.00
+
+3.00
+
+16.50
+
+ 27.50
+
+70.00
+
+2.00
+
+3.00
+
+22.50
+
+ 32.50
+
+65.00
+
+2.00
+
+4.00
+
+19.50
+
+ 32.50
+
+65.00
+
+4.00
+
+5.00
+
+22.50
+
+ 37.50
+
+60.00
+
+1.00
+
+2.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+70.00
+
+3.00
+
+4.00
+
+19.50
+
+ 29.50
+
+70.00
+
+4.00
+
+1.00
+
+16.50
+
+ 29.50
+
+70.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+ 99.50
+
+ 1.009  1.006
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.010  1.007
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.011  1.008
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.012  1.009
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.013  1.010
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.014  1.011
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.015  1.012
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.016  1.013
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.017  1.014
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.018  1.015
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.019  1.016
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.020  1.017
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.021  1.018
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.022  1.019
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.023  1.020
+
+CLASSIFICADO
+
+Página 33 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257009704
+
+ELIANE  LUIZ MARTINI
+
+257005068
+
+ELAINE CRISTINA DE QUEIROZ
+
+257010450
+
+ALANE MARISE  RODRIGUES DE SOUZA
+
+257007102
+
+SILVIA ELIANE RIBEIRO SANTIAGO DA SILVA
+
+257011711
+
+GISELE  DA SILVA SANTOS MERLIN
+
+257008885
+
+LUZICLEIA SOUZA FONSECA RIBAS
+
+257001417
+
+BRUNA KAROLINY DE OLIVEIRA  SOARES
+
+257004984
+
+MARCIA EVANGELISTA DE ALMEIDA
+
+257012186
+
+ELENICE SANTOS DAS NEVES HARMATIUK HARMATIUK
+
+257003034
+
+MARIA JOSE DA COSTA ANANIAS CUNHA
+
+257002672
+
+ALCIONE CASTRO
+
+257011691
+
+ROSANIL MARTINS  FERREIRA
+
+257012611
+
+MIRIAM KORPAS
+
+257011514
+
+CARLA VERA DE LOIOLA
+
+257010452
+
+ELIENAI  PAULINA DA SILVA FREITAS PAULINA
+
+257011467
+
+ANGELITA  DOS SANTOS NORO
+
+257006073
+
+RENATA HERNANDES BIANCHINI
+
+257010160
+
+MIRIAN CRISTIANE  BARROS
+
+257008867
+
+DAIANE SILVA BATISTA
+
+257006114
+
+UILAS  BARBOSA DAS NEVES
+
+257006598
+
+ANTÔNIO MARQUES DOS SANTOS
+
+257009358
+
+RAQUEL  ALVES DE ALMEIDA BERRES
+
+257006047
+
+LUANA GABRIELE  ALVES BOTEGA
+
+257006059
+
+NELI WILDMAN  LIMA
+
+257008770
+
+JOSELIA CHAVES BRANDÃO
+
+257007161
+
+REGINALDO  DE OLIVEIRA
+
+257010283
+
+IVONE   BELING RUTZATZ
+
+257010822
+
+FERNANDA ENDRES DE SOUSA
+
+257009584
+
+CRISTINA  FRANCISCA DE LIMA VIEIRA
+
+257005446
+
+ANAJULIA APARECIDA  ORTIZ
+
+257006622
+
+APARECIDA  DE FATIMA COELHO
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+06/10/1970
+
+13/09/1985
+
+28/02/1986
+
+27/02/1976
+
+10/03/1991
+
+05/06/1991
+
+28/01/1994
+
+04/09/1969
+
+07/11/1973
+
+25/07/1973
+
+22/10/1982
+
+20/08/1967
+
+09/07/1967
+
+25/06/1999
+
+26/11/1974
+
+08/12/1982
+
+19/01/1984
+
+24/08/1986
+
+27/04/1989
+
+08/11/1982
+
+15/07/1983
+
+12/01/1997
+
+03/03/1999
+
+05/06/1981
+
+12/02/1975
+
+10/06/1984
+
+16/03/1982
+
+16/05/1985
+
+06/10/1981
+
+12/12/1983
+
+11/10/1973
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+16.50
+
+ 29.50
+
+70.00
+
+5.00
+
+3.00
+
+16.50
+
+ 29.50
+
+70.00
+
+1.00
+
+1.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+70.00
+
+1.00
+
+4.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+70.00
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+3.00
+
+3.00
+
+18.00
+
+ 29.00
+
+70.00
+
+4.00
+
+2.00
+
+15.00
+
+ 29.00
+
+70.00
+
+1.00
+
+1.00
+
+24.00
+
+ 34.00
+
+65.00
+
+3.00
+
+1.00
+
+19.50
+
+ 26.50
+
+70.00
+
+1.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+4.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+65.00
+
+TIT
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 99.50
+
+Classificação
+
+Geral Ampla PCD
+ 1.024  1.021
+
+Situação
+
+CLASSIFICADO
+
+ 99.50
+
+ 1.025  1.022
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.026  1.023
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.027  1.024
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.028  1.025
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.029  1.026
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.030  1.027
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.031  1.028
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.032  1.029
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.033  1.030
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.034  1.031
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.035  1.032
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.036  1.033
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.037  1.034
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.038  1.035
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.039  1.036
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.040  1.037
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.041  1.038
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.042  1.039
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.043  1.040
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.044  1.041
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.045  1.042
+
+CLASSIFICADO
+
+ 99.00
+
+ 1.046  1.043
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.047  1.044
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.048  1.045
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.049  1.046
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.050  1.047
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.051  1.048
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.052  1.049
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.053  1.050
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.054  1.051
+
+CLASSIFICADO
+
+Página 34 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257013303
+
+LUIZ FERNANDO PEREIRA  DE ALMEIDA
+
+PCD
+
+27/09/1980
+
+257003691
+
+LULIANE CRISNEY  DAS CHAGAS ALVES
+
+257003774
+
+CIDINEI  DONHAUSER
+
+257007786
+
+LEDIANE  CRISTINA ASSUNÇÃO MORAES
+
+257011454
+
+KATIA DA SILVA MEIRA
+
+257011922
+
+DAIANA RIBEIRO OLIVEIRA
+
+257013593
+
+JONATTHAN ALMEIDA NEPOMUCENO
+
+257004254
+
+CLEUZILENE OZIERANSKI
+
+257009869
+
+JOYCIANE SOUSA MONTEIRO
+
+257007476
+
+ROSA MARIA FREITAS BARBOSA SICOTI
+
+257004259
+
+CRISTIANE MAGALHÃES
+
+257008306
+
+DARA GUBERT ZENATTI
+
+257004149
+
+TATIANE RENATA DIAS BONFIM  DA SILVA
+
+257008829
+
+KAMILA FERREIRA BRANDÃO
+
+257001303
+
+AMANDA  ALMEIDA DA SILVA BARROSO
+
+257006038
+
+FABIANE PEREIRA AROUCHE TOMAZ
+
+257010934
+
+SILVIA KELLEN  DE OLIVEIRA FELISBINO ARRUDA
+
+257010509
+
+REGIANE  MARTINS DE SOUZA
+
+257005079
+
+DEBORA  DA CUNHA BRAZÃO
+
+257010551
+
+MARCIA NEUMA GABRIEL  GRUTKA
+
+257004171
+
+DARIA REGIA DO NASCIMENTO PEREIRA NASCIMENTO
+
+257005538
+
+ROSILENE  MONTEIRO DO NASCIMENTO
+
+257012084
+
+JOSILAINE AVELINO MERGENER
+
+257009672
+
+HELAINE ADRIANY  ALMEIDA DE MENEZES
+
+257005695
+
+LUCILENE  ALVES DOS SANTOS
+
+257012517
+
+DOUGLAS  PEREIRA DO NASCIMENTO
+
+257011356
+
+TATIANE  VARESCHINI
+
+257005965
+
+MARTA  COSTA VIANA
+
+257005158
+
+POLIANE MACHADO  BOBEK
+
+257008984
+
+KEILA MORETTI
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257010932
+
+ROSANGELA DE MEDEIROS COLODEL  DE MEDEIROS COLODEL
+
+AC
+
+30/09/1996
+
+26/06/1981
+
+18/02/1979
+
+10/07/1986
+
+12/09/1990
+
+02/01/1988
+
+08/10/1979
+
+27/10/1994
+
+20/04/1975
+
+08/08/1989
+
+28/12/1997
+
+06/07/1985
+
+28/09/1993
+
+09/12/1994
+
+13/02/1989
+
+05/05/1982
+
+20/06/1988
+
+18/09/1985
+
+09/09/1983
+
+23/02/1988
+
+25/07/1975
+
+19/03/1991
+
+16/12/1984
+
+14/10/1986
+
+10/04/1993
+
+04/02/1997
+
+03/04/1977
+
+16/11/1986
+
+29/04/1981
+
+23/12/1979
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+65.00
+
+1.00
+
+2.00
+
+19.50
+
+ 28.50
+
+70.00
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+70.00
+
+3.00
+
+2.00
+
+16.50
+
+ 28.50
+
+70.00
+
+2.00
+
+4.00
+
+16.50
+
+ 28.50
+
+70.00
+
+4.00
+
+2.00
+
+16.50
+
+ 28.50
+
+70.00
+
+2.00
+
+5.00
+
+16.50
+
+ 28.50
+
+70.00
+
+3.00
+
+4.00
+
+16.50
+
+ 28.50
+
+70.00
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+65.00
+
+2.00
+
+1.00
+
+18.00
+
+ 26.00
+
+70.00
+
+1.00
+
+3.00
+
+18.00
+
+ 26.00
+
+70.00
+
+3.00
+
+1.00
+
+18.00
+
+ 26.00
+
+70.00
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+70.00
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+70.00
+
+5.00
+
+1.00
+
+15.00
+
+ 26.00
+
+70.00
+
+1.00
+
+3.00
+
+21.00
+
+ 31.00
+
+65.00
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+65.00
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+65.00
+
+3.00
+
+2.00
+
+21.00
+
+ 31.00
+
+65.00
+
+4.00
+
+3.00
+
+21.00
+
+ 31.00
+
+65.00
+
+2.00
+
+5.00
+
+18.00
+
+ 31.00
+
+65.00
+
+1.00
+
+1.00
+
+21.00
+
+ 28.00
+
+70.00
+
+2.00
+
+1.00
+
+21.00
+
+ 28.00
+
+70.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+70.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+70.00
+
+3.00
+
+4.00
+
+21.00
+
+ 33.00
+
+65.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+70.00
+
+TIT
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+Nota
+
+ 98.50
+
+Classificação
+
+Geral Ampla PCD
+ 4
+ 1.055
+
+Situação
+
+APROVADO
+
+ 98.50
+
+ 1.056  1.052
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.057  1.053
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.058  1.054
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.059  1.055
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.060  1.056
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.061  1.057
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.062  1.058
+
+CLASSIFICADO
+
+ 98.50
+
+ 1.063  1.059
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.064  1.060
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.065  1.061
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.066  1.062
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.067  1.063
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.068  1.064
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.069  1.065
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.070  1.066
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.071  1.067
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.072  1.068
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.073  1.069
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.074  1.070
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.075  1.071
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.076  1.072
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.077  1.073
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.078  1.074
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.079  1.075
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.080  1.076
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.081  1.077
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.082  1.078
+
+CLASSIFICADO
+
+ 98.00
+
+ 1.083  1.079
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.084  1.080
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.085  1.081
+
+CLASSIFICADO
+
+Página 35 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257008904
+
+MORGANA GARCIA GOMES
+
+257011262
+
+CIMARIA FRANÇA DE OLIVEIRA
+
+257012501
+
+LEONICE SOLANGE  KROETZ
+
+257007689
+
+LILIANE  MARTINS DE MORAES
+
+257010564
+
+LUCAS GUILHERME DELUQUI DE OLIVEIRA
+
+257006442
+
+VANESSA  DA SILVA CORDEIRO
+
+257006984
+
+LUZIA DE PAULA
+
+257000729
+
+DEVACI ALVES DA SILVA
+
+257012185
+
+ANGELICA  ROCHA DA SILVA SAMPAIO
+
+257000988
+
+JULIANA APARECIDA DA ROCHA  ANDRADE
+
+257002088
+
+RAQUEL BARBOSA DE ALEXANDRE
+
+257007404
+
+DAYANI BORGES OJEDA
+
+257006369
+
+TIENE  NUNES DE BARROS DE OLIVEIRA
+
+257003626
+
+LUCIENE DA SILVA RIBEIRO E SILVA
+
+257006005
+
+FATIMA HELENA FARIAS CORREIA HELENA
+
+257007670
+
+SILVANA  DA SILVA CUNICO
+
+257001194
+
+ADRIANE SANTOS DE SOUSA CAMARGO
+
+257007522
+
+MARCELE  BARROS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+24/12/1986
+
+08/01/1969
+
+26/05/1978
+
+24/01/1990
+
+15/02/1997
+
+30/10/1987
+
+12/01/1986
+
+28/09/1982
+
+02/10/1987
+
+27/07/1993
+
+18/09/1994
+
+13/07/1997
+
+27/04/1983
+
+29/08/1982
+
+24/06/1975
+
+27/08/1979
+
+12/03/1991
+
+08/11/1985
+
+257008676
+
+ANGELICA DE OLIVEIRA QUIRINO
+
+PCD
+
+08/10/1996
+
+257008001
+
+DIANARY  SOUSA FRANÇA
+
+257013899
+
+EVANIL  ROCHA
+
+257003216
+
+MEIRE  HARTT DA SILVA
+
+257004764
+
+ONILZA FRANCISCA DE MELO  FRANCISCA
+
+257004844
+
+CLEUDIANE  RODRIGUES DOS SANTOS
+
+257008482
+
+VANIA MENDES DA ROCHA
+
+257009677
+
+MIDIA  DA SILVA TORRES NICACIO
+
+257006677
+
+GLEICIELLY FERNADA  DE JESUS SOUZA
+
+257009186
+
+ALINE  FREIRE SANTOS
+
+257007570
+
+BEATRIZ FERREIRA MOREIRA
+
+257002492
+
+CRISTIANE  RIBEIRO DE SOUZA
+
+257003523
+
+SUELLEM PINTO DE SA COSTA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+16/04/1988
+
+18/09/1992
+
+11/03/1988
+
+25/08/1987
+
+18/11/1983
+
+17/11/1994
+
+24/04/1990
+
+25/10/1990
+
+30/07/1979
+
+28/06/1995
+
+11/09/1985
+
+24/05/1988
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 5.00
+
+ 3.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 9.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+1.00
+
+3.00
+
+13.50
+
+ 25.50
+
+70.00
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+70.00
+
+2.00
+
+4.00
+
+13.50
+
+ 25.50
+
+70.00
+
+3.00
+
+4.00
+
+13.50
+
+ 25.50
+
+70.00
+
+1.00
+
+3.00
+
+19.50
+
+ 30.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 30.50
+
+65.00
+
+2.00
+
+4.00
+
+19.50
+
+ 30.50
+
+65.00
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+65.00
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+65.00
+
+3.00
+
+3.00
+
+19.50
+
+ 30.50
+
+65.00
+
+2.00
+
+4.00
+
+16.50
+
+ 30.50
+
+65.00
+
+4.00
+
+4.00
+
+16.50
+
+ 30.50
+
+65.00
+
+1.00
+
+3.00
+
+22.50
+
+ 35.50
+
+60.00
+
+1.00
+
+2.00
+
+19.50
+
+ 27.50
+
+70.00
+
+2.00
+
+3.00
+
+19.50
+
+ 27.50
+
+70.00
+
+2.00
+
+3.00
+
+19.50
+
+ 27.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+70.00
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+70.00
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+70.00
+
+2.00
+
+4.00
+
+16.50
+
+ 27.50
+
+70.00
+
+4.00
+
+3.00
+
+16.50
+
+ 32.50
+
+65.00
+
+1.00
+
+1.00
+
+18.00
+
+ 25.00
+
+70.00
+
+3.00
+
+2.00
+
+15.00
+
+ 25.00
+
+70.00
+
+3.00
+
+2.00
+
+15.00
+
+ 25.00
+
+70.00
+
+2.00
+
+1.00
+
+21.00
+
+ 30.00
+
+65.00
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+65.00
+
+3.00
+
+1.00
+
+21.00
+
+ 30.00
+
+65.00
+
+2.00
+
+3.00
+
+21.00
+
+ 30.00
+
+65.00
+
+1.00
+
+3.00
+
+18.00
+
+ 30.00
+
+65.00
+
+3.00
+
+3.00
+
+18.00
+
+ 30.00
+
+65.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 97.50
+
+Classificação
+
+Geral Ampla PCD
+ 1.086  1.082
+
+Situação
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.087  1.083
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.088  1.084
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.089  1.085
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.090  1.086
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.091  1.087
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.092  1.088
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.093  1.089
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.094  1.090
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.095  1.091
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.096  1.092
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.097  1.093
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.098  1.094
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.099  1.095
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.100  1.096
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.101  1.097
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.102  1.098
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.103  1.099
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.104
+
+ 5
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.105  1.100
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.106  1.101
+
+CLASSIFICADO
+
+ 97.50
+
+ 1.107  1.102
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.108  1.103
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.109  1.104
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.110  1.105
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.111  1.106
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.112  1.107
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.113  1.108
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.114  1.109
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.115  1.110
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.116  1.111
+
+CLASSIFICADO
+
+Página 36 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257010950
+
+RENATA TAVARES
+
+257006864
+
+MARINEIDE FREITAS VIANA
+
+257013687
+
+LUZINETE MARIA OLIVEIRA ANDRADE
+
+257006651
+
+RAQUEL SILVA DOURADO FAUSTINO
+
+257002068
+
+KEILA DE OLIVEIRA MESQUITA RODRIGUES
+
+257010881
+
+ARLETE JUSTINO DA SILVA
+
+257009260
+
+DEBORA  GOMES
+
+257003620
+
+JESSICA  DOS SANTOS SOARES
+
+257002526
+
+WANESSA ANGRA  HOFFMANN
+
+257009917
+
+ELIETE HUNGRIA LEITE LEITE
+
+257008375
+
+ELAINE ADRIANA  GOMES
+
+257010809
+
+ELLEN DIANE OLIVEIRA NASCIMENTO
+
+257008646
+
+MISIA EVENLY MONTEIRO
+
+257013377
+
+EDINA  MARIA DOS SANTOS
+
+257009263
+
+VERONICA  CORDEIRO DE SOUSA
+
+257007890
+
+SIMONE DE LUCCA ESSER
+
+257010651
+
+FRANCIELI BERNARDI WEBER
+
+257005468
+
+LUIZ CARLOS DEBASTIANI DEBASTIANI
+
+257011947
+
+DEIZE FALCHETTI
+
+257013078
+
+MARCIA  SANTANA DO NASCIMENTO SILVA
+
+257012564
+
+LEIDIANE  PINTO
+
+257007938
+
+JOSEFA  MARIA
+
+257007378
+
+WANIA  DOURADO AMÂNCIO
+
+257010065
+
+ANTÔNIA  RICARDO MESQUITA
+
+257013367
+
+JANAINA IANOVSKI
+
+257003465
+
+AMELIA JESSIKA DE OLIVEIRA DOS SANTOS OLIVEIRA
+
+257011348
+
+ABIMAEL JOSE  DA CRUZ
+
+257004265
+
+CARLOS  PEREIRA
+
+257008881
+
+RENILDE  DA SILVA ALVES
+
+257008894
+
+EDILAINE DA SILVA BRANDAO
+
+257008986
+
+ALEXIA DE PADUA FRANTZ
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+21/01/1982
+
+18/01/1987
+
+ 6.00
+
+ 6.00
+
+22/12/1980
+
+ 10.00
+
+10/05/1995
+
+10/08/1984
+
+03/05/1968
+
+20/03/1987
+
+05/03/1988
+
+14/12/1996
+
+04/12/1973
+
+11/08/1988
+
+08/10/1988
+
+26/11/1998
+
+18/06/1989
+
+03/02/1995
+
+06/04/1972
+
+09/08/1981
+
+16/06/1979
+
+15/08/1993
+
+20/12/1984
+
+15/02/1988
+
+10/06/1973
+
+09/06/1979
+
+03/09/1983
+
+26/12/1984
+
+11/03/1991
+
+20/05/1992
+
+02/08/1974
+
+29/06/1987
+
+02/12/1982
+
+29/09/1998
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 2.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+2.00
+
+18.00
+
+ 30.00
+
+65.00
+
+4.00
+
+2.00
+
+18.00
+
+ 30.00
+
+65.00
+
+2.00
+
+3.00
+
+15.00
+
+ 30.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+1.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+70.00
+
+1.00
+
+3.00
+
+15.00
+
+ 27.00
+
+70.00
+
+4.00
+
+2.00
+
+15.00
+
+ 27.00
+
+70.00
+
+4.00
+
+3.00
+
+15.00
+
+ 27.00
+
+70.00
+
+4.00
+
+3.00
+
+15.00
+
+ 27.00
+
+70.00
+
+4.00
+
+4.00
+
+15.00
+
+ 27.00
+
+70.00
+
+2.00
+
+3.00
+
+21.00
+
+ 32.00
+
+65.00
+
+2.00
+
+2.00
+
+19.50
+
+ 29.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+65.00
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+65.00
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+65.00
+
+1.00
+
+3.00
+
+19.50
+
+ 26.50
+
+70.00
+
+1.00
+
+4.00
+
+19.50
+
+ 26.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+4.00
+
+16.50
+
+ 26.50
+
+70.00
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+70.00
+
+2.00
+
+3.00
+
+13.50
+
+ 26.50
+
+70.00
+
+3.00
+
+3.00
+
+13.50
+
+ 26.50
+
+70.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 97.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.117  1.112
+
+Situação
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.118  1.113
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.119  1.114
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.120  1.115
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.121  1.116
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.122  1.117
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.123  1.118
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.124  1.119
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.125  1.120
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.126  1.121
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.127  1.122
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.128  1.123
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.129  1.124
+
+CLASSIFICADO
+
+ 97.00
+
+ 1.130  1.125
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.131  1.126
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.132  1.127
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.133  1.128
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.134  1.129
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.135  1.130
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.136  1.131
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.137  1.132
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.138  1.133
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.139  1.134
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.140  1.135
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.141  1.136
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.142  1.137
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.143  1.138
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.144  1.139
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.145  1.140
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.146  1.141
+
+CLASSIFICADO
+
+ 96.50
+
+ 1.147  1.142
+
+CLASSIFICADO
+
+Página 37 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257003075
+
+ANA MARIA THEODORO TRISTAO
+
+257012828
+
+SILVILENE  RODRIGUES DE OLIVEIRA
+
+257009729
+
+JOSICELIA  DA SILVA ALVES
+
+257011117
+
+CLEUSA DA SILVA
+
+257008918
+
+ELIZIANE  GONÇALVES PEREIRA
+
+257001249
+
+ADENILZA  FERNANDES DE MOURA SILVA
+
+257006160
+
+POLIANA GERMANA DA GAMA
+
+257008318
+
+ROSELI BARBOSA DE OLIVEIRA BARBOSA DE OLIVEIRA
+
+257010711
+
+LEANDRA  RAFAELLA FRANCA MANCUSO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+18/04/1972
+
+02/06/1986
+
+24/07/1987
+
+10/02/1976
+
+06/11/1981
+
+23/07/1989
+
+15/12/1999
+
+25/03/1976
+
+17/10/1985
+
+257001998
+
+ELIUDE DE ALMEIDA
+
+PCD
+
+02/11/1994
+
+257008481
+
+VANESSA CRISTINA SARAN DE SOUZA
+
+257006147
+
+ESTEFANIA  NASCIMENTO NEVES MORETTI
+
+257011277
+
+JUCIMARA DE LIMA
+
+257012596
+
+LUZIA DOS REIS SILVA
+
+257012146
+
+PAMELA  ROBERTA DIAS COSTA
+
+257005314
+
+JULIA BEATRIZ  RODRIGUES BELLOTTI
+
+257012663
+
+GENILDA  VILHALVA
+
+257008917
+
+ELRIENE CARDOSO
+
+257008645
+
+MIRIAM DOS SANTOS  FERREIRA
+
+257007892
+
+SILVIA RIBEIRO TAQUES TAQUES
+
+257008323
+
+GLEIDE ALVES CHALEGRA CHALEGRA
+
+257006338
+
+SANDRA APARECIDA GUEDES GUEDES
+
+257006477
+
+JOSE  SOUSA RIBEIRO JUNIOR
+
+257006264
+
+CHEILA MICHELE  SANTOS
+
+257011535
+
+ELIZABETH RODRIGUES DE SOUZA
+
+257009953
+
+ANGELA LUCIA  CERATI
+
+257012180
+
+SHIRLEI FRITZ DE OLIVEIRA VALADÃO
+
+257004067
+
+PATRICIA CHRISTOFFOLI PEREIRA DIAS
+
+257006289
+
+LETICIA CLAUDIANE DA SILVA
+
+257006674
+
+MARIZA REMOR
+
+257010680
+
+VALQUIRIA  MARIA DA SILVA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+20/08/1978
+
+27/08/1992
+
+05/06/1987
+
+19/06/1974
+
+11/10/2000
+
+05/05/1995
+
+15/05/1986
+
+14/02/1991
+
+26/02/1981
+
+27/02/1979
+
+16/04/1976
+
+22/06/1980
+
+28/07/1991
+
+28/06/1969
+
+23/05/1987
+
+05/04/1980
+
+26/11/1987
+
+11/09/1985
+
+02/03/1996
+
+18/07/1984
+
+05/04/1988
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 2.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+4.00
+
+19.50
+
+ 31.50
+
+65.00
+
+1.00
+
+2.00
+
+21.00
+
+ 29.00
+
+65.00
+
+2.00
+
+2.00
+
+21.00
+
+ 29.00
+
+65.00
+
+2.00
+
+3.00
+
+21.00
+
+ 29.00
+
+65.00
+
+2.00
+
+4.00
+
+18.00
+
+ 29.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+70.00
+
+2.00
+
+1.00
+
+18.00
+
+ 26.00
+
+70.00
+
+1.00
+
+3.00
+
+18.00
+
+ 26.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 26.00
+
+70.00
+
+2.00
+
+2.00
+
+18.00
+
+ 26.00
+
+70.00
+
+3.00
+
+2.00
+
+18.00
+
+ 26.00
+
+70.00
+
+2.00
+
+4.00
+
+18.00
+
+ 26.00
+
+70.00
+
+1.00
+
+4.00
+
+15.00
+
+ 26.00
+
+70.00
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+70.00
+
+2.00
+
+4.00
+
+15.00
+
+ 26.00
+
+70.00
+
+2.00
+
+2.00
+
+21.00
+
+ 31.00
+
+65.00
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+65.00
+
+3.00
+
+2.00
+
+21.00
+
+ 31.00
+
+65.00
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+65.00
+
+2.00
+
+4.00
+
+19.50
+
+ 28.50
+
+65.00
+
+3.00
+
+3.00
+
+19.50
+
+ 28.50
+
+65.00
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+65.00
+
+2.00
+
+4.00
+
+22.50
+
+ 33.50
+
+60.00
+
+3.00
+
+3.00
+
+19.50
+
+ 33.50
+
+60.00
+
+1.00
+
+2.00
+
+19.50
+
+ 25.50
+
+70.00
+
+1.00
+
+1.00
+
+16.50
+
+ 25.50
+
+70.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+TIT
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 96.50
+
+Classificação
+
+Geral Ampla PCD
+ 1.148  1.143
+
+Situação
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.149  1.144
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.150  1.145
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.151  1.146
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.152  1.147
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.153  1.148
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.154  1.149
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.155  1.150
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.156  1.151
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.157
+
+ 6
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.158  1.152
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.159  1.153
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.160  1.154
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.161  1.155
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.162  1.156
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.163  1.157
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.164  1.158
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.165  1.159
+
+CLASSIFICADO
+
+ 96.00
+
+ 1.166  1.160
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.167  1.161
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.168  1.162
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.169  1.163
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.170  1.164
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.171  1.165
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.172  1.166
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.173  1.167
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.174  1.168
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.175  1.169
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.176  1.170
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.177  1.171
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.178  1.172
+
+CLASSIFICADO
+
+Página 38 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257003936
+
+CINTHIA DO SOCORRO  LOPES DOS SANTOS
+
+257008325
+
+JANAINA DA CRUZ SILVA COUTINHO
+
+257007963
+
+RUTH AUREA FERREIRA MACEDO DA SILVA
+
+257005902
+
+EVERTY  LEANDRA  PEREIRA SILVA MEDINA
+
+257013841
+
+ROSANGELA APARECIDA MARTINS
+
+257009963
+
+JOCELI  CALIXTO SOUZA
+
+257008475
+
+SIMONE  DE BRITO
+
+257004195
+
+NÚBIA PEREIRA DA SOLIDADE RODRIGUES
+
+257010600
+
+GIZELLE  GOMES MACHRY CARDOSO
+
+257010429
+
+PATRÍCIA  DIAS GOMES
+
+257009644
+
+ELIZANGELA MARIANA DE SOUZA LOPES
+
+257009348
+
+LIETE DE JESUS  LOPES DE LIMA
+
+257006658
+
+SIMONE DE MORAES SANTOS
+
+257010612
+
+CAROLINE GREVE
+
+257007589
+
+CLAUDIA FERNANDA ACKER
+
+257003602
+
+GIOVANNA SILVA MONTEIRO
+
+257011422
+
+ANGELITA SENA DA SILVA FERREIRA
+
+257007677
+
+VANUSA AMANCIA
+
+257010461
+
+MARINA  APARECIDA ANTUNES
+
+257000119
+
+ONESIELLI ARRUDA SILVA
+
+257010929
+
+CLAUMIRANDA BATISTA LIMA
+
+257007158
+
+CRISLAINE APARECIDA  MACHADO
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+06/07/1989
+
+16/10/1991
+
+06/06/1983
+
+12/06/1994
+
+09/07/1987
+
+11/07/1979
+
+22/04/1989
+
+19/04/1990
+
+26/12/1979
+
+12/04/1979
+
+29/07/1979
+
+14/09/1982
+
+07/12/1985
+
+24/10/1988
+
+18/08/1990
+
+03/02/2001
+
+31/07/1982
+
+02/06/1981
+
+15/05/1980
+
+08/08/1990
+
+19/12/1967
+
+13/04/1985
+
+257011777
+
+ELIZANGELA  COELHO DA SILVA
+
+PCD
+
+14/07/1985
+
+257009966
+
+SUZIELE  FERREIRA VASCONCELOS
+
+257007708
+
+RAQUEL OLIVEIRA CUNHA
+
+257002490
+
+ROSILENE APARECIDA  CAMPOS
+
+257012336
+
+ELIANE MARIA   DA SILVA
+
+257008747
+
+ANA MICHELA  RODRIGUES CAMPOS
+
+257003640
+
+JACIRENE  BENICIO DOS SANTOS
+
+257008226
+
+MARCOS ANTONIO PURQUERIO PURQUÉRIO
+
+257002076
+
+YASNAYA DELFINO DE FRANÇA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+22/04/1987
+
+24/05/1982
+
+10/09/1979
+
+14/09/1982
+
+02/08/1977
+
+12/09/1973
+
+07/10/1964
+
+15/05/1998
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 3.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 2.00
+
+ 5.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+70.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+70.00
+
+2.00
+
+1.00
+
+19.50
+
+ 30.50
+
+65.00
+
+1.00
+
+3.00
+
+25.50
+
+ 35.50
+
+60.00
+
+1.00
+
+4.00
+
+25.50
+
+ 35.50
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+65.00
+
+1.00
+
+4.00
+
+18.00
+
+ 28.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+65.00
+
+3.00
+
+3.00
+
+21.00
+
+ 33.00
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+70.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+70.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+70.00
+
+3.00
+
+2.00
+
+15.00
+
+ 25.00
+
+70.00
+
+3.00
+
+3.00
+
+12.00
+
+ 25.00
+
+70.00
+
+2.00
+
+1.00
+
+24.00
+
+ 30.00
+
+65.00
+
+3.00
+
+2.00
+
+21.00
+
+ 30.00
+
+65.00
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+65.00
+
+1.00
+
+3.00
+
+22.50
+
+ 32.50
+
+60.00
+
+4.00
+
+2.00
+
+19.50
+
+ 32.50
+
+60.00
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 29.50
+
+65.00
+
+3.00
+
+2.00
+
+19.50
+
+ 29.50
+
+65.00
+
+2.00
+
+4.00
+
+19.50
+
+ 29.50
+
+65.00
+
+3.00
+
+4.00
+
+19.50
+
+ 29.50
+
+65.00
+
+4.00
+
+1.00
+
+22.50
+
+ 34.50
+
+60.00
+
+3.00
+
+1.00
+
+21.00
+
+ 27.00
+
+65.00
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 95.50
+
+Classificação
+
+Geral Ampla PCD
+ 1.179  1.173
+
+Situação
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.180  1.174
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.181  1.175
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.182  1.176
+
+CLASSIFICADO
+
+ 95.50
+
+ 1.183  1.177
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.184  1.178
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.185  1.179
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.186  1.180
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.187  1.181
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.188  1.182
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.189  1.183
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.190  1.184
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.191  1.185
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.192  1.186
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.193  1.187
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.194  1.188
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.195  1.189
+
+CLASSIFICADO
+
+ 95.00
+
+ 1.196  1.190
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.197  1.191
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.198  1.192
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.199  1.193
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.200  1.194
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.201
+
+ 7
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.202  1.195
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.203  1.196
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.204  1.197
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.205  1.198
+
+CLASSIFICADO
+
+ 94.50
+
+ 1.206  1.199
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.207  1.200
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.208  1.201
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.209  1.202
+
+CLASSIFICADO
+
+Página 39 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257002105
+
+ADRIANA PAULA  FERNANDES CASTILHEIRO
+
+257010911
+
+FRANCISLENE ALMEIDA DA SILVA
+
+257000253
+
+ESTER ANTONIO DA SILVA
+
+257007800
+
+DINÉIA LOPES DE MATOS
+
+257006092
+
+JUSCELAINE   CRISTINA DA SILVA RIBEIRO VIEIRA
+
+257008043
+
+CIANE PINTO PANTOJA
+
+257009394
+
+DENIZE  ALMEIDA
+
+257006269
+
+JUCIENE APARECIDA  DIAS GURAL MACIEL
+
+257006730
+
+ELIDIANE DA SILVA ALMEIDA
+
+257008911
+
+KELLY CRISTINA ROTTA PONCE
+
+257013703
+
+VERA LUCIA BRITES FERNANDES
+
+257001879
+
+PATRICIA  AMERICA DOS SANTOS GALVÃO
+
+257006587
+
+FLAVIANE  BATISTA ONETTA
+
+257010445
+
+JUCIANE  DEITOS
+
+257006085
+
+MARIA SIDNEIDE  ALVES DA SILVA ROCHA
+
+257010776
+
+JULIANA  TEOCHI
+
+257006462
+
+CLAUDETE DE SOUZA
+
+257007816
+
+ANGELITA  NEUZA ALVES
+
+257008370
+
+JUNIELE   RAMALHO  SEVERINO  DE  LIMA
+
+257010162
+
+JULIO CESAR  PEREIRA RIBEIRO
+
+257005904
+
+ELIANA LEAL MENDES
+
+257006130
+
+ROSELI  PEREIRA BELARMINO
+
+257006142
+
+CLEONICE  RODRIGUES DE OLIVEIRA
+
+257007085
+
+ANI  KAROLINE LIMA DA SILVA
+
+257009651
+
+JESULENE  DO AMARAL MACHADO SANTOS
+
+257003184
+
+JULIANA APARECIDA  DOS SANTOS
+
+257002327
+
+JUCELI  ANDRADE DE ARAÚJO LIMA
+
+257000722
+
+MICHELLI  CARVALHO BORGES
+
+257008195
+
+ROSANA  SILVA
+
+257009863
+
+DIANIA  LIMA BATISTA DA SILVA
+
+257002437
+
+LINDA MEIRE  ALVES NUNES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+10/09/1978
+
+20/08/1982
+
+17/08/1981
+
+04/07/1985
+
+04/06/1981
+
+08/09/1985
+
+08/05/1985
+
+12/07/1979
+
+13/09/1984
+
+18/12/1986
+
+21/02/1976
+
+06/06/1984
+
+13/02/1990
+
+16/08/1978
+
+06/04/1978
+
+05/09/1994
+
+28/08/1971
+
+08/11/1979
+
+07/09/1993
+
+17/06/1982
+
+26/10/1976
+
+19/02/1980
+
+02/01/1977
+
+13/04/2000
+
+19/08/1982
+
+17/10/1985
+
+16/05/1986
+
+02/05/1989
+
+17/10/1991
+
+23/05/1988
+
+13/03/1985
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 4.00
+
+ 9.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 2.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 1.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 9.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+65.00
+
+3.00
+
+1.00
+
+15.00
+
+ 27.00
+
+65.00
+
+1.00
+
+4.00
+
+15.00
+
+ 27.00
+
+65.00
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+65.00
+
+2.00
+
+3.00
+
+15.00
+
+ 27.00
+
+65.00
+
+3.00
+
+4.00
+
+21.00
+
+ 32.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 32.00
+
+60.00
+
+1.00
+
+3.00
+
+27.00
+
+ 37.00
+
+55.00
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+65.00
+
+3.00
+
+2.00
+
+18.00
+
+ 29.00
+
+65.00
+
+2.00
+
+1.00
+
+19.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 26.50
+
+65.00
+
+2.00
+
+1.00
+
+16.50
+
+ 26.50
+
+65.00
+
+1.00
+
+4.00
+
+16.50
+
+ 26.50
+
+65.00
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+65.00
+
+3.00
+
+2.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+25.50
+
+ 31.50
+
+60.00
+
+1.00
+
+3.00
+
+22.50
+
+ 31.50
+
+60.00
+
+1.00
+
+4.00
+
+19.50
+
+ 31.50
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+60.00
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+65.00
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+65.00
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+65.00
+
+2.00
+
+4.00
+
+19.50
+
+ 28.50
+
+65.00
+
+1.00
+
+2.00
+
+16.50
+
+ 28.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 28.50
+
+65.00
+
+2.00
+
+3.00
+
+22.50
+
+ 33.50
+
+60.00
+
+3.00
+
+2.00
+
+22.50
+
+ 33.50
+
+60.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 94.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.210  1.203
+
+Situação
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.211  1.204
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.212  1.205
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.213  1.206
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.214  1.207
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.215  1.208
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.216  1.209
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.217  1.210
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.218  1.211
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.219  1.212
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.220  1.213
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.221  1.214
+
+CLASSIFICADO
+
+ 94.00
+
+ 1.222  1.215
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.223  1.216
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.224  1.217
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.225  1.218
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.226  1.219
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.227  1.220
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.228  1.221
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.229  1.222
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.230  1.223
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.231  1.224
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.232  1.225
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.233  1.226
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.234  1.227
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.235  1.228
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.236  1.229
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.237  1.230
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.238  1.231
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.239  1.232
+
+CLASSIFICADO
+
+ 93.50
+
+ 1.240  1.233
+
+CLASSIFICADO
+
+Página 40 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257005488
+
+FABIANA MACEDO DE ALCANTARA
+
+257003557
+
+ROSIVANIA BERGAMIN DURANTE
+
+257010227
+
+KASSIA  DE PAULA LEÃO
+
+257007781
+
+VERÔNICA   DA SILVA
+
+257007519
+
+IRILENE CONCEIÇÃO SANTOS SILVA
+
+257011881
+
+SARAH KEZIA BARBOSA DE ANDRADE
+
+257008253
+
+KEILA FERREIRA COSTA
+
+257006710
+
+LEILIANE SAMPAIO SANTOS
+
+257002748
+
+ROSIANE  LINA RODRIGUES CELUPPI
+
+257005929
+
+SUELEN CARNOSKI
+
+257012560
+
+LUCIMAR JOSÉ DIAS
+
+257004693
+
+SUELEM MERLEM  MOHR
+
+257011521
+
+JULIANE TAMARA FERREIRA
+
+257008313
+
+LUCIANA   PIRES DA SILVEIRA LIRA
+
+257012110
+
+JILVANA  SILVA FREIRE
+
+257001467
+
+CENILDE  ZANELLA
+
+257010565
+
+ANGRA RODRIGUES DA SILVA MESQUITA  TOLEDO
+
+257007764
+
+BRUNA  SOARES ABDALLA
+
+257004661
+
+CLAUDINEIA  LOPES DE CARVALHO
+
+257012379
+
+SIRLEY  ALVARENGA PINTO
+
+257001175
+
+ALDELICIA  VIANA RODRIGUES
+
+257005501
+
+CARINA  BONES GARCIA
+
+257006310
+
+DIANA VILAS BOAS
+
+257007282
+
+SONIA MARIA  DE SANTANA
+
+257009399
+
+GEICE REINILAINE DE OLIVEIRA  PINHO
+
+257011462
+
+LUCINÉIA  PINHEIRO DE SOUZA
+
+257006932
+
+MARCIA DE SOUZA OLIVEIRA
+
+257006950
+
+MARCIA  XAVIER DE OLIVEIRA
+
+257002574
+
+ALINE HENRIQUE
+
+257004345
+
+OLGA DANIELA  REMPEL PACHECO
+
+257005393
+
+PRISCILLA   SANTOS DA COSTA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+19/12/1988
+
+18/01/1984
+
+05/05/1987
+
+15/03/1973
+
+08/12/1966
+
+13/09/1993
+
+15/09/1989
+
+PCD
+
+02/09/1985
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+17/12/1986
+
+06/02/1992
+
+20/03/1981
+
+15/04/1987
+
+25/09/1990
+
+25/02/1982
+
+02/12/1977
+
+06/06/1983
+
+27/11/1984
+
+28/04/1987
+
+04/12/1983
+
+06/11/1982
+
+22/07/1992
+
+03/09/1999
+
+16/10/1988
+
+07/01/1987
+
+27/01/1988
+
+23/10/1985
+
+23/07/1976
+
+28/08/1986
+
+12/09/1986
+
+09/02/1977
+
+23/03/1986
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 3.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4.00
+
+3.00
+
+19.50
+
+ 33.50
+
+60.00
+
+1.00
+
+1.00
+
+18.00
+
+ 26.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 26.00
+
+65.00
+
+3.00
+
+2.00
+
+15.00
+
+ 26.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+65.00
+
+3.00
+
+4.00
+
+18.00
+
+ 28.00
+
+65.00
+
+3.00
+
+3.00
+
+15.00
+
+ 28.00
+
+65.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+2.00
+
+22.50
+
+ 30.50
+
+60.00
+
+2.00
+
+3.00
+
+25.50
+
+ 35.50
+
+55.00
+
+1.00
+
+2.00
+
+19.50
+
+ 27.50
+
+65.00
+
+1.00
+
+2.00
+
+19.50
+
+ 27.50
+
+65.00
+
+3.00
+
+2.00
+
+19.50
+
+ 27.50
+
+65.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+65.00
+
+3.00
+
+2.00
+
+16.50
+
+ 27.50
+
+65.00
+
+3.00
+
+3.00
+
+16.50
+
+ 27.50
+
+65.00
+
+4.00
+
+2.00
+
+16.50
+
+ 27.50
+
+65.00
+
+1.00
+
+3.00
+
+22.50
+
+ 32.50
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 32.50
+
+60.00
+
+3.00
+
+3.00
+
+19.50
+
+ 32.50
+
+60.00
+
+1.00
+
+1.00
+
+18.00
+
+ 25.00
+
+65.00
+
+2.00
+
+1.00
+
+18.00
+
+ 25.00
+
+65.00
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+65.00
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+65.00
+
+3.00
+
+3.00
+
+15.00
+
+ 25.00
+
+65.00
+
+TIT
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 93.50
+
+Classificação
+
+Geral Ampla PCD
+ 1.241  1.234
+
+Situação
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.242  1.235
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.243  1.236
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.244  1.237
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.245  1.238
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.246  1.239
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.247  1.240
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.248
+
+ 8
+
+CLASSIFICADO
+
+ 93.00
+
+ 1.249  1.241
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.250  1.242
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.251  1.243
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.252  1.244
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.253  1.245
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.254  1.246
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.255  1.247
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.256  1.248
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.257  1.249
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.258  1.250
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.259  1.251
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.260  1.252
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.261  1.253
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.262  1.254
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.263  1.255
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.264  1.256
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.265  1.257
+
+CLASSIFICADO
+
+ 92.50
+
+ 1.266  1.258
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.267  1.259
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.268  1.260
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.269  1.261
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.270  1.262
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.271  1.263
+
+CLASSIFICADO
+
+Página 41 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257009978
+
+ADRIANA REGINA  LUCCHETTI
+
+257002998
+
+ANA PAULA SIQUEIRA MARTINS BRANDÃO
+
+257002474
+
+GELSON  JOSÉ DA SILVA BARROS
+
+257011634
+
+ELIANA  SAMBUGARI
+
+257000427
+
+DAIANE SILVA MENDES
+
+257006062
+
+ANDREIA ARAUJO
+
+257006604
+
+ZAIAME  ALMEIDA DA CRUZ
+
+257006983
+
+FERNANDA APARECIDA ALVES DE JESUS
+
+257009846
+
+JANAÍNA MARIA  NOGUEIRA DA SILVA
+
+257009089
+
+LUCIANA  DOS SANTOS JOÃO
+
+257010383
+
+GEYSIANE  SANTOS DE OLIVEIRA
+
+257011025
+
+JULIANA APARECIDA ORCHESKI
+
+257007567
+
+ANA CICERA GRAMOSA VIEIRA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+257001319
+
+PATRÍCIA HELENA  PEDROSO CORNÉLIO DA SILVA SANTOS.
+
+AC
+
+257001560
+
+NILCELIA  CRISTINA FERREIRA SILVA
+
+257012813
+
+SHIRLEY REGINA  DE SALES
+
+257009519
+
+ILAINE PANCOTE  BALAN
+
+257009320
+
+ELIENE  DE JESUS CONCEIÇÃO
+
+257007154
+
+LUCIANA DOS SANTOS SILVA  SANTOS SILVA
+
+257012274
+
+LETICIA DANELICHEN
+
+257007026
+
+NILVACI FERNANDES DA SILVA FARIAS
+
+257003262
+
+JOANA DARK  CARDOSO DE CARVALHO
+
+257012552
+
+JUCIARA  SILVA SOUZA
+
+257007163
+
+LILIANE HORAS ALVES
+
+257011722
+
+ROSANGELA DOS SANTOS MENDES MENDES
+
+257012211
+
+JOSCIMAR  SILVA
+
+257012534
+
+EVINA CRISTINA  DA SILVA SANTOS
+
+257004750
+
+ROSANGELA DOMINGAS DA SILVA DOMINGAS DA SILVA
+
+257003627
+
+GILSILENE BATISTA PEREIRA
+
+257003705
+
+THAIS DAVANSO NUNES
+
+257012899
+
+NORMA GARCIA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+18/07/1982
+
+12/03/1984
+
+26/12/1982
+
+23/04/1982
+
+07/05/1984
+
+05/06/1986
+
+12/07/1988
+
+01/07/1981
+
+12/12/1990
+
+18/06/1963
+
+11/12/1992
+
+20/07/1979
+
+08/01/1961
+
+25/09/1987
+
+21/06/1995
+
+15/06/1978
+
+12/06/1977
+
+27/05/1982
+
+30/06/1991
+
+01/12/1995
+
+19/01/1973
+
+18/05/1990
+
+16/12/1986
+
+12/01/1999
+
+01/03/1970
+
+19/11/1986
+
+15/09/1980
+
+16/03/1980
+
+22/03/1988
+
+09/01/1999
+
+28/11/1975
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 8.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 7.00
+
+ 3.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+21.00
+
+ 30.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+60.00
+
+4.00
+
+2.00
+
+18.00
+
+ 30.00
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+1.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+65.00
+
+3.00
+
+2.00
+
+18.00
+
+ 27.00
+
+65.00
+
+1.00
+
+3.00
+
+15.00
+
+ 27.00
+
+65.00
+
+2.00
+
+2.00
+
+15.00
+
+ 27.00
+
+65.00
+
+2.00
+
+4.00
+
+21.00
+
+ 32.00
+
+60.00
+
+3.00
+
+3.00
+
+19.50
+
+ 29.50
+
+60.00
+
+1.00
+
+2.00
+
+19.50
+
+ 29.50
+
+60.00
+
+3.00
+
+1.00
+
+19.50
+
+ 29.50
+
+60.00
+
+2.00
+
+2.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+65.00
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+65.00
+
+3.00
+
+2.00
+
+13.50
+
+ 26.50
+
+65.00
+
+1.00
+
+1.00
+
+22.50
+
+ 31.50
+
+60.00
+
+4.00
+
+2.00
+
+22.50
+
+ 31.50
+
+60.00
+
+1.00
+
+2.00
+
+21.00
+
+ 29.00
+
+60.00
+
+1.00
+
+3.00
+
+21.00
+
+ 29.00
+
+60.00
+
+1.00
+
+4.00
+
+21.00
+
+ 29.00
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 26.00
+
+65.00
+
+2.00
+
+2.00
+
+18.00
+
+ 26.00
+
+65.00
+
+3.00
+
+2.00
+
+18.00
+
+ 26.00
+
+65.00
+
+2.00
+
+1.00
+
+15.00
+
+ 26.00
+
+65.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 92.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.272  1.264
+
+Situação
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.273  1.265
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.274  1.266
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.275  1.267
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.276  1.268
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.277  1.269
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.278  1.270
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.279  1.271
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.280  1.272
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.281  1.273
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.282  1.274
+
+CLASSIFICADO
+
+ 92.00
+
+ 1.283  1.275
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.284  1.276
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.285  1.277
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.286  1.278
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.287  1.279
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.288  1.280
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.289  1.281
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.290  1.282
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.291  1.283
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.292  1.284
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.293  1.285
+
+CLASSIFICADO
+
+ 91.50
+
+ 1.294  1.286
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.295  1.287
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.296  1.288
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.297  1.289
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.298  1.290
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.299  1.291
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.300  1.292
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.301  1.293
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.302  1.294
+
+CLASSIFICADO
+
+Página 42 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257005229
+
+ELIZETE  CARDOSO DE JESUS DOS SANTOS
+
+257012365
+
+ARLETE ALVES DOS SANTOS
+
+257009035
+
+ELIANE SILVA AZAMBUJA CAMARA CAMARA
+
+257005245
+
+JANDELYNE RAFAELA  PEREIRA PAGNUSSATT EUBANK
+
+257012697
+
+LUCIANA  DA SILVA SANTANA
+
+257011070
+
+MARIA APARECIDA RIBEIRO DA SILVA GONZALES
+
+257009102
+
+MARILUCIA  SOUZA ALMEIDA LEAL
+
+257003049
+
+JOSE PATRICIA GOMES DA CRUZ
+
+257000468
+
+EUVANDES  ALMEIDA BISPO
+
+257006460
+
+LEIDIANE  SOUZA LEITE
+
+257013467
+
+ANA PAULA FARIA GERALDES VASQUES
+
+257008854
+
+MARCIA LUZIA MARTINS PAZUCH
+
+257008621
+
+CRISTIANE  SOUZA DOS SANTOS
+
+257005746
+
+MARCIELLY  DAYANE SILVA SANTOS PAVOSKI
+
+257010084
+
+JAQUELINE  CAMPOS DE CARVALHO
+
+257009578
+
+MARIANA APARECIDA  DO NASCIMENTO
+
+257004214
+
+EDNA APARECIDA DE ANDRADE TOBAR
+
+257013296
+
+VANESSA  TEIXEIRA DA SILVA RODRIGUES
+
+257006371
+
+VANESSA ROSA OLIVEIRA DE ARRUDA OLIVEIRA
+
+257013246
+
+MARGARETE  AUERBACH
+
+257006855
+
+SILMARA  FRAZAO
+
+257001835
+
+POLLIANA DIONE DE MIRANDA  MIRANDA
+
+257005027
+
+JUCELAINE  MACHADO
+
+257008059
+
+DEBORA ALINE BORTOLUSSI CORBELLINI
+
+257008694
+
+EDNA DE LIMA MONTE
+
+257007784
+
+ELZA BERNARDO
+
+257001754
+
+GLÁUCIA  BERNI LIMA
+
+257007447
+
+ALESSANDRA APARECIDA DO CARMO ARAUJO
+
+257002448
+
+DAIANE CAROLINE  CAMPAGNOLO COPPETTI
+
+257013792
+
+ANA CRISTINA XAVIER  DE CARVALHO
+
+257003649
+
+JULIANY  CARDOSO DE MORAES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+20/05/1992
+
+10/12/1973
+
+23/08/1984
+
+05/02/1992
+
+27/08/1983
+
+03/07/1975
+
+06/02/1976
+
+23/02/1979
+
+30/03/1992
+
+27/01/1985
+
+19/11/1987
+
+18/02/1982
+
+16/01/1992
+
+20/07/1994
+
+27/10/1993
+
+03/11/1983
+
+25/08/1969
+
+22/05/1986
+
+18/01/1981
+
+02/11/1986
+
+16/10/1990
+
+25/12/1987
+
+23/01/1979
+
+20/09/1988
+
+28/10/1967
+
+13/09/1976
+
+05/02/1986
+
+27/09/1979
+
+28/07/1986
+
+12/08/1982
+
+16/04/1988
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 4.00
+
+ 4.00
+
+ 7.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 3.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+15.00
+
+ 26.00
+
+65.00
+
+3.00
+
+2.00
+
+15.00
+
+ 26.00
+
+65.00
+
+3.00
+
+3.00
+
+15.00
+
+ 26.00
+
+65.00
+
+1.00
+
+3.00
+
+21.00
+
+ 31.00
+
+60.00
+
+3.00
+
+3.00
+
+21.00
+
+ 31.00
+
+60.00
+
+1.00
+
+3.00
+
+19.50
+
+ 28.50
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 28.50
+
+60.00
+
+3.00
+
+4.00
+
+22.50
+
+ 33.50
+
+55.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+1.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+1.00
+
+16.50
+
+ 25.50
+
+65.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+65.00
+
+3.00
+
+2.00
+
+16.50
+
+ 25.50
+
+65.00
+
+1.00
+
+3.00
+
+19.50
+
+ 30.50
+
+60.00
+
+1.00
+
+1.00
+
+21.00
+
+ 28.00
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+60.00
+
+2.00
+
+2.00
+
+18.00
+
+ 28.00
+
+60.00
+
+1.00
+
+4.00
+
+18.00
+
+ 28.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+60.00
+
+3.00
+
+3.00
+
+18.00
+
+ 28.00
+
+60.00
+
+1.00
+
+4.00
+
+24.00
+
+ 33.00
+
+55.00
+
+1.00
+
+3.00
+
+18.00
+
+ 25.00
+
+65.00
+
+1.00
+
+2.00
+
+15.00
+
+ 25.00
+
+65.00
+
+1.00
+
+3.00
+
+18.00
+
+ 30.00
+
+60.00
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 27.50
+
+60.00
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+60.00
+
+3.00
+
+4.00
+
+13.50
+
+ 27.50
+
+60.00
+
+4.00
+
+4.00
+
+16.50
+
+ 29.50
+
+60.00
+
+1.00
+
+4.00
+
+22.50
+
+ 34.50
+
+55.00
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+60.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+Nota
+
+ 91.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.303  1.295
+
+Situação
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.304  1.296
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.305  1.297
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.306  1.298
+
+CLASSIFICADO
+
+ 91.00
+
+ 1.307  1.299
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.308  1.300
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.309  1.301
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.310  1.302
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.311  1.303
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.312  1.304
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.313  1.305
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.314  1.306
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.315  1.307
+
+CLASSIFICADO
+
+ 90.50
+
+ 1.316  1.308
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.317  1.309
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.318  1.310
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.319  1.311
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.320  1.312
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.321  1.313
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.322  1.314
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.323  1.315
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.324  1.316
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.325  1.317
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.326  1.318
+
+CLASSIFICADO
+
+ 90.00
+
+ 1.327  1.319
+
+CLASSIFICADO
+
+ 89.50
+
+ 1.328  1.320
+
+CLASSIFICADO
+
+ 89.50
+
+ 1.329  1.321
+
+CLASSIFICADO
+
+ 89.50
+
+ 1.330  1.322
+
+CLASSIFICADO
+
+ 89.50
+
+ 1.331  1.323
+
+CLASSIFICADO
+
+ 89.50
+
+ 1.332  1.324
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.333  1.325
+
+CLASSIFICADO
+
+Página 43 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257012737
+
+TEREZINHA DE JESUS PEREIRA
+
+257010842
+
+VERA LUCIA SIMOES ANDRE
+
+257011415
+
+ROSELI  KOCHENBORGER
+
+AC
+
+AC
+
+AC
+
+257010923
+
+LENILDA MARGARIDA RODRIGUES DE OLIVEIRA OLIVEIRA
+
+AC
+
+257005731
+
+ROSANGELA  RODRIGUES VIEIRA
+
+257009983
+
+APARECIDA ROSELI PEREIRA DA SILVA
+
+257002753
+
+JULIANA PEIXOTO DOS SANTOS
+
+257009566
+
+SUELI APARECIDA  LEITE
+
+257013102
+
+JUSIMEIRE AUXILIADORA PINTO VIANA
+
+257011502
+
+PATRICIA APARECIDA  DIAS
+
+257010675
+
+JEAN GRANZA  DA SILVA
+
+257009199
+
+MARIA  APARECIDA ALVES DA SILVA DE OLIVEIRA
+
+257008097
+
+JOICE CRISTIANE  TRAVENSOLI DA SILVA
+
+257007540
+
+LURDINHA PEREIRA ARAUJO ARAUJO
+
+257009988
+
+OZIMEIRE PEREIRA DA SILVA
+
+257008293
+
+DIVANIA ALEXANDRE DE SOUZA MENEZES
+
+257012064
+
+KAROLINE  ARAUJO DA SILVA
+
+257010278
+
+ALESSANDRA ANDREA  BREITENBACH DE MORAES
+
+257008861
+
+RENATA  GONÇALVES BARBOSA DA SILVA DIAS
+
+257012613
+
+AURIZETE JUVÊNCIO DOS SANTOS
+
+257008035
+
+MARCOS ANTONIO BRITO DOS SANTOS
+
+257007124
+
+JOICE MARIA  GOBI ZARELLI
+
+257001198
+
+ADRIANO  SOARES CORREA
+
+257010467
+
+ROSANGELA  REZENDE BARBOSA
+
+257011189
+
+MARIA APARECIDA  ARAUJO
+
+257001565
+
+ELIENE COSTA DA  SILVA
+
+257010599
+
+DAIANE  REIS SANTOS
+
+257008399
+
+MARLEI DE LIMA
+
+257002858
+
+MARIANA PINTO PEREIRA
+
+257012624
+
+LUCIANA MARIA DA SILVA MOURAES  MOURAES
+
+257000736
+
+DANIELA GOULART
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/08/1973
+
+26/06/1975
+
+26/10/1972
+
+17/10/1968
+
+14/07/1973
+
+27/06/1965
+
+24/10/1991
+
+02/01/1959
+
+06/04/1977
+
+11/09/1975
+
+26/12/1993
+
+18/05/1994
+
+14/05/1989
+
+09/10/1976
+
+11/04/1981
+
+11/03/1978
+
+02/05/1998
+
+05/02/1974
+
+02/10/1985
+
+11/07/1973
+
+07/04/1988
+
+05/06/1992
+
+23/06/1985
+
+14/05/1981
+
+20/06/1969
+
+04/01/1976
+
+05/09/1988
+
+21/09/1986
+
+09/03/1990
+
+25/08/1985
+
+26/02/1971
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 4.00
+
+ 1.00
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+60.00
+
+2.00
+
+2.00
+
+18.00
+
+ 27.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+60.00
+
+3.00
+
+2.00
+
+18.00
+
+ 27.00
+
+60.00
+
+3.00
+
+3.00
+
+15.00
+
+ 27.00
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+60.00
+
+1.00
+
+3.00
+
+18.00
+
+ 29.00
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 31.50
+
+55.00
+
+1.00
+
+3.00
+
+16.50
+
+ 26.50
+
+60.00
+
+4.00
+
+3.00
+
+13.50
+
+ 26.50
+
+60.00
+
+2.00
+
+2.00
+
+19.50
+
+ 28.50
+
+60.00
+
+4.00
+
+2.00
+
+19.50
+
+ 28.50
+
+60.00
+
+1.00
+
+1.00
+
+18.00
+
+ 26.00
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+60.00
+
+2.00
+
+2.00
+
+18.00
+
+ 26.00
+
+60.00
+
+1.00
+
+3.00
+
+15.00
+
+ 26.00
+
+60.00
+
+3.00
+
+2.00
+
+15.00
+
+ 26.00
+
+60.00
+
+2.00
+
+3.00
+
+21.00
+
+ 31.00
+
+55.00
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+60.00
+
+1.00
+
+5.00
+
+18.00
+
+ 28.00
+
+60.00
+
+2.00
+
+3.00
+
+19.50
+
+ 25.50
+
+60.00
+
+3.00
+
+4.00
+
+13.50
+
+ 25.50
+
+60.00
+
+2.00
+
+2.00
+
+19.50
+
+ 27.50
+
+60.00
+
+2.00
+
+3.00
+
+16.50
+
+ 27.50
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+60.00
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+60.00
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+60.00
+
+1.00
+
+4.00
+
+15.00
+
+ 25.00
+
+60.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+TIT
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 89.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.334  1.326
+
+Situação
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.335  1.327
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.336  1.328
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.337  1.329
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.338  1.330
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.339  1.331
+
+CLASSIFICADO
+
+ 89.00
+
+ 1.340  1.332
+
+CLASSIFICADO
+
+ 88.50
+
+ 1.341  1.333
+
+CLASSIFICADO
+
+ 88.50
+
+ 1.342  1.334
+
+CLASSIFICADO
+
+ 88.50
+
+ 1.343  1.335
+
+CLASSIFICADO
+
+ 88.50
+
+ 1.344  1.336
+
+CLASSIFICADO
+
+ 88.50
+
+ 1.345  1.337
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.346  1.338
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.347  1.339
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.348  1.340
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.349  1.341
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.350  1.342
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.351  1.343
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.352  1.344
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.353  1.345
+
+CLASSIFICADO
+
+ 88.00
+
+ 1.354  1.346
+
+CLASSIFICADO
+
+ 87.50
+
+ 1.355  1.347
+
+CLASSIFICADO
+
+ 87.50
+
+ 1.356  1.348
+
+CLASSIFICADO
+
+ 87.50
+
+ 1.357  1.349
+
+CLASSIFICADO
+
+ 87.50
+
+ 1.358  1.350
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.359  1.351
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.360  1.352
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.361  1.353
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.362  1.354
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.363  1.355
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.364  1.356
+
+CLASSIFICADO
+
+Página 44 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257007205
+
+MARISTELA DALAVECHIA
+
+257009895
+
+CHARLENE MULLER DA SILVA
+
+257008385
+
+LUZIANE ANDRADE COELHO PEREIRA
+
+257010836
+
+NILDA QUEIROZ  DE SOUZA
+
+257007175
+
+ADRIANA APARECIDA DA SILVA
+
+257003702
+
+ESTEFANI PAOLA  DRAEGER
+
+257010058
+
+ELIZANDRA DOS SANTOS  MENDES
+
+257005266
+
+JAINE RAIZA NICACIO DA SILVA
+
+257001623
+
+SIMONE APARECIDA  DA ROSA SANTOS
+
+257005327
+
+CLAUDETE DOS SANTOS SANTOS
+
+257004318
+
+ANDREIA NICE DE OLIVEIRA
+
+257013258
+
+LUCIMARA  DIVINA DA SILVA
+
+257000181
+
+TEREZINHA  MOREIRA LEITE
+
+257005260
+
+JESSICA  SALVALAGGIO OLIVEIRA
+
+257010922
+
+VANDERLEI  RODRIGUES DE OLIVEIRA
+
+257004325
+
+SANDRA REGINA DA SILVA AMORIM
+
+257013644
+
+VALDINÉIA  SILVA DOS SANTOS
+
+257006963
+
+LUANA  SANTANA SANTOS
+
+257000047
+
+GIRLENE  FERREIRA
+
+257011940
+
+OLIVIA VICENTINA  LEITE
+
+257002422
+
+VANICLEI LIMA
+
+257005522
+
+QUESIA RODRIGUES DE CAMPOS ZOUNAR
+
+257005944
+
+MARGARETE DA SILVA
+
+257010795
+
+ADVANNY CARVALHO DA SILVA
+
+257008929
+
+QUITERIA FRANCISCA  SIMEAO ALVES DE SOUSA
+
+257012132
+
+ADRIANA  GONÇALVES ROSA
+
+257012848
+
+VANESSA BORDIGNON NORONHA
+
+257006764
+
+LIGIA PICANCO MOURA
+
+257007260
+
+MAURA FLÁVIA  ALMEIDA LOBO
+
+257005650
+
+FERNANDA DE FATIMA DA SILVA ALMEIDA ALMEIDA
+
+257002139
+
+JAQUELINE BABETZKE
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+PCD
+
+20/12/1978
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+29/07/1981
+
+30/04/1986
+
+15/06/1975
+
+04/06/1979
+
+12/02/1997
+
+19/12/1990
+
+09/03/1994
+
+16/03/1987
+
+11/11/1981
+
+15/06/1986
+
+21/11/1984
+
+02/11/1973
+
+03/05/1992
+
+25/12/1981
+
+20/12/1982
+
+31/05/1988
+
+30/06/1995
+
+22/04/1986
+
+11/10/1989
+
+16/06/1975
+
+23/01/1985
+
+07/06/1980
+
+14/06/1981
+
+20/05/1978
+
+06/10/1986
+
+08/11/1999
+
+04/08/2022
+
+20/04/1981
+
+05/03/1978
+
+13/04/1988
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 2.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+60.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+60.00
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+55.00
+
+1.00
+
+3.00
+
+16.50
+
+ 26.50
+
+60.00
+
+3.00
+
+1.00
+
+16.50
+
+ 26.50
+
+60.00
+
+2.00
+
+3.00
+
+16.50
+
+ 26.50
+
+60.00
+
+1.00
+
+2.00
+
+24.00
+
+ 29.00
+
+55.00
+
+2.00
+
+2.00
+
+18.00
+
+ 29.00
+
+55.00
+
+2.00
+
+3.00
+
+18.00
+
+ 29.00
+
+55.00
+
+4.00
+
+2.00
+
+18.00
+
+ 29.00
+
+55.00
+
+2.00
+
+1.00
+
+18.00
+
+ 26.00
+
+60.00
+
+1.00
+
+2.00
+
+15.00
+
+ 26.00
+
+60.00
+
+1.00
+
+2.00
+
+15.00
+
+ 26.00
+
+60.00
+
+2.00
+
+4.00
+
+15.00
+
+ 26.00
+
+60.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+60.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+60.00
+
+2.00
+
+2.00
+
+13.50
+
+ 25.50
+
+60.00
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+60.00
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+60.00
+
+4.00
+
+3.00
+
+13.50
+
+ 25.50
+
+60.00
+
+4.00
+
+3.00
+
+13.50
+
+ 25.50
+
+60.00
+
+1.00
+
+1.00
+
+22.50
+
+ 30.50
+
+55.00
+
+1.00
+
+4.00
+
+19.50
+
+ 30.50
+
+55.00
+
+3.00
+
+2.00
+
+16.50
+
+ 30.50
+
+55.00
+
+4.00
+
+3.00
+
+16.50
+
+ 30.50
+
+55.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+60.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+60.00
+
+2.00
+
+1.00
+
+18.00
+
+ 25.00
+
+60.00
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+3.00
+
+1.00
+
+15.00
+
+ 25.00
+
+60.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 87.00
+
+Classificação
+
+Geral Ampla PCD
+ 9
+ 1.365
+
+Situação
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.366  1.357
+
+CLASSIFICADO
+
+ 87.00
+
+ 1.367  1.358
+
+CLASSIFICADO
+
+ 86.50
+
+ 1.368  1.359
+
+CLASSIFICADO
+
+ 86.50
+
+ 1.369  1.360
+
+CLASSIFICADO
+
+ 86.50
+
+ 1.370  1.361
+
+CLASSIFICADO
+
+ 86.50
+
+ 1.371  1.362
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.372  1.363
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.373  1.364
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.374  1.365
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.375  1.366
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.376  1.367
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.377  1.368
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.378  1.369
+
+CLASSIFICADO
+
+ 86.00
+
+ 1.379  1.370
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.380  1.371
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.381  1.372
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.382  1.373
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.383  1.374
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.384  1.375
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.385  1.376
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.386  1.377
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.387  1.378
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.388  1.379
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.389  1.380
+
+CLASSIFICADO
+
+ 85.50
+
+ 1.390  1.381
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.391  1.382
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.392  1.383
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.393  1.384
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.394  1.385
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.395  1.386
+
+CLASSIFICADO
+
+Página 45 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+257005752
+
+ANGELA BARBOSA LIMA
+
+257002131
+
+MARIA MARGARETE DOMINGUES MACAGNAN
+
+257004439
+
+THIELY VIEIRA
+
+257003738
+
+MICHELLY SILVA DOS SANTOS
+
+257013329
+
+JOSE APARECIDO DA SILVA SILVA
+
+257003509
+
+IRAQUITYARA SILVA LIMA
+
+257013260
+
+JOYCE ANNE MOURA
+
+257007320
+
+MARLEIDE MOUSINHO DA SILVA BENI
+
+257009505
+
+FLAVIA BARBOSA LORENÇO
+
+257008023
+
+SIDNEIA DA SILVA ROMERO
+
+257008786
+
+LUCIMEIRE  MARIA MARTINS
+
+257012966
+
+GILENILDA  LOURENCO SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+13/02/1978
+
+25/08/1980
+
+03/04/1989
+
+09/05/1986
+
+01/01/1978
+
+18/01/1990
+
+10/05/1978
+
+09/09/1987
+
+21/05/1986
+
+17/08/1968
+
+08/03/1991
+
+16/12/1986
+
+257007204
+
+GRACIELY CONCEIÇÃO DE ABREU ABREU
+
+PCD
+
+17/09/1976
+
+257009736
+
+ANA SELMA  DOS SANTOS
+
+257011629
+
+MARTA INÊS SIGNOR CAMARGO CAMARGO
+
+257013874
+
+MARIA VILMA NUNES DA LUZ
+
+257011592
+
+EVA  GOMES MACEDO
+
+257008493
+
+CHARNEIA  FERREIRA DA SILVA
+
+257002908
+
+SUZANA  SUDERICH RIBEIRO
+
+257009416
+
+JOSÉLIA ELAINE CONCEIÇÃO PADILHA
+
+257007896
+
+MARIA AUGUSTA DOS SANTOS OLIVEIRA
+
+257011469
+
+VANESSA CRISTINA DE SOUZA GONZALES GONZALES
+
+257008324
+
+MARIA APARECIDA DA SILVA
+
+257011096
+
+JANILDA  BERTOLINA DOS ANJOS STOPA DE SOUZA
+
+257012119
+
+ANGELA VIEIRA DO NASCIMENTO NASCIMENTO
+
+257010435
+
+JUNARA  NASCIMENTO SILVA
+
+257005356
+
+KALDETE CARNEIRO MALHAO MALHAO
+
+257013014
+
+SELMA FABIANA COELHO DA SILVA
+
+257009742
+
+JULIANA APARECIDA  GOSMAN BRANDALIZE
+
+257010233
+
+ELIANE DOS SANTOS PACO MAIA
+
+257009051
+
+HEBERTI ALVES  DE SOUZA BARBOSA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+27/06/1981
+
+01/09/1969
+
+10/01/1974
+
+03/06/1979
+
+17/12/1981
+
+09/09/1987
+
+09/07/1992
+
+02/07/1975
+
+29/12/1983
+
+18/12/1969
+
+03/08/1976
+
+13/10/1980
+
+15/09/1992
+
+20/10/1986
+
+30/06/1985
+
+01/04/1985
+
+17/09/1990
+
+31/10/1991
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 5.00
+
+ 4.00
+
+ 8.00
+
+ 6.00
+
+ 4.00
+
+ 3.00
+
+ 4.00
+
+ 4.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 6.00
+
+ 4.00
+
+ 6.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+60.00
+
+4.00
+
+1.00
+
+15.00
+
+ 25.00
+
+60.00
+
+1.00
+
+1.00
+
+21.00
+
+ 30.00
+
+55.00
+
+3.00
+
+2.00
+
+18.00
+
+ 30.00
+
+55.00
+
+1.00
+
+4.00
+
+19.50
+
+ 32.50
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+55.00
+
+2.00
+
+3.00
+
+18.00
+
+ 27.00
+
+55.00
+
+1.00
+
+3.00
+
+15.00
+
+ 27.00
+
+55.00
+
+1.00
+
+4.00
+
+18.00
+
+ 29.00
+
+55.00
+
+2.00
+
+1.00
+
+19.50
+
+ 26.50
+
+55.00
+
+2.00
+
+2.00
+
+19.50
+
+ 26.50
+
+55.00
+
+3.00
+
+3.00
+
+16.50
+
+ 26.50
+
+55.00
+
+1.00
+
+3.00
+
+18.00
+
+ 26.00
+
+55.00
+
+2.00
+
+4.00
+
+15.00
+
+ 26.00
+
+55.00
+
+1.00
+
+3.00
+
+18.00
+
+ 28.00
+
+55.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+55.00
+
+2.00
+
+3.00
+
+18.00
+
+ 28.00
+
+55.00
+
+4.00
+
+1.00
+
+18.00
+
+ 28.00
+
+55.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+55.00
+
+3.00
+
+2.00
+
+16.50
+
+ 25.50
+
+55.00
+
+1.00
+
+1.00
+
+19.50
+
+ 27.50
+
+55.00
+
+2.00
+
+2.00
+
+16.50
+
+ 27.50
+
+55.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+55.00
+
+1.00
+
+4.00
+
+16.50
+
+ 27.50
+
+55.00
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+50.00
+
+1.00
+
+1.00
+
+21.00
+
+ 27.00
+
+55.00
+
+1.00
+
+2.00
+
+16.50
+
+ 26.50
+
+55.00
+
+3.00
+
+3.00
+
+19.50
+
+ 31.50
+
+50.00
+
+3.00
+
+4.00
+
+18.00
+
+ 29.00
+
+50.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+Nota
+
+ 85.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.396  1.387
+
+Situação
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.397  1.388
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.398  1.389
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.399  1.390
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.400  1.391
+
+CLASSIFICADO
+
+ 85.00
+
+ 1.401  1.392
+
+CLASSIFICADO
+
+ 84.50
+
+ 1.402  1.393
+
+CLASSIFICADO
+
+ 84.00
+
+ 1.403  1.394
+
+CLASSIFICADO
+
+ 84.00
+
+ 1.404  1.395
+
+CLASSIFICADO
+
+ 84.00
+
+ 1.405  1.396
+
+CLASSIFICADO
+
+ 84.00
+
+ 1.406  1.397
+
+CLASSIFICADO
+
+ 83.50
+
+ 1.407  1.398
+
+CLASSIFICADO
+
+ 83.50
+
+ 1.408
+
+ 10
+
+CLASSIFICADO
+
+ 83.50
+
+ 1.409  1.399
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.410  1.400
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.411  1.401
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.412  1.402
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.413  1.403
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.414  1.404
+
+CLASSIFICADO
+
+ 83.00
+
+ 1.415  1.405
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.416  1.406
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.417  1.407
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.418  1.408
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.419  1.409
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.420  1.410
+
+CLASSIFICADO
+
+ 82.50
+
+ 1.421  1.411
+
+CLASSIFICADO
+
+ 82.00
+
+ 1.422  1.412
+
+CLASSIFICADO
+
+ 82.00
+
+ 1.423  1.413
+
+CLASSIFICADO
+
+ 81.50
+
+ 1.424  1.414
+
+CLASSIFICADO
+
+ 81.50
+
+ 1.425  1.415
+
+CLASSIFICADO
+
+ 81.00
+
+ 1.426  1.416
+
+CLASSIFICADO
+
+Página 46 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257005992
+
+MARIA ANGELA HELMANN NUNES
+
+257010384
+
+ROSANGELA  DE SOUZA SOARES ANCEL
+
+257013583
+
+SILVANA APARECIDA   LIMA
+
+257007234
+
+CLARA LUCIA FIALHO MIDON
+
+257010321
+
+MARIA GABRIELLA HUDYMA LOPES
+
+257003272
+
+SIMONE  FERNANDES DE SOUSA ALVES
+
+257007715
+
+ROSA DARC  SEVERINA PEREIRA
+
+257013624
+
+ANA LUCIA DE O KOPSEL KOPSEL
+
+257004636
+
+NATALIA  BASTIANI
+
+257007796
+
+ROSELI  OLIVEIRA DA SILVA
+
+257008269
+
+ALLISON LUIS DA SILVA  SILVA
+
+257008990
+
+ANDREZA MARIA DALLA RIVA
+
+257004922
+
+PRISCILA  VILENA LISBOA
+
+257007874
+
+MICHAEL  DOUGLAS DA SILVA PESSOA
+
+257011426
+
+CRISTIANA ALVES LOPES GUIMARAES
+
+257007241
+
+LUCÉLIA  COSTA BRAGA
+
+257009852
+
+EDNALVA  DOS SANTOS FERREIRA
+
+257008100
+
+LAURA SIMONE EZEQUIELLE  CORREA
+
+257008077
+
+ERILAINE  CHAMPAN
+
+257011909
+
+ALINE MACHADO DO AMARAL
+
+257007218
+
+ROSELIA  MARIA DA SILVA
+
+257011859
+
+VALDIRENE  DOS SANTOS
+
+257012763
+
+WASHINGTON DIEGO  DO CARMO
+
+257001136
+
+VILMARA  DUARTE GODOI
+
+257012404
+
+SIMONE PEREIRA DE ARAÚJO
+
+257002995
+
+MARCIA DINIZ TORRES
+
+257008314
+
+ELIANE  SECCHI PEREIRA
+
+257005591
+
+BENEDITA MIRIAN GOMES DOS SANTOS
+
+257007926
+
+MARIA RUFINO DOS SANTOS DE BRITO  DE BRITO
+
+257004570
+
+WALKIRIA DE LIMA SANTOS LIMA
+
+257010941
+
+GEILSON  OLIVEIRA DE SOUSA
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+28/01/1969
+
+12/02/1969
+
+06/04/1975
+
+14/10/1974
+
+30/07/1996
+
+18/12/1987
+
+24/04/1972
+
+01/06/1986
+
+24/12/1996
+
+26/02/1986
+
+18/05/1988
+
+22/12/1986
+
+07/07/1993
+
+11/06/1996
+
+18/11/1988
+
+03/04/1985
+
+13/06/1996
+
+10/04/1984
+
+30/01/1984
+
+27/09/1989
+
+09/12/1979
+
+06/06/1980
+
+24/04/1990
+
+09/06/1983
+
+18/01/1974
+
+12/07/1983
+
+21/03/1972
+
+31/10/1982
+
+28/01/1975
+
+31/01/1973
+
+27/09/1985
+
+ 5.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 3.00
+
+ 3.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 4.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 5.00
+
+ 5.00
+
+ 3.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1.00
+
+2.00
+
+18.00
+
+ 26.00
+
+55.00
+
+3.00
+
+2.00
+
+19.50
+
+ 28.50
+
+50.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+55.00
+
+1.00
+
+3.00
+
+16.50
+
+ 25.50
+
+55.00
+
+2.00
+
+2.00
+
+16.50
+
+ 25.50
+
+55.00
+
+3.00
+
+1.00
+
+16.50
+
+ 25.50
+
+55.00
+
+1.00
+
+4.00
+
+16.50
+
+ 25.50
+
+55.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+55.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+55.00
+
+2.00
+
+4.00
+
+16.50
+
+ 25.50
+
+55.00
+
+3.00
+
+3.00
+
+16.50
+
+ 25.50
+
+55.00
+
+2.00
+
+3.00
+
+13.50
+
+ 25.50
+
+55.00
+
+5.00
+
+1.00
+
+19.50
+
+ 30.50
+
+50.00
+
+1.00
+
+2.00
+
+25.50
+
+ 35.50
+
+45.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+55.00
+
+2.00
+
+1.00
+
+18.00
+
+ 25.00
+
+55.00
+
+3.00
+
+3.00
+
+15.00
+
+ 25.00
+
+55.00
+
+1.00
+
+3.00
+
+21.00
+
+ 30.00
+
+50.00
+
+1.00
+
+3.00
+
+19.50
+
+ 29.50
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 26.00
+
+50.00
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+50.00
+
+1.00
+
+2.00
+
+18.00
+
+ 28.00
+
+50.00
+
+1.00
+
+1.00
+
+19.50
+
+ 27.50
+
+50.00
+
+2.00
+
+1.00
+
+18.00
+
+ 25.00
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 25.00
+
+50.00
+
+1.00
+
+3.00
+
+15.00
+
+ 25.00
+
+50.00
+
+3.00
+
+2.00
+
+15.00
+
+ 25.00
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 27.00
+
+50.00
+
+3.00
+
+3.00
+
+18.00
+
+ 27.00
+
+50.00
+
+3.00
+
+4.00
+
+15.00
+
+ 27.00
+
+50.00
+
+TIT
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 81.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.427  1.417
+
+Situação
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.428  1.418
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.429  1.419
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.430  1.420
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.431  1.421
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.432  1.422
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.433  1.423
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.434  1.424
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.435  1.425
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.436  1.426
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.437  1.427
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.438  1.428
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.439  1.429
+
+CLASSIFICADO
+
+ 80.50
+
+ 1.440  1.430
+
+CLASSIFICADO
+
+ 80.00
+
+ 1.441  1.431
+
+CLASSIFICADO
+
+ 80.00
+
+ 1.442  1.432
+
+CLASSIFICADO
+
+ 80.00
+
+ 1.443  1.433
+
+CLASSIFICADO
+
+ 80.00
+
+ 1.444  1.434
+
+CLASSIFICADO
+
+ 79.50
+
+ 1.445  1.435
+
+CLASSIFICADO
+
+ 79.00
+
+ 1.446  1.436
+
+CLASSIFICADO
+
+ 78.00
+
+ 1.447  1.437
+
+CLASSIFICADO
+
+ 78.00
+
+ 1.448  1.438
+
+CLASSIFICADO
+
+ 78.00
+
+ 1.449  1.439
+
+CLASSIFICADO
+
+ 77.50
+
+ 1.450  1.440
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.451  1.441
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.452  1.442
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.453  1.443
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.454  1.444
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.455  1.445
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.456  1.446
+
+CLASSIFICADO
+
+ 77.00
+
+ 1.457  1.447
+
+CLASSIFICADO
+
+Página 47 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257012713
+
+SONIA DE FÁTIMA CAMARGO  CAMARGO
+
+257011121
+
+ALEXANDRO SILVA
+
+257005639
+
+ROGERIO LEANDRO GEWINSKI
+
+257010838
+
+IRACEMA CORREIA DE ALMEIDA
+
+257002274
+
+LESLIANY SOARES DA CRUZ SOARES
+
+257012505
+
+JUREMA  NUNES MIRANDA
+
+257006863
+
+DEUZIMAR RODRIGUES BASTOS MARTINS
+
+257013011
+
+GREISE  GODOI DE OLIVEIRA
+
+257005602
+
+FRANCISCA  PEREIRA ARAUJO
+
+257012291
+
+MARLENE APARECIDA RODRIGUES GARRIDO
+
+257000032
+
+MEIRIELI  ALVES DE SANTANA
+
+257012798
+
+GABRIELLE MORAES DE SOUZA
+
+257005527
+
+MARIA ROSA MENDES DOS SANTOS
+
+257001745
+
+ADILMARA ALVES DA SILVA SILVA
+
+257006361
+
+JOSENI  MARIA DE MACENA
+
+257012259
+
+ANA LUCIA GERMANO ROSA
+
+257008215
+
+DINALVA  MORAIS PEREIRA
+
+257011040
+
+ZENILDA  NETO DE SOUZA GOULART
+
+257012536
+
+TATIANE  ALVES FERREIRA
+
+257001460
+
+LELIANE DE ABREU   CARDOSO  DONHAUSER
+
+257006856
+
+CLEONICE  APARECIDA DE OLIVEIRA
+
+257006566
+
+SILVANA  MARCELA DA SILVA
+
+257010774
+
+JULIANA CRISTINA DE ARRUDA E SILVA SILVA
+
+257007981
+
+GLEINER FABIULLA  DE OLIVEIRA
+
+257012269
+
+RANIELE  SILVA SANTOS FERREIRA
+
+257004650
+
+RAYONE DA SILVA AVES SILVA
+
+257012825
+
+APARECIDA MUNIZ  ROSA
+
+257000152
+
+VANESSA GARCIA DOS SANTOS  GARCIA DOS SANTOS
+
+257010318
+
+VERONILDE DE JESUS DA CONCEIÇÃO CONCEIÇÃO
+
+257010956
+
+JULIA CRISTINA DE AZEVEDO MARTINS
+
+257012340
+
+TELMA  DOS SANTOS AIRES MORAES
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+11/07/1977
+
+19/03/1987
+
+20/07/1978
+
+19/01/1964
+
+08/04/1986
+
+04/02/1970
+
+25/12/1977
+
+21/11/1992
+
+21/12/1984
+
+28/01/1975
+
+13/04/1985
+
+25/06/1999
+
+03/11/1979
+
+03/06/1979
+
+14/01/1984
+
+PCD
+
+21/03/1981
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+23/10/1979
+
+16/02/1978
+
+15/12/1993
+
+17/02/1984
+
+17/04/1975
+
+01/01/1972
+
+23/01/1975
+
+21/03/1988
+
+24/08/1995
+
+08/08/1978
+
+29/03/1980
+
+27/07/1991
+
+18/12/1987
+
+13/02/1992
+
+23/10/1984
+
+ 3.00
+
+ 4.00
+
+ 3.00
+
+ 7.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 3.00
+
+ 3.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 4.00
+
+ 3.00
+
+ 5.00
+
+ 5.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 8.00
+
+ 4.00
+
+ 3.00
+
+ 6.00
+
+ 4.00
+
+ 6.00
+
+ 7.00
+
+ 5.00
+
+ 4.00
+
+ 4.00
+
+ 6.00
+
+ 5.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1.00
+
+4.00
+
+24.00
+
+ 32.00
+
+45.00
+
+1.00
+
+2.00
+
+19.50
+
+ 26.50
+
+50.00
+
+1.00
+
+3.00
+
+19.50
+
+ 26.50
+
+50.00
+
+1.00
+
+2.00
+
+16.50
+
+ 26.50
+
+50.00
+
+4.00
+
+2.00
+
+16.50
+
+ 26.50
+
+50.00
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+45.00
+
+3.00
+
+3.00
+
+16.50
+
+ 28.50
+
+45.00
+
+1.00
+
+2.00
+
+19.50
+
+ 25.50
+
+50.00
+
+2.00
+
+1.00
+
+19.50
+
+ 25.50
+
+50.00
+
+1.00
+
+2.00
+
+16.50
+
+ 25.50
+
+50.00
+
+2.00
+
+1.00
+
+16.50
+
+ 25.50
+
+50.00
+
+3.00
+
+1.00
+
+16.50
+
+ 25.50
+
+50.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+50.00
+
+1.00
+
+3.00
+
+18.00
+
+ 25.00
+
+50.00
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+50.00
+
+3.00
+
+2.00
+
+15.00
+
+ 25.00
+
+50.00
+
+1.00
+
+1.00
+
+22.50
+
+ 29.50
+
+45.00
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+45.00
+
+1.00
+
+4.00
+
+19.50
+
+ 28.50
+
+45.00
+
+2.00
+
+2.00
+
+21.00
+
+ 33.00
+
+40.00
+
+3.00
+
+3.00
+
+15.00
+
+ 25.00
+
+45.00
+
+4.00
+
+3.00
+
+15.00
+
+ 25.00
+
+45.00
+
+2.00
+
+4.00
+
+15.00
+
+ 27.00
+
+45.00
+
+1.00
+
+2.00
+
+19.50
+
+ 26.50
+
+45.00
+
+1.00
+
+3.00
+
+16.50
+
+ 26.50
+
+45.00
+
+1.00
+
+3.00
+
+15.00
+
+ 26.00
+
+45.00
+
+1.00
+
+3.00
+
+16.50
+
+ 25.50
+
+45.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+45.00
+
+1.00
+
+2.00
+
+18.00
+
+ 25.00
+
+45.00
+
+2.00
+
+2.00
+
+15.00
+
+ 25.00
+
+45.00
+
+1.00
+
+4.00
+
+15.00
+
+ 25.00
+
+45.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 77.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.458  1.448
+
+Situação
+
+CLASSIFICADO
+
+ 76.50
+
+ 1.459  1.449
+
+CLASSIFICADO
+
+ 76.50
+
+ 1.460  1.450
+
+CLASSIFICADO
+
+ 76.50
+
+ 1.461  1.451
+
+CLASSIFICADO
+
+ 76.50
+
+ 1.462  1.452
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.463  1.453
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.464  1.454
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.465  1.455
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.466  1.456
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.467  1.457
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.468  1.458
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.469  1.459
+
+CLASSIFICADO
+
+ 75.50
+
+ 1.470  1.460
+
+CLASSIFICADO
+
+ 75.00
+
+ 1.471  1.461
+
+CLASSIFICADO
+
+ 75.00
+
+ 1.472  1.462
+
+CLASSIFICADO
+
+ 75.00
+
+ 1.473
+
+ 11
+
+CLASSIFICADO
+
+ 74.50
+
+ 1.474  1.463
+
+CLASSIFICADO
+
+ 73.50
+
+ 1.475  1.464
+
+CLASSIFICADO
+
+ 73.50
+
+ 1.476  1.465
+
+CLASSIFICADO
+
+ 73.00
+
+ 1.477  1.466
+
+CLASSIFICADO
+
+ 72.00
+
+ 1.478  1.467
+
+CLASSIFICADO
+
+ 72.00
+
+ 1.479  1.468
+
+CLASSIFICADO
+
+ 72.00
+
+ 1.480  1.469
+
+CLASSIFICADO
+
+ 71.50
+
+ 1.481  1.470
+
+CLASSIFICADO
+
+ 71.50
+
+ 1.482  1.471
+
+CLASSIFICADO
+
+ 71.00
+
+ 1.483  1.472
+
+CLASSIFICADO
+
+ 70.50
+
+ 1.484  1.473
+
+CLASSIFICADO
+
+ 70.50
+
+ 1.485  1.474
+
+CLASSIFICADO
+
+ 70.00
+
+ 1.486  1.475
+
+CLASSIFICADO
+
+ 70.00
+
+ 1.487  1.476
+
+CLASSIFICADO
+
+ 70.00
+
+ 1.488  1.477
+
+CLASSIFICADO
+
+Página 48 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Cargo:
+
+Professor de Pedagogia
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257012412
+
+JOSELENE  DE ARAUJO PADILHA
+
+257005358
+
+ELISIANE BACKES FUNK
+
+257013436
+
+VANESSA DA SILVA
+
+257005176
+
+LAIANE KELE RIBEIRO ARAÚJO  LIMA
+
+257008122
+
+VALQUIRIA LEITE DOS SANTOS
+
+257010369
+
+MARIA AUXILIADORA DOS SANTOS  DOS SANTOS
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/03/1979
+
+28/02/1981
+
+14/05/1980
+
+19/01/1988
+
+04/02/1986
+
+25/01/1977
+
+ 5.00
+
+ 8.00
+
+ 3.00
+
+ 2.00
+
+ 4.00
+
+ 3.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+3.00
+
+15.00
+
+ 25.00
+
+45.00
+
+1.00
+
+2.00
+
+16.50
+
+ 27.50
+
+40.00
+
+2.00
+
+2.00
+
+19.50
+
+ 26.50
+
+40.00
+
+2.00
+
+2.00
+
+19.50
+
+ 25.50
+
+40.00
+
+2.00
+
+3.00
+
+16.50
+
+ 25.50
+
+40.00
+
+1.00
+
+3.00
+
+18.00
+
+ 25.00
+
+40.00
+
+TIT
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 70.00
+
+Classificação
+
+Geral Ampla PCD
+ 1.489  1.478
+
+Situação
+
+CLASSIFICADO
+
+ 67.50
+
+ 1.490  1.479
+
+CLASSIFICADO
+
+ 66.50
+
+ 1.491  1.480
+
+CLASSIFICADO
+
+ 65.50
+
+ 1.492  1.481
+
+CLASSIFICADO
+
+ 65.50
+
+ 1.493  1.482
+
+CLASSIFICADO
+
+ 65.00
+
+ 1.494  1.483
+
+CLASSIFICADO
+
+Página 49 de 49
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Psicólogo
+Cargo:
+
+Inscrição
+
+Nome
+
+257003908
+
+THAMIRIS  FRANÇA REGIS
+
+257000297
+
+AURELINO  SILVA DA CONCEICAO
+
+257008127
+
+MARCOS CAVALHEIRO DE OLIVEIRA
+
+257007412
+
+FRANCIELI  CAPPELLARI
+
+257010044
+
+ELIZETE  VENSON DO NASCIMENTO MARCONI
+
+257008153
+
+GABRIELLE FELIPPE ANDRADE
+
+257000617
+
+TELUIRA BORGES MILHOMEM DE ABREU
+
+257011360
+
+RAUL CAMILO GUIMARÃES GARCIA
+
+257010910
+
+CLAUDENILDE  LOPES DOS SANTOS
+
+257012378
+
+DANIEL SILVA CAMPOS
+
+257001215
+
+MILLENA SCHUTZ SELHORST
+
+257003340
+
+DULCINEIA CORREIA CAMARGO
+
+257008572
+
+ROSELI  DE MELO
+
+257012311
+
+MARIA DO CARMO  RODRIGUES DE SOUZA
+
+257012989
+
+ANDRE LUIZ GUSMAO
+
+257008116
+
+ISABELLA SANGELA SILVA SOUZA
+
+257013529
+
+ANDRE ELIAS  CRUZ ANTUNES
+
+257006416
+
+LORENA LOPES DE OLIVEIRA
+
+257000136
+
+NATHALYA KAROLLINE VASCONCELOS DE SOUZA
+
+257009491
+
+LARISSA NILZA NOGUEIRA
+
+257009751
+
+ALINE STRAPASSON
+
+257012031
+
+WILIAM  OLIVEIRA DA LUZ
+
+257003750
+
+DAIANNA MARIA  DE OLIVEIRA CERQUEIRA DO AMARAL
+
+257001762
+
+RHANDAL HENRIQUE PASSARELLO DE AZEVEDO
+
+257012775
+
+RUDI SCHULTZ FELBERG
+
+257009381
+
+ADRIANA  SOUZA DA SILVA
+
+257012578
+
+SANDY  DE ALMEIDA MORAIS
+
+257006813
+
+MAISA CRISTIANE  CEZAR HARMEL
+
+257005741
+
+MARIA SOLANGER VIEIRA
+
+257009338
+
+MARCIO APARECIDO COLETTI
+
+257003794
+
+ALINE FATIMA WANDSCHEER
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+30/01/1995
+
+09/07/1987
+
+13/08/1983
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+18/11/1993
+
+ 10.00
+
+24/02/1994
+
+02/01/2000
+
+ 9.00
+
+ 9.00
+
+21/04/1987
+
+ 10.00
+
+28/10/1986
+
+21/02/1995
+
+12/09/1996
+
+30/04/1998
+
+27/10/1961
+
+17/03/1973
+
+16/07/1967
+
+16/02/1990
+
+01/08/2000
+
+06/05/1992
+
+05/09/1995
+
+30/12/2000
+
+17/05/1994
+
+05/06/1996
+
+04/08/1995
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 9.00
+
+ 9.00
+
+ 9.00
+
+ 8.00
+
+ 7.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+24/07/1980
+
+ 10.00
+
+06/11/1992
+
+29/03/1989
+
+19/11/1997
+
+10/03/1999
+
+17/03/1993
+
+15/04/1967
+
+25/07/1984
+
+18/06/1994
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 8.00
+
+ 6.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5.00
+
+5.00
+
+28.50
+
+ 47.50
+
+2.00
+
+5.00
+
+28.50
+
+ 44.50
+
+3.00
+
+3.00
+
+27.00
+
+ 41.00
+
+4.00
+
+3.00
+
+27.00
+
+ 44.00
+
+4.00
+
+4.00
+
+27.00
+
+ 44.00
+
+3.00
+
+3.00
+
+28.50
+
+ 43.50
+
+4.00
+
+4.00
+
+22.50
+
+ 40.50
+
+3.00
+
+3.00
+
+27.00
+
+ 40.00
+
+3.00
+
+4.00
+
+25.50
+
+ 41.50
+
+3.00
+
+3.00
+
+27.00
+
+ 41.00
+
+3.00
+
+3.00
+
+27.00
+
+ 41.00
+
+1.00
+
+5.00
+
+25.50
+
+ 38.50
+
+2.00
+
+2.00
+
+25.50
+
+ 38.50
+
+2.00
+
+4.00
+
+25.50
+
+ 40.50
+
+2.00
+
+4.00
+
+25.50
+
+ 40.50
+
+3.00
+
+3.00
+
+25.50
+
+ 40.50
+
+3.00
+
+4.00
+
+25.50
+
+ 40.50
+
+3.00
+
+5.00
+
+25.50
+
+ 40.50
+
+5.00
+
+4.00
+
+22.50
+
+ 40.50
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+5.00
+
+2.00
+
+27.00
+
+ 40.00
+
+3.00
+
+3.00
+
+24.00
+
+ 40.00
+
+1.00
+
+4.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+25.50
+
+ 37.50
+
+3.00
+
+4.00
+
+25.50
+
+ 37.50
+
+2.00
+
+5.00
+
+25.50
+
+ 39.50
+
+2.00
+
+3.00
+
+27.00
+
+ 37.00
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+2.00
+
+5.00
+
+24.00
+
+ 37.00
+
+TIT
+
+2.00
+
+2.00
+
+5.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+0.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Nota
+
+ 49.50
+
+ 46.50
+
+ 46.00
+
+ 46.00
+
+ 46.00
+
+ 43.50
+
+ 42.50
+
+ 42.00
+
+ 41.50
+
+ 41.00
+
+ 41.00
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.50
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 40.00
+
+ 39.50
+
+ 39.50
+
+ 39.50
+
+ 39.50
+
+ 39.00
+
+ 39.00
+
+ 39.00
+
+ 39.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 23
+
+ 24
+
+ 25
+
+ 26
+
+ 27
+
+ 28
+
+ 29
+
+ 30
+
+ 31
+
+Situação
+
+APROVADO
+
+APROVADO
+
+APROVADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Psicólogo
+Cargo:
+
+Inscrição
+
+Nome
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+257009500
+
+JULIANO CIEBRE DOS SANTOS
+
+257012898
+
+ERICK  D ELIA
+
+257001016
+
+ELLEN CRISTINE KANASUE MATOS DE MOURA
+
+257001359
+
+THIAGO VALERIANO
+
+257001409
+
+JOELLY SAMARA  LEITE DE CARVALHO
+
+257008975
+
+LETÍCIA MARIA TURRA
+
+257003464
+
+TABITHA SUELLEN GOUVEIA ALVES DE LIMA
+
+257005315
+
+FRANCIS BARBARA  TURMAM
+
+257007109
+
+FLAVIA FERREIRA MOREIRA
+
+257009679
+
+HASSEN ZARDETTE
+
+257007056
+
+HELLEN LUIZA  CAVALCANTE DA SILVA
+
+257001150
+
+IGOR MATHEUS  DE SOUZA FREITAS
+
+257008792
+
+LETÍCIA  LOPES BARBOSA
+
+257013697
+
+APARECIDA  DE JESUS DOS SANTOS
+
+257011368
+
+RHAYANE GABRYELE  CAMPANIN DE OLIVEIRA
+
+257001132
+
+AMANDA RÓDIO SIMÃO
+
+257008630
+
+ANA CLAUDIA BORGES SOUZA
+
+257013725
+
+KASSIA RODRIGUES DE MORAES
+
+257010587
+
+ANA CAROLINA TEIXEIRA DA ROCHA
+
+257001274
+
+CAMILA COSTA TAKAMI
+
+257008170
+
+JANYNE  LOURENÇO MOURA
+
+257006682
+
+KASSIELI EGERT KUSTER
+
+257011038
+
+ANDRE HENRIQUE SOUZA
+
+257001445
+
+FELIPE  BRAGA BORGES MOTA
+
+257008889
+
+VANESSA CAROLINE  HENDGES
+
+257005507
+
+PAOLA FERNANDES DA SILVA
+
+257002867
+
+CLEBERSON  FRANZIN DE SOUZA
+
+257013872
+
+CAROLINA  CRISTELLI COSTA
+
+257012463
+
+FERNANDO MOURA DA SILVA
+
+257009116
+
+KELIA REGINA SOUZA SANTOS
+
+257004118
+
+AUCIONE NOBRE
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+07/12/1984
+
+20/12/1988
+
+05/01/1987
+
+09/06/1989
+
+30/10/1995
+
+12/07/1999
+
+19/04/1986
+
+15/05/1990
+
+24/11/1983
+
+20/03/1987
+
+19/02/1997
+
+11/05/1998
+
+PCD
+
+23/05/1994
+
+AC
+
+AC
+
+AC
+
+15/04/1986
+
+01/06/1995
+
+10/03/1995
+
+PCD
+
+10/03/1998
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+04/04/1997
+
+15/10/1993
+
+26/05/1995
+
+15/07/1993
+
+12/09/1999
+
+28/05/2002
+
+04/11/1989
+
+31/03/1998
+
+23/08/1995
+
+24/01/1997
+
+04/10/1997
+
+31/08/1996
+
+05/08/1995
+
+12/10/1979
+
+ 7.00
+
+ 7.00
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 9.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 8.00
+
+ 8.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 6.00
+
+ 5.00
+
+ 8.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 7.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+ 6.00
+
+ 5.00
+
+ 9.00
+
+ 8.00
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+3.00
+
+5.00
+
+24.00
+
+ 39.00
+
+4.00
+
+4.00
+
+24.00
+
+ 39.00
+
+3.00
+
+3.00
+
+22.50
+
+ 36.50
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+3.00
+
+2.00
+
+28.50
+
+ 38.50
+
+3.00
+
+2.00
+
+25.50
+
+ 38.50
+
+2.00
+
+4.00
+
+25.50
+
+ 38.50
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+2.00
+
+3.00
+
+24.00
+
+ 38.00
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+3.00
+
+4.00
+
+24.00
+
+ 38.00
+
+3.00
+
+2.00
+
+22.50
+
+ 35.50
+
+2.00
+
+2.00
+
+25.50
+
+ 37.50
+
+2.00
+
+3.00
+
+25.50
+
+ 37.50
+
+3.00
+
+3.00
+
+25.50
+
+ 37.50
+
+2.00
+
+4.00
+
+24.00
+
+ 35.00
+
+2.00
+
+2.00
+
+27.00
+
+ 37.00
+
+2.00
+
+3.00
+
+27.00
+
+ 37.00
+
+2.00
+
+3.00
+
+24.00
+
+ 37.00
+
+1.00
+
+5.00
+
+24.00
+
+ 37.00
+
+2.00
+
+4.00
+
+24.00
+
+ 37.00
+
+3.00
+
+2.00
+
+25.50
+
+ 36.50
+
+3.00
+
+4.00
+
+22.50
+
+ 36.50
+
+1.00
+
+4.00
+
+24.00
+
+ 36.00
+
+3.00
+
+2.00
+
+24.00
+
+ 36.00
+
+2.00
+
+4.00
+
+24.00
+
+ 36.00
+
+4.00
+
+2.00
+
+24.00
+
+ 36.00
+
+4.00
+
+3.00
+
+24.00
+
+ 36.00
+
+4.00
+
+2.00
+
+21.00
+
+ 36.00
+
+4.00
+
+3.00
+
+21.00
+
+ 36.00
+
+TIT
+
+0.00
+
+0.00
+
+2.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+2.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 39.00
+
+ 39.00
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.50
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 37.00
+
+ 36.50
+
+ 36.50
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+ 36.00
+
+Classificação
+
+Geral Ampla PCD
+ 32
+ 32
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+ 61
+
+ 62
+
+ 33
+
+ 34
+
+ 35
+
+ 36
+
+ 37
+
+ 38
+
+ 39
+
+ 40
+
+ 41
+
+ 42
+
+ 43
+
+ 44
+
+ 45
+
+ 46
+
+ 47
+
+ 48
+
+ 49
+
+ 50
+
+ 51
+
+ 52
+
+ 53
+
+ 54
+
+ 55
+
+ 56
+
+ 57
+
+ 58
+
+ 59
+
+ 60
+
+Situação
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+ 2
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 2 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Psicólogo
+Cargo:
+
+Inscrição
+
+Nome
+
+257012866
+
+MARCELA  OLIVEIRA BOSAIPO
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+PCD
+
+24/12/1980
+
+ 5.00
+
+-
+
+-
+
+RL
+
+-
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+TIT
+
+Nota
+
+2.00
+
+3.00
+
+24.00
+
+ 34.00
+
+0.00
+
+ 34.00
+
+Classificação
+
+Geral Ampla PCD
+ 3
+ 63
+
+Situação
+
+CLASSIFICADO
+
+Página 3 de 3
+
+EDITAL Nº 001/2022
+CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE - MT
+
+Resultado Final da Classificação do Concurso Público
+
+Nível: Ensino Superior
+Veterinário
+Cargo:
+
+Inscrição
+
+Nome
+
+257001447
+
+RAFAEL  DOS SANTOS
+
+257003822
+
+ROGERIO PAULO TOVO
+
+257000132
+
+ROGERIO ANTONIO  DOS SANTOS
+
+257008031
+
+REINALDO KENEDE ALVES
+
+257008841
+
+ANDRE ANTONIO GAIO
+
+257008778
+
+JANDERSON ANANIAS DE OLIVEIRA
+
+257013929
+
+ANDRE LUIS SANTOS DE FREITAS
+
+257001214
+
+LUANA  CANDIDO DIAS
+
+257011666
+
+ELOIR LUIZ  ALMEIDA
+
+257007511
+
+CRISTIANE  SILVA CHITARRA
+
+257004452
+
+PAULO HIROSHI HAMAKAWA
+
+257007460
+
+JOAO VITOR  RODRIGUES LIRA
+
+257006444
+
+ANDREIA  BOLDORI DE GOES
+
+257012320
+
+MARINA CÍPOLA
+
+257008038
+
+RAFAEL  ROCHA DE OLIVEIRA
+
+257009714
+
+ISABELLA MONIQUE  MARTINI
+
+257005974
+
+KAROLYNE VIEIRA BASSETTO
+
+257004371
+
+ELLEN KELLY  PINHEIRO DOS SANTOS
+
+257013503
+
+MARIA CAROLINA MANTELLI FOGAÇA
+
+257003528
+
+JULIA LUISA  ZMUDA
+
+257008322
+
+SCHEILA GEIELE  KAMCHEN
+
+257013779
+
+VALQUIRIA  OLIVEIRA DE SOUZA DONADELLO
+
+Cota
+
+Nascimento
+
+POR
+
+MAT
+
+CG
+
+RL
+
+NI
+
+NAP
+
+CE
+
+OBJ
+
+RED
+
+AC
+
+23/05/1990
+
+PCD
+
+05/04/1966
+
+ 8.00
+
+ 9.00
+
+ 5.00
+
+ 6.00
+
+ 7.00
+
+ 9.00
+
+ 5.00
+
+ 8.00
+
+ 6.00
+
+ 9.00
+
+ 7.00
+
+ 7.00
+
+ 6.00
+
+27/11/1982
+
+10/07/1983
+
+20/11/1998
+
+11/11/1985
+
+12/11/1983
+
+26/01/1997
+
+11/02/1970
+
+11/12/1987
+
+25/11/1983
+
+07/11/1996
+
+28/11/1982
+
+25/05/1995
+
+ 10.00
+
+22/12/1989
+
+06/08/1994
+
+12/10/1996
+
+02/10/1997
+
+22/03/1998
+
+06/05/1997
+
+13/07/1994
+
+22/06/1982
+
+ 8.00
+
+ 7.00
+
+ 5.00
+
+ 7.00
+
+ 6.00
+
+ 5.00
+
+ 7.00
+
+ 9.00
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+AC
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2.00
+
+4.00
+
+25.50
+
+ 39.50
+
+2.00
+
+2.00
+
+24.00
+
+ 37.00
+
+4.00
+
+5.00
+
+27.00
+
+ 41.00
+
+3.00
+
+4.00
+
+25.50
+
+ 38.50
+
+2.00
+
+5.00
+
+25.50
+
+ 39.50
+
+2.00
+
+4.00
+
+21.00
+
+ 36.00
+
+3.00
+
+4.00
+
+24.00
+
+ 36.00
+
+3.00
+
+3.00
+
+24.00
+
+ 38.00
+
+4.00
+
+5.00
+
+22.50
+
+ 37.50
+
+2.00
+
+5.00
+
+18.00
+
+ 34.00
+
+4.00
+
+5.00
+
+21.00
+
+ 37.00
+
+2.00
+
+3.00
+
+24.00
+
+ 36.00
+
+3.00
+
+3.00
+
+24.00
+
+ 36.00
+
+3.00
+
+2.00
+
+19.50
+
+ 34.50
+
+2.00
+
+5.00
+
+19.50
+
+ 34.50
+
+4.00
+
+4.00
+
+18.00
+
+ 33.00
+
+3.00
+
+5.00
+
+19.50
+
+ 32.50
+
+3.00
+
+3.00
+
+18.00
+
+ 31.00
+
+3.00
+
+2.00
+
+19.50
+
+ 30.50
+
+3.00
+
+1.00
+
+21.00
+
+ 30.00
+
+2.00
+
+3.00
+
+18.00
+
+ 30.00
+
+5.00
+
+4.00
+
+12.00
+
+ 30.00
+
+TIT
+
+3.00
+
+5.00
+
+0.00
+
+2.00
+
+0.00
+
+3.00
+
+2.00
+
+0.00
+
+0.00
+
+3.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Nota
+
+ 42.50
+
+ 42.00
+
+ 41.00
+
+ 40.50
+
+ 39.50
+
+ 39.00
+
+ 38.00
+
+ 38.00
+
+ 37.50
+
+ 37.00
+
+ 37.00
+
+ 36.00
+
+ 36.00
+
+ 34.50
+
+ 34.50
+
+ 33.00
+
+ 32.50
+
+ 31.00
+
+ 30.50
+
+ 30.00
+
+ 30.00
+
+ 30.00
+
+Classificação
+
+Geral Ampla PCD
+ 1
+
+ 1
+
+Situação
+
+CLASSIFICADO
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 22
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+ 10
+
+ 11
+
+ 12
+
+ 13
+
+ 14
+
+ 15
+
+ 16
+
+ 17
+
+ 18
+
+ 19
+
+ 20
+
+ 21
+
+ 1
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+CLASSIFICADO
+
+Página 1 de 1

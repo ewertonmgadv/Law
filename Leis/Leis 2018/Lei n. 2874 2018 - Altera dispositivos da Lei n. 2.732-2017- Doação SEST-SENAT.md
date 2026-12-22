@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2874 2018 - Altera dispositivos da Lei 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2874 2018 - Altera dispositivos da Lei n. 2.732-2017- Doação SEST-SENAT - imagens"
 ---
 # Lei n. 2874 2018 - Altera dispositivos da Lei n. 2.732-2017- Doação SEST-SENAT
 
@@ -42,3 +44,10 @@ Lucas do Rio Verde - MT, 04 de dezembro de 2018.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2874 2018 - Altera dispositivos da Lei n. 2.732-2017- Doação SEST-SENAT - imagens/`:
+
+![Lei n. 2874 2018 - Altera dispositivos da Lei n. 2.732-2017- Doação SEST-SENAT – imagem 1](Lei%20n.%202874%202018%20-%20Altera%20dispositivos%20da%20Lei%20n.%202.732-2017-%20Doa%C3%A7%C3%A3o%20SEST-SENAT%20-%20imagens/imagem-01.jpg)
+![Lei n. 2874 2018 - Altera dispositivos da Lei n. 2.732-2017- Doação SEST-SENAT – imagem 2](Lei%20n.%202874%202018%20-%20Altera%20dispositivos%20da%20Lei%20n.%202.732-2017-%20Doa%C3%A7%C3%A3o%20SEST-SENAT%20-%20imagens/imagem-02.jpg)

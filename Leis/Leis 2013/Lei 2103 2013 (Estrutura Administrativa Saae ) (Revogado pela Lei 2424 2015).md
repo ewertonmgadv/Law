@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2103 2013 (Estrutura Administrativa Saae )
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2103 2013 (Estrutura Administrativa Saae ) (Revogado pela Lei 2424 2015) - imagens"
 ---
 # Lei 2103 2013 (Estrutura Administrativa Saae ) (Revogado pela Lei 2424 2015)
 
@@ -731,3 +733,9 @@ data_conversao: "2026-12-22"
 | ~~6~~ | ~~ENCARREGADO DE DIVISÃO~~ | ~~CC – 7~~ | ~~1.485,52~~ |
 
 (Revogado pela Lei nº 2424 de 05 de maio de 2015)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2103 2013 (Estrutura Administrativa Saae ) (Revogado pela Lei 2424 2015) - imagens/`:
+
+![Lei 2103 2013 (Estrutura Administrativa Saae ) (Revogado pela Lei 2424 2015) – imagem 1](Lei%202103%202013%20%28Estrutura%20Administrativa%20Saae%20%29%20%28Revogado%20pela%20Lei%202424%202015%29%20-%20imagens/imagem-01.jpg)

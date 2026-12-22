@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2783 2018-Proj. 20-(Crédito Especial P
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2783 2018-Proj. 20-(Crédito Especial PAIF-Prog. Atenção Integrada a Familia PBF) - imagens"
 ---
 # Lei n. 2783 2018-Proj. 20-(Crédito Especial PAIF-Prog. Atenção Integrada a Familia PBF)
 
@@ -99,3 +101,9 @@ Lucas do Verde-MT, 03 de abril de 2018.
 | 1 | 08- ASSISTÊNCIA SOCIAL | 244– ASSISTÊNCIA COMUNITÁRIA | 0902 – PROTEÇÃO SOCIAL BÁSICA - CRAS | 2055 – MANUTENÇÃO DO PAIF – PROGRAMA ATENÇÃO INTEGRADA A FAMILIA PBF | 2055 – MANUTENÇÃO DO PAIF – PROGRAMA ATENÇÃO INTEGRADA A FAMILIA PBF | MANTER O PAIF – PROGRAMA ATENÇÃO INTEGRADA A FAMILIA PBF | R$ 378.319,24 |  |  |  |
 
 **ANEXO IV**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2783 2018-Proj. 20-(Crédito Especial PAIF-Prog. Atenção Integrada a Familia PBF) - imagens/`:
+
+![Lei n. 2783 2018-Proj. 20-(Crédito Especial PAIF-Prog. Atenção Integrada a Familia PBF) – imagem 1](Lei%20n.%202783%202018-Proj.%2020-%28Cr%C3%A9dito%20Especial%20PAIF-Prog.%20Aten%C3%A7%C3%A3o%20Integrada%20a%20Familia%20PBF%29%20-%20imagens/imagem-01.jpg)

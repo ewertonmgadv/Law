@@ -11,6 +11,8 @@ paginas: 30
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 30
+pasta_imagens: "Leis/Leis 2022/Lei n. 3357 2022-Proj. 24 - ANEXOS-Afetação/ANEXO I - imagens"
 ---
 # ANEXO I
 
@@ -1320,3 +1322,38 @@ o 26 ZE :
 
 Departadtt: 10 e iugennárá
 Memiciplo de Lncasdo Bio Vende. À
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO I - imagens/`:
+
+![ANEXO I – imagem 1](ANEXO%20I%20-%20imagens/pagina-001.jpg)
+![ANEXO I – imagem 2](ANEXO%20I%20-%20imagens/pagina-002.jpg)
+![ANEXO I – imagem 3](ANEXO%20I%20-%20imagens/pagina-003.jpg)
+![ANEXO I – imagem 4](ANEXO%20I%20-%20imagens/pagina-004.jpg)
+![ANEXO I – imagem 5](ANEXO%20I%20-%20imagens/pagina-005.jpg)
+![ANEXO I – imagem 6](ANEXO%20I%20-%20imagens/pagina-006.jpg)
+![ANEXO I – imagem 7](ANEXO%20I%20-%20imagens/pagina-007.jpg)
+![ANEXO I – imagem 8](ANEXO%20I%20-%20imagens/pagina-008.jpg)
+![ANEXO I – imagem 9](ANEXO%20I%20-%20imagens/pagina-009.jpg)
+![ANEXO I – imagem 10](ANEXO%20I%20-%20imagens/pagina-010.jpg)
+![ANEXO I – imagem 11](ANEXO%20I%20-%20imagens/pagina-011.jpg)
+![ANEXO I – imagem 12](ANEXO%20I%20-%20imagens/pagina-012.jpg)
+![ANEXO I – imagem 13](ANEXO%20I%20-%20imagens/pagina-013.jpg)
+![ANEXO I – imagem 14](ANEXO%20I%20-%20imagens/pagina-014.jpg)
+![ANEXO I – imagem 15](ANEXO%20I%20-%20imagens/pagina-015.jpg)
+![ANEXO I – imagem 16](ANEXO%20I%20-%20imagens/pagina-016.jpg)
+![ANEXO I – imagem 17](ANEXO%20I%20-%20imagens/pagina-017.jpg)
+![ANEXO I – imagem 18](ANEXO%20I%20-%20imagens/pagina-018.jpg)
+![ANEXO I – imagem 19](ANEXO%20I%20-%20imagens/pagina-019.jpg)
+![ANEXO I – imagem 20](ANEXO%20I%20-%20imagens/pagina-020.jpg)
+![ANEXO I – imagem 21](ANEXO%20I%20-%20imagens/pagina-021.jpg)
+![ANEXO I – imagem 22](ANEXO%20I%20-%20imagens/pagina-022.jpg)
+![ANEXO I – imagem 23](ANEXO%20I%20-%20imagens/pagina-023.jpg)
+![ANEXO I – imagem 24](ANEXO%20I%20-%20imagens/pagina-024.jpg)
+![ANEXO I – imagem 25](ANEXO%20I%20-%20imagens/pagina-025.jpg)
+![ANEXO I – imagem 26](ANEXO%20I%20-%20imagens/pagina-026.jpg)
+![ANEXO I – imagem 27](ANEXO%20I%20-%20imagens/pagina-027.jpg)
+![ANEXO I – imagem 28](ANEXO%20I%20-%20imagens/pagina-028.jpg)
+![ANEXO I – imagem 29](ANEXO%20I%20-%20imagens/pagina-029.jpg)
+![ANEXO I – imagem 30](ANEXO%20I%20-%20imagens/pagina-030.jpg)

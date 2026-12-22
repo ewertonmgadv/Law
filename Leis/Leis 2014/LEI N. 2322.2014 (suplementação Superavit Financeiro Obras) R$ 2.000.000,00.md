@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2322.2014 (suplementação Superavit Fi
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2322.2014 (suplementação Superavit Financeiro Obras) R$ 2.000.000,00 - imagens"
 ---
 # LEI N. 2322.2014 (suplementação Superavit Financeiro Obras) R$ 2.000.000,00
 
@@ -93,3 +95,10 @@ Lucas do Rio Verde/MT, 09 de setembro de 2014.
 | 2 | 26-TRANSPORTE | 451 -Infraestrutura Urbana | 0505 – EXECUÇÃO DE OBRAS E SERVIÇOS GERAIS | 2223 – INFRAESTRUTURA DO NOVO DISTRITO INDUSTRIAL | 2223 – INFRAESTRUTURA DO NOVO DISTRITO INDUSTRIAL | GARANTIR A INFRAESTRUTURA DO NOVO DISTRITO INDUSTRIAL | 1.425.000,00 |  |  |  |
 
 **ANEXO IV**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2322.2014 (suplementação Superavit Financeiro Obras) R$ 2.000.000,00 - imagens/`:
+
+![LEI N. 2322.2014 (suplementação Superavit Financeiro Obras) R$ 2.000.000,00 – imagem 1](LEI%20N.%202322.2014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20Financeiro%20Obras%29%20R%24%202.000.000%2C00%20-%20imagens/imagem-01.jpg)
+![LEI N. 2322.2014 (suplementação Superavit Financeiro Obras) R$ 2.000.000,00 – imagem 2](LEI%20N.%202322.2014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20Financeiro%20Obras%29%20R%24%202.000.000%2C00%20-%20imagens/imagem-02.jpg)

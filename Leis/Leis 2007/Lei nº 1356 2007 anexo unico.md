@@ -11,6 +11,8 @@ paginas: 2
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2007/Lei nº 1356 2007 anexo unico - imagens"
 ---
 # Lei nº 1356 2007 anexo unico
 
@@ -72,3 +74,10 @@ E)
 Rio Verde/MT Eng. Civil
 
 Departamento de Engenharia
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei nº 1356 2007 anexo unico - imagens/`:
+
+![Lei nº 1356 2007 anexo unico – imagem 1](Lei%20n%C2%BA%201356%202007%20anexo%20unico%20-%20imagens/pagina-001.jpg)
+![Lei nº 1356 2007 anexo unico – imagem 2](Lei%20n%C2%BA%201356%202007%20anexo%20unico%20-%20imagens/pagina-002.jpg)

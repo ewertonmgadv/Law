@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2009/LDO-16-09-2009/Anexo_II_Rela02_ACAPA-LDO_II_02 - imagens"
 ---
 # Anexo_II_Rela02_ACAPA-LDO_II_02
 
@@ -19,3 +21,9 @@ LDO
 ANEXO H
 
 RELATÓRIO IH
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Anexo_II_Rela02_ACAPA-LDO_II_02 - imagens/`:
+
+![Anexo_II_Rela02_ACAPA-LDO_II_02 – imagem 1](Anexo_II_Rela02_ACAPA-LDO_II_02%20-%20imagens/pagina-001.jpg)

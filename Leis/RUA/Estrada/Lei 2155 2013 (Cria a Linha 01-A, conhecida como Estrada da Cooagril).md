@@ -9,6 +9,8 @@ arquivo_original: "Leis/RUA/Estrada/Lei 2155 2013 (Cria a Linha 01-A, conhecida 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/RUA/Estrada/Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril) - imagens"
 ---
 # Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril)
 
@@ -35,3 +37,10 @@ Município de Lucas do Rio Verde/MT, 25 de setembro de 2013.
 **Prefeito Municipal**
 
 **ANEXO ÚNICO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril) - imagens/`:
+
+![Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril) – imagem 1](Lei%202155%202013%20%28Cria%20a%20Linha%2001-A%2C%20conhecida%20como%20Estrada%20da%20Cooagril%29%20-%20imagens/imagem-01.jpg)
+![Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril) – imagem 2](Lei%202155%202013%20%28Cria%20a%20Linha%2001-A%2C%20conhecida%20como%20Estrada%20da%20Cooagril%29%20-%20imagens/imagem-02.jpg)

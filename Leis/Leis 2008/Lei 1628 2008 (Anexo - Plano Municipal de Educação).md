@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2008/Lei 1628 2008 (Anexo - Plano Municipal de Educ
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2008/Lei 1628 2008 (Anexo - Plano Municipal de Educação) - imagens"
 ---
 # Lei 1628 2008 (Anexo - Plano Municipal de Educação)
 
@@ -2382,3 +2384,9 @@ WERNECK, Hamilton. **Ensinamos demais aprendemos de menos**. Vozes, 1989.
 
     \*\*É exigida a colaboração da União [↑](#footnote-ref-16)
 16. \* Iniciativa depende da União [↑](#footnote-ref-17)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1628 2008 (Anexo - Plano Municipal de Educação) - imagens/`:
+
+![Lei 1628 2008 (Anexo - Plano Municipal de Educação) – imagem 1](Lei%201628%202008%20%28Anexo%20-%20Plano%20Municipal%20de%20Educa%C3%A7%C3%A3o%29%20-%20imagens/imagem-01.jpg)

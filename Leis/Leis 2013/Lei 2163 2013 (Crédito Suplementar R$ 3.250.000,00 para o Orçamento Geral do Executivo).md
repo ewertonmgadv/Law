@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2163 2013 (Crédito Suplementar R$ 3.250.0
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento Geral do Executivo) - imagens"
 ---
 # Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento Geral do Executivo)
 
@@ -124,3 +126,9 @@ Município de Lucas do Rio Verde/MT, 30 de setembro de 2013.
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2010**  **(R$)** | **METAS**  **2011**  **(R$)** | **METAS**  **2012**  **(R$)** | **METAS**  **2013**  **(R$)** |
 | 1 | 15-Urbanismo | 451 - Infraestrutura Urbana | 0701-Crescendo com Lucas do Rio Verde | 1301- Construção do Restaurante do Trabalhador | 1301- Construção do Restaurante do Trabalhador | Fomentar o setor econômico e o bem estar da população urbana pela construção do restaurante do trabalhador |  |  |  | 1.800.000,00 |
 | 2 | 15-Urbanismo | 451 - Infraestrutura Urbana | 0505-Execução de Obras e Serviços Geral | 1056- Construção e Reforma de Pontes e Bueiros | 1056- Construção e Reforma de Pontes e Bueiros | Fomentar o setor econômico e o bem estar da população rural pela construção das pontes de concreto no interior |  |  |  | 1.450.000,00 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento Geral do Executivo) - imagens/`:
+
+![Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento Geral do Executivo) – imagem 1](Lei%202163%202013%20%28Cr%C3%A9dito%20Suplementar%20R%24%203.250.000%2C00%20para%20o%20Or%C3%A7amento%20Geral%20do%20Executivo%29%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2009 2012 (Abre Crédito Suplementar - SAA
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2012/Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76) - imagens"
 ---
 # Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76)
 
@@ -60,3 +62,11 @@ Lucas do Rio Verde, 07 de fevereiro de 2012.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76) - imagens/`:
+
+![Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76) – imagem 1](Lei%202009%202012%20%28Abre%20Cr%C3%A9dito%20Suplementar%20-%20SAAE-Superavit%20Financeiro%202011%20R%24%20752.584%2C76%29%20-%20imagens/imagem-01.jpg)
+![Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76) – imagem 2](Lei%202009%202012%20%28Abre%20Cr%C3%A9dito%20Suplementar%20-%20SAAE-Superavit%20Financeiro%202011%20R%24%20752.584%2C76%29%20-%20imagens/imagem-02.jpg)
+![Lei 2009 2012 (Abre Crédito Suplementar - SAAE-Superavit Financeiro 2011 R$ 752.584,76) – imagem 3](Lei%202009%202012%20%28Abre%20Cr%C3%A9dito%20Suplementar%20-%20SAAE-Superavit%20Financeiro%202011%20R%24%20752.584%2C76%29%20-%20imagens/imagem-03.jpg)

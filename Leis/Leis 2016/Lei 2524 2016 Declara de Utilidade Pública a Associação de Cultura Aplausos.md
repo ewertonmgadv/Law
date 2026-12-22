@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2524 2016 Declara de Utilidade Pública a 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura Aplausos - imagens"
 ---
 # Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura Aplausos
 
@@ -33,3 +35,9 @@ Lucas do Rio Verde-MT, 17 de março de 2016.
 **Prefeito Municipal**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura Aplausos - imagens/`:
+
+![Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura Aplausos – imagem 1](Lei%202524%202016%20Declara%20de%20Utilidade%20P%C3%BAblica%20a%20Associa%C3%A7%C3%A3o%20de%20Cultura%20Aplausos%20-%20imagens/imagem-01.jpg)

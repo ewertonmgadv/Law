@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2156 2013 (Receber bem imóvel como Daçã
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2156 2013 (Receber bem imóvel como Daçãol) - imagens"
 ---
 # Lei 2156 2013 (Receber bem imóvel como Daçãol)
 
@@ -78,3 +80,10 @@ Lucas do Rio Verde – MT, 27 de setembro de 2013.
 **1) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
 **CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2156 2013 (Receber bem imóvel como Daçãol) - imagens/`:
+
+![Lei 2156 2013 (Receber bem imóvel como Daçãol) – imagem 1](Lei%202156%202013%20%28Receber%20bem%20im%C3%B3vel%20como%20Da%C3%A7%C3%A3ol%29%20-%20imagens/imagem-01.jpg)
+![Lei 2156 2013 (Receber bem imóvel como Daçãol) – imagem 2](Lei%202156%202013%20%28Receber%20bem%20im%C3%B3vel%20como%20Da%C3%A7%C3%A3ol%29%20-%20imagens/imagem-02.jpg)

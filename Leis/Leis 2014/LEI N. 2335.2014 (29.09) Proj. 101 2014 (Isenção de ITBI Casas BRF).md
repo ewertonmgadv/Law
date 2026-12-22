@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isen�
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF) - imagens"
 ---
 # LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF)
 
@@ -1591,3 +1593,10 @@ Lucas do Rio Verde/MT, 30 de setembro de 2014.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF) - imagens/`:
+
+![LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF) – imagem 1](LEI%20N.%202335.2014%20%2829.09%29%20Proj.%20101%202014%20%28Isen%C3%A7%C3%A3o%20de%20ITBI%20Casas%20BRF%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF) – imagem 2](LEI%20N.%202335.2014%20%2829.09%29%20Proj.%20101%202014%20%28Isen%C3%A7%C3%A3o%20de%20ITBI%20Casas%20BRF%29%20-%20imagens/imagem-02.jpg)

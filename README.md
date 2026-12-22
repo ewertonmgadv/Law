@@ -1,15 +1,15 @@
 # Legislação Municipal de Lucas do Rio Verde (MT) em Markdown
 
-Acervo de atos normativos do Município de Lucas do Rio Verde convertidos para Markdown, para consulta e para alimentar ferramentas de IA no trabalho diário.
+Acervo de atos normativos (Lei Orgânica, leis complementares, leis ordinárias e decretos) do Município de Lucas do Rio Verde convertidos para Markdown, para consulta e para alimentar ferramentas de IA no trabalho diário.
 
 > **Atenção:** estes arquivos são uma conversão automática dos documentos de trabalho. Não substituem a publicação oficial. Antes de citar um dispositivo, confira no original publicado.
 
 ## Organização
 
 ```
-Leis Complementares/   (mesma estrutura de pastas do acervo original)
-Leis/                  (em preparação)
-Decretos/              (em preparação)
+Leis Complementares/   leis complementares (mesma estrutura de pastas do acervo original)
+Leis/                  leis ordinárias, Lei Orgânica e emendas, Regimento Interno, legislação de servidores
+Decretos/              decretos de 1989 a 2026
 INDICE.md              resumo, com links para os índices por tipo
 indices/               índice descritivo por tipo (número, data, ementa, link do portal, arquivo)
 indice.json            todos os metadados em formato de dados
@@ -64,3 +64,9 @@ O número vai sem zeros à esquerda. Os anexos levam o link do ato a que pertenc
   2. abra a pasta indicada em `pasta_imagens`.
 
   Os mapas têm até 3500 px no lado maior; as páginas escaneadas, até 1600 px.
+
+## Observações sobre o acervo
+
+- Muitas leis e decretos antigos (de 1989 aos anos 2000) estavam em Word, mas com o ato escaneado como imagem. O texto foi obtido por OCR: esses arquivos têm `metodo_conversao: "ocr"` e um `aviso` no cabeçalho, e a imagem original fica na pasta `- imagens/`.
+- Quando havia versão Word e PDF do mesmo ato com conteúdo igual, ficou só a versão Word.
+- Não foram convertidos: arquivos `.rar` (não há descompactador disponível) e arquivos corrompidos na origem (conteúdo zerado).

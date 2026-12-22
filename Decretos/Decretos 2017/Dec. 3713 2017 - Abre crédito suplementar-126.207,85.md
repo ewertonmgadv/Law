@@ -1,0 +1,137 @@
+---
+titulo: "Dec. 3713 2017 - Abre crédito suplementar-126.207,85"
+tipo: "Decreto"
+numero: "3713"
+ano: 2017
+ementa: "Abre crédito suplementar e dá outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3713/d"
+arquivo_original: "Decretos/Decretos 2017/Dec. 3713 2017 - Abre crédito suplementar-126.207,85.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3713 2017 - Abre crédito suplementar-126.207,85
+
+**DECRETO N. 3.713, DE 01 DE DEZEMBRO DE 2017**
+
+*Abre crédito suplementar e dá outras providências*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n. 2.599 de 28/11/2016.
+
+**DECRETA:**
+
+**Art.1º** Fica aberto no Orçamento do Município um crédito suplementar no valor de R$126.207,85 para atender as seguintes dotações:
+
+**GABINETE DO PREFEITO**
+
+MATERIAL DE CONSUMO
+
+02.02.10.04.122.0201.2001.0000.3.3.90.30.00.0100000000 690,00
+
+MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA
+
+02.02.10.04.122.0201.2001.0000.3.3.90.32.00.0100000000 84.600,02
+
+**SECRETARIA MUNICIPAL DE FINANÇAS**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA
+
+02.04.10.04.122.0401.2251.0000.3.3.90.36.00.0100000000 5.000,00
+
+MATERIAL DE CONSUMO
+
+02.04.10.04.129.0404.2256.0000.3.3.90.30.00.0100000000 1.560,83
+
+**SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE**
+
+DIÁRIAS - CIVIL
+
+02.06.10.20.122.0601.2063.0000.3.3.90.14.00.0100000000 100,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+MATERIAL DE CONSUMO
+
+02.08.20.10.301.0803.2146.0000.3.3.90.30.00.0102000000 7.782,00
+
+MATERIAL DE CONSUMO
+
+02.08.20.10.301.0803.2198.0000.3.3.90.30.00.0142010000 24.000,00
+
+MATERIAL DE CONSUMO
+
+02.08.20.10.303.0805.2134.0000.3.3.90.30.00.0102000000 2.475,00
+
+**Art.2º** Para cumprimento do artigo anterior e de acordo com o art.43, parágrafo 1.º inciso III da Lei Federal nº 4.320/64 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**GABINETE DO PREFEITO**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.02.10.04.122.0201.1102.0000.3.3.90.39.00.0100000000 -690,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.05.10.04.572.0502.2160.0000.3.3.90.39.00.0100000000 -7.584,65
+
+MATERIAL DE CONSUMO
+
+02.05.10.15.122.0505.2166.0000.3.3.90.30.00.0100038000 -12.412,37
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.05.10.15.122.0505.2166.0000.4.4.90.52.00.0100000000 -56.603,00
+
+OBRAS E INSTALAÇÕES
+
+02.05.10.15.451.0505.1056.0000.4.4.90.51.00.0100000000 -8.000,00
+
+**SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.06.10.04.122.1601.2333.0000.3.3.90.39.00.0100000000 -100,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+MATERIAL DE CONSUMO
+
+02.08.20.10.301.0803.2198.0000.3.3.90.30.00.0102000000 -2.475,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.301.0803.2198.0000.3.3.90.39.00.0142010000 -24.000,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.302.0804.2119.0000.3.3.90.39.00.0102000000 -7.782,00
+
+**SECRETARIA MUNICIPAL ASSISTÊNCIA SOCIAL**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA
+
+02.09.50.08.243.0901.2125.0000.3.3.90.36.00.0100000000 -5.000,00
+
+**SECRETARIA MUNICIPAL DE MEIO AMBIENTE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.16.10.18.122.1601.2763.0000.3.3.90.39.00.0100000000 -1.560,83
+
+**Art. 3º** Este decreto entrará em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Finanças do Município de Lucas do Rio Verde, Estado Mato Grosso, 01 de dezembro de 2017.
+
+## FLORI LUIZ BINOTTI
+
+## Prefeito Municipal
+
+***Registre-se e Publique-se.***
+
+## Giovanni Rodrigues da Silva
+
+**Secretário Municipal de Finanças**

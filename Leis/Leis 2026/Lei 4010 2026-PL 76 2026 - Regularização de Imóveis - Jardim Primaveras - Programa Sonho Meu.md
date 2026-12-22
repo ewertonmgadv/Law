@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4010 2026-PL 76 2026 - Regularização de 
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2026/Lei 4010 2026-PL 76 2026 - Regularização de Imóveis - Jardim Primaveras - Programa Sonho Meu - imagens"
 ---
 # Lei 4010 2026-PL 76 2026 - Regularização de Imóveis - Jardim Primaveras - Programa Sonho Meu
 
@@ -47,3 +49,9 @@ Lucas do Rio Verde – MT, 23 de outubro de 2026.
 *Projeto de Lei nº 76/2026*
 
 **Anexo Único**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4010 2026-PL 76 2026 - Regularização de Imóveis - Jardim Primaveras - Programa Sonho Meu - imagens/`:
+
+![Lei 4010 2026-PL 76 2026 - Regularização de Imóveis - Jardim Primaveras - Programa Sonho Meu – imagem 1](Lei%204010%202026-PL%2076%202026%20-%20Regulariza%C3%A7%C3%A3o%20de%20Im%C3%B3veis%20-%20Jardim%20Primaveras%20-%20Programa%20Sonho%20Meu%20-%20imagens/imagem-01.jpg)

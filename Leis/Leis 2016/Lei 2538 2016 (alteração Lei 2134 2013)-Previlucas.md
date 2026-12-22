@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2538 2016 (alteração Lei 2134 2013)-Prev
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas - imagens"
 ---
 # Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas
 
@@ -276,3 +278,9 @@ Lucas do Rio Verde-MT, 01 de abril de 2016.
 * Responsável pela solicitação das guias de IRRF (das empresas e das folhas de pagamento)
 * Responsável pelo cadastramento do Acompanhamento dos Contratos no sistema SAD.
 * Responsável pelo lançamento dos Créditos a Receber.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas - imagens/`:
+
+![Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas – imagem 1](Lei%202538%202016%20%28altera%C3%A7%C3%A3o%20Lei%202134%202013%29-Previlucas%20-%20imagens/imagem-01.jpg)

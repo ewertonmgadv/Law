@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2512 2016 (suplementação Anulação dota
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2512 2016 (suplementação Anulação dotação SAUDE R$ 248.553,30 - imagens"
 ---
 # Lei 2512 2016 (suplementação Anulação dotação SAUDE R$ 248.553,30
 
@@ -91,3 +93,9 @@ Lucas do Rio Verde-MT, 05 de fevereiro de 2016.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUB-FUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 10 – Saúde | 302 – Assistência Hospitalar e Ambulatorial | 0804 – MAC – Media e Alta Complexidade | 2117 – REPASSE CONVÊNIO - IAC | 2117 – REPASSE CONVÊNIO - IAC | Aplicar o Repasse do Convenio – IAC |  |  | 248.553,30 |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2512 2016 (suplementação Anulação dotação SAUDE R$ 248.553,30 - imagens/`:
+
+![Lei 2512 2016 (suplementação Anulação dotação SAUDE R$ 248.553,30 – imagem 1](Lei%202512%202016%20%28suplementa%C3%A7%C3%A3o%20Anula%C3%A7%C3%A3o%20dota%C3%A7%C3%A3o%20SAUDE%20R%24%20248.553%2C30%20-%20imagens/imagem-01.jpg)

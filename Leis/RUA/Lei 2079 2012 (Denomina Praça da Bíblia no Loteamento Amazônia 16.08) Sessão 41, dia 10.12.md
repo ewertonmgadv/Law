@@ -10,6 +10,8 @@ arquivo_original: "Leis/RUA/Lei 2079 2012 (Denomina Praça da Bíblia no Loteame
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/RUA/Lei 2079 2012 (Denomina Praça da Bíblia no Loteamento Amazônia 16.08) Sessão 41, dia 10.12 - imagens"
 ---
 # Lei 2079 2012 (Denomina Praça da Bíblia no Loteamento Amazônia 16.08) Sessão 41, dia 10.12
 
@@ -38,3 +40,9 @@ Lucas do Rio Verde, 14 de dezembro de 2012.
 **Prefeito Municipal**
 
 **MAPA LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2079 2012 (Denomina Praça da Bíblia no Loteamento Amazônia 16.08) Sessão 41, dia 10.12 - imagens/`:
+
+![Lei 2079 2012 (Denomina Praça da Bíblia no Loteamento Amazônia 16.08) Sessão 41, dia 10.12 – imagem 1](Lei%202079%202012%20%28Denomina%20Pra%C3%A7a%20da%20B%C3%ADblia%20no%20Loteamento%20Amaz%C3%B4nia%2016.08%29%20Sess%C3%A3o%2041%2C%20dia%2010.12%20-%20imagens/imagem-01.jpg)

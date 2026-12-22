@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2665 2017 (Suplementação por Excesso PAS
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 11
+pasta_imagens: "Leis/Leis 2017/Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) - imagens"
 ---
 # Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00)
 
@@ -84,3 +86,19 @@ Lucas do Verde-MT, 11 de julho de 2017.
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – CONTRATO DE REPASSE Nº 841305/2016/MAPA/CAIXA**
 
 **PROCESSO Nº 2628.1036836-13/2016**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) - imagens/`:
+
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 1](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-01.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 2](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-02.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 3](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-03.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 4](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-04.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 5](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-05.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 6](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-06.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 7](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-07.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 8](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-08.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 9](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-09.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 10](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-10.jpg)
+![Lei 2665 2017 (Suplementação por Excesso PASTEURIZADOR 127.000,00) – imagem 11](Lei%202665%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20PASTEURIZADOR%20127.000%2C00%29%20-%20imagens/imagem-11.jpg)

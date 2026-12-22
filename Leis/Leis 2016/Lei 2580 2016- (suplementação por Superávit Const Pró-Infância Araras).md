@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2580 2016- (suplementação por Superávit
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 2016/Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) - imagens"
 ---
 # Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras)
 
@@ -80,3 +82,14 @@ Lucas do Rio Verde-MT, 22 de setembro de 2016.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 12-EDUCAÇÃO | 365- EDUCAÇÃO INFANTIL | 1003-EDUCAÇÃO INFANTIL, APRENDEN-DO DESDE CEDO | 1064 – CONSTRU-ÇÃO DA PROIN-FÂNCIA ARARAS | 1064 – CONSTRUÇÃO DA PROINFÂNCIA ARARAS | REALIZAR A CONS-TRUÇÃO DA PROIN-FÂNCIA ARARAS |  |  | 84.917,08 |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) - imagens/`:
+
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 1](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-01.jpg)
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 2](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-02.jpg)
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 3](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-03.jpg)
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 4](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-04.jpg)
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 5](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-05.jpg)
+![Lei 2580 2016- (suplementação por Superávit Const Pró-Infância Araras) – imagem 6](Lei%202580%202016-%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20Const%20Pr%C3%B3-Inf%C3%A2ncia%20Araras%29%20-%20imagens/imagem-06.jpg)

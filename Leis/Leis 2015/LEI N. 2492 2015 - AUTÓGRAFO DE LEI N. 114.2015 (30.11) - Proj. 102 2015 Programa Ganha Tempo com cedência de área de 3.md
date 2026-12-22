@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2015/LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 - imagens"
 ---
 # LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3
 
@@ -118,3 +120,13 @@ Foto 03 - Vista da Rua Pará (frente do Imóvel)
 Foto 04 – Vista do Imóvel
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 - imagens/`:
+
+![LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 – imagem 1](LEI%20N.%202492%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20114.2015%20%2830.11%29%20-%20Proj.%20102%202015%20Programa%20Ganha%20Tempo%20com%20ced%C3%AAncia%20de%20%C3%A1rea%20de%203%20-%20imagens/imagem-01.jpg)
+![LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 – imagem 2](LEI%20N.%202492%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20114.2015%20%2830.11%29%20-%20Proj.%20102%202015%20Programa%20Ganha%20Tempo%20com%20ced%C3%AAncia%20de%20%C3%A1rea%20de%203%20-%20imagens/imagem-02.jpg)
+![LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 – imagem 3](LEI%20N.%202492%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20114.2015%20%2830.11%29%20-%20Proj.%20102%202015%20Programa%20Ganha%20Tempo%20com%20ced%C3%AAncia%20de%20%C3%A1rea%20de%203%20-%20imagens/imagem-03.jpg)
+![LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 – imagem 4](LEI%20N.%202492%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20114.2015%20%2830.11%29%20-%20Proj.%20102%202015%20Programa%20Ganha%20Tempo%20com%20ced%C3%AAncia%20de%20%C3%A1rea%20de%203%20-%20imagens/imagem-04.jpg)
+![LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3 – imagem 5](LEI%20N.%202492%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20114.2015%20%2830.11%29%20-%20Proj.%20102%202015%20Programa%20Ganha%20Tempo%20com%20ced%C3%AAncia%20de%20%C3%A1rea%20de%203%20-%20imagens/imagem-05.jpg)

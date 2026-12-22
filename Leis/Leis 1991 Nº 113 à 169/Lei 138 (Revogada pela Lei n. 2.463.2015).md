@@ -11,6 +11,8 @@ formato_original: "doc"
 aviso: "Documento Word com o ato escaneado em imagem; texto obtido por OCR, pode conter erros. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 1991 Nº 113 à 169/Lei 138 (Revogada pela Lei n. 2.463.2015) - imagens"
 ---
 # Lei 138 (Revogada pela Lei n. 2.463.2015)
 
@@ -137,3 +139,11 @@ Werner Hároldo Kothrade
 Prefeito Municipal
 
 « LUCAS CERTEZA DE PROGRESSO »
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 138 (Revogada pela Lei n. 2.463.2015) - imagens/`:
+
+![Lei 138 (Revogada pela Lei n. 2.463.2015) – imagem 1](Lei%20138%20%28Revogada%20pela%20Lei%20n.%202.463.2015%29%20-%20imagens/imagem-01.jpg)
+![Lei 138 (Revogada pela Lei n. 2.463.2015) – imagem 2](Lei%20138%20%28Revogada%20pela%20Lei%20n.%202.463.2015%29%20-%20imagens/imagem-02.jpg)
+![Lei 138 (Revogada pela Lei n. 2.463.2015) – imagem 3](Lei%20138%20%28Revogada%20pela%20Lei%20n.%202.463.2015%29%20-%20imagens/imagem-03.jpg)

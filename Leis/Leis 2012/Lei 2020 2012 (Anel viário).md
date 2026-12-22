@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2020 2012 (Anel viário).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 27
+pasta_imagens: "Leis/Leis 2012/Lei 2020 2012 (Anel viário) - imagens"
 ---
 # Lei 2020 2012 (Anel viário)
 
@@ -68,3 +70,35 @@ Lucas do Rio Verde, 20 de março de 2012.
 MARINO JOSÉ FRANZ
 
 Prefeito Municipal
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2020 2012 (Anel viário) - imagens/`:
+
+![Lei 2020 2012 (Anel viário) – imagem 1](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-01.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 2](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-02.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 3](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-03.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 4](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-04.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 5](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-05.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 6](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-06.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 7](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-07.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 8](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-08.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 9](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-09.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 10](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-10.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 11](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-11.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 12](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-12.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 13](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-13.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 14](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-14.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 15](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-15.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 16](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-16.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 17](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-17.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 18](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-18.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 19](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-19.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 20](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-20.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 21](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-21.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 22](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-22.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 23](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-23.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 24](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-24.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 25](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-25.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 26](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-26.jpg)
+![Lei 2020 2012 (Anel viário) – imagem 27](Lei%202020%202012%20%28Anel%20vi%C3%A1rio%29%20-%20imagens/imagem-27.jpg)

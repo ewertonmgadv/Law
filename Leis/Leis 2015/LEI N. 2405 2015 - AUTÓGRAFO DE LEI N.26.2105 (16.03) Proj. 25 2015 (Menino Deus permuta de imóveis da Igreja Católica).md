@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2015/LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) - imagens"
 ---
 # LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica)
 
@@ -40,3 +42,12 @@ Lucas do Rio Verde – MT, 18 de março de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) - imagens/`:
+
+![LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) – imagem 1](LEI%20N.%202405%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.26.2105%20%2816.03%29%20Proj.%2025%202015%20%28Menino%20Deus%20permuta%20de%20im%C3%B3veis%20da%20Igreja%20Cat%C3%B3lica%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) – imagem 2](LEI%20N.%202405%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.26.2105%20%2816.03%29%20Proj.%2025%202015%20%28Menino%20Deus%20permuta%20de%20im%C3%B3veis%20da%20Igreja%20Cat%C3%B3lica%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) – imagem 3](LEI%20N.%202405%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.26.2105%20%2816.03%29%20Proj.%2025%202015%20%28Menino%20Deus%20permuta%20de%20im%C3%B3veis%20da%20Igreja%20Cat%C3%B3lica%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2405 2015 - AUTÓGRAFO DE LEI N.26.2105 (16.03) Proj. 25 2015 (Menino Deus permuta de imóveis da Igreja Católica) – imagem 4](LEI%20N.%202405%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.26.2105%20%2816.03%29%20Proj.%2025%202015%20%28Menino%20Deus%20permuta%20de%20im%C3%B3veis%20da%20Igreja%20Cat%C3%B3lica%29%20-%20imagens/imagem-04.jpg)

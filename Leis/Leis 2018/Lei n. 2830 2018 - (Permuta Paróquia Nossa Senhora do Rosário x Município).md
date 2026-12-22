@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2830 2018 - (Permuta Paróquia Nossa Se
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2830 2018 - (Permuta Paróquia Nossa Senhora do Rosário x Município) - imagens"
 ---
 # Lei n. 2830 2018 - (Permuta Paróquia Nossa Senhora do Rosário x Município)
 
@@ -51,3 +53,10 @@ Lucas do Rio Verde, 16 de agosto de 2018.
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2830 2018 - (Permuta Paróquia Nossa Senhora do Rosário x Município) - imagens/`:
+
+![Lei n. 2830 2018 - (Permuta Paróquia Nossa Senhora do Rosário x Município) – imagem 1](Lei%20n.%202830%202018%20-%20%28Permuta%20Par%C3%B3quia%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20x%20Munic%C3%ADpio%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 2830 2018 - (Permuta Paróquia Nossa Senhora do Rosário x Município) – imagem 2](Lei%20n.%202830%202018%20-%20%28Permuta%20Par%C3%B3quia%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20x%20Munic%C3%ADpio%29%20-%20imagens/imagem-02.jpg)

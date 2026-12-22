@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CA
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CALLAI - Projeto de Lei Utilidade publica (GDA Grupo Doadores da Alegria).18.09 - imagens"
 ---
 # LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CALLAI - Projeto de Lei Utilidade publica (GDA Grupo Doadores da Alegria).18.09
 
@@ -31,3 +33,10 @@ Lucas do Rio Verde/MT, 30 de setembro de 2014.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CALLAI - Projeto de Lei Utilidade publica (GDA Grupo Doadores da Alegria).18.09 - imagens/`:
+
+![LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CALLAI - Projeto de Lei Utilidade publica (GDA Grupo Doadores da Alegria).18.09 – imagem 1](LEI%20N.%202341.2014%20%2829.09%29%20N.%2046.2014%20%2818.09%29%20CALLAI%20-%20Projeto%20de%20Lei%20Utilidade%20publica%20%28GDA%20Grupo%20Doadores%20da%20Alegria%29.18.09%20-%20imagens/imagem-01.jpg)
+![LEI N. 2341.2014 (29.09) N. 46.2014 (18.09) CALLAI - Projeto de Lei Utilidade publica (GDA Grupo Doadores da Alegria).18.09 – imagem 2](LEI%20N.%202341.2014%20%2829.09%29%20N.%2046.2014%20%2818.09%29%20CALLAI%20-%20Projeto%20de%20Lei%20Utilidade%20publica%20%28GDA%20Grupo%20Doadores%20da%20Alegria%29.18.09%20-%20imagens/imagem-02.jpg)

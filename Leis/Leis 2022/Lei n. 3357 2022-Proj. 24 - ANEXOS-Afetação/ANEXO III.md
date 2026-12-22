@@ -11,6 +11,8 @@ paginas: 5
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2022/Lei n. 3357 2022-Proj. 24 - ANEXOS-Afetação/ANEXO III - imagens"
 ---
 # ANEXO III
 
@@ -227,3 +229,13 @@ EA
 Cenaréna de Engenhãra
 
 Municipal Gu vucas do Rig Verde-MT
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO III - imagens/`:
+
+![ANEXO III – imagem 1](ANEXO%20III%20-%20imagens/pagina-001.jpg)
+![ANEXO III – imagem 2](ANEXO%20III%20-%20imagens/pagina-002.jpg)
+![ANEXO III – imagem 3](ANEXO%20III%20-%20imagens/pagina-003.jpg)
+![ANEXO III – imagem 4](ANEXO%20III%20-%20imagens/pagina-004.jpg)
+![ANEXO III – imagem 5](ANEXO%20III%20-%20imagens/pagina-005.jpg)

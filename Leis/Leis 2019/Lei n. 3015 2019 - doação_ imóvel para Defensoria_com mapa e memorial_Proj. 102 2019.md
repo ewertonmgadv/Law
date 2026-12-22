@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 3015 2019 - doação_ imóvel para Defe
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2019/Lei n. 3015 2019 - doação_ imóvel para Defensoria_com mapa e memorial_Proj. 102 2019 - imagens"
 ---
 # Lei n. 3015 2019 - doação_ imóvel para Defensoria_com mapa e memorial_Proj. 102 2019
 
@@ -56,3 +58,10 @@ PA 2
 **Senhores Vereadores,**
 
 **Senhora Vereadora.**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3015 2019 - doação_ imóvel para Defensoria_com mapa e memorial_Proj. 102 2019 - imagens/`:
+
+![Lei n. 3015 2019 - doação_ imóvel para Defensoria_com mapa e memorial_Proj. 102 2019 – imagem 1](Lei%20n.%203015%202019%20-%20doa%C3%A7%C3%A3o_%20im%C3%B3vel%20para%20Defensoria_com%20mapa%20e%20memorial_Proj.%20102%202019%20-%20imagens/imagem-01.jpg)
+![Lei n. 3015 2019 - doação_ imóvel para Defensoria_com mapa e memorial_Proj. 102 2019 – imagem 2](Lei%20n.%203015%202019%20-%20doa%C3%A7%C3%A3o_%20im%C3%B3vel%20para%20Defensoria_com%20mapa%20e%20memorial_Proj.%20102%202019%20-%20imagens/imagem-02.jpg)

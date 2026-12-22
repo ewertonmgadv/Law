@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3100 2020 - Autógrafo de Lei N. 79-Pro
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2020/Lei n. 3100 2020 - Autógrafo de Lei N. 79-Proj. 20 2020 -Denomina parque das araras, projeto n 20 - autor Marcos Paulista - imagens"
 ---
 # Lei n. 3100 2020 - Autógrafo de Lei N. 79-Proj. 20 2020 -Denomina parque das araras, projeto n 20 - autor Marcos Paulista
 
@@ -35,3 +37,9 @@ Lucas do Rio Verde/MT, 28 de setembro de 2020.
 **Prefeito Municipal**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3100 2020 - Autógrafo de Lei N. 79-Proj. 20 2020 -Denomina parque das araras, projeto n 20 - autor Marcos Paulista - imagens/`:
+
+![Lei n. 3100 2020 - Autógrafo de Lei N. 79-Proj. 20 2020 -Denomina parque das araras, projeto n 20 - autor Marcos Paulista – imagem 1](Lei%20n.%203100%202020%20-%20Aut%C3%B3grafo%20de%20Lei%20N.%2079-Proj.%2020%202020%20-Denomina%20parque%20das%20araras%2C%20projeto%20n%2020%20-%20autor%20Marcos%20Paulista%20-%20imagens/imagem-01.jpg)

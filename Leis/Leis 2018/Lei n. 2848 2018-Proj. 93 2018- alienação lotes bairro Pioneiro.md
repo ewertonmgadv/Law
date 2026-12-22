@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2848 2018-Proj. 93 2018- alienação lo
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2018/Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro - imagens"
 ---
 # Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro
 
@@ -49,3 +51,12 @@ Lucas do Rio Verde, 19 de setembro de 2018.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro - imagens/`:
+
+![Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro – imagem 1](Lei%20n.%202848%202018-Proj.%2093%202018-%20aliena%C3%A7%C3%A3o%20lotes%20bairro%20Pioneiro%20-%20imagens/imagem-01.jpg)
+![Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro – imagem 2](Lei%20n.%202848%202018-Proj.%2093%202018-%20aliena%C3%A7%C3%A3o%20lotes%20bairro%20Pioneiro%20-%20imagens/imagem-02.jpg)
+![Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro – imagem 3](Lei%20n.%202848%202018-Proj.%2093%202018-%20aliena%C3%A7%C3%A3o%20lotes%20bairro%20Pioneiro%20-%20imagens/imagem-03.jpg)
+![Lei n. 2848 2018-Proj. 93 2018- alienação lotes bairro Pioneiro – imagem 4](Lei%20n.%202848%202018-Proj.%2093%202018-%20aliena%C3%A7%C3%A3o%20lotes%20bairro%20Pioneiro%20-%20imagens/imagem-04.jpg)

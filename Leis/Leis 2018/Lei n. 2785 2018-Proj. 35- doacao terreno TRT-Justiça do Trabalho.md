@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2785 2018-Proj. 35- doacao terreno TRT-
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2785 2018-Proj. 35- doacao terreno TRT-Justiça do Trabalho - imagens"
 ---
 # Lei n. 2785 2018-Proj. 35- doacao terreno TRT-Justiça do Trabalho
 
@@ -42,3 +44,10 @@ Lucas do Rio Verde-MT, 04 de abril de 2018.
 **ANEXO I**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2785 2018-Proj. 35- doacao terreno TRT-Justiça do Trabalho - imagens/`:
+
+![Lei n. 2785 2018-Proj. 35- doacao terreno TRT-Justiça do Trabalho – imagem 1](Lei%20n.%202785%202018-Proj.%2035-%20doacao%20terreno%20TRT-Justi%C3%A7a%20do%20Trabalho%20-%20imagens/imagem-01.jpg)
+![Lei n. 2785 2018-Proj. 35- doacao terreno TRT-Justiça do Trabalho – imagem 2](Lei%20n.%202785%202018-Proj.%2035-%20doacao%20terreno%20TRT-Justi%C3%A7a%20do%20Trabalho%20-%20imagens/imagem-02.jpg)

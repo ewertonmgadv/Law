@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2016/Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação - imagens"
 ---
 # Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação
 
@@ -57,3 +59,12 @@ Lucas do Rio Verde-MT, 14 de julho de 2016.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação - imagens/`:
+
+![Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação – imagem 1](Lei%202571%202016%20Av%20Br%20e%20S%C3%A3o%20Paulo-S%C3%A9rgio%20Luiz%20Mueller-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-01.jpg)
+![Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação – imagem 2](Lei%202571%202016%20Av%20Br%20e%20S%C3%A3o%20Paulo-S%C3%A9rgio%20Luiz%20Mueller-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-02.jpg)
+![Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação – imagem 3](Lei%202571%202016%20Av%20Br%20e%20S%C3%A3o%20Paulo-S%C3%A9rgio%20Luiz%20Mueller-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-03.jpg)
+![Lei 2571 2016 Av Br e São Paulo-Sérgio Luiz Mueller-doação e afetação – imagem 4](Lei%202571%202016%20Av%20Br%20e%20S%C3%A3o%20Paulo-S%C3%A9rgio%20Luiz%20Mueller-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-04.jpg)

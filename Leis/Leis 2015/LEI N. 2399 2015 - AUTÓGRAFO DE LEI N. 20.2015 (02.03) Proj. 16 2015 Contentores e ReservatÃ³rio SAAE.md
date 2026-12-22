@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.2015 (02.03) Proj. 16 2015 Contentores e ReservatÃ³rio SAAE - imagens"
 ---
 # LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.2015 (02.03) Proj. 16 2015 Contentores e ReservatÃ³rio SAAE
 
@@ -87,3 +89,10 @@ Lucas do Rio Verde – MT, 04 de março de 2015.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.2015 (02.03) Proj. 16 2015 Contentores e ReservatÃ³rio SAAE - imagens/`:
+
+![LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.2015 (02.03) Proj. 16 2015 Contentores e ReservatÃ³rio SAAE – imagem 1](LEI%20N.%202399%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2020.2015%20%2802.03%29%20Proj.%2016%202015%20Contentores%20e%20Reservat%C3%83%C2%B3rio%20SAAE%20-%20imagens/imagem-01.jpg)
+![LEI N. 2399 2015 - AUTÓGRAFO DE LEI N. 20.2015 (02.03) Proj. 16 2015 Contentores e ReservatÃ³rio SAAE – imagem 2](LEI%20N.%202399%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2020.2015%20%2802.03%29%20Proj.%2016%202015%20Contentores%20e%20Reservat%C3%83%C2%B3rio%20SAAE%20-%20imagens/imagem-02.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2682 2017 ( Doação Lote  Seduc-Construç
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2017/Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso) - imagens"
 ---
 # Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso)
 
@@ -41,3 +43,10 @@ Lucas do Rio Verde, 05 de setembro de 2017.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso) - imagens/`:
+
+![Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso) – imagem 1](Lei%202682%202017%20%28%20Doa%C3%A7%C3%A3o%20Lote%20%20Seduc-Constru%C3%A7%C3%A3o%20Escola-Dalmaso%29%20-%20imagens/imagem-01.jpg)
+![Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso) – imagem 2](Lei%202682%202017%20%28%20Doa%C3%A7%C3%A3o%20Lote%20%20Seduc-Constru%C3%A7%C3%A3o%20Escola-Dalmaso%29%20-%20imagens/imagem-02.jpg)

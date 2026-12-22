@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2944 2019-Proj. 48-alienação lote-06B
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2019/Lei n. 2944 2019-Proj. 48-alienação lote-06B-Quadra 22A-antigo posto Central - imagens"
 ---
 # Lei n. 2944 2019-Proj. 48-alienação lote-06B-Quadra 22A-antigo posto Central
 
@@ -40,3 +42,10 @@ Lucas do Rio Verde-MT, 05 de junho de 2019.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2944 2019-Proj. 48-alienação lote-06B-Quadra 22A-antigo posto Central - imagens/`:
+
+![Lei n. 2944 2019-Proj. 48-alienação lote-06B-Quadra 22A-antigo posto Central – imagem 1](Lei%20n.%202944%202019-Proj.%2048-aliena%C3%A7%C3%A3o%20lote-06B-Quadra%2022A-antigo%20posto%20Central%20-%20imagens/imagem-01.jpg)
+![Lei n. 2944 2019-Proj. 48-alienação lote-06B-Quadra 22A-antigo posto Central – imagem 2](Lei%20n.%202944%202019-Proj.%2048-aliena%C3%A7%C3%A3o%20lote-06B-Quadra%2022A-antigo%20posto%20Central%20-%20imagens/imagem-02.jpg)

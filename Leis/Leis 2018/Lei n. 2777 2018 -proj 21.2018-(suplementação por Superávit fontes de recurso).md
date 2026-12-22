@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2777 2018 -proj 21.2018-(suplementaçã
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2777 2018 -proj 21.2018-(suplementação por Superávit fontes de recurso) - imagens"
 ---
 # Lei n. 2777 2018 -proj 21.2018-(suplementação por Superávit fontes de recurso)
 
@@ -463,3 +465,9 @@ Lucas do Verde-MT, 27 de março de 2018.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2777 2018 -proj 21.2018-(suplementação por Superávit fontes de recurso) - imagens/`:
+
+![Lei n. 2777 2018 -proj 21.2018-(suplementação por Superávit fontes de recurso) – imagem 1](Lei%20n.%202777%202018%20-proj%2021.2018-%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%20fontes%20de%20recurso%29%20-%20imagens/imagem-01.jpg)

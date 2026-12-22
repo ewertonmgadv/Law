@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3295 2021-Proj. 148 2021-Alienação im
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2021/Lei n. 3295 2021-Proj. 148 2021-Alienação imóvel-chamamento público-programa habitacional - imagens"
 ---
 # Lei n. 3295 2021-Proj. 148 2021-Alienação imóvel-chamamento público-programa habitacional
 
@@ -89,3 +91,9 @@ Lucas do Rio Verde-MT, 10 de dezembro de 2021.
 **(Sugestão da área para desmembramento ou área desmembrada)**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3295 2021-Proj. 148 2021-Alienação imóvel-chamamento público-programa habitacional - imagens/`:
+
+![Lei n. 3295 2021-Proj. 148 2021-Alienação imóvel-chamamento público-programa habitacional – imagem 1](Lei%20n.%203295%202021-Proj.%20148%202021-Aliena%C3%A7%C3%A3o%20im%C3%B3vel-chamamento%20p%C3%BAblico-programa%20habitacional%20-%20imagens/imagem-01.jpg)

@@ -1,0 +1,192 @@
+---
+titulo: "Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2)"
+tipo: "Decreto"
+numero: "4402"
+ano: 2019
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4402/d"
+anexo: true
+arquivo_original: "Decretos/Decretos 2019/Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2).pdf"
+formato_original: "pdf"
+paginas: 4
+aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
+metodo_conversao: "ocr"
+data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Decretos/Decretos 2019/Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) - imagens"
+---
+# Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2)
+
+PREFEITURA DE LUCAS /DO RIO VERDE
+
+Av. Américardo Sul, 2500-S --Párque dos Buritis - Luca$ do Rio Verde - Mato Gros8o - CEP 78455/000
+Fone:(65) 3549 83004- CNPJ 249772.246/0001-40 - Awww.luçasdorioverde.mt.gov.br
+
+EDITAL DO RESULTADO PARCIAL DO CERTAME
+
+CONCURSO PÚBLICO Nº 001/2019
+
+PARA OS CARGOS DE ENGENHEIRO CIVIL E ADVOGADO
+
+O Senhor Flori Luiz Binotti Prefeito Municipal, de Lucas do Rio Verde,
+Estado de Mato Grosso, no uso de suas atribuições legais e na forma prevista no
+artigo 37 da Constituição Federal, Lei Orgânica Municipal, Lei Complementar nº
+040/2005 (PCCS — Plano de Cargos e Carreira e Salários), Lei Complementar nº
+042/2006 (Estatuto dos Servidores Públicos do Município de Lucas do Rio Verde),
+Lei Ordinária nº 2713/2017 e demais Leis Municipais, em conjunto com a
+COMISSÃO ORGANIZADORA DO CONCURSO PÚBLICO, nomeada pela
+Portaria nº 125/2019, de 04 de fevereiro de 2019, mediante as condições
+estipuladas neste Edital e demais disposições legais aplicáveis, TORNA PÚBLICO,
+aos interessados, o EDITAL DO RESULTADO PARCIAL DO CERTAME,
+CONCURSO PÚBLICO Nº 001/2019 PARA OS CARGOS DE ENGENHEIRO
+CIVIL E ADVOGADO, conforme abaixo discriminado:
+
+RESULTADO PARCIAL DO CERTAME
+PARA O CARGO DE ENGENHEIRO CIVIL - LUCAS DO RIO VERDE
+Nota
+é Nota da | Nota da da |NOTA dg
+INSCRIÇÃO NOME Prova Prova Prova FINAL POSIÇÃO | RESULTADO
+Objetiva | Discursiva de
+Títulos
+2424 | FELIPE LUIZ CACEFO ALFINO | 87,00 89,00 - 88,00 1º Aprovado
+LUCAS JOÃO BOTER
+1716 | FERRAZ 72,00 98,25 - 85,13 2º Classificado
+1252 | MAYANY LUPATINI 68,00 94,00 - 81,00 39 Classificado
+TITO LIVIO TAVARES DE
+2475 | BRITO 69,00 92,50 - 80,75 4º Classificado
+JOÃO LUIZ DA SILVA
+1634 | SOBRINHO 67,00 91,25 - 79,13 5º Classificado
+ENDI MICAELA SOUZA DOS
+640 | ANJOS DUARTE 71,00 85,50 - 78,25 6º Classificado
+FELIPE NASCIMENTO
+124 | FERNANDES 66,00 89,25 - 77,03 Ao Classificado
+
+as
+
+---
+
+PREFEITURA DE LUCAS DO RIO VERDE
+Av. Américardo Sul, 2500-S --Parque dos Buritis - LuçaS do Rio Vêrde -
+
+Mato Grosso - CEP 78455/000
+
+Fong:465) 3549 83004- CNPJ 244772.246/0001-40 -“www.lucasdorioveérde.mt.gov.br
+
+VICTOR ADONA REIS
+1801 | PEREIRA 75,00 79,75 - 77,38 8º Classificado
+2487 | EVERTON TIAGO DA SILVA 60,00 89,25 0,50 | 75,13 9º Classificado
+1820 | FABIANA ZACARIAS RAMOS 71,00 76,00 - 73,50 10º Classificado
+1637 | HELOÍSA MARIA BATELO 69,00 76,00 - 72,50 14º Classificado
+DANIEL BRUSTOLIN
+199 | SPERANDIO 72,00 72,25 - 72,13 12º Classificado
+1679 | JESSYKA WISNIESKI SOUZA 72,00 67,50 1,00 | 70,75 13º Classificado
+GABRIEL ALEXANDRE DOS
+2221 | SANTOS 74,00 66,25 0,50 | 70,63 14º Classificado
+RUHTE KAREN LEONEL
+2333 | MENDES 60,00 74,50 - 67,25 15º Classificado
+1189 | VÍTOR DELFINO 68,00 64,50 - 66,25 16º Classificado
+VENICIUS EVANGELISTA
+629 | RIBEIRO 60,00 69,25 0,50 | 65,13 17º Classificado
+ANA JAQUELINE MOREIRA
+1601 | MORAGA 64,00 66,25 - 65,13 18º Classificado
+2591 | ALINNY DE SOUZA PERON 62,00 66,00 0,50 | 64,50 19º Classificado
+2398 | JULLIAN MITSUO MIYAMOTO | 62,00 66,50 - 64,25 20º Classificado
+VANESSA CAROLINE GOLO
+1380 | WALKER 61,00 65,75 - 63,38 24% Classificado
+2114| MARCOS CAMILO PANISSON | 60,00 65,25 - 62,63 22" Classificado
+917 | JULIANE SOARES ANCEL 61,00 63,00 - 62,00 23º Classificado
+
+---
+
+PREFEITURA DE LUCAS DO RIO VERDE
+
+Av. Amésicardo Sul, 2500-S --Párque dos Buritis - Lucas do Rio Vêrde - Mato Gros8o - CEP 78455000
+Fone:485) 3549 83004= CNPJ 249772.246/0001-40 - Awww.lucasdorioverde.mt.gov.br
+
+RESULTADO PARCIAL DO CERTAME
+PARA O CARGO DE ADVOGADO - LUCAS DO RIO VERDE
+Nota
+. Nota da | Nota da da | NOTA .
+INSCRIÇÃO NOME Prova Prova Prova FINAL POSIÇÃO | RESULTADO
+Objetiva | Discursiva de
+Títulos
+664 | MARCEL NATARI VIEIRA 91,00 95,00 - 93,00 12 Aprovado
+ALISSON CESAR DE
+103 | CARVALHO 82,00 100,00 0,50 | 91,50 2 Classificado
+636 | MAISA BERNACHI BAPTISTA 87,00 85,00 0,50 | 86,50 32 Classificado
+LEONARDO BORRALHO
+140 | ESTEVENS CAMES 78,00 90,00 0,50 | 84,50 4º Classificado
+ANA CAROLINA DAL PONTE
+1222 | AIDAR 77,00 90,00 - 83,50 5 Classificado
+RAISSA CRISTHINE DE
+1215 | ALMEIDA ARAUJO 81,00 83,00 0,50 | 82,50 6º Classificado
+ALEXANDRE CÉSAR
+1773 | REZENDE GUIMARÃES 72,00 87,50 0,50 | 80,25 e Classificado
+206 | RICARDO ADRIANO HAACKE 72,00 86,00 - 79,00 8º Classificado
+135 | BRUNO VINICIUS SANTOS 65,00 91,00 0,50 | 78,50 9º Classificado
+GIAN CARLOS FRANCHINI
+166 | DO AMARAL 72,00 82,00 0,50] 77,50 10º Classificado
+160 | THIAGO DA CUNHA AGUIAR 77,00 76,00 - 76,50 115 Classificado
+PAULO SÉRGIO COSTA
+1372 | JÚNIOR 77,00 75,00 - 76,00 120 Classificado
+MARIANA MULARI NASSAR
+1285 | NOBRE 66,00 83,00 - 74,50 13º Classificado
+CLAUDIOMAR MOREIRA DE
+2400 | JESUS FILHO 76,00 71,00 - 73,50 14º Classificado
+2521 | CARLA CRISTINA DE SOUSA 71,00 75,00 - 73,00 15º Classificado
+KELVIN WESLER SANTANA
+1955 | BAUER 68,00 76,00 0,50 | 72,50 16º Classificado
+1018 | HEDER SOUZA INÁCIO 63,00 78,00 0,50 | 71,00 178 Classificado
+2187 | GIOVANNA LISBOA RAINERI 61,00 80,00 - 70,50 18º Classificado
+363 | FABRICIO TSUJI ISHIKI 66,00 73,00 0,50 | 70,00 19º Classificado
+HELIDA CRISTINA
+FERNANDES DE JESUS
+758 | NEVES 66,00 73,00 0,50 | 70,00 20º Classificado
+
+A
+
+---
+
+PREFEITURA DE LUCAS /DO RIO VERDE
+
+Av. Améticardo Sul, 2500-S --Párque dos Buritis - LucaS do Rio Vêrde - Mato Gros8o - CEP 78455000
+Fone;(85) 3549 83004 CNPJ 24772.246/0001-40 -Awww.lucasdorioverde.mt.gov.br
+
+2247 | ROSEMERY KNETSIKI 70,00 70,00 - 70,00 21º Classificado
+1360 | ILEONILSON RODRIGUES 64,00 75,00 - 69,50 22º Classificado
+1825 | BRUNO POSENTI UTRE 60,00 78,00 - 69,00 23º Classificado
+2449 | TATIANY LORENA VIEIRA 62,00 73,00 1,00 | 68,50 24º Classificado
+CAMILA MARIA DOMINGUES
+2060 | MARQUEZINI 60,00 73,00 0,50 | 67,00 25º Classificado
+JEOVANA SOARES DE
+210 | OLIVEIRA 70,00 64,00 - 67,00 26º Classificado
+328 | IURE LEITE DOS SANTOS 63,00 67,00 - 65,00 27º Classificado
+2678 | EIDER GARCIA DE SOUZA 67,00 63,00 - 65,00 28º Classificado
+JULIANO CEZAR CERNECK
+109| DOS SANTOS 65,00 64,00 - 64,50 29º Classificado
+2462 | VICTOR BUOGO GATTAS 68,00 61,00 - 64,50 30º Classificado
+429 | SILVIA GRAZIELI LAURO 63,00 65,00 - 64,00 31º Classificado
+
+REGISTRE-SE, PUBLIQUE-SE E CUMPRA-SE.
+
+Lucas do Rio Verde-MT, 23 de julho de 2019.
+
+FLORIL INOTTI
+Prefeito Municipal
+
+Carona
+
+SIMONE EE DI SIGARBOSSA
+
+Presidentáda Comissão Examinadora do Concurso Público
+
+Divulgado no Diário Oficial de Contas em 24/07/2019
+Publicação em 25/07/2019
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) - imagens/`:
+
+![Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) – imagem 1](Dec.%204402%202019%20-%20Anexo%20I%20-%20EDITAL%20DE%20RESULTATO%20PARCIAL%20DO%20CERTAME%2C%20ENGENHEIRO%20CIVIL%20E%20ADVOGADO%20%282%29%20-%20imagens/pagina-001.jpg)
+![Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) – imagem 2](Dec.%204402%202019%20-%20Anexo%20I%20-%20EDITAL%20DE%20RESULTATO%20PARCIAL%20DO%20CERTAME%2C%20ENGENHEIRO%20CIVIL%20E%20ADVOGADO%20%282%29%20-%20imagens/pagina-002.jpg)
+![Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) – imagem 3](Dec.%204402%202019%20-%20Anexo%20I%20-%20EDITAL%20DE%20RESULTATO%20PARCIAL%20DO%20CERTAME%2C%20ENGENHEIRO%20CIVIL%20E%20ADVOGADO%20%282%29%20-%20imagens/pagina-003.jpg)
+![Dec. 4402 2019 - Anexo I - EDITAL DE RESULTATO PARCIAL DO CERTAME, ENGENHEIRO CIVIL E ADVOGADO (2) – imagem 4](Dec.%204402%202019%20-%20Anexo%20I%20-%20EDITAL%20DE%20RESULTATO%20PARCIAL%20DO%20CERTAME%2C%20ENGENHEIRO%20CIVIL%20E%20ADVOGADO%20%282%29%20-%20imagens/pagina-004.jpg)

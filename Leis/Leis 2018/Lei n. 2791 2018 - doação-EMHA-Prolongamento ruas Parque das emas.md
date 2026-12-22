@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2791 2018 - doação-EMHA-Prolongamento
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2018/Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas - imagens"
 ---
 # Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas
 
@@ -57,3 +59,11 @@ Lucas do Rio Verde, 12 de abril de 2018.
 **ANEXO III**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas - imagens/`:
+
+![Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas – imagem 1](Lei%20n.%202791%202018%20-%20doa%C3%A7%C3%A3o-EMHA-Prolongamento%20ruas%20Parque%20das%20emas%20-%20imagens/imagem-01.jpg)
+![Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas – imagem 2](Lei%20n.%202791%202018%20-%20doa%C3%A7%C3%A3o-EMHA-Prolongamento%20ruas%20Parque%20das%20emas%20-%20imagens/imagem-02.jpg)
+![Lei n. 2791 2018 - doação-EMHA-Prolongamento ruas Parque das emas – imagem 3](Lei%20n.%202791%202018%20-%20doa%C3%A7%C3%A3o-EMHA-Prolongamento%20ruas%20Parque%20das%20emas%20-%20imagens/imagem-03.jpg)

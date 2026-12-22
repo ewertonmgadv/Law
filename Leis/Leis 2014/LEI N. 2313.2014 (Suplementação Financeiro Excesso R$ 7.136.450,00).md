@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2313.2014 (Suplementação Financeiro E
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2313.2014 (Suplementação Financeiro Excesso R$ 7.136.450,00) - imagens"
 ---
 # LEI N. 2313.2014 (Suplementação Financeiro Excesso R$ 7.136.450,00)
 
@@ -714,3 +716,9 @@ Lucas do Rio Verde/MT, 19 de agosto de 2014.
 |  |  |
 | --- | --- |
 |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2313.2014 (Suplementação Financeiro Excesso R$ 7.136.450,00) - imagens/`:
+
+![LEI N. 2313.2014 (Suplementação Financeiro Excesso R$ 7.136.450,00) – imagem 1](LEI%20N.%202313.2014%20%28Suplementa%C3%A7%C3%A3o%20Financeiro%20Excesso%20R%24%207.136.450%2C00%29%20-%20imagens/imagem-01.jpg)

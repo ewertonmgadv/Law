@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2103 2013 (Estrutura Administrativa Saae )
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2103 2013 (Estrutura Administrativa Saae ) - imagens"
 ---
 # Lei 2103 2013 (Estrutura Administrativa Saae )
 
@@ -725,3 +727,9 @@ Lucas do Rio Verde, 1º de Abril de 2013.
 | 3 | SUPERVISOR | CC – 5 | 3.058,48 |
 | 4 | COORDENADOR DE DEPARTAMENTO | CC – 6 | 2.272,01 |
 | 6 | ENCARREGADO DE DIVISÃO | CC – 7 | 1.485,52 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2103 2013 (Estrutura Administrativa Saae ) - imagens/`:
+
+![Lei 2103 2013 (Estrutura Administrativa Saae ) – imagem 1](Lei%202103%202013%20%28Estrutura%20Administrativa%20Saae%20%29%20-%20imagens/imagem-01.jpg)

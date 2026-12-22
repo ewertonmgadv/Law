@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasi
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2021/Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasil-alteração de uso da área - imagens"
 ---
 # Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasil-alteração de uso da área
 
@@ -41,3 +43,10 @@ Prefeito Municipal
 ANEXO ÚNICO
 
 LEI N. 3.185/2021
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasil-alteração de uso da área - imagens/`:
+
+![Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasil-alteração de uso da área – imagem 1](Lei%20n.%203185%202021-Proj.%2053%202021%20-%20Avenida%20Brasil-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea%20-%20imagens/imagem-01.jpg)
+![Lei n. 3185 2021-Proj. 53 2021 - Avenida Brasil-alteração de uso da área – imagem 2](Lei%20n.%203185%202021-Proj.%2053%202021%20-%20Avenida%20Brasil-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea%20-%20imagens/imagem-02.jpg)

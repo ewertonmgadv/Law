@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2003/Lei 997 2003 anexo - imagens"
 ---
 # Lei 997 2003 anexo
 
@@ -70,3 +72,9 @@ euLe'g=y
 HOT 3107
 
 OT 3107
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 997 2003 anexo - imagens/`:
+
+![Lei 997 2003 anexo – imagem 1](Lei%20997%202003%20anexo%20-%20imagens/pagina-001.jpg)

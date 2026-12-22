@@ -1,0 +1,52 @@
+---
+titulo: "Dec 1483 2006 des Luiz Tessele"
+tipo: "Decreto"
+numero: "1483"
+ano: 2006
+data: "2006-01-19"
+ementa: "Declara de utilidade pública para fins de desapropriação o imóvel que especifica para fins de ampliação do Setor Industrial e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/1483/d"
+arquivo_original: "Decretos/Decretos 2006/Dec 1483 2006 des Luiz Tessele.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec 1483 2006 des Luiz Tessele
+
+### DECRETO Nº 1483/2006
+
+**DATA**: 19 de janeiro de 2006.
+
+**SUMULA:** Declara de utilidade pública para fins de desapropriação o imóvel que especifica para fins de ampliação do Setor Industrial e dá outras providências.
+
+**MARINO JOSE FRANZ**, Prefeito Municipal de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais, nos termos do art. 5º, alínea i, § 1º, do Decreto-Lei nº 3.365, de 21 de julho de 1941,
+
+**D E C R E T A :**
+
+**Art. 1º** - É declarada de utilidade pública, para fins de desapropriação, uma área de terra de 183,3192 ha (cento e oitenta e três hectares, trinta e um ares e noventa e dois centiares), de propriedade da Luis Carlos Tessele, caracterizado como n.° Lote 01 remanescente 03, Setor 01, Município de Lucas do Rio Verde, registrado no Cartório do Registro de Imóveis de Lucas do Rio Verde sob o n° 4.996.
+
+[
+
+**§ 1.° -**A área a que se refere este artigo é definida pelo seguinte perímetro: partindo do marco AWB-M-0341 de coordenadas N: 250078,019m e E: 152960,040m, em comum com Valdir Cassonatto, Lote 01-B, Código no INCRA: 901.407.103.802-9 e a BR 163, deste segue confrontando com a BR 163, com azimute de 222°55’21” e distância de 103,71m, até o vértice AWB-M-0321 de coordenadas N: 250002,076m e E: 152889,414m, deste, segue confrontando com Luiz Carlos Tessele, Lote 01 – Remanescente 01, com os seguintes azimutes e distâncias: 322°49’08” e 202,98m, até o vértice AWB-M-0320 de coordenadas N: 250163,796m e E: 152766,746m, 224°49’05” e 99,52m, até o vértice AWB-M-0323 de coordenadas N: 250093,202m e E: 152696,599m, deste, segue confrontando com a propriedade do Município de Lucas do Rio Verde-MT, CNPJ: 24.772.246/0001-40, denominado Área Industrial, com os seguintes azimutes e distâncias 322°49’08” e 283,29m, até o vértice AWB-M-0342 de coordenadas N: 250318,906m e E: 152525,397m, 224°50’40” e 153,55m até o vértice AWB-M-0319 de coordenadas N: 250210,038m e E: 152417,119m, deste segue confrontando com a propriedade do Município de Lucas do Rio Verde-MT, CNPJ: 24.772.246/0001-40, Lote 01-B, com os seguintes azimutes e distâncias: 330°04’24” e 600,00m, até o vértice AWB-M-0318 de coordenadas N: 250730,038m e E: 152117,786m, 224°50’40” e 145,10m, até o vértice AWB-M-0336 de coordenadas N: 250627,161m e E: 152015,467m, deste, segue confrontando com Osvaldo Pedro Tessele, Lote 02 – Remanescente 04, com azimute 330°04’24” e distância de 1048,62m, até o vértice AWB-M-0335 de coordenadas N: 251535,966m e E:151492,321m, deste segue ajusante do Córrego Xixi, com os seguintes azimutes e distâncias: 76°44’09” e 8,58m, até o vértice AWB-P-0799 de coordenadas N: 251537,934m e E: 151500,667m, 76°44’09” e 12,77m, até o vértice AWB-P-0800 de coordenadas N: 251540,863m e E: 151513,092m, 91°17’18” e 37,76m, até o vértice AWB-P-0801 de coordenadas N: 251540,014m e E: 151550,844m, 49°21’56”e 55,89m, até o vértice AWB-P-0802 de coordenadas N: 251576,411m e E: 151593,257m, 80°54’36” e 100,78m, até o vértice AWB-P-0803 de coordenadas N: 251592,333m, e E: 151692,771m, 79°11’33” e 108,50m, até o vértice AWB-P-0804 de coordenadas N: 251612,678m e E: 151799,348m, 83°16’52” e 90,51m, até o vértice AWB-P-0805 de coordenadas N: 251623,267m e E: 151889,233m, 101°33’54” e 59,97m, até o vértice AWB-P-0806 de coordenadas N: 251611,243m e E: 151947,988m, 116°30’41”e 54,54m, até o vértice AWB-P-0807 de coordenadas N: 251586,900m e E: 151996,789m, 66°49’39” e 50,90m , até o vértice AWB-P-0808 de coordenadas N: 251606,928m e E: 152043,580m, 68°54’46” e 120,94m, até o vértice AWB-P-0809 de coordenadas N: 251650,439m e E: 152156,417m, 82°24’04” e 73,04m, até o vértice AWB-P-0810 de coordenadas N: 251660,097m e E: 152228,815m, 65°33’01” e 111,78m, até o vértice AWB-P-0811 de coordenadas N: 251706,362m e E: 152330,569m, 46°18’54” e 97,67m, até o vértice AWB-P-0812 de coordenadas N: 251773,822m e E:152401,200m, 51°55’28” e 64,51m, até o vértice AWB-P-0813 de coordenadas N: 251813,607m e E: 152451,984m, 58°32’17” e 76,82m, até o vértice AWB-P-0814 de coordenadas N: 251853,705m e E:152517,514m, 72°11’53” e 113,21m, até o vértice AWB-P-0815 de coordenadas N: 251888,317m e E: 152625,306m, 106°27’30” e 52,08m, até o vértice AWB-P-0816 de coordenadas N: 251873,563m, e E: 152675,249m, 63°33’18” e 42,18m, até o vértice AWB-P-0817 de coordenadas N: 251892,345m e E: 152713,011m, 73°37’21” e 117,83m, até o vértice AWB-P-0818 de coordenadas N: 251925,570m, e E: 152826,062m, 38°53’44” e 134,45m, até o vértice AWB-P-0819 de coordenadas N: 252030,212m e E: 152910,485m, 85°54’39” e 57,41m, até o vértice AWB-P-0820 de coordenadas N: 252034,306m e E: 152967,746m, 122°36’12” e 60,14m, até o vértice AWB-P-0821 de coordenadas N: 252001,902m, e E: 153018,408m, 85°21’26” e 11,35m, até o vértice AWB-P-0822 de coordenadas N: 252002,821m e E: 153029,720m, situado na confluência do Rio Verde com o Córrego Xixi, deste, segue a montante do Rio Verde, com seguintes azimutes e distâncias: 156°50’04” e 45,62m, até o vértice AWB-P-0823 de coordenadas N: 251960,878m e E: 153047,667m, 100°40’11” e 38,00m, até o vértice AWB-P-0824 de coordenadas N: 251953,843m e E: 153085,007m, 241°36’33” e 78,05m, até o vértice AWB-P-0825 de coordenadas N: 251916,733m e E: 153016,347m, 126°10’37” e 57,43m, até o vértice AWB-P-0826 de coordenadas N: 251882,835m e E:153062,702m, 235°36’18” e 38,75m, até o vértice AWB-P-0827 de coordenadas N: 251860,946m e E:153030,728m, 153°47’01” e 52,24m, até o vértice AWB-P-0828 de coordenadas N:251814,077m, e E: 153053,807m, 96°13’21” e 150,78m, até o vértice AWB-P-0829 de coordenadas N: 251797,734m e E: 153203,698m, 129°44’39” e 35,20m, até o vértice AWB-P-0830 de coordenadas N: 251775,229m e E:153230,763m, 189°37’59” e 320,50m, até o vértice AWB-P-0831 de coordenadas N: 251459,250m e E: 153177,132m, 108°02’00”e 39,33m, até o vértice AWB-P-0832 de coordenadas N: 251447,075m e E: 153214,529m, 244°57’38” 44,60m, até o vértice AWB-P-0833 de coordenadas N:251428,199m e E: 153174,122m, 232°34’06” e 42,42m, até o vértice AWB-P-0834 de coordenadas N: 251402,417m, e E:153140,439m, 201°56’52” e 20,58m, até o vértice AWB-P-0835 de coordenadas N:251383,331m e E:153132,748m, 155°12’56” e 93,75m, até o vértice AWB-P-0836 de coordenadas N: 251298,219m, e E: 153172,047m, 165°12’51”e 31,76m, até o vértice AWB-P-0837 de coordenadas N: 251267,508m e E: 153180,153m, 156°10’33” e 148,19m, até o vértice AWB-P-0838 de coordenadas N: 251131,947m e E: 153240,011m, 236°52’22” e distância de 19,20m, até o vértice AWB-P-0839 de coordenadas N: 251121,453m e E: 153223,930m, 245°35’17” e 47,90m, até o vértice AWB-P-0840 de coordenadas N: 251101,656m e E: 153180,312m, 201°05’22” e 38,61m, até o vértice AWB-P-0841 de coordenadas N: 251065,629m e E: 153166,418m, 146°43’46”e 25,87m, até o vértice AWB-P-0842 de coordenadas N: 251044,001m e E: 153180,609m, 107°33’04” e 72,77m, até o vértice AWB-P- 0843 de coordenadas N: 251022,057m e E: 153249,991m, 180°17’49” e 25,67m, até o vértice AWB-P-0844 de coordenadas N: 250996,388m e E; 153249,858m, 236°10’27” e 93,60m, até o vértice AWB-P-0845 de coordenadas N: 250944,282m e E: 153172,099m, 214°12’28” e 48,17m, até o vértice AWB-P-0846 de coordenadas N: 250904,445m e E: 153145,018m, 193°34’40”e 19,46m, ate o vértice AWB-P-0847 de coordenadas N: 250885,531m, e E: 153140,450m, 199°46’39” e 63,89m, até o vértice AWB-P-0848 de coordenadas N: 250825,405m, e E: 153118,830m, 205°44’32” e 46,59m, até o vértice AWB-P-0849 de coordenadas N: 250783,439m, e E: 153068,595m, 196°18’41” e 111,93m, até o vértice AWB-P-0850 de coordenadas N: 250676,017m e E: 153067,159m, deste segue confrontando com Valdir Cassonatto, Lote 01-B, Código no INCRA: 901.407.103.802-9, com azimute de 243°13’44” e distância de 44,08m, até o vértice AWB-M-0337 de coordenadas N: 250656,163m, e E: 153027,805m, deste segue confrontando com Luiz Carlos Tessele, Lote 02 – Remanescente 02, com azimute de 337°49’22” e distância de 134,01m, até o vértice AWB-M-0325 de coordenadas N: 250780,261m e E: 152977,220m, deste segue confrontando com a propriedade do Município de Lucas do Rio Verde, CNPJ: 24.772.246/0001/40, Lote 01-A, com os seguintes azimutes e distâncias: 337°49’22” e 401,37m, até o vértice AWB-M-0324 de coordenadas N: 251151,937m e E: 152825,715m, 247°51’08” e 99,89m, até o vértice AWB-M-0327 de coordenadas N: 251114,277m, e E: 152733,192m, 157°47’52” e 400,19m até o vértice AWB-M-0326 de coordenadas N: 250743,757m e E: 152884,415m, deste, segue confrontando com Luiz Carlos Tessele, Lote 01 – Remanescente 02, com os seguintes azimutes e distâncias: 248°31’42” e 20,57m, até o vértice AWB-M-0338 de coordenadas N: 250736,226m e E: 152865,270m, 187°11’19” e 202,53m, até o vértice AWB-M-0339 de coordenadas N: 250535,286m e E: 152839,926m, deste, segue confrontando com Valdir Cassonatto, Lote 01-B, Código no INCRA: 901.407.103.802-9, com os seguintes azimutes e distâncias: 504°07’45” e 67,10m, até o vértice AWB-M-0340 de coordenadas N: 250474,051m e E: 152812,497m, 159°34’01” e 422,62, até o vértice AWB-M-0341 de coordenadas N: 250078,019m e E: 152960,040m, marco inicial da descrição deste perímetro.
+
+**§ 2° -** O referido imóvel será destinado a ampliação do Setor Industrial, nos termos do no art. 5º, alínea “i” , § 1º, do Decreto Lei nº 3.365/41.
+
+**Art. 2° -** O perímetro descrito no artigo anterior abrange a propriedade pertencente a Luiz Carlos Tessele, brasileiro, casado, portador da Cédula de Identidade RG n° 3024602531 SSP/RS e CNPF/MF 194.424.910-91, seus sucessores e outros porventura nele circunscritos.
+
+**Art. 3º** - As despesas decorrentes deste Decreto correrão à conta da dotação própria.
+
+**Art.4º -** Este Decreto entrará em vigor na data de sua publicação.
+
+**Art. 5º -** Revogam-se as disposições em contrário.
+
+Gabinete do Prefeito, 19 de janeiro de 2006.
+
+# MARINO JOSE FRANZ
+
+**Prefeito Municipal**
+
+**Valni Roque Volpato**
+
+**Gerente de Cidade**
+
+**Registre-se e Publique-se**

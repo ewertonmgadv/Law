@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.2015 (05.10) - Proj. 57 2015 alienaçao 05.10 - imagens"
 ---
 # LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.2015 (05.10) - Proj. 57 2015 alienaçao 05.10
 
@@ -41,3 +43,10 @@ Lucas do Rio Verde – MT, 06 de outubro de 2015.
 **ANEXO ÚNICO**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.2015 (05.10) - Proj. 57 2015 alienaçao 05.10 - imagens/`:
+
+![LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.2015 (05.10) - Proj. 57 2015 alienaçao 05.10 – imagem 1](LEI%20N.%202473%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2094.2015%20%2805.10%29%20-%20Proj.%2057%202015%20aliena%C3%A7ao%2005.10%20-%20imagens/imagem-01.jpg)
+![LEI N. 2473 2015 -  AUTÓGRAFO DE LEI N. 94.2015 (05.10) - Proj. 57 2015 alienaçao 05.10 – imagem 2](LEI%20N.%202473%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2094.2015%20%2805.10%29%20-%20Proj.%2057%202015%20aliena%C3%A7ao%2005.10%20-%20imagens/imagem-02.jpg)

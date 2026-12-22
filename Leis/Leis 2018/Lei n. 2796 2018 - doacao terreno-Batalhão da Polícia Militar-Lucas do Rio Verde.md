@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2796 2018 - doacao terreno-Batalhão da
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2796 2018 - doacao terreno-Batalhão da Polícia Militar-Lucas do Rio Verde - imagens"
 ---
 # Lei n. 2796 2018 - doacao terreno-Batalhão da Polícia Militar-Lucas do Rio Verde
 
@@ -40,3 +42,10 @@ Lucas do Rio Verde-MT, 23 de maio de 2018.
 **Prefeito Municipal**
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2796 2018 - doacao terreno-Batalhão da Polícia Militar-Lucas do Rio Verde - imagens/`:
+
+![Lei n. 2796 2018 - doacao terreno-Batalhão da Polícia Militar-Lucas do Rio Verde – imagem 1](Lei%20n.%202796%202018%20-%20doacao%20terreno-Batalh%C3%A3o%20da%20Pol%C3%ADcia%20Militar-Lucas%20do%20Rio%20Verde%20-%20imagens/imagem-01.jpg)
+![Lei n. 2796 2018 - doacao terreno-Batalhão da Polícia Militar-Lucas do Rio Verde – imagem 2](Lei%20n.%202796%202018%20-%20doacao%20terreno-Batalh%C3%A3o%20da%20Pol%C3%ADcia%20Militar-Lucas%20do%20Rio%20Verde%20-%20imagens/imagem-02.jpg)

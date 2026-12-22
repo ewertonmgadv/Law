@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2275.2014 (30 novembro SAAE).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2275.2014 (30 novembro SAAE) - imagens"
 ---
 # LEI N. 2275.2014 (30 novembro SAAE)
 
@@ -35,3 +37,9 @@ Lucas do Rio Verde/MT, 27 de maio de 2014.
 **Prefeito Municipal em Exercício**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2275.2014 (30 novembro SAAE) - imagens/`:
+
+![LEI N. 2275.2014 (30 novembro SAAE) – imagem 1](LEI%20N.%202275.2014%20%2830%20novembro%20SAAE%29%20-%20imagens/imagem-01.jpg)

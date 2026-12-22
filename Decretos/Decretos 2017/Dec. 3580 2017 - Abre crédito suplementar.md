@@ -1,0 +1,139 @@
+---
+titulo: "Dec. 3580 2017 - Abre crédito suplementar"
+tipo: "Decreto"
+numero: "3580"
+ano: 2017
+ementa: "Abre crédito suplementar e dá outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3580/d"
+arquivo_original: "Decretos/Decretos 2017/Dec. 3580 2017 - Abre crédito suplementar.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3580 2017 - Abre crédito suplementar
+
+**DECRETO N. 3.580, DE 18 DE AGOSTO DE 2017**
+
+*Abre crédito suplementar e dá outras providências*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n. 2.599 de 28/11/2016.
+
+**DECRETA**
+
+**Art.1º** Fica aberto no Orçamento do Município um Crédito Suplementar no valor de R$ 173.931,21 (Cento e setenta e três mil novecentos e trinta e um reais e vinte e um centavos) para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO, GESTÃO E ORÇAMENTO**
+
+MATERIAL DE CONSUMO
+
+02.03.10.04.122.0301.2031.0000.3.3.90.30.00.0100000000 8.000,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.03.10.04.782.0307.2131.0000.3.3.90.39.00.0100000000 50,00
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.03.30.04.122.0306.2182.0000.4.4.90.52.00.0100000000 1.500,00
+
+**SECRETARIA MUNICIPAL DE PRODUÇÃO E DESENVOLVIMENTO**
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.06.30.04.122.0701.2022.0000.4.4.90.52.00.0100000000 23.600,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.10.10.122.0801.2156.0000.3.3.90.39.00.0100000000 1.000,00
+
+MATERIAL DE CONSUMO
+
+02.08.20.10.301.0803.2198.0000.3.3.90.30.00.0102000000 25.200,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇÃO**
+
+MATERIAL DE CONSUMO
+
+02.10.10.12.122.1001.2056.0000.3.3.90.30.00.0101000000 6.500,00
+
+MATERIAL DE CONSUMO
+
+02.10.10.04.306.1002.2076.0000.3.3.90.30.00.0100000000 21.630,95
+
+MATERIAL DE CONSUMO
+
+02.10.10.04.306.1002.2095.0000.3.3.90.30.00.0100000000 61.214,01
+
+MATERIAL DE CONSUMO
+
+02.10.10.04.306.1002.2158.0000.3.3.90.30.00.0100000000 19.736,25
+
+**SECRETARIA MUNICIPAL DE ESPORTE, CULTURA E LAZER**
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.11.40.13.122.1501.2714.0000.4.4.90.52.00.0100000000 5.500,00
+
+**Art.2º** Para cumprimento do artigo anterior e de acordo com o art.43, parágrafo 1.º inciso III da Lei Federal n. 4.320/64 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO, GESTÃO E ORÇAMENTO**
+
+MATERIAL DE CONSUMO
+
+02.03.10.04.782.0307.2131.0000.3.3.90.30.00.01000000000 -50,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.05.10.04.572.0502.2160.0000.3.3.90.39.00.01000000000 -9.500,00
+
+**SECRETARIA MUNICIPAL DE PRODUÇÃO E DESENVOLVIMENTO**
+
+MATERIAL DE CONSUMO
+
+02.06.30.04.334.0702.2038.0000.3.3.90.30.00.0100000000 -23.600,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.10.10.122.0801.2193.0000.3.3.90.39.00.0102000000 -25.200,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.08.20.10.301.0803.2198.0000.3.3.90.39.00.0100000000 -1.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇÃO**
+
+MATERIAL DE CONSUMO
+
+02.10.10.12.365.1003.2089.0000.3.3.90.30.00.0101000000 -6.500,00
+
+CONTRIBUIÇÕES
+
+02.10.10.12.364.1007.1103.00030..3.30.41.00.0100000000 -102.581,21
+
+**SECRETARIA MUNICIPAL DE ESPORTE, CULTURA E LAZER**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA
+
+02.11.10.04.122.1101.2171.0000.3.3.90.36.00.0100000000 -5.500,00
+
+**Art. 3º** Este decreto entrará em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Planejamento, Gestão e Finanças do Município de Lucas do Rio Verde, Estado Mato Grosso, 18 de agosto de 2017.
+
+## FLORI LUIZ BINOTTI
+
+## Prefeito Municipal
+
+***Registre-se e Publique-se.***
+
+## Giovanni Rodrigues da Silva
+
+**Secretário Municipal de Finanças**

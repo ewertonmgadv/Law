@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3936 2026-LEGIS-aut_12_2026_Proj_08_AMLUV.
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2026/Lei 3936 2026-LEGIS-aut_12_2026_Proj_08_AMLUV - imagens"
 ---
 # Lei 3936 2026-LEGIS-aut_12_2026_Proj_08_AMLUV
 
@@ -37,3 +39,9 @@ Lucas do Rio Verde-MT, 16 de março de 2026.
 *Nome(s) do(s) autor(es) do Projeto de Lei: Nelson Tanoue Hasegawa Junior.*
 
 *Projeto de Lei nº 08/2026.*
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3936 2026-LEGIS-aut_12_2026_Proj_08_AMLUV - imagens/`:
+
+![Lei 3936 2026-LEGIS-aut_12_2026_Proj_08_AMLUV – imagem 1](Lei%203936%202026-LEGIS-aut_12_2026_Proj_08_AMLUV%20-%20imagens/imagem-01.jpg)

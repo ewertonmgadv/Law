@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3351 2022-Proj. 15 2022 - Estrutura Adm
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3351 2022-Proj. 15 2022 - Estrutura Administrativa SAAE - imagens"
 ---
 # Lei n. 3351 2022-Proj. 15 2022 - Estrutura Administrativa SAAE
 
@@ -934,3 +936,9 @@ DESCRIÇÃO DAS ATIVIDADES DOS CARGOS EM COMISSÃO**
 **8.** Providenciar as instruções de processo de expedientes que devam ser submetidos à consideração superior, manifestando-se conclusivamente a respeito da matéria.
 
 **9.** Executar outras tarefas correlatas determinadas pelo superior imediato.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3351 2022-Proj. 15 2022 - Estrutura Administrativa SAAE - imagens/`:
+
+![Lei n. 3351 2022-Proj. 15 2022 - Estrutura Administrativa SAAE – imagem 1](Lei%20n.%203351%202022-Proj.%2015%202022%20-%20Estrutura%20Administrativa%20SAAE%20-%20imagens/imagem-01.jpg)

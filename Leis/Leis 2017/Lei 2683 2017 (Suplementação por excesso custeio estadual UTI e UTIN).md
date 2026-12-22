@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2683 2017 (Suplementação por excesso cus
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 7
+pasta_imagens: "Leis/Leis 2017/Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) - imagens"
 ---
 # Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN)
 
@@ -82,3 +84,15 @@ Lucas do Verde-MT, 05 de setembro de 2017.
 | 1 | 10- SAÚDE | 302 – ASSISTÊNCIA HOSPITALAR E AMBULATORIAL | 0804 – MAC – MÉDIA E ALTA COMPLEXIDADE | 2202 – MANUTENÇÃO DA ASSISTÊNCIA HOSPITALAR - AIHs | 2202 – MANUTENÇÃO DA ASSISTÊNCIA HOSPITALAR - AIHs | MANTER A ASSISTÊNCIA HOSPITALAR - AIHs |  |  |  | 3.744.000,00 |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – PORTARIAS Nº 047/2017/ GBSES, 112/2017/GBSES E 116/2017/GBSES**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) - imagens/`:
+
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 1](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-01.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 2](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-02.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 3](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-03.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 4](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-04.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 5](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-05.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 6](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-06.jpg)
+![Lei 2683 2017 (Suplementação por excesso custeio estadual UTI e UTIN) – imagem 7](Lei%202683%202017%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI%20e%20UTIN%29%20-%20imagens/imagem-07.jpg)

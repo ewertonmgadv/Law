@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3102 2020 - Proj. 66 2020 (Suplementaç
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 10
+pasta_imagens: "Leis/Leis 2020/Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) - imagens"
 ---
 # Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde)
 
@@ -89,3 +91,18 @@ Lucas do Verde/MT, 29 de setembro de 2020.
 **ANEXO IV**
 
 **LEI Nº 13.995, DE 05/05/20 - PORTARIA Nº 1448, DE 29/05/20 - LC 173, DE 27/05/2020 – COMUNICADO APLIC TCE 16/2020, DE 05/06/20**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) - imagens/`:
+
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 1](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 2](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-02.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 3](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-03.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 4](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-04.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 5](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-05.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 6](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-06.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 7](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-07.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 8](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-08.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 9](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-09.jpg)
+![Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde) – imagem 10](Lei%20n.%203102%202020%20-%20Proj.%2066%202020%20%28Suplementa%C3%A7%C3%A3o%20excesso%20recursos%20enfrentamento%20COVID-19%20LC%20173%20Art.%205%20I%2C%28%20Sa%C3%BAde%29%20-%20imagens/imagem-10.jpg)

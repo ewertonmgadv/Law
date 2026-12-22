@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3101 2020 - Proj. 59 2020 - (Suplementa
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2020/Lei n. 3101 2020 - Proj. 59 2020 - (Suplementação Proinfancia Parque das Emas) - imagens"
 ---
 # Lei n. 3101 2020 - Proj. 59 2020 - (Suplementação Proinfancia Parque das Emas)
 
@@ -81,3 +83,10 @@ Lucas do Rio Verde/MT, 29 de setembro de 2020.
 | 1 | 12–EDUCAÇÃO | 365- EDUCAÇÃO INFANTIL | 1003 - EDUCAÇÃO INFANTIL, MAIS INFANCIA | 1347 - CONSTRUÇÃO DA CRECHE NO BAIRRO PARQUE DAS EMAS -CONVÊNIO FEDERAL | 1347 - CONSTRUÇÃO DA CRECHE NO BAIRRO PARQUE DAS EMAS CONVÊNIO FEDERAL | CONSTRUIR CRECHE |  |  | 2.459.015,23 |  |
 
 **ANEXO IV - TERMO DE COMPROMISSO 202002909-1**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3101 2020 - Proj. 59 2020 - (Suplementação Proinfancia Parque das Emas) - imagens/`:
+
+![Lei n. 3101 2020 - Proj. 59 2020 - (Suplementação Proinfancia Parque das Emas) – imagem 1](Lei%20n.%203101%202020%20-%20Proj.%2059%202020%20-%20%28Suplementa%C3%A7%C3%A3o%20Proinfancia%20Parque%20das%20Emas%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 3101 2020 - Proj. 59 2020 - (Suplementação Proinfancia Parque das Emas) – imagem 2](Lei%20n.%203101%202020%20-%20Proj.%2059%202020%20-%20%28Suplementa%C3%A7%C3%A3o%20Proinfancia%20Parque%20das%20Emas%29%20-%20imagens/imagem-02.jpg)

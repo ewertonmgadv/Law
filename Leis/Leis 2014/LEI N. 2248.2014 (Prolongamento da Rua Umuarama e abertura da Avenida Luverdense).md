@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2248.2014 (Prolongamento da Rua Umuaram
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2248.2014 (Prolongamento da Rua Umuarama e abertura da Avenida Luverdense) - imagens"
 ---
 # LEI N. 2248.2014 (Prolongamento da Rua Umuarama e abertura da Avenida Luverdense)
 
@@ -31,3 +33,9 @@ Lucas do Rio Verde/MT, 16 de abril de 2014.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2248.2014 (Prolongamento da Rua Umuarama e abertura da Avenida Luverdense) - imagens/`:
+
+![LEI N. 2248.2014 (Prolongamento da Rua Umuarama e abertura da Avenida Luverdense) – imagem 1](LEI%20N.%202248.2014%20%28Prolongamento%20da%20Rua%20Umuarama%20e%20abertura%20da%20Avenida%20Luverdense%29%20-%20imagens/imagem-01.jpg)

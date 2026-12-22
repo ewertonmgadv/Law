@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2285.2014 (Itambiquara Planta Genérica
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2285.2014 (Itambiquara Planta Genérica) - imagens"
 ---
 # LEI N. 2285.2014 (Itambiquara Planta Genérica)
 
@@ -38,3 +40,9 @@ Lucas do Rio Verde/MT, 17 de junho de 2014.
 **Prefeito Municipal em Exercício**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2285.2014 (Itambiquara Planta Genérica) - imagens/`:
+
+![LEI N. 2285.2014 (Itambiquara Planta Genérica) – imagem 1](LEI%20N.%202285.2014%20%28Itambiquara%20Planta%20Gen%C3%A9rica%29%20-%20imagens/imagem-01.jpg)

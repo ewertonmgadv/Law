@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3110 2020-Proj. 45 2020 (Suplementaçã
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2020/Lei n. 3110 2020-Proj. 45 2020 (Suplementação Enfrentamento Coronavirus folha pagamento-vale alimentação e outros) - imagens"
 ---
 # Lei n. 3110 2020-Proj. 45 2020 (Suplementação Enfrentamento Coronavirus folha pagamento-vale alimentação e outros)
 
@@ -207,3 +209,9 @@ Lucas do Rio Verde-MT, 16 de outubro de 2020.
 **ANEXO IV**
 
 **PLANILHA CONTENDO A ESTIMATIVA DE REPASSE DO APOIO FINANCEIRO E COMUNICADO DO APLIC TCE 16/2020**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3110 2020-Proj. 45 2020 (Suplementação Enfrentamento Coronavirus folha pagamento-vale alimentação e outros) - imagens/`:
+
+![Lei n. 3110 2020-Proj. 45 2020 (Suplementação Enfrentamento Coronavirus folha pagamento-vale alimentação e outros) – imagem 1](Lei%20n.%203110%202020-Proj.%2045%202020%20%28Suplementa%C3%A7%C3%A3o%20Enfrentamento%20Coronavirus%20folha%20pagamento-vale%20alimenta%C3%A7%C3%A3o%20e%20outros%29%20-%20imagens/imagem-01.jpg)

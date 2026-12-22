@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2359.2014 (10.11) Proj. 127 2014 (Suple
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2359.2014 (10.11) Proj. 127 2014 (Suplementação no SAAE de R$ 1.400.000,00 por Excesso de Arrecadação) - imagens"
 ---
 # LEI N. 2359.2014 (10.11) Proj. 127 2014 (Suplementação no SAAE de R$ 1.400.000,00 por Excesso de Arrecadação)
 
@@ -100,3 +102,9 @@ Lucas do Rio Verde/MT, 11 de novembro de 2014.
 | 5 | 17 – SANEAMENTO | 512 –  SANEAMENTO BASICO URBANO | 1304 – SANEAMENTO – CIDADE LIMPA | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | 2026 - MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS | MANTER O SETOR DE RESÍDUOS SÓLIDOS | R$ 882.800,00 |  |  |  |
 
 **ANEXO IV – CÁLCULO PREVISÃO DE EXCESSO DE ARRECADAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2359.2014 (10.11) Proj. 127 2014 (Suplementação no SAAE de R$ 1.400.000,00 por Excesso de Arrecadação) - imagens/`:
+
+![LEI N. 2359.2014 (10.11) Proj. 127 2014 (Suplementação no SAAE de R$ 1.400.000,00 por Excesso de Arrecadação) – imagem 1](LEI%20N.%202359.2014%20%2810.11%29%20Proj.%20127%202014%20%28Suplementa%C3%A7%C3%A3o%20no%20SAAE%20de%20R%24%201.400.000%2C00%20por%20Excesso%20de%20Arrecada%C3%A7%C3%A3o%29%20-%20imagens/imagem-01.jpg)

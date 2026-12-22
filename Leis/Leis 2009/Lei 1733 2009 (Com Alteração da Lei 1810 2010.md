@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2009/Lei 1733 2009 (Com Alteração da Lei 1810 201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 9
+pasta_imagens: "Leis/Leis 2009/Lei 1733 2009 (Com Alteração da Lei 1810 2010 - imagens"
 ---
 # Lei 1733 2009 (Com Alteração da Lei 1810 2010
 
@@ -74,3 +76,17 @@ Lucas do Rio Verde, 16 de julho de 2009.
 **MARINO JOSE FRANZ**
 
 ## Prefeito Municipal
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1733 2009 (Com Alteração da Lei 1810 2010 - imagens/`:
+
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 1](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-01.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 2](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-02.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 3](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-03.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 4](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-04.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 5](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-05.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 6](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-06.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 7](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-07.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 8](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-08.jpg)
+![Lei 1733 2009 (Com Alteração da Lei 1810 2010 – imagem 9](Lei%201733%202009%20%28Com%20Altera%C3%A7%C3%A3o%20da%20Lei%201810%202010%20-%20imagens/imagem-09.jpg)

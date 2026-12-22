@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2326.2014 (ceja e saae) (Alterado Lei n
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2326.2014 (ceja e saae) (Alterado Lei n. 2425 2015) - imagens"
 ---
 # LEI N. 2326.2014 (ceja e saae) (Alterado Lei n. 2425 2015)
 
@@ -131,3 +133,9 @@ Lucas do Rio Verde/MT, 16 de setembro de 2014.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2326.2014 (ceja e saae) (Alterado Lei n. 2425 2015) - imagens/`:
+
+![LEI N. 2326.2014 (ceja e saae) (Alterado Lei n. 2425 2015) – imagem 1](LEI%20N.%202326.2014%20%28ceja%20e%20saae%29%20%28Alterado%20Lei%20n.%202425%202015%29%20-%20imagens/imagem-01.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2425 2015 - AUTÓGRAFO DE LEI N. 46.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2425 2015 - AUTÓGRAFO DE LEI N. 46.2015 (04.05) Proj. 44 2015- CEJA -(alteração na Lei n. 2.326.2014) - imagens"
 ---
 # LEI N. 2425 2015 - AUTÓGRAFO DE LEI N. 46.2015 (04.05) Proj. 44 2015- CEJA -(alteração na Lei n. 2.326.2014)
 
@@ -93,3 +95,9 @@ Lucas do Rio Verde – MT, 05 de maio de 2015.
 **Prefeito Municipal em Exercício**
 
 **MAPA LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2425 2015 - AUTÓGRAFO DE LEI N. 46.2015 (04.05) Proj. 44 2015- CEJA -(alteração na Lei n. 2.326.2014) - imagens/`:
+
+![LEI N. 2425 2015 - AUTÓGRAFO DE LEI N. 46.2015 (04.05) Proj. 44 2015- CEJA -(alteração na Lei n. 2.326.2014) – imagem 1](LEI%20N.%202425%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2046.2015%20%2804.05%29%20Proj.%2044%202015-%20CEJA%20-%28altera%C3%A7%C3%A3o%20na%20Lei%20n.%202.326.2014%29%20-%20imagens/imagem-01.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2022 2012 (rateio água).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2012/Lei 2022 2012 (rateio água) - imagens"
 ---
 # Lei 2022 2012 (rateio água)
 
@@ -96,3 +98,9 @@ Lucas do Rio Verde, 20 de março de 2012.
 | ZCS-01 | 1,0232 | 80,98 |
 | ZR-03 | 14,6969 | 66,81 |
 |  | |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2022 2012 (rateio água) - imagens/`:
+
+![Lei 2022 2012 (rateio água) – imagem 1](Lei%202022%202012%20%28rateio%20%C3%A1gua%29%20-%20imagens/imagem-01.jpg)

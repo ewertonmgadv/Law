@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2654 2017-Cessão de imóvel-AMIBEM.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2654 2017-Cessão de imóvel-AMIBEM - imagens"
 ---
 # Lei 2654 2017-Cessão de imóvel-AMIBEM
 
@@ -143,3 +145,9 @@ Lucas do Rio Verde MT, 13 de junho de 2017.
 **2) Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
 **CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2654 2017-Cessão de imóvel-AMIBEM - imagens/`:
+
+![Lei 2654 2017-Cessão de imóvel-AMIBEM – imagem 1](Lei%202654%202017-Cess%C3%A3o%20de%20im%C3%B3vel-AMIBEM%20-%20imagens/imagem-01.jpg)

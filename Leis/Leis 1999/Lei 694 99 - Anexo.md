@@ -10,6 +10,8 @@ formato_original: "pdf"
 paginas: 6
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 1999/Lei 694 99 - Anexo - imagens"
 ---
 # Lei 694 99 - Anexo
 
@@ -127,3 +129,14 @@ OIV PER l...lANO
 SITUAÇÃO
 SEM fSCALA
 - - -----------------------L--------------------------
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 694 99 - Anexo - imagens/`:
+
+![Lei 694 99 - Anexo – imagem 1](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-001.jpg)
+![Lei 694 99 - Anexo – imagem 2](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-002.jpg)
+![Lei 694 99 - Anexo – imagem 3](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-003.jpg)
+![Lei 694 99 - Anexo – imagem 4](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-004.jpg)
+![Lei 694 99 - Anexo – imagem 5](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-005.jpg)
+![Lei 694 99 - Anexo – imagem 6](Lei%20694%2099%20-%20Anexo%20-%20imagens/pagina-006.jpg)

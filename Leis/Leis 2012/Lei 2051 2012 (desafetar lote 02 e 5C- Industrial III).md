@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2051 2012 (desafetar lote 02 e 5C- Industr
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2012/Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) - imagens"
 ---
 # Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III)
 
@@ -36,3 +38,12 @@ Lucas do Rio Verde, 01 de junho de 2012.
 **MARINO JOSÉ FRANZ**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) - imagens/`:
+
+![Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) – imagem 1](Lei%202051%202012%20%28desafetar%20lote%2002%20e%205C-%20Industrial%20III%29%20-%20imagens/imagem-01.jpg)
+![Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) – imagem 2](Lei%202051%202012%20%28desafetar%20lote%2002%20e%205C-%20Industrial%20III%29%20-%20imagens/imagem-02.jpg)
+![Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) – imagem 3](Lei%202051%202012%20%28desafetar%20lote%2002%20e%205C-%20Industrial%20III%29%20-%20imagens/imagem-03.jpg)
+![Lei 2051 2012 (desafetar lote 02 e 5C- Industrial III) – imagem 4](Lei%202051%202012%20%28desafetar%20lote%2002%20e%205C-%20Industrial%20III%29%20-%20imagens/imagem-04.jpg)

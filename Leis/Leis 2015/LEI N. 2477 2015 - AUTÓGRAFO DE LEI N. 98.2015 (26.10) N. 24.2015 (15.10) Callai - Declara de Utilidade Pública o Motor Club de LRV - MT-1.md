@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.10) Callai - Declara de Utilidade Pública o Motor Club de LRV - MT-1 - imagens"
 ---
 # LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.10) Callai - Declara de Utilidade Pública o Motor Club de LRV - MT-1
 
@@ -31,3 +33,9 @@ Lucas do Rio Verde – MT, 28 de outubro de 2015.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.10) Callai - Declara de Utilidade Pública o Motor Club de LRV - MT-1 - imagens/`:
+
+![LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.10) Callai - Declara de Utilidade Pública o Motor Club de LRV - MT-1 – imagem 1](LEI%20N.%202477%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2098.2015%20%2826.10%29%20N.%2024.2015%20%2815.10%29%20Callai%20-%20Declara%20de%20Utilidade%20P%C3%BAblica%20o%20Motor%20Club%20de%20LRV%20-%20MT-1%20-%20imagens/imagem-01.jpg)

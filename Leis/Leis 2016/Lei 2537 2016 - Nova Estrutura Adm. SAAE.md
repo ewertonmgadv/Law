@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2537 2016 - Nova Estrutura Adm. SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2537 2016 - Nova Estrutura Adm. SAAE - imagens"
 ---
 # Lei 2537 2016 - Nova Estrutura Adm. SAAE
 
@@ -885,3 +887,9 @@ A Assessoria Adjunta de Drenagem está diretamente subordinada a Diretoria de De
 * Participar da condução de processos licitatórios, elaborando pareceres técnicos para efetivação de contratos de manutenção;
 * Avaliar a necessidade de inclusão ou exclusão de unidades nos contratos, conforme solicitações das respectivas Gerências de Administração;
 * Planejar, programar, manter, controlar, executar e fiscalizar as atividades relacionadas com estudos, pesquisas, projetos e de drenagem do município, engenharia, e os demais necessários para atender as unidades da desta Autarquia.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2537 2016 - Nova Estrutura Adm. SAAE - imagens/`:
+
+![Lei 2537 2016 - Nova Estrutura Adm. SAAE – imagem 1](Lei%202537%202016%20-%20Nova%20Estrutura%20Adm.%20SAAE%20-%20imagens/imagem-01.jpg)

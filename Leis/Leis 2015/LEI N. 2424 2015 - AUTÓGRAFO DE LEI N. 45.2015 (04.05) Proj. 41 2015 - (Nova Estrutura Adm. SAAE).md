@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2424 2015 - AUTÓGRAFO DE LEI N. 45.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2424 2015 - AUTÓGRAFO DE LEI N. 45.2015 (04.05) Proj. 41 2015 - (Nova Estrutura Adm. SAAE) - imagens"
 ---
 # LEI N. 2424 2015 - AUTÓGRAFO DE LEI N. 45.2015 (04.05) Proj. 41 2015 - (Nova Estrutura Adm. SAAE)
 
@@ -1284,3 +1286,9 @@ Participar da condução de processos licitatórios, elaborando pareceres técni
 Avaliar a necessidade de inclusão ou exclusão de unidades nos contratos, conforme solicitações das respectivas Gerências de Administração;
 
 Planejar, programar, manter, controlar, executar e fiscalizar as atividades relacionadas com estudos, pesquisas, projetos e de drenagem do município, engenharia, e os demais necessários para atender as unidades da desta Autarquia.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2424 2015 - AUTÓGRAFO DE LEI N. 45.2015 (04.05) Proj. 41 2015 - (Nova Estrutura Adm. SAAE) - imagens/`:
+
+![LEI N. 2424 2015 - AUTÓGRAFO DE LEI N. 45.2015 (04.05) Proj. 41 2015 - (Nova Estrutura Adm. SAAE) – imagem 1](LEI%20N.%202424%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2045.2015%20%2804.05%29%20Proj.%2041%202015%20-%20%28Nova%20Estrutura%20Adm.%20SAAE%29%20-%20imagens/imagem-01.jpg)

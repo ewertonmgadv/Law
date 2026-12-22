@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2348.2014 (20.10) Proj. 118 2014 (Exces
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2348.2014 (20.10) Proj. 118 2014 (Excesso Energia ) - imagens"
 ---
 # LEI N. 2348.2014 (20.10) Proj. 118 2014 (Excesso Energia )
 
@@ -183,3 +185,9 @@ Lucas do Rio Verde/MT, 21 de outubro de 2014.
 | 10 | 18 – GESTÃO AMBIENTAL | 122 – ADMINIS  TRAÇÃO GERAL | 1601 – MEIO AMBIENTE ADMINISTRATIVO | 2763 – MANUTENÇÃO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE | 2763 – MANUTENÇÃO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE | MANTER A SECRETARIA MUNICIPAL DE MEIO AMBIENTE | 6.000,00 |  |  |  |
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2348.2014 (20.10) Proj. 118 2014 (Excesso Energia ) - imagens/`:
+
+![LEI N. 2348.2014 (20.10) Proj. 118 2014 (Excesso Energia ) – imagem 1](LEI%20N.%202348.2014%20%2820.10%29%20Proj.%20118%202014%20%28Excesso%20Energia%20%29%20-%20imagens/imagem-01.jpg)

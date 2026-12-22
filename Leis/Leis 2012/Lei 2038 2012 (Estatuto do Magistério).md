@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2038 2012 (Estatuto do Magistério).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2012/Lei 2038 2012 (Estatuto do Magistério) - imagens"
 ---
 # Lei 2038 2012 (Estatuto do Magistério)
 
@@ -39,3 +41,9 @@ Lucas do Rio Verde, 30 de abril de 2012.
 **Prefeito Municipal**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2038 2012 (Estatuto do Magistério) - imagens/`:
+
+![Lei 2038 2012 (Estatuto do Magistério) – imagem 1](Lei%202038%202012%20%28Estatuto%20do%20Magist%C3%A9rio%29%20-%20imagens/imagem-01.jpg)

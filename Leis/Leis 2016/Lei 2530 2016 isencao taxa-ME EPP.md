@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2530 2016 isencao taxa-ME EPP.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2016/Lei 2530 2016 isencao taxa-ME EPP - imagens"
 ---
 # Lei 2530 2016 isencao taxa-ME EPP
 
@@ -61,3 +63,13 @@ Lucas do Rio Verde-MT, 30 de março de 2016.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2530 2016 isencao taxa-ME EPP - imagens/`:
+
+![Lei 2530 2016 isencao taxa-ME EPP – imagem 1](Lei%202530%202016%20isencao%20taxa-ME%20EPP%20-%20imagens/imagem-01.jpg)
+![Lei 2530 2016 isencao taxa-ME EPP – imagem 2](Lei%202530%202016%20isencao%20taxa-ME%20EPP%20-%20imagens/imagem-02.jpg)
+![Lei 2530 2016 isencao taxa-ME EPP – imagem 3](Lei%202530%202016%20isencao%20taxa-ME%20EPP%20-%20imagens/imagem-03.jpg)
+![Lei 2530 2016 isencao taxa-ME EPP – imagem 4](Lei%202530%202016%20isencao%20taxa-ME%20EPP%20-%20imagens/imagem-04.jpg)
+![Lei 2530 2016 isencao taxa-ME EPP – imagem 5](Lei%202530%202016%20isencao%20taxa-ME%20EPP%20-%20imagens/imagem-05.jpg)

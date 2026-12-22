@@ -1,0 +1,124 @@
+---
+titulo: "Dec. 3106 2016-Abre crédito suplementar"
+tipo: "Decreto"
+numero: "3106"
+ano: 2016
+data: "2016-05-17"
+ementa: "Abre Crédito Suplementar e dá outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3106/d"
+arquivo_original: "Decretos/Decretos 2016/Dec. 3106 2016-Abre crédito suplementar.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3106 2016-Abre crédito suplementar
+
+**DECRETO N. 3106, DE 17 DE MAIO DE 2016**
+
+*Abre Crédito Suplementar e dá outras providências*
+
+**OTAVIANO OLAVO PIVETTA,** Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n. 2503/2015:
+
+**Art. 1º** - Fica aberto no Orçamento do Município um Crédito Suplementar no valor de R$ 195.000,00 (cento e noventa e cinco mil reais), para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO, GESTÃO E FINANÇAS**
+
+03.00100.04.122.0301.2031.33.90.39.00.00.0100000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 15.000,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+05.00100.04.122.0501.2140.33.90.39.00.00.0100000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 10.000,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.00100.10.122.0801.2156.33.90.39.00.00.0100000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 74.000,00
+
+08.00200.10.126.0801.2157.33.90.39.00.00.0100000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 30.000,00
+
+08.00200.10.301.0803.2198.33.90.30.00.00.0102000000
+
+MATERIAL DE CONSUMO R$ 5.000,00
+
+08.00200.10.301.0803.2198.33.90.30.00.00.0114010000
+
+MATERIAL DE CONSUMO R$ 16.000,00
+
+08.00200.10.302.0804.2149.33.90.39.00.00.0102000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 40.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇÃO**
+
+10.00100.12.361.1009.2085.33.90.30.00.00.0101000000
+
+MATERIAL DE CONSUMO R$ 5.000,00
+
+**Art. 2º** - Para cumprimento do artigo anterior e de acordo com o artigo 43, parágrafo 1º, inciso III da Lei Federal n. 4.320/64 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO, GESTÃO E FINANÇAS**
+
+03.00100.04.126.0302.2126.4.4.90.52.00.00.0100000000
+
+EQUIPAMENTOS E MATERIAL PERMANENTE R$ 15.000,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+05.00100.15.122.0501.2166.33.90.39.00.00.0100000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 10.000,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.00100.10.122.0801.2156.33.90.32.00.00.0100000000
+
+MATERIAL, BEM OU SERVIÇO DE DISTRIBUIÇÃO GRATUITA R$ 30.000,00
+
+08.00200.10.301.0803.1022.4.4.90.51.00.00.0100000000
+
+OBRAS E INSTALAÇÕES R$ 24.000,00
+
+08.00200.10.301.0803.2136.33.90.30.00.00.0114010000
+
+MATERIAL DE CONSUMO R$ 16.000,00
+
+08.00200.10.302.0804.2144.4.4.90.52.00.00.0100000000
+
+EQUIPAMENTOS E MATERIAL PERMANENTE R$ 50.000,00
+
+08.00200.10.302.0804.2222.4.4.90.52.00.00.0102000000
+
+EQUIPAMENTOS E MATERIAL PERMANENTE R$ 5.000,00
+
+08.00200.10.303.0805.2121.4.4.90.51.00.00.0102000000
+
+OBRAS E INSTALAÇÕES R$ 40.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇÃO**
+
+10.00100.12.361.1004.2265.3.3.90.39.00.00.0101000000
+
+OUTROS SERVIÇOS DE TERCEIROS – PESSOA JURIDICA R$ 5.000,00
+
+**Art. 3º** - Este decreto entrará em vigor na data de sua publicação;
+
+**Art. 4°** - Revogam-se as disposições em contrário.
+
+Lucas do Rio Verde-MT, 17 de maio de 2016.
+
+**OTAVIANO OLAVO PIVETTA**
+
+**Prefeito Municipal**
+
+**Maria Aparecida Marin Rossato**
+
+**Sec. Mun. de Finanças e Orçamento**
+
+**Registre-se e Publique-se**

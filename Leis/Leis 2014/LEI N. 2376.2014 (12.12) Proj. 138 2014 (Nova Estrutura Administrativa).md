@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 12
+pasta_imagens: "Leis/Leis 2014/LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) - imagens"
 ---
 # LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa)
 
@@ -915,3 +917,20 @@ Lucas do Rio Verde-MT, 12 de dezembro de 2014.
 **ANEXO XIII**
 
 **ORGANOGRAMA DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) - imagens/`:
+
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 1](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 2](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 3](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 4](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 5](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 6](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-06.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 7](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-07.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 8](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-08.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 9](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-09.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 10](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-10.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 11](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-11.jpg)
+![LEI N. 2376.2014 (12.12) Proj. 138 2014 (Nova Estrutura Administrativa) – imagem 12](LEI%20N.%202376.2014%20%2812.12%29%20Proj.%20138%202014%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-12.jpg)

@@ -11,6 +11,8 @@ paginas: 2
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2023/Lei 3631 2023-Proj. 142 2023-ANEXOS/Anexo IV - imagens"
 ---
 # Anexo IV
 
@@ -114,3 +116,10 @@ Propfietá
 
 Algên-Daiana Paludo
 Argúiteta Crea 10.549D/MT
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Anexo IV - imagens/`:
+
+![Anexo IV – imagem 1](Anexo%20IV%20-%20imagens/pagina-001.jpg)
+![Anexo IV – imagem 2](Anexo%20IV%20-%20imagens/pagina-002.jpg)

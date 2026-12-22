@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3412 2022-Aut 99.2022-Proj. 79 2022-Ces
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3412 2022-Aut 99.2022-Proj. 79 2022-Cessão de uso-Tribus moto club - imagens"
 ---
 # Lei n. 3412 2022-Aut 99.2022-Proj. 79 2022-Cessão de uso-Tribus moto club
 
@@ -170,3 +172,9 @@ Nome:
 **ANEXO ÚNICO TERMO DE CESSÃO**
 
 PARCELA DO IMÓVEL REGISTRADO SOB Nº 25.872 CEDIDO À **ASSOCIAÇÃO DE MOTOCICLISTAS DO TRIBU’S MOTO CLUBE**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3412 2022-Aut 99.2022-Proj. 79 2022-Cessão de uso-Tribus moto club - imagens/`:
+
+![Lei n. 3412 2022-Aut 99.2022-Proj. 79 2022-Cessão de uso-Tribus moto club – imagem 1](Lei%20n.%203412%202022-Aut%2099.2022-Proj.%2079%202022-Cess%C3%A3o%20de%20uso-Tribus%20moto%20club%20-%20imagens/imagem-01.jpg)

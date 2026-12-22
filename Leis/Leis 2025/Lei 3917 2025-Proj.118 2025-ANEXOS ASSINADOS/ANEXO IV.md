@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2025/Lei 3917 2025-Proj.118 2025-ANEXOS ASSINADOS/ANEXO IV - imagens"
 ---
 # ANEXO IV
 
@@ -56,3 +58,9 @@ verifique em https://validar di gov be
 SANDRILEA PIVETTA
 CPF 922.170.950-72
 CRECI/MT 4169 — CNAI 4863
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO IV - imagens/`:
+
+![ANEXO IV – imagem 1](ANEXO%20IV%20-%20imagens/pagina-001.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3328 2022-Proj. 07 2022 - Estrutura Adm
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis/Leis 2022/Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa - imagens"
 ---
 # Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa
 
@@ -2092,3 +2094,21 @@ Lucas do Rio Verde-MT, 15 de março de 2022.
 4. Articular ações que objetivem a obtenção de recursos financeiros para o Município, junto ao governo estadual;
 5. Executar tarefas determinadas pelo Prefeito junto aos órgãos públicos e entidades privadas na Capital do Estado;
 6. Exercer outras atividades correlatas às suas competências e que lhe foram determinadas pelo chefe imediato, observando sempre os princípios legais, éticos e morais.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa - imagens/`:
+
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 1](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-01.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 2](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-02.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 3](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-03.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 4](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-04.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 5](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-05.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 6](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-06.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 7](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-07.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 8](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-08.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 9](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-09.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 10](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-10.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 11](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-11.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 12](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-12.jpg)
+![Lei n. 3328 2022-Proj. 07 2022 - Estrutura Administrativa – imagem 13](Lei%20n.%203328%202022-Proj.%2007%202022%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-13.jpg)

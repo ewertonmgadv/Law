@@ -11,6 +11,8 @@ paginas: 9
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 9
+pasta_imagens: "Leis/Leis 2012/Lei 2073 2012 anexos - imagens"
 ---
 # Lei 2073 2012 anexos
 
@@ -437,3 +439,17 @@ isento: ITAMBIQUARA N )
 icípio de Lucas do Rio Fe 0101
 - BIANCA FAILLA
 Verde MT J ARQ. URB. CAU 92725-2
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2073 2012 anexos - imagens/`:
+
+![Lei 2073 2012 anexos – imagem 1](Lei%202073%202012%20anexos%20-%20imagens/pagina-001.jpg)
+![Lei 2073 2012 anexos – imagem 2](Lei%202073%202012%20anexos%20-%20imagens/pagina-002.jpg)
+![Lei 2073 2012 anexos – imagem 3](Lei%202073%202012%20anexos%20-%20imagens/pagina-003.jpg)
+![Lei 2073 2012 anexos – imagem 4](Lei%202073%202012%20anexos%20-%20imagens/pagina-004.jpg)
+![Lei 2073 2012 anexos – imagem 5](Lei%202073%202012%20anexos%20-%20imagens/pagina-005.jpg)
+![Lei 2073 2012 anexos – imagem 6](Lei%202073%202012%20anexos%20-%20imagens/pagina-006.jpg)
+![Lei 2073 2012 anexos – imagem 7](Lei%202073%202012%20anexos%20-%20imagens/pagina-007.jpg)
+![Lei 2073 2012 anexos – imagem 8](Lei%202073%202012%20anexos%20-%20imagens/pagina-008.jpg)
+![Lei 2073 2012 anexos – imagem 9](Lei%202073%202012%20anexos%20-%20imagens/pagina-009.jpg)

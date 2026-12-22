@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2875 2018 (desmembramento-Matrícula 31
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 17
+pasta_imagens: "Leis/Leis 2018/Lei n. 2875 2018 (desmembramento-Matrícula 31736-) - imagens"
 ---
 # Lei n. 2875 2018 (desmembramento-Matrícula 31736-)
 
@@ -89,3 +91,25 @@ Lucas do Rio Verde, 04 de dezembro de 2018.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2875 2018 (desmembramento-Matrícula 31736-) - imagens/`:
+
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 1](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 2](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-02.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 3](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-03.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 4](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-04.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 5](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-05.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 6](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-06.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 7](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-07.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 8](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-08.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 9](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-09.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 10](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-10.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 11](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-11.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 12](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-12.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 13](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-13.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 14](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-14.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 15](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-15.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 16](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-16.jpg)
+![Lei n. 2875 2018 (desmembramento-Matrícula 31736-) – imagem 17](Lei%20n.%202875%202018%20%28desmembramento-Matr%C3%ADcula%2031736-%29%20-%20imagens/imagem-17.jpg)

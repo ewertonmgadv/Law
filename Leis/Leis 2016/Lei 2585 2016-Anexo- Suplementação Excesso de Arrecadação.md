@@ -10,6 +10,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2585 2016-Anexo- Suplementação Excesso de Arrecadação - imagens"
 ---
 # Lei 2585 2016-Anexo- Suplementação Excesso de Arrecadação
 
@@ -177,3 +179,9 @@ e
 |     |       |     | 1 1 | 2 2   | 4 4         |     |     |     |
 |     |       |     | 1 1 | 1 1   | 1 1         |     |     |     |
 |     |       |     | 0 0 | 0 0   | 0 0         |     |     |     |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2585 2016-Anexo- Suplementação Excesso de Arrecadação - imagens/`:
+
+![Lei 2585 2016-Anexo- Suplementação Excesso de Arrecadação – imagem 1](Lei%202585%202016-Anexo-%20Suplementa%C3%A7%C3%A3o%20Excesso%20de%20Arrecada%C3%A7%C3%A3o%20-%20imagens/pagina-001.jpg)

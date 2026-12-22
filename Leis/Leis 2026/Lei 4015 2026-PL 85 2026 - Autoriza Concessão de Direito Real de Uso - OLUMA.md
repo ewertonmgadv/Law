@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4015 2026-PL 85 2026 - Autoriza Concessão
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2026/Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA - imagens"
 ---
 # Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA
 
@@ -75,3 +77,11 @@ Lucas do Rio Verde – MT, 05 de novembro de 2026.
 **Anexo II**
 
 **Anexo III**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA - imagens/`:
+
+![Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA – imagem 1](Lei%204015%202026-PL%2085%202026%20-%20Autoriza%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20OLUMA%20-%20imagens/imagem-01.jpg)
+![Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA – imagem 2](Lei%204015%202026-PL%2085%202026%20-%20Autoriza%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20OLUMA%20-%20imagens/imagem-02.jpg)
+![Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA – imagem 3](Lei%204015%202026-PL%2085%202026%20-%20Autoriza%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20OLUMA%20-%20imagens/imagem-03.jpg)

@@ -8,6 +8,8 @@ arquivo_original: "Leis/Leis 2023/Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 202
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2023/Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja - imagens"
 ---
 # Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja
 
@@ -33,3 +35,10 @@ Lucas do Rio Verde-MT, 18 de julho de 2023.
 *Nome(s) do(s) autor(es) do Projeto de Lei: Daltro Sérgio Figur.*
 
 *Projeto de Lei nº 27/2023.*
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja - imagens/`:
+
+![Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja – imagem 1](Lei%203545%202023-LEGIS-Aut%20-%2086.2023-Proj.%2027%202023-Maio%20Laranja%20-%20imagens/imagem-01.jpg)
+![Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja – imagem 2](Lei%203545%202023-LEGIS-Aut%20-%2086.2023-Proj.%2027%202023-Maio%20Laranja%20-%20imagens/imagem-02.jpg)

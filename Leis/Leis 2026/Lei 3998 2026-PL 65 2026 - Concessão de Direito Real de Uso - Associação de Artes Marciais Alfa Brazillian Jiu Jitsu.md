@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3998 2026-PL 65 2026 - Concessão de Direi
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2026/Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu - imagens"
 ---
 # Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu
 
@@ -79,3 +81,11 @@ Lucas do Rio Verde – MT, 28 de setembro de 2026.
 **ANEXO II**
 
 **ANEXO III**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu - imagens/`:
+
+![Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu – imagem 1](Lei%203998%202026-PL%2065%202026%20-%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20Associa%C3%A7%C3%A3o%20de%20Artes%20Marciais%20Alfa%20Brazillian%20Jiu%20Jitsu%20-%20imagens/imagem-01.jpg)
+![Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu – imagem 2](Lei%203998%202026-PL%2065%202026%20-%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20Associa%C3%A7%C3%A3o%20de%20Artes%20Marciais%20Alfa%20Brazillian%20Jiu%20Jitsu%20-%20imagens/imagem-02.jpg)
+![Lei 3998 2026-PL 65 2026 - Concessão de Direito Real de Uso - Associação de Artes Marciais Alfa Brazillian Jiu Jitsu – imagem 3](Lei%203998%202026-PL%2065%202026%20-%20Concess%C3%A3o%20de%20Direito%20Real%20de%20Uso%20-%20Associa%C3%A7%C3%A3o%20de%20Artes%20Marciais%20Alfa%20Brazillian%20Jiu%20Jitsu%20-%20imagens/imagem-03.jpg)

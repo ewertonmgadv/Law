@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2692 2017 (desmembramento-doação Fórum)
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 12
+pasta_imagens: "Leis/Leis 2017/Lei 2692 2017 (desmembramento-doação Fórum) - imagens"
 ---
 # Lei 2692 2017 (desmembramento-doação Fórum)
 
@@ -91,3 +93,20 @@ Lucas do Rio Verde, 20 de setembro de 2017.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2692 2017 (desmembramento-doação Fórum) - imagens/`:
+
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 1](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-01.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 2](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-02.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 3](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-03.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 4](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-04.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 5](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-05.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 6](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-06.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 7](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-07.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 8](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-08.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 9](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-09.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 10](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-10.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 11](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-11.jpg)
+![Lei 2692 2017 (desmembramento-doação Fórum) – imagem 12](Lei%202692%202017%20%28desmembramento-doa%C3%A7%C3%A3o%20F%C3%B3rum%29%20-%20imagens/imagem-12.jpg)

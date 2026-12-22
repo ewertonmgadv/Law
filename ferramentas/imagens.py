@@ -85,7 +85,10 @@ def imagens_pdf(arq: Path, pasta: Path, n, maior, eh_mapa):
 # ---------- Word ----------
 def midias_word(arq: Path, tmp: Path):
     alvo = arq
-    cache = Path("/home/claude/tmpconv") / arq.relative_to(SRC).parts[0] / (hashlib.md5(str(arq).encode()).hexdigest()[:16] + ".docx")
+    try:
+        cache = Path("/home/claude/tmpconv") / arq.relative_to(SRC).parts[0] / (hashlib.md5(str(arq).encode()).hexdigest()[:16] + ".docx")
+    except ValueError:
+        cache = Path("/nao/existe")
     if arq.suffix.lower() != ".docx" and cache.exists():
         alvo = cache
     elif arq.suffix.lower() != ".docx":
@@ -162,6 +165,7 @@ def main():
         if arq.suffix.lower() != ".pdf": continue
         md = md_para(arq, rel)
         if not md.exists(): continue
+        if pasta_de(md).exists(): continue        # já processado
         v = pdf_visual(arq, rel)
         if not v: continue
         pasta = pasta_de(md)

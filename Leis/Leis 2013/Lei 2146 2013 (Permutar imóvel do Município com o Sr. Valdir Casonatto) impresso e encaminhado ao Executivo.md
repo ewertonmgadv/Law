@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2146 2013 (Permutar imóvel do Município 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 10
+pasta_imagens: "Leis/Leis 2013/Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo - imagens"
 ---
 # Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo
 
@@ -55,3 +57,18 @@ Município de Lucas do Rio Verde, 21 de agosto de 2013.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo - imagens/`:
+
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 1](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-01.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 2](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-02.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 3](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-03.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 4](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-04.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 5](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-05.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 6](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-06.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 7](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-07.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 8](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-08.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 9](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-09.jpg)
+![Lei 2146 2013 (Permutar imóvel do Município com o Sr. Valdir Casonatto) impresso e encaminhado ao Executivo – imagem 10](Lei%202146%202013%20%28Permutar%20im%C3%B3vel%20do%20Munic%C3%ADpio%20com%20o%20Sr.%20Valdir%20Casonatto%29%20impresso%20e%20encaminhado%20ao%20Executivo%20-%20imagens/imagem-10.jpg)

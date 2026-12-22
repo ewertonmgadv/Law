@@ -8,6 +8,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2171 2013 (delimita perímetro urbano do n
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2171 2013 (delimita perímetro urbano do novo setor industrial) - imagens"
 ---
 # Lei 2171 2013 (delimita perímetro urbano do novo setor industrial)
 
@@ -40,3 +42,10 @@ Município de Lucas do Rio Verde/MT, 08 de outubro de 2013.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2171 2013 (delimita perímetro urbano do novo setor industrial) - imagens/`:
+
+![Lei 2171 2013 (delimita perímetro urbano do novo setor industrial) – imagem 1](Lei%202171%202013%20%28delimita%20per%C3%ADmetro%20urbano%20do%20novo%20setor%20industrial%29%20-%20imagens/imagem-01.jpg)
+![Lei 2171 2013 (delimita perímetro urbano do novo setor industrial) – imagem 2](Lei%202171%202013%20%28delimita%20per%C3%ADmetro%20urbano%20do%20novo%20setor%20industrial%29%20-%20imagens/imagem-02.jpg)

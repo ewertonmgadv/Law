@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2575 2016- Baitaca - Cria Estadas Vicinais
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco - imagens"
 ---
 # Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco
 
@@ -47,3 +49,9 @@ Lucas do Rio Verde-MT, 03 de agosto de 2016.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco - imagens/`:
+
+![Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco – imagem 1](Lei%202575%202016-%20Baitaca%20-%20Cria%20Estadas%20Vicinais%20Localidade%20Macuco%20-%20imagens/imagem-01.jpg)

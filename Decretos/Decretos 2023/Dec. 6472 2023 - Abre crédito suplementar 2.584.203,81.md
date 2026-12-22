@@ -1,0 +1,433 @@
+---
+titulo: "Dec. 6472 2023 - Abre crédito suplementar 2.584.203,81"
+tipo: "Decreto"
+numero: "6472"
+ano: 2023
+ementa: "Abre Crédito Suplementar e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6472/d"
+arquivo_original: "Decretos/Decretos 2023/Dec. 6472 2023 - Abre crédito suplementar 2.584.203,81.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 6472 2023 - Abre crédito suplementar 2.584.203,81
+
+DECRETO Nº 6.472, DE 29 DE AGOSTO DE 2023.
+
+Abre Crédito Suplementar e dá outras Providências.
+
+O **PREFEITO DO MUNICÍPIO DE LUCAS DO RIO VERDE**, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal nº 3.445, de 12 de dezembro de 2022,
+
+DECRETA:
+
+Art. 1º Fica aberto no Orçamento do Município um crédito suplementar no valor de R$ 2.584.203,81 (dois milhões, quinhentos e oitenta e quatro mil, duzentos e três reais e oitenta e um centavo), para atender às seguintes dotações:
+
+GABINETE DO PREFEITO
+
+Aplicações Diretas
+
+02.200.04.122.0200.2004.3.1.90.00.00.00.1.501.0000000 R$107.000,00
+
+Aplicações Diretas
+
+02.100.04.122.0200.2001.3.3.90.00.00.00.1.500.0000000 R$5.500,00
+
+SECRETARIA MUNICIPAL DE GOVERNO E ADMINISTRAÇÃO
+
+Aplicações Diretas
+
+03.700.14.422.0300.2182.3.1.91.00.00.00.1.500.0000000 R$5.000,00
+
+Aplicações Diretas
+
+03.700.14.422.0300.2182.3.3.90.00.00.00.1.500.0000000 R$1.000,00
+
+Aplicações Diretas
+
+03.100.04.122.0300.2174.3.3.90.00.00.00.1.500.0000000 R$3.500,00
+
+Aplicações Diretas
+
+03.400.04.122.0300.2127.3.3.90.00.00.00.1.500.0000000 R$3.000,00
+
+SECRETARIA MUNICIPAL DE FAZENDA
+
+Aplicações Diretas
+
+04.500.04.129.0400.2033.3.1.91.00.00.00.1.500.0000000 R$3.000,00
+
+SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS
+
+Aplicações Diretas
+
+05.100.04.122.0500.2140.3.1.90.00.00.00.1.500.0000000 R$203.000,00
+
+Aplicações Diretas
+
+05.400.04.122.0500.2161.3.1.91.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+05.100.17.512.0500.1050.4.4.90.00.00.00. 1.755.0000000 R$187.342,78
+
+Aplicações Diretas
+
+05.100.17.512.0500.1050.3.3.90.00.00.00.1.501.0000000 R$295.000,00
+
+Aplicações Diretas
+
+05.100.04.122.0500.2140.3.3.90.00.00.00.1.500.0000000 R$5.000,00
+
+SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE
+
+Aplicações Diretas
+
+06.300.18.122.0601.2763.3.1.91.00.00.00.1.500.0000000 R$6.000,00
+
+Aplicações Diretas
+
+06.300.18.122.0601.2763.3.1.90.00.00.00.1.500.0000000 R$145.000,00
+
+SECRETARIA MUNICIPAL DE SAÚDE
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.3.90.00.00.00.1.621.0000600 R$ 150.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.3.90.00.00.00.1.600.0000600 R$45.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.3.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.90.00.00.00.1.500.0000000 R$69.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.91.00.00.00.1.500.1002000 R$28.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.3.90.00.00.00.2.621.0000600 R$58.769,60
+
+Aplicações Diretas
+
+08.200.10.302.0800.2144.3.1.90.00.00.00.1.500.0000000 R$24.000,00
+
+Aplicações Diretas
+
+08.200.10.304.0800.2154.3.1.90.00.00.00.1.500.0000000 R$13.500,00
+
+Aplicações Diretas
+
+08.200.10.305.0800.2152.3.1.91.00.00.00.1.500.1002000 R$5.000,00
+
+Aplicações Diretas
+
+08.200.10.305.0800.2152.3.1.90.00.00.00.1.600.0000000 R$15.000,00
+
+Aplicações Diretas
+
+08.100.10.122.0800.2156.3.3.90.00.00.00.1.500.0000000 R$20.000,00
+
+SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL
+
+Aplicações Diretas
+
+09.500.08.244.0900.2204.3.3.90.00.00.00.1.759.0000000 R$ 1.000,00
+
+Aplicações Diretas
+
+09.100.08.122.0900.2039.3.1.90.00.00.00.1.500.0000000 R$2.000,00
+
+Aplicações Diretas
+
+09.400.08.122.0900.2176.3.1.90.00.00.00.1.500.0000000 R$11.000,00
+
+Aplicações Diretas
+
+09.400.08.122.0900.2176.3.3.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+09.200.08.244.0900.2834.3.1.91.00.00.00.1.500.0000000 R$1.500,00
+
+Aplicações Diretas
+
+09.200.08.244.0900.2835.3.1.91.00.00.00.1.500.0000000 R$7.000,00
+
+Aplicações Diretas
+
+09.100.08.243.0900.2041.3.3.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+09.100.08.244.0900.2836.3.3.90.00.00.00.1.500.0000000 R$1.500,00
+
+SECRETARIA MUNICIPAL DE EDUCAÇÃO
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.3.90.00.00.00.1.550.0000000 R$ 11.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.1.90.00.00.00.1.500.1001000 R$270.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.1.91.00.00.00.1.500.1001000 R$50.000,00
+
+Aplicações Diretas
+
+10.100.04.306.1000.2388.3.1.90.00.00.00.1.500.0000000 R$5.000,00
+
+Aplicações Diretas
+
+10.100.04.306.1000.2388.3.3.90.00.00.00.1.500.0000000 R$31.532,72
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.1.90.00.00.00.1.500.0000000 R$27.000,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.1.91.00.00.00.1.500.1001000 R$15.000,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.1.90.00.00.00.1.500.1001000 R$561.000,00
+
+Aplicações Diretas
+
+11.100.27.812.1100.2171.3.1.91.00.00.00.1.500.0000000 R$1.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.1053.3.3.90.00.00.00.2.550.0000000 R$17.269,71
+
+Aplicações Diretas
+
+10.100.12.122.1000.2056.3.3.90.00.00.00.1.500.1001000 R$145.789,00
+
+SECRETARIA MUNICIPAL DE SEGURANÇA E TRÂNSITO
+
+Aplicações Diretas
+
+17.100.04.122.1700.2387.3.3.90.00.00.00.1.500.0000000 R$16.000,00
+
+Art. 2º Para cumprimento do art. 1º, e de acordo com o inciso III, § 1º, art. 43, da Lei Federal nº 4.320, de 17 de março de 1964, ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+SECRETARIA MUNICIPAL DE GOVERNO E ADMINISTRAÇÃO
+
+Aplicações Diretas
+
+03.700.14.422.0300.2182.3.1.90.00.00.00.1.500.0000000 R$5.000,00
+
+Aplicações Diretas
+
+03.100.04.122.0300.2031.3.3.90.00.00.00.1.500.0000000 R$20.000,00
+
+SECRETARIA MUNICIPAL DE FAZENDA
+
+Aplicações Diretas
+
+04.500.04.129.0400.2033.3.1.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+03.100.04.122.0300.2031.3.3.90.00.00.00.1.500.0000000 R$13.000,00
+
+SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.3.1.90.00.00.00.1.500.0000000 R$208.000,00
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.3.3.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.3.3.90.00.00.00.1.501.0000000 R$20.000,00
+
+Aplicações Diretas
+
+05.100.17.512.0500.1050.3.3.90.00.00.00.1.501.0000000 R$87.000,00
+
+Aplicações Diretas
+
+05.800.15.451.0500.1077.4.4.90.00.00.00.1.755.0000000 R$187.342,78
+
+Aplicações Diretas
+
+05.200.26.782.0500.2139.3.3.90.00.00.00.1.501.0000000 R$295.000,00
+
+SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE
+
+Aplicações Diretas
+
+06.100.18.541.0601.2362.3.1.90.00.00.00.1.500.0000000 R$6.000,00
+
+Aplicações Diretas
+
+06.200.20.122.0600.2063.3.1.90.00.00.00.1.500.0000000 R$145.000,00
+
+SECRETARIA MUNICIPAL DE SAÚDE
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.4.4.90.00.00.00.1.621.0000600 R$208.769,60
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.90.00.00.00.1.500.1002000 R$33.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.90.00.00.00.1.600.0000000 R$15.000,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.90.00.00.00.1.600.0000600 R$45.000,00
+
+Aplicações Diretas
+
+08.200.10.302.0800.2144.3.1.91.00.00.00.1.500.0000000 R$2.000,00
+
+Aplicações Diretas
+
+08.200.10.304.0800.2154.3.1.91.00.00.00.1.500.0000000 R$2.000,00
+
+Aplicações Diretas
+
+08.200.10.303.0800.2134.3.1.90.00.00.00.1.500.0000000 R$22.000,00
+
+Aplicações Diretas
+
+08.100.10.122.0800.2156.3.1.90.00.00.00.1.500.0000000 R$83.500,00
+
+SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL
+
+Transferências a Instituições Privadas sem Fins Lucrativos
+
+09.600.08.241.0900.2818.3.3.50.00.00.00.1.759.0000000 R$1.000,00
+
+Aplicações Diretas
+
+09.200.08.244.0900.2834.3.1.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+09.100.08.122.0900.2039.3.1.91.00.00.00.1.500.0000000 R$10.500,00
+
+Aplicações Diretas
+
+09.100.08.243.0900.2041.3.1.90.00.00.00.1.500.0000000 R$3.000,00
+
+Aplicações Diretas
+
+09.100.08.244.0900.2836.3.1.90.00.00.00.1.500.0000000 R$1.500,00
+
+Aplicações Diretas
+
+09.400.08.122.0900.2176.3.1.91.00.00.00.1.500.0000000 R$11.000,00
+
+SECRETARIA MUNICIPAL DE EDUCAÇÃO
+
+Aplicações Diretas
+
+10.300.12.365.1000.2089.4.4.90.00.00.00.1.550.0000000 R$11.000,00
+
+Aplicações Diretas
+
+10.100.04.306.1000.2388.3.1.91.00.00.00.1.500.0000000 R$5.000,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.1.91.00.00.00.1.500.1001000 R$11.000,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.3.90.00.00.00.1.500.0000000 R$2.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.3.90.00.00.00.1.500.1001000 R$76.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.1.91.00.00.00.1.500.0000000 R$25.000,00
+
+Aplicações Diretas
+
+10.100.12.122.1000.2056.3.1.90.00.00.00.1.500.1001000 R$925.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.1.004.4.4.90.00.00.00.2.550.0000000 R$3.212,19
+
+Aplicações Diretas
+
+10.300.12.365.1000.1005.4.4.90.00.00.00.2.550.0000000 R$ 1.500,16
+
+Aplicações Diretas
+
+10.300.12.365.1000.1025.4.4.90.00.00.00.2.550.0000000 R$ 6.536,27
+
+Aplicações Diretas
+
+10.300.12.361.1000.1057.4.4.90.00.00.00.2.550.0000000 R$ 6.021,09
+
+Transferências a Instituições Privadas sem Fins Lucrativos
+
+10.300.12.364.1000.1016.3.3.50.00.00.00.1.500.0000000 R$23.985,39
+
+Aplicações Diretas
+
+10.300.04.122.1000.2067.3.3.90.00.00.00.1.500.0000000 R$7.468,31
+
+Aplicações Diretas
+
+10.100.04.122.1000.2228.3.3.90.00.00.00.1.500.0000000 R$79,02
+
+Aplicações Diretas
+
+10.300.12.122.1000.2802.3.3.90.00.00.00.1.500.1001000 R$ 300,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2085.3.3.90.00.00.00.1.500.1001000 R$ 29.489,00
+
+SECRETARIA MUNICIPAL DE ESPORTE E LAZER
+
+Aplicações Diretas
+
+11.100.27.812.1100.2185.3.3.90.00.00.00. 1.500.0000000 R$1.000,00
+
+SECRETARIA MUNICIPAL DE SEGURANÇA E TRÂNSITO
+
+Aplicações Diretas
+
+17.100.06.181.1700.2824.3.1.90.00.00.00.1.500.0000000 R$16.000,00
+
+Art. 3º Este decreto entra em vigor na data de sua publicação.
+
+Art. 4º Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Fazenda do Município de Lucas do Rio Verde, Estado de Mato Grosso, 29 de agosto de 2023.
+
+**MIGUEL VAZ RIBEIRO**
+
+**Prefeito Municipal**
+
+**GIOVANNI RODRIGUES DA SILVA**
+
+Secretário Municipal de Fazenda
+
+Registre-se, Publique-se e Cumpra-se.

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2022 2012 (rateio água) Alterada pela Lei
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2012/Lei 2022 2012 (rateio água) Alterada pela Lei nº 2033 2012 - imagens"
 ---
 # Lei 2022 2012 (rateio água) Alterada pela Lei nº 2033 2012
 
@@ -155,3 +157,9 @@ Lucas do Rio Verde, 20 de março de 2012.
 |  | |  |
 
 (Redação dada pela Lei n. 2033 de 30 de abril de 2012)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2022 2012 (rateio água) Alterada pela Lei nº 2033 2012 - imagens/`:
+
+![Lei 2022 2012 (rateio água) Alterada pela Lei nº 2033 2012 – imagem 1](Lei%202022%202012%20%28rateio%20%C3%A1gua%29%20Alterada%20pela%20Lei%20n%C2%BA%202033%202012%20-%20imagens/imagem-01.jpg)

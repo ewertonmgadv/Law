@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2779 2018-(Suplementação por excesso 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 7
+pasta_imagens: "Leis/Leis 2018/Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) - imagens"
 ---
 # Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00)
 
@@ -83,3 +85,15 @@ Lucas do Verde-MT, 27 de março de 2018.
 | 1 | 10- SAÚDE | 302 – ASSISTÊNCIA HOSPITALAR E AMBULATORIAL | 0804 – MAC – MÉDIA E ALTA COMPLEXIDADE | 2372 – MANUTENÇÃO DOS SERVIÇOS DA MAC ALTA E MÉDIA COMPLEXIDADE | 2372 – MANUTENÇÃO DOS SERVIÇOS DA MAC ALTA E MÉDIA COMPLEXIDADE | MANTER OS SERVIÇOS DA MAC ALTA E MÉDIA COMPLEXIDADE | R$ 7.543.250,00 |  |  |  |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – PORTARIAS Nº 047/2017/ GBSES, 112/2017/GBSES E 116/2017/GBSES**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) - imagens/`:
+
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 1](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 2](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-02.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 3](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-03.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 4](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-04.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 5](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-05.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 6](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-06.jpg)
+![Lei n. 2779 2018-(Suplementação por excesso custeio estadual UTI-R$7.543.250,00) – imagem 7](Lei%20n.%202779%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20custeio%20estadual%20UTI-R%247.543.250%2C00%29%20-%20imagens/imagem-07.jpg)

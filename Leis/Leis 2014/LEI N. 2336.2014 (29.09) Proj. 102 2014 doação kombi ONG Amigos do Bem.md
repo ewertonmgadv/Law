@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2336.2014 (29.09) Proj. 102 2014 doaç�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem - imagens"
 ---
 # LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem
 
@@ -37,3 +39,10 @@ Lucas do Rio Verde/MT, 30 de setembro de 2014.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem - imagens/`:
+
+![LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem – imagem 1](LEI%20N.%202336.2014%20%2829.09%29%20Proj.%20102%202014%20doa%C3%A7%C3%A3o%20kombi%20ONG%20Amigos%20do%20Bem%20-%20imagens/imagem-01.jpg)
+![LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem – imagem 2](LEI%20N.%202336.2014%20%2829.09%29%20Proj.%20102%202014%20doa%C3%A7%C3%A3o%20kombi%20ONG%20Amigos%20do%20Bem%20-%20imagens/imagem-02.jpg)

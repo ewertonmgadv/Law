@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2612 2016- indenização casas BRF-Proj.88
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2612 2016- indenização casas BRF-Proj.88 - imagens"
 ---
 # Lei 2612 2016- indenização casas BRF-Proj.88
 
@@ -37,3 +39,9 @@ Lucas do Rio Verde/MT, 30 de dezembro de 2016.
 **ANEXO I**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2612 2016- indenização casas BRF-Proj.88 - imagens/`:
+
+![Lei 2612 2016- indenização casas BRF-Proj.88 – imagem 1](Lei%202612%202016-%20indeniza%C3%A7%C3%A3o%20casas%20BRF-Proj.88%20-%20imagens/imagem-01.jpg)

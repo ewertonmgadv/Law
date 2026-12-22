@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2903 2019-Proj. 84 2018-SUBST-(cessão 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2019/Lei n. 2903 2019-Proj. 84 2018-SUBST-(cessão imóvel ECOPONTO-SAAE) - imagens"
 ---
 # Lei n. 2903 2019-Proj. 84 2018-SUBST-(cessão imóvel ECOPONTO-SAAE)
 
@@ -174,3 +176,9 @@ Nome:
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2903 2019-Proj. 84 2018-SUBST-(cessão imóvel ECOPONTO-SAAE) - imagens/`:
+
+![Lei n. 2903 2019-Proj. 84 2018-SUBST-(cessão imóvel ECOPONTO-SAAE) – imagem 1](Lei%20n.%202903%202019-Proj.%2084%202018-SUBST-%28cess%C3%A3o%20im%C3%B3vel%20ECOPONTO-SAAE%29%20-%20imagens/imagem-01.jpg)

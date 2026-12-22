@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2133 2013 - Arrendamento Cooagril substitu
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2013/Lei 2133 2013 - Arrendamento Cooagril substitutivo-3 - imagens"
 ---
 # Lei 2133 2013 - Arrendamento Cooagril substitutivo-3
 
@@ -137,3 +139,11 @@ TESTEMUNHAS:
 Nome: Nome:
 
 CPF: CPF:
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2133 2013 - Arrendamento Cooagril substitutivo-3 - imagens/`:
+
+![Lei 2133 2013 - Arrendamento Cooagril substitutivo-3 – imagem 1](Lei%202133%202013%20-%20Arrendamento%20Cooagril%20substitutivo-3%20-%20imagens/imagem-01.jpg)
+![Lei 2133 2013 - Arrendamento Cooagril substitutivo-3 – imagem 2](Lei%202133%202013%20-%20Arrendamento%20Cooagril%20substitutivo-3%20-%20imagens/imagem-02.jpg)
+![Lei 2133 2013 - Arrendamento Cooagril substitutivo-3 – imagem 3](Lei%202133%202013%20-%20Arrendamento%20Cooagril%20substitutivo-3%20-%20imagens/imagem-03.jpg)

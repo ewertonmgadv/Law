@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2920 2019-AV-São Paulo-ASPM-doação e
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2019/Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação - imagens"
 ---
 # Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação
 
@@ -48,3 +50,12 @@ Lucas do Rio Verde-MT, 17 de abril de 2019.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação - imagens/`:
+
+![Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação – imagem 1](Lei%20n.%202920%202019-AV-S%C3%A3o%20Paulo-ASPM-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-01.jpg)
+![Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação – imagem 2](Lei%20n.%202920%202019-AV-S%C3%A3o%20Paulo-ASPM-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-02.jpg)
+![Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação – imagem 3](Lei%20n.%202920%202019-AV-S%C3%A3o%20Paulo-ASPM-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-03.jpg)
+![Lei n. 2920 2019-AV-São Paulo-ASPM-doação e afetação – imagem 4](Lei%20n.%202920%202019-AV-S%C3%A3o%20Paulo-ASPM-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20imagens/imagem-04.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis/Leis 2015/LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) - imagens"
 ---
 # LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem)
 
@@ -274,3 +276,21 @@ Lucas do Rio Verde - MT, 10 de agosto de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) - imagens/`:
+
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 1](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 2](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 3](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 4](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 5](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 6](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-06.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 7](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-07.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 8](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-08.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 9](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-09.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 10](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-10.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 11](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-11.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 12](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-12.jpg)
+![LEI N. 2403 2015 -  AUTÓGRAFO DE LEI N.24.2015 (16.03) Proj. 22 2015 (Flor do Cerrado implantação Orquestra Sinfônica Jovem) – imagem 13](LEI%20N.%202403%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.24.2015%20%2816.03%29%20Proj.%2022%202015%20%28Flor%20do%20Cerrado%20implanta%C3%A7%C3%A3o%20Orquestra%20Sinf%C3%B4nica%20Jovem%29%20-%20imagens/imagem-13.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2054 2012 (Alienação Lotes Venturini - A
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2012/Lei 2054 2012 (Alienação Lotes Venturini - Alterando Lei 1783.2009) - imagens"
 ---
 # Lei 2054 2012 (Alienação Lotes Venturini - Alterando Lei 1783.2009)
 
@@ -36,3 +38,10 @@ Lucas do Rio Verde, 06 de junho de 2012.
 **MARINO JOSÉ FRANZ**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2054 2012 (Alienação Lotes Venturini - Alterando Lei 1783.2009) - imagens/`:
+
+![Lei 2054 2012 (Alienação Lotes Venturini - Alterando Lei 1783.2009) – imagem 1](Lei%202054%202012%20%28Aliena%C3%A7%C3%A3o%20Lotes%20Venturini%20-%20Alterando%20Lei%201783.2009%29%20-%20imagens/imagem-01.jpg)
+![Lei 2054 2012 (Alienação Lotes Venturini - Alterando Lei 1783.2009) – imagem 2](Lei%202054%202012%20%28Aliena%C3%A7%C3%A3o%20Lotes%20Venturini%20-%20Alterando%20Lei%201783.2009%29%20-%20imagens/imagem-02.jpg)

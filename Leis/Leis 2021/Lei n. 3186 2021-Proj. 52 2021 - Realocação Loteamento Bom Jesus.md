@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3186 2021-Proj. 52 2021 - Realocação 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2021/Lei n. 3186 2021-Proj. 52 2021 - Realocação Loteamento Bom Jesus - imagens"
 ---
 # Lei n. 3186 2021-Proj. 52 2021 - Realocação Loteamento Bom Jesus
 
@@ -56,3 +58,9 @@ Lucas do Rio Verde-MT, 07 de junho de 2021.
 **ANEXO ÚNICO**
 
 **LEI N° 3.186/2021**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3186 2021-Proj. 52 2021 - Realocação Loteamento Bom Jesus - imagens/`:
+
+![Lei n. 3186 2021-Proj. 52 2021 - Realocação Loteamento Bom Jesus – imagem 1](Lei%20n.%203186%202021-Proj.%2052%202021%20-%20Realoca%C3%A7%C3%A3o%20Loteamento%20Bom%20Jesus%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2985 2019 - Proj. 09 2019- (Planta Gen�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2019/Lei n. 2985 2019 - Proj. 09 2019- (Planta Genérica de Valores) 2019 - imagens"
 ---
 # Lei n. 2985 2019 - Proj. 09 2019- (Planta Genérica de Valores) 2019
 
@@ -506,3 +508,9 @@ O anexo encontra-se disponível, ainda, no Paço Municipal
 | --- | --- |
 | **ERMELINO JOSE WESTARP MUNIZ CPF 616.916.821-87 CRECI/MT 4373 – CNAI 7658** | **JORGE ZORTEA CPF 355.159.960-20 CRECI/MT 5606 - CNAI 15185** |
 | **JULIANO MACHADO CPF 987.443.481-34 CRECI/MT 6408 - CNAI 18051** | **VALDEMAR KLUGE CPF 523.981.459-72 CRECI/MT 4128** |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2985 2019 - Proj. 09 2019- (Planta Genérica de Valores) 2019 - imagens/`:
+
+![Lei n. 2985 2019 - Proj. 09 2019- (Planta Genérica de Valores) 2019 – imagem 1](Lei%20n.%202985%202019%20-%20Proj.%2009%202019-%20%28Planta%20Gen%C3%A9rica%20de%20Valores%29%202019%20-%20imagens/imagem-01.jpg)

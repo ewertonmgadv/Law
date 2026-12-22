@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3420 2022-Proj. 88 2022 - doação_ im�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2022/Lei n. 3420 2022-Proj. 88 2022 - doação_ imóvel Escola Manoel de Barros - imagens"
 ---
 # Lei n. 3420 2022-Proj. 88 2022 - doação_ imóvel Escola Manoel de Barros
 
@@ -54,3 +56,10 @@ Lucas do Rio Verde-MT, 18 de outubro de 2022.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3420 2022-Proj. 88 2022 - doação_ imóvel Escola Manoel de Barros - imagens/`:
+
+![Lei n. 3420 2022-Proj. 88 2022 - doação_ imóvel Escola Manoel de Barros – imagem 1](Lei%20n.%203420%202022-Proj.%2088%202022%20-%20doa%C3%A7%C3%A3o_%20im%C3%B3vel%20Escola%20Manoel%20de%20Barros%20-%20imagens/imagem-01.jpg)
+![Lei n. 3420 2022-Proj. 88 2022 - doação_ imóvel Escola Manoel de Barros – imagem 2](Lei%20n.%203420%202022-Proj.%2088%202022%20-%20doa%C3%A7%C3%A3o_%20im%C3%B3vel%20Escola%20Manoel%20de%20Barros%20-%20imagens/imagem-02.jpg)

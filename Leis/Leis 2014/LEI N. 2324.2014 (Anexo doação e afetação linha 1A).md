@@ -11,6 +11,8 @@ paginas: 11
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 11
+pasta_imagens: "Leis/Leis 2014/LEI N. 2324.2014 (Anexo doação e afetação linha 1A) - imagens"
 ---
 # LEI N. 2324.2014 (Anexo doação e afetação linha 1A)
 
@@ -453,3 +455,19 @@ EDUARDO DOS SANTOS GONÇALVES
 
 CREA 1201471834
 PEBLZPLOCL VII
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2324.2014 (Anexo doação e afetação linha 1A) - imagens/`:
+
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 1](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-001.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 2](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-002.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 3](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-003.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 4](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-004.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 5](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-005.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 6](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-006.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 7](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-007.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 8](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-008.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 9](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-009.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 10](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-010.jpg)
+![LEI N. 2324.2014 (Anexo doação e afetação linha 1A) – imagem 11](LEI%20N.%202324.2014%20%28Anexo%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%29%20-%20imagens/pagina-011.jpg)

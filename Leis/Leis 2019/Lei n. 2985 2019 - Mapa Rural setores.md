@@ -10,6 +10,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2019/Lei n. 2985 2019 - Mapa Rural setores - imagens"
 ---
 # Lei n. 2985 2019 - Mapa Rural setores
 
@@ -99,3 +101,9 @@ RA
 LE
 
 E
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2985 2019 - Mapa Rural setores - imagens/`:
+
+![Lei n. 2985 2019 - Mapa Rural setores – imagem 1](Lei%20n.%202985%202019%20-%20Mapa%20Rural%20setores%20-%20imagens/pagina-001.jpg)

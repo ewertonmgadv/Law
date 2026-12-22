@@ -1,0 +1,830 @@
+---
+titulo: "Dec. 2946 2015 - Abre Crédito Suplementar"
+tipo: "Decreto"
+numero: "2946"
+ano: 2015
+data: "2015-11-03"
+ementa: "Abre Crédito Suplementar e da outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2946/d"
+arquivo_original: "Decretos/Decretos 2015/Dec. 2946 2015 - Abre Crédito Suplementar.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 2946 2015 - Abre Crédito Suplementar
+
+**DECRETO N. 2946, 03 DE NOVEMBRO DE 2015.**
+
+*Abre Crédito Suplementar e da outras providências*
+
+**OTAVIANO OLAVO PIVETTA,** Prefeito Municipal de LUCAS DO RIO VERDE, Estado de MATO GROSSO, no uso de suas atribuições legais e especialmente a Lei n. 2374/2014.
+
+**DECRETA**
+
+**Art. 1º** - Fica aberto no Orçamento do Município um Crédito Suplementar no valor de R$ 1.722.740,52 (um milhão, setecentos e vinte e dois mil, setecentos e quarenta reais e cinquenta e dois centavos), para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO E GESTÃO**
+
+03.001.0.0.04.122.0301.2031 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 8.007,20
+
+03.001.0.0.04.122.0301.2031.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-Física R$12.737,42
+
+03.001.0.0.04.122.0301.2031.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-Jurídica R$152.228,90
+
+03.001.0.0.04.122.0308.2174-3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$ 28.455,00
+
+03.001.0.0.04.126.0302.2126.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 2.440,00
+
+03.001.0.0.04.782.0307.2131.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$4.000,00
+
+03.003.0.0.04.122.0306.2192.3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$143,83
+
+**SECRETARIA MUNICIPAL DE FINANÇAS**
+
+04.001.0.0.04.334.0403.2113.3.3.90.31.00.00 - 0100000000
+
+Premiações Culturais, Artísticas, Científicas, Desportivas
+
+E Outras R$3.000,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+05.001.0.0.15.122.0505.2166 .3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$100.804,00
+
+**SECRETARIA MUNICIPAL DE AGRICULTURA**
+
+06.001.0.0.20.122.0601.2063 .3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.- P. Juridica R$6.401,42
+
+06.001.0.0.20.122.0601.2063. 3.3.90.93.00.00 – 0124054000
+
+Indenizações E Restituições R$ 20.715,00
+
+**SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO**
+
+07.001.0.0.04.122.0701.2022.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$5.000,00
+
+07.001.0.0.04.122.0701.2022.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 700,00
+
+07.001.0.0.04.122.0701.2022.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$7.000,00
+
+07.001.0.0.22.661.0702.2032 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 8.220,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.001.0.0.04.122.0801.2224 .3.3.90.46.00.00 - 0100000000
+
+Auxílio-Alimentação R$ 58.000,00
+
+08.001.0.0.10.122.0801.2143.3.3.90.91.00.00 - 0100000000
+
+Sentenças Judiciais R$ 18.400,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.14.00.00 - 0100000000
+
+Diárias - Civil R$1.500,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$3.000,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.30.00.00 - 0102000000
+
+Material De Consumo R$19.000,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.32.00.00 - 0102000000
+
+Material, Bem Ou Serviço Para Distribuição Gratuita R$ 5.000,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 2.000,00
+
+08.001.0.0.10.122.0801.2156.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 92.500,00
+
+08.002.0.0.10.126.0801.2157.3.3.90.39.00.00 - 0100000000
+
+Outros Serviços De Terceiros - Pessoa Jurídica R$1.600,00
+
+08.002.0.0.10.301.0803.2096.3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$7.900,00
+
+08.002.0.0.10.301.0803.2097.3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$ 5.645,00
+
+08.002.0.0.10.301.0803.2098.3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$22.425,00
+
+08.002.0.0.10.301.0803.2100.3.3.90.36.00.00 - 0102000000
+
+Outros S.Terc.-P.Fisica R$ 3.413,96
+
+08.002.0.0.10.301.0803.2101 .3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$ 23.000,00
+
+08.002.0.0.10.301.0803.2102.3.3.90.39.00.00 - 0114008000
+
+Outros S.Terc.-P.Juridica R$ 3.600,00
+
+08.002.0.0.10.301.0803.2103.3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$1.520,00
+
+08.002.0.0.10.301.0803.2105.3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$1.128,00
+
+08.002.0.0.10.301.0803.2106.3.1.90.11.00.00 – 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$ 4.500,00
+
+08.002.0.0.10.301.0803.2106.3.3.90.39.00.00 - 0114008000
+
+Outros S.Terc.-P.Juridica R$ 22.000,00
+
+08.002.0.0.10.301.0803.2107.3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$3.358,00
+
+08.002.0.0.10.301.0803.2133 .3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$ 5.500,00
+
+08.002.0.0.10.301.0803.2136.4.4.90.52.00.00 - 0114010000
+
+Equip.e Material Permanentes R$ 77.000,00
+
+08.002.0.0.10.301.0803.2199.3.3.90.30.00.00 - 0142010000
+
+Material de Consumo R$ 95.500,00
+
+08.002.0.0.10.302.0804.2119 .3.3.90.39.00.00 - 0102000000
+
+Outros S.Terc.-P.Juridica R$18.500,00
+
+08.002.0.0.10.302.0804.2142 .3.3.90.91.00.00 - 0114017000
+
+Sentenças Judiciais R$40.000,00
+
+08.002.0.0.10.302.0804.2144 .3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$7.986,00
+
+3.3.90.39.00.00 - 0100000000
+
+Outros Serviços De Terceiros - Pessoa Jurídica R$107.000,00
+
+08.002.0.0.10.302.0804.2148.3.3.90.39.00.00 - 0102000000
+
+Outros S.Terc.-P.Juridica R$2.300,00
+
+08.002.0.0.10.302.0804.2149.3.3.90.39.00.00 – 0102000000
+
+Outros S.Terc.-P.Juridica R$31.906,61
+
+08.002.0.0.10.302.0804.2151.3.3.71.41.00.00 - 0100000000
+
+Contribuições R$206.000,00
+
+08.002.0.0.10.302.0804.2221.3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$12.635,00
+
+08.002.0.0.10.303.0805.2134 .3.3.90.30.00.00 - 0102000000
+
+Material de Consumo R$108.700,00
+
+08.002.0.0.10.304.0802.2154 .3.1.90.11.00.00 - 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$ 3.734,00
+
+08.002.0.0.10.304.0802.2154.3.3.90.39.00.00 - 0114015000
+
+Outros S.Terc.-P.Juridica R$5.000,00
+
+**SECRETARIA MUNICIPAL CIDADANIA E HABITAÇÃO**
+
+09.002.0.0.08.122.0902.2048.3.3.90.32.00.00 - 0100000000
+
+Material de Distribuição Gratuita R$2.500,00
+
+09.002.0.0.08.244.0902.2055.3.3.90.30.00.00 - 0129000000
+
+Material de Consumo R$ 12.000,00
+
+09.004.0.0.04.122.0904.2177.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 2.600,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇAO**
+
+10.001.0.0.04.306.1002.2076.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$14.000,00
+
+10.001.0.0.04.306.1002.2158 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$19.675,60
+
+10.001.0.0.12.361.1004.2058 .3.3.90.30.00.00 – 0101000000
+
+Material de Consumo R$16.000,00
+
+10.001.0.0.12.361.1004.2058.3.3.90.39.00.00 - 0101000000
+
+Outros S.Terc.-P.Juridica R$ 31.524,60
+
+10.001.0.0.12.361.1004.2258 .3.3.90.30.00.00 – 0101000000
+
+Material de Consumo R$ 3.000,00
+
+10.001.0.0.12.361.1004.2258.3.3.90.39.00.00 - 0101000000
+
+Outros S.Terc.-P.Juridica R$ 46.278,81
+
+10.001.0.0.12.361.1009.2085.3.3.90.30.00.00 – 0101000000
+
+Material de Consumo R$ 35.000,00
+
+10.001.0.0.12.361.1009.2085.3.3.90.39.00.00 - 0101000000
+
+Outros S.Terc.-P.Juridica R$27.000,00
+
+**SECRETARIA MUNICIPAL DE ESPORTES E LAZER**
+
+11.001.0.0.04.122.1101.2171.3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$ 708,00
+
+11.001.0.0.27.812.1102.2169 .3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 23.000,00
+
+11.001.0.0.27.812.1103.2185 .3.3.90.30.00.00 – 0100000000
+
+Material de Consumo R$ 28.000,00
+
+11.001.0.0.27.812.1103.2185 .3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 4.500,00
+
+11.001.0.0.27.812.1103.2185 .3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 27.169,00
+
+3.3.90.46.00.00 - 0100000000
+
+Auxílio-Alimentação R$7.000,00
+
+**SECRETARIA MUNICIPAL DE CULTURA E TURISMO**
+
+15.002.0.0.13.122.1501.2714 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$5.500,00
+
+15.002.0.0.13.122.1501.2714 .3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$6.415,01
+
+15.004.0.0.04.695.1502.2724.4.4.90.52.00.00 - 0100000000
+
+Equip. e Material Permanentes R$1.300,00
+
+**SECRETARIA MUNICIPAL DE MEIO AMBIENTE**
+
+16.001.0.0.18.122.1601.2763.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$9.000,00
+
+16.001.0.0.18.122.1601.2763.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$6.650,00
+
+16.001.0.0.18.542.1604.2141.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$2.815,16
+
+**Art. 2º -** Para cumprimento do artigo anterior e de acordo com o art. 43, parágrafo 1º inciso III da Lei Federal nº 4.320/64 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO E GESTÃO**
+
+03.001.0.0.04.122.0301.2031.3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$6.000,00
+
+03.001.0.0.04.122.0301.2031.3.3.50.41.00.00 - 0100000000
+
+Contribuições R$5.000,00
+
+03.001.0.0.04.122.0301.2031.3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$143,83
+
+03.001.0.0.04.122.0301.2031.3.3.90.47.00.00 - 0100000000
+
+Obrigações Tributárias e Contr. R$1.570,70
+
+03.001.0.0.04.122.0301.2031.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$10.029,00
+
+03.001.0.0.04.122.0304.2129 .3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$21.016,00
+
+03.001.0.0.04.122.0304.2129 .3.3.90.39.00.00 – 0100000000
+
+Outros S.Terc.-P.Juridica R$3.519,79
+
+03.001.0.0.04.122.0308.2174 .3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$1.636,08
+
+03.001.0.0.04.126.0302.2111 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$1.856,68
+
+03.001.0.0.04.126.0302.2111.3.3.90.36.00.00 – 0100000000
+
+Outros S.Terc.-P.Fisica R$1.000,00
+
+03.001.0.0.04.126.0302.2111.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$2.556,48
+
+03.001.0.0.04.126.0302.2126 .3.3.90.30.00.00 – 0100000000
+
+Material de Consumo R$94,60
+
+03.001.0.0.04.126.0302.2126.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 1.000,00
+
+03.001.0.0.04.126.0302.2126.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 2.298,72
+
+03.001.0.0.04.126.0302.2181.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$2.500,00
+
+03.001.0.0.04.126.0302.2181.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$3.220,00
+
+03.001.0.0.04.126.0302.2181.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$436,50
+
+03.001.0.0.04.128.0301.2037 .3.3.90.14.00.00 - 0100000000
+
+Diárias – Civil R$1.000,00
+
+03.001.0.0.04.128.0301.2037.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$3.000,00
+
+03.001.0.0.04.128.0301.2037.3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$ 2.000,00
+
+03.001.0.0.04.128.0301.2037.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$1.000,00
+
+03.001.0.0.04.128.0301.2037.3.3.90.39.00.00 – 0100000000
+
+Outros S.Terc.-P.Juridica R$3.102,03
+
+03.001.0.0.04.131.0305.2175 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 67,40
+
+03.001.0.0.04.128.0301.2037.3.3.90.36.00.00 – 0100000000
+
+Outros Serviços De Terceiros - Pessoa Física R$ 3.400,00
+
+03.001.0.0.04.128.0301.2037.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 2.157,30
+
+03.001.0.0.04.128.0301.2037.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 7.909,60
+
+03.001.0.0.04.453.0307.2167.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 18.012,40
+
+03.001.0.0.04.782.0307.2131 .3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$ 3.439,00
+
+03.001.0.0.04.782.0307.2131.3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$ 1.000,00
+
+03.001.0.0.04.782.0307.2131.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 1.000,00
+
+03.001.0.0.04.782.0307.2131.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 1.275,57
+
+03.003.0.0.04.122.0306.2192.3.3.90.30.00.00 - 0100000000
+
+Material De Consumo R$ 40,39
+
+03.003.0.0.04.122.0306.2192.3.3.90.39.00.00 - 0100000000
+
+Outros Serviços De Terceiros - Pessoa Jurídica R$ 2.730,28
+
+**SECRETARIA MUNICIPAL DE FINANÇAS E ORÇAMENTO**
+
+04.001.0.0.04.129.0404.2186 .3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$ 500,00
+
+04.001.0.0.04.129.0405.2033.3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$ 2.000,00
+
+04.001.0.0.04.129.0405.2033.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 972,00
+
+04.001.0.0.04.334.0403.2113.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 14.000,00
+
+04.001.0.0.04.334.0403.2113.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 1.000,00
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+05.001.0.0.04.122.0501.2140.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 2.000,00
+
+05.001.0.0.04.122.0504.2139.3.1.90.11.00.00 - 0100000000
+
+Venc.e Vantagens Fixas-P.Civil R$100.804,00
+
+05.001.0.0.15.451.0505.1055.4.4.90.51.00.00 - 0100000000
+
+Obras e Instalações R$ 10.000,00
+
+**SECRETARIA MUNICIPAL DE AGRICULTURA**
+
+06.001.0.0.20.606.0602.2363 .4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 6.401,42
+
+06.001.0.0.20.122.0601.2063. 3.3.90.93.00.00 – 0124054000
+
+Indenizações E Restituições R$ 20.715,00
+
+**SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO**
+
+07.001.0.0.04.122.0701.2023.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$2.000,00
+
+07.001.0.0.04.122.0701.2023.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$1.761,00
+
+07.001.0.0.22.661.0702.2032 .4.4.90.51.00.00 - 0100000000
+
+Obras e Instalações R$20.920,00
+
+**SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.001.0.0.10.122.0801.2156.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 4.000,00
+
+08.002.0.0.10.301.0803.2069 .3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$15.070,00
+
+08.002.0.0.10.301.0803.2069.3.1.91.13.00.00 – 0114008000
+
+Obrigações Patronais R$10.000,00
+
+08.002.0.0.10.301.0803.2069.3.3.90.36.00.00 – 0114008000
+
+Outros S.Terc.-P.Fisica R$ 3.000,00
+
+08.002.0.0.10.301.0803.2097 .3.1.90.11.00.00 - 0142010000
+
+Venc.e Vantagens Fixas-P.Civil R$20.500,00
+
+08.002.0.0.10.301.0803.2098.3.1.90.11.00.00 – 0100000000
+
+Vencimentos E Vantagens Fixas - Pessoal Civil R$3.500,00
+
+08.002.0.0.10.301.0803.2099 .3.1.91.13.00.00 - 0100000000
+
+Obrigações Patronais R$2.000,00
+
+08.002.0.0.10.301.0803.2099 .3.3.90.33.00.00 - 0102000000
+
+Passagens e Despesas com Locomoção R$ 500,00
+
+08.002.0.0.10.301.0803.2099 .3.3.90.36.00.00 - 0102000000
+
+Outros S.Terc.-P.Fisica R$590,00
+
+08.002.0.0.10.301.0803.2099 .3.3.90.39.00.00 – 0102000000
+
+Outros S.Terc.-P.Juridica R$1.189,44
+
+08.002.0.0.10.301.0803.2100.3.3.90.39.00.00 - 0102000000
+
+Outros S.Terc.-P.Juridica R$1.134,52
+
+08.002.0.0.10.301.0803.2100.3.3.90.39.00.00 - 0114008000
+
+Outros S.Terc.-P.Juridica R$3.600,00
+
+08.002.0.0.10.301.0803.2101.3.1.90.13.00.00 - 0114008000
+
+Obrigações Patronais R$10.000,00
+
+08.002.0.0.10.301.0803.2102.3.1.90.13.00.00 - 0114008000
+
+Obrigações Patronais R$5.000,00
+
+08.002.0.0.10.301.0803.2103 .3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$3.000,00
+
+08.002.0.0.10.301.0803.2103.3.1.90.13.00.00 – 0114008000
+
+Obrigações Patronais R$ 5.000,00
+
+08.002.0.0.10.301.0803.2107 .3.3.90.39.00.00 - 0114010000
+
+Outros S.Terc.-P.Juridica R$ 200,00
+
+08.002.0.0.10.301.0803.2168.3.1.90.11.00.00 - 0114008000
+
+Venc.e Vantagens Fixas-P.Civil R$ 22.000,00
+
+08.002.0.0.10.301.0803.2168.3.1.91.13.00.00 - 0114008000
+
+Obrigações Patronais R$ 9.028,00
+
+08.002.0.0.10.301.0803.2168.3.1.91.13.00.00 - 0114010000
+
+Obrigações Patronais R$13.000,00
+
+08.002.0.0.10.301.0803.2168.3.3.90.39.00.00 – 0114010000
+
+Outros S.Terc.-P.Juridica R$ 15.800,00
+
+08.002.0.0.10.301.0803.2199 .4.4.90.52.00.00 - 0102000000
+
+Equip.e Material Permanentes R$ 70.000,00
+
+08.002.0.0.10.301.0803.2199.4.4.90.52.00.00 - 0142010000
+
+Equip.e Material Permanentes R$ 75.000,00
+
+08.002.0.0.10.301.0803.2262.3.1.90.11.00.00 – 0114010000
+
+Venc.e Vantagens Fixas-P.Civil R$ 48.000,00
+
+08.002.0.0.10.302.0804.2119 .3.1.90.11.00.00 – 0114017000
+
+Venc.e Vantagens Fixas-P.Civil R$ 40.000,00
+
+08.002.0.0.10.302.0804.2119.3.1.90.16.00.00 - 0102000000
+
+Outras Despesas Variáveis - Pe R$ 500,00
+
+08.002.0.0.10.302.0804.2144 .3.3.90.30.00.00 - 0102000000
+
+Material de Consumo R$ 24.000,00
+
+08.002.0.0.10.302.0804.2144.3.3.90.39.00.00 - 0102000000
+
+Outros S.Terc.-P.Juridica R$ 18.000,00
+
+08.002.0.0.10.302.0804.2145 .4.4.90.51.00.00 – 0102000000
+
+Obras e Instalações R$ 41.000,00
+
+08.002.0.0.10.302.0804.2149 .4.4.90.52.00.00 - 0102000000
+
+Equip.e Material Permanentes R$ 8.107,00
+
+08.002.0.0.10.302.0804.2221.3.3.90.39.00.00 - 0102000000
+
+Outros S.Terc.-P.Juridica R$ 23.799,61
+
+08.002.0.0.10.304.0802.2154 .3.3.90.30.00.00 - 0114015000
+
+Material de Consumo R$ 5.000,00
+
+**SECRETARIA MUNICIPAL CIDADANIA E HABITAÇÃO**
+
+09.002.0.0.08.243.0903.2044.3.3.90.32.00.00 - 0100000000
+
+Material de Distribuição Gratuita R$ 2.500,00
+
+09.003.0.0.08.243.0901.2043.3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 2.600,00
+
+09.004.0.0.16.482.0904.2176.3.3.90.39.00.00 - 0129000000
+
+Outros S.Terc.-P.Juridica R$ 12.000,00
+
+09.004.0.0.16.482.0904.2176.4.4.90.61.00.00 - 0100000000
+
+Aquisição de Imóveis R$ 583.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇAO**
+
+10.001.0.0.04.306.1002.2078.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$33.675,60
+
+10.001.0.0.12.361.1004.2058.4.4.90.52.00.00 - 0101000000
+
+Equip.e Material Permanentes R$16.000,00
+
+(dezesseis mil reais)
+
+10.001.0.0.12.361.1004.2258.4.4.90.52.00.00 - 0101000000
+
+Equip.e Material Permanentes R$3.000,00
+
+10.001.0.0.12.361.1004.2265.3.1.90.04.00.00 - 0101000000
+
+Contratação por Tempo Determinado R$ 10.000,00
+
+10.001.0.0.12.361.1004.2265.3.1.90.13.00.00 - 0101000000
+
+Obrigações Patronais R$15.000,00
+
+10.001.0.0.12.361.1004.2265.3.1.91.13.00.00 - 0101000000
+
+Obrigações Patronais R$5.000,00
+
+10.001.0.0.12.361.1004.2265.3.3.90.39.00.00 - 0101000000
+
+Outros S.Terc.-P.Juridica R$ 22.000,00
+
+10.001.0.0.12.365.1003.2057 .3.3.90.30.00.00 - 0101000000
+
+Material de Consumo R$ 77.803,41
+
+10.001.0.0.12.365.1003.2057.4.4.90.52.00.00 - 0101000000
+
+Equip.e Material Permanentes R$ 10.000,00
+
+**SECRETARIA MUNICIPAL DE ESPORTES E LAZER**
+
+11.001.0.0.04.122.1101.2171.3.1.91.13.00.00 - 0100000000
+
+Obrigações Patronais R$ 708,00
+
+11.001.0.0.04.122.1101.2171.3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 1.500,00
+
+11.001.0.0.27.812.1102.2169 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 11.000,00
+
+11.001.0.0.27.812.1102.2169 .3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 3.300,00
+
+11.001.0.0.27.812.1103.1168 .3.3.90.39.00.00 - 0100000000
+
+Outros Serviços De Terceiros - Pessoa Jurídica R$ 10.000,00
+
+11.001.0.0.27.812.1102.2169 .4.4.90.51.00.00 - 0100000000
+
+Obras e Instalações R$ 49.000,00
+
+11.001.0.0.27.812.1103.2185 .4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$10.369,00
+
+11.001.0.0.27.812.1107.1333 .3.3.50.43.00.00 - 0100000000
+
+Subvenções Sociais R$ 4.500,00
+
+**SECRETARIA MUNICIPAL DE CULTURA E TURISMO**
+
+15.002.0.0.13.122.1501.2132 .3.3.90.14.00.00 - 0100000000
+
+Diárias - Civil R$ 2.687,00
+
+15.002.0.0.13.122.1501.2132.3.3.90.33.00.00 - 0100000000
+
+Passagens e Despesas com Locomoção R$ 1.600,00
+
+15.002.0.0.13.122.1501.2714.4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 2.128,01
+
+15.003.0.0.13.392.1501.2713 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$ 1.000,00
+
+15.003.0.0.13.392.1501.2713.3.3.90.36.00.00 – 0100000000
+
+Outros S.Terc.-P.Fisica R$ 1.000,00
+
+15.003.0.0.13.392.1501.2713.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 1.000,00
+
+15.003.0.0.13.392.1501.2713.4.4.90.52.00.00 – 0100000000
+
+Equip.e Material Permanentes R$ 1.000,00
+
+15.004.0.0.04.695.1502.2724 .3.3.90.30.00.00 - 0100000000
+
+Material de Consumo R$1.300,00
+
+**SECRETARIA MUNICIPAL DE MEIO AMBIENTE**
+
+16.001.0.0.18.541.1602.2767 .3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 9.650,00
+
+16.001.0.0.18.541.1604.2725 .3.3.90.36.00.00 - 0100000000
+
+Outros S.Terc.-P.Fisica R$ 1.500,00
+
+16.001.0.0.18.541.1604.2725.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 5.000,00
+
+16.001.0.0.18.542.1604.2141 .3.3.90.36.00.00 - 0100000000
+
+Outros Serviços De Terceiros - Pessoa Física R$ 2.870,00
+
+16.001.0.0.18.542.1604.2141 .4.4.90.52.00.00 - 0100000000
+
+Equip.e Material Permanentes R$ 3.445,16
+
+16.001.0.0.18.543.1603.2772.3.3.90.39.00.00 - 0100000000
+
+Outros S.Terc.-P.Juridica R$ 6.000,00
+
+**Art. 3º** - Este decreto entrará em vigor na data de sua publicação.
+
+**Art. 4°** - Revogam-se as disposições em contrário.
+
+Lucas do Rio Verde-MT, 03 de novembro de 2015.
+
+**OTAVIANO OLAVO PIVETTA**
+
+**Prefeito Municipal**
+
+**Maria Aparecida Marin Rossato**
+
+**Sec. Mun. Finanças e Orçamento**
+
+**Registre-se e Publique-se**

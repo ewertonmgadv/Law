@@ -1,0 +1,47 @@
+---
+titulo: "Dec. 3976 2018 - abre crédito suplementar-975.000,00"
+tipo: "Decreto"
+numero: "3976"
+ano: 2018
+ementa: "Abre crédito suplementar e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3976/d"
+arquivo_original: "Decretos/Decretos 2018/Dec. 3976 2018 - abre crédito suplementar-975.000,00.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3976 2018 - abre crédito suplementar-975.000,00
+
+**DECRETO N. 3.976, DE 03 DE JULHO DE 2018.**
+
+*Abre crédito suplementar e dá outras providências.*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n. 2.807 de 07/06/2018.
+
+**DECRETA**
+
+**Art.1º** Fica aberto no Orçamento do Município um crédito suplementar no valor de 975.000,00 (novecentos e setenta e cinco mil reais) para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS**
+
+Equipamentos e Material Permanente
+
+05.001.0.0.04.122.0504.1163.4.4.90.52.00.00 - 0124054000 R$ 975.000,00
+
+**Art. 2º** Para atender o crédito suplementar no artigo 1º serão utilizados recursos de excesso de arrecadação, conforme o inciso II, do § 1º, do art. 43 da Lei n. 4.320/64.
+
+**Art.3º** Este decreto entra em vigor da data de sua publicação.
+
+**Art.4º** Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Finanças do Município de Lucas do Rio Verde, Estado Mato Grosso, 03 de julho de 2018.
+
+**FLORI LUIZ BINOTTI**
+
+**PREFEITO MUNICIPAL**
+
+***Registre-se e Publique-se.***
+
+**Giovanni Rodrigues da Silva**
+
+**Secretário Municipal de Finanças**

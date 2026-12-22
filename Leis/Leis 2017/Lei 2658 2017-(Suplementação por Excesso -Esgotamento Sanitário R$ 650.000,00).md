@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2658 2017-(Suplementação por Excesso -Es
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2658 2017-(Suplementação por Excesso -Esgotamento Sanitário R$ 650.000,00) - imagens"
 ---
 # Lei 2658 2017-(Suplementação por Excesso -Esgotamento Sanitário R$ 650.000,00)
 
@@ -82,3 +84,9 @@ Lucas do Verde-MT, 03 de julho de 2017.
 **Emenda na Lei n. 2503/2015** (Lei Orçamentária Anual 2016).
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – TERMO DE COMPROMISSO Nº 165/2012**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2658 2017-(Suplementação por Excesso -Esgotamento Sanitário R$ 650.000,00) - imagens/`:
+
+![Lei 2658 2017-(Suplementação por Excesso -Esgotamento Sanitário R$ 650.000,00) – imagem 1](Lei%202658%202017-%28Suplementa%C3%A7%C3%A3o%20por%20Excesso%20-Esgotamento%20Sanit%C3%A1rio%20R%24%20650.000%2C00%29%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3360 2022-Proj. 42 2022 - Cessão de Us
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3360 2022-Proj. 42 2022 - Cessão de Uso Imóvel-Clube União do Lago - imagens"
 ---
 # Lei n. 3360 2022-Proj. 42 2022 - Cessão de Uso Imóvel-Clube União do Lago
 
@@ -156,3 +158,9 @@ Nome:
 *CPF:*
 
 **ANEXO** **I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3360 2022-Proj. 42 2022 - Cessão de Uso Imóvel-Clube União do Lago - imagens/`:
+
+![Lei n. 3360 2022-Proj. 42 2022 - Cessão de Uso Imóvel-Clube União do Lago – imagem 1](Lei%20n.%203360%202022-Proj.%2042%202022%20-%20Cess%C3%A3o%20de%20Uso%20Im%C3%B3vel-Clube%20Uni%C3%A3o%20do%20Lago%20-%20imagens/imagem-01.jpg)

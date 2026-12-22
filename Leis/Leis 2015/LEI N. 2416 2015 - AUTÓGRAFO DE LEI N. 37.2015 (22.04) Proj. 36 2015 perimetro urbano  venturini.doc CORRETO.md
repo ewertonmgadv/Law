@@ -8,6 +8,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2015/LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO - imagens"
 ---
 # LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO
 
@@ -44,3 +46,11 @@ Lucas do Rio Verde – MT, 29 de abril de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO - imagens/`:
+
+![LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO – imagem 1](LEI%20N.%202416%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2037.2015%20%2822.04%29%20Proj.%2036%202015%20perimetro%20urbano%20%20venturini.doc%20CORRETO%20-%20imagens/imagem-01.jpg)
+![LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO – imagem 2](LEI%20N.%202416%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2037.2015%20%2822.04%29%20Proj.%2036%202015%20perimetro%20urbano%20%20venturini.doc%20CORRETO%20-%20imagens/imagem-02.jpg)
+![LEI N. 2416 2015 - AUTÓGRAFO DE LEI N. 37.2015 (22.04) Proj. 36 2015 perimetro urbano  venturini.doc CORRETO – imagem 3](LEI%20N.%202416%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2037.2015%20%2822.04%29%20Proj.%2036%202015%20perimetro%20urbano%20%20venturini.doc%20CORRETO%20-%20imagens/imagem-03.jpg)

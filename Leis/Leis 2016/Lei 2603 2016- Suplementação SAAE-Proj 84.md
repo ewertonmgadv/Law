@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2603 2016- Suplementação SAAE-Proj 84.do
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2603 2016- Suplementação SAAE-Proj 84 - imagens"
 ---
 # Lei 2603 2016- Suplementação SAAE-Proj 84
 
@@ -91,3 +93,9 @@ Lucas do Rio Verde-MT, 08 de dezembro de 2016.
 **ANEXO IV – CÁLCULO PREVISÃO DE EXCESSO DE ARRECADAÇÃO**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2603 2016- Suplementação SAAE-Proj 84 - imagens/`:
+
+![Lei 2603 2016- Suplementação SAAE-Proj 84 – imagem 1](Lei%202603%202016-%20Suplementa%C3%A7%C3%A3o%20SAAE-Proj%2084%20-%20imagens/imagem-01.jpg)

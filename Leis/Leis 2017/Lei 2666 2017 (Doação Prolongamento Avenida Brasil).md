@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2666 2017 (Doação Prolongamento Avenida 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2017/Lei 2666 2017 (Doação Prolongamento Avenida Brasil) - imagens"
 ---
 # Lei 2666 2017 (Doação Prolongamento Avenida Brasil)
 
@@ -35,3 +37,10 @@ Lucas do Rio Verde, 11 de julho de 2017.
 ## Prefeito Municipal
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2666 2017 (Doação Prolongamento Avenida Brasil) - imagens/`:
+
+![Lei 2666 2017 (Doação Prolongamento Avenida Brasil) – imagem 1](Lei%202666%202017%20%28Doa%C3%A7%C3%A3o%20Prolongamento%20Avenida%20Brasil%29%20-%20imagens/imagem-01.jpg)
+![Lei 2666 2017 (Doação Prolongamento Avenida Brasil) – imagem 2](Lei%202666%202017%20%28Doa%C3%A7%C3%A3o%20Prolongamento%20Avenida%20Brasil%29%20-%20imagens/imagem-02.jpg)

@@ -1,0 +1,965 @@
+---
+titulo: "Dec Planta Genérica anterior 2003"
+tipo: "Decreto"
+arquivo_original: "Decretos/Decretos 2005/Dec Planta Genérica anterior 2003.DOC"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec Planta Genérica anterior 2003
+
+# **TABELA I**
+
+# **VALORES UNITÁRIOS DE METRO QUADRADO DO TERRENO**
+
+SETOR – 01
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 01 | 01-03 | 01 a 33 | 10,00 |
+| 01 | 02 | 01 | 5,00 |
+| 01 | 02-A | 01 | 5,00 |
+| 01 | 04 | 01 a 26 | 10,00 |
+| 01 | 05 | 01 a 12 | 10,00 |
+| 01 | 06 | 01 | 10,00 |
+| 01 | 07 | 01a 10 | 10,00 |
+| 01 | 08 | 01 a 12 | 10,00 |
+| 01 | 09 | 01 a 14 | 10,00 |
+| 01 | 10 | 01 a 21 | 10,00 |
+| 01 | 10-A | 01 a 26 | 10,00 |
+| 01 | 11 | 01 a 18 | 10,00 |
+| 01 | 28 | 01 a 18 | 10,00 |
+| 01 | 29 | 01 a 18 | 10,00 |
+| 01 | 30 | 01 a 18 | 10,00 |
+| 01 | 31 | 01 a 18 | 10,00 |
+| 01 | 32 | 01 a 18 | 10,00 |
+| 01 | 33 | 01 | 10,00 |
+
+SETOR – 02
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 02 | 12 | 01 a 19 | 10,00 |
+| 02 | 12 | 20 a 24 | 30,00 |
+| 02 | 12 | 26 a 39 | 60,00 |
+| 02 | 12 | 40 a 53 | 60,00 |
+| 02 | 12 | 55 a 78 | 25,00 |
+| 02 | 13 | 01 a 28 | 75,00 |
+| 02 | 14 | 01 a 18 | 100,00 |
+| 02 | 15 | 01 a 18 | 75,00 |
+| 02 | 16 | 01 a 08 | 75,00 |
+| 02 | 17 | 01 a 18 | 75,00 |
+| 02 | 18 | 01 a 18 | 75,00 |
+| 02 | 34 | 01 a 18 | 25,00 |
+| 02 | 35 | 01 | 25,00 |
+| 02 | 36 | 01 a 18 | 25,00 |
+| 02 | 37 | 01 a 18 | 25,00 |
+| 02 | 38 | 01 a 18 | 25,00 |
+| 02 | 39 | 01 a 18 | 25,00 |
+| 02 | 40 | 01 a 18 | 25,00 |
+| 02 | 41 | 01 a 18 | 25,00 |
+| 02 | 42 | 01 a 18 | 30,00 |
+| 02 | 43 | 01 a 18 | 30,00 |
+| 02 | 44 | 01 a 18 | 30,00 |
+| 02 | 45 | 01 a 12 | 30,00 |
+| 02 | 46 | 01 a 18 | 30,00 |
+| 02 | 47 | 01 a 08 | 30,00 |
+| 02 | 47 | 09 a 10 | 75,00 |
+| 02 | 47 | 11 a 18 | 30,00 |
+| 02 | 48 | 01 a 18 | 30,00 |
+| 02 | 49 | 01 a 08 | 30,00 |
+| 02 | 49 | 09 a 10 | 75,00 |
+| 02 | 49 | 11 a 18 | 30,00 |
+| 02 | 50 | 01 a 18 | 30,00 |
+| 02 | 51 | 01 | 75,00 |
+| 02 | 52 | 01 a 05 | 30 |
+| 02 | 52 | 10 | 75,00 |
+| 02 | 52 | 14 a 18 | 30,00 |
+| 02 | 52-A | 01 | 7,50 |
+| 02 | 53 | 01 a 18 | 100,00 |
+| 02 | 54 | 01 a 08 | 50,00 |
+| 02 | 54 | 09 a 10 | 100,00 |
+| 02 | 54 | 11 a 18 | 30,00 |
+| 02 | 54 | 19 a 23 | 40,00 |
+| 02 | 55 | 01-A a 01-B | 100,00 |
+| 02 | 55 | 02 a 08 | 75,00 |
+| 02 | 55 | 09 a 18 | 100,00 |
+| 02 | 56 | 01 a 09 | 30,00 |
+| 02 | 56 | 10 | 100,00 |
+| 02 | 56 | 11 a 18 | 50,00 |
+| 02 | 56 | 19 a 27 | 40,00 |
+| 02 | 57 | 01 a 10 | 30,00 |
+| 02 | 57 | 11 a 14 | 75,00 |
+| 02 | 57 | 15 a 22 | 30,00 |
+| 02 | 57-A | 01 a 08 | 30,00 |
+| 02 | 57-A | 09 a 10 | 75,00 |
+| 02 | 57-A | 11 a 19 | 30,00 |
+| 02 | 58 | 01 a 18 | 30,00 |
+| 02 | 59 | 01 a 08 | 30,00 |
+| 02 | 59 | 09 a 10 | 75,00 |
+| 02 | 59 | 11 a 18 | 30,00 |
+| 02 | 60 | 01 a 18 | 30,00 |
+| 02 | 61 | 01 a 08 | 30,00 |
+| 02 | 61 | 09 a 10 | 75,00 |
+| 02 | 61 | 11 a 18 | 30,00 |
+| 02 | 62 | 01 a 18 | 30,00 |
+| 02 | 63 | 01 a 08 | 30,00 |
+| 02 | 63 | 09 a 10 | 75,00 |
+| 02 | 63 | 11 a 18 | 30,00 |
+| 02 | 64 | 01 a 18 | 30,00 |
+| 02 | 65 | 01 a 08 | 30,00 |
+| 02 | 65 | 09 a 10 | 75,00 |
+| 02 | 65 | 11 a 18 | 30,00 |
+| 02 | 66 | 01 a 18 | 30,00 |
+| 02 | 67 | 01 a 03 | 75,00 |
+| 02 | 67 | 04 a 08 | 50,00 |
+| 02 | 67 | 09 a 10 | 75,00 |
+| 02 | 67 | 11 a 18 | 30,00 |
+| 02 | 68 | 01 a 18 | 30,00 |
+| 02 | 70 | 01-A | 10,00 |
+| 02 | 70 | 01 a 08 | 50,00 |
+| 02 | 70 | 09 | 75,00 |
+| 02 | 70 | 10 a 18 | 30,00 |
+
+SETOR – 03
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 03 | 19 | 01 a 03 | 75,00 |
+| 03 | 19 | 04 a 19 | 37,50 |
+| 03 | 19 | 20 a 36 | 37,50 |
+| 03 | 19 | 37 a 38 | 75,00 |
+| 03 | 20 | 01 a 18 | 25,00 |
+| 03 | 21 | 01 a 18 | 25,00 |
+| 03 | 22 | 01 a 18 | 25,00 |
+| 03 | 23 | 01 a 18 | 18,75 |
+| 03 | 24 | 01 a 18 | 18,75 |
+| 03 | 25 | 01 a 18 | 18,75 |
+| 03 | 26 | 01 a 18 | 18,75 |
+| 03 | 27 | 01 a 20 | 12,50 |
+| 03 | 69 | 01 a 9-B | 37,50 |
+| 03 | 69 | 10 | 75,00 |
+| 03 | 69 | 11 a 17 | 50,00 |
+| 03 | 69 | 18 | 75,00 |
+| 03 | 71 | 01 a 18 | 30,00 |
+| 03 | 72 | 01 a 09 | 30,00 |
+| 03 | 72 | 10 | 75,00 |
+| 03 | 72 | 11 a 18 | 50,00 |
+| 03 | 73 | 01 a 18 | 30,00 |
+| 03 | 74 | 01 a 18 | 30,00 |
+| 03 | 75 | 01 a 18 | 20,00 |
+| 03 | 76 | 01 a 18 | 30,00 |
+| 03 | 77 | 01 a 18 | 20,00 |
+| 03 | 78 | 01 a 18 | 20,00 |
+| 03 | 79 | 01 a 18 | 20,00 |
+| 03 | 80 | 01 a 18 | 20,00 |
+| 03 | 81 | 01 a 18 | 20,00 |
+| 03 | 82 | 01 a 18 | 20,00 |
+| 03 | 83 | 01 a 18 | 20,00 |
+| 03 | 84 | 01 a 18 | 20,00 |
+| 03 | 85 | 01 | 15,00 |
+| 03 | 86 | 01 a 18 | 20,00 |
+| 03 | 87 | 01 a 18 | 15,00 |
+| 03 | 88 | 01 a 18 | 15,00 |
+| 03 | 89 | 01 | 15,00 |
+| 03 | 90 | 01 a 18 | 15,00 |
+| 03 | 91 | 01 | 15,00 |
+| 03 | 92 | 01 a 18 | 15,00 |
+| 03 | 93 | 01 a 18 | 10,00 |
+| 03 | 94 | 01 a 18 | 15,00 |
+| 03 | 95 | 01 a 18 | 10,00 |
+| 03 | 96-A | 01 | 1,00 |
+| 03 | 96 | 01 a 18 | 10,00 |
+| 03 | 97 | 01 a 18 | 10,00 |
+| 03 | 98 | 01 a 18 | 10,00 |
+| 03 | 99 | 01 a 18 | 10,00 |
+| 03 | 100-A | 01 | 1,00 |
+| 03 | 100 | 01 a 18 | 10,00 |
+| 03 | 101 | 01 a 18 | 10,00 |
+| 03 | 102 | 01 a 18 | 10,00 |
+| 03 | 103 | 01 a 18 | 10,00 |
+| 03 | 104 | 01 | 1,00 |
+| 03 | 105 | 01 a 18 | 10,00 |
+| 03 | 106 | 01 a 18 | 10,00 |
+
+SETOR – 04
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² r$ |
+| 04 | 01 | 01 a 18 | 10,00 |
+| 04 | 02 | 01 a 18 | 10,00 |
+| 04 | 03 | 01 a 18 | 10,00 |
+| 04 | 04 | 01 a 18 | 10,00 |
+| 04 | 05 | 01 a 18 | 10,00 |
+| 04 | 06 | 01 a 18 | 20,00 |
+| 04 | 07 | 01 a 18 | 20,00 |
+| 04 | 08 | 01 a 09 | 62,50 |
+| 04 | 08 | 10 a 18 | 20,00 |
+| 04 | 17 | 01 | 10,00 |
+| 04 | 18 | 01 | 10,00 |
+| 04 | 19 | 01 a 10 | 10,00 |
+| 04 | 20 | 01 a 08 | 10,00 |
+| 04 | 21 | 01 | 20,00 |
+| 04 | 22 | 01 a 15 | 20,00 |
+| 04 | 22-A | 01 a 05 | 20,00 |
+| 04 | 22-A | 06 a 08 | 62,50 |
+| 04 | 29 | 01 a 18 | 10,00 |
+| 04 | 30 | 01 a 18 | 10,00 |
+| 04 | 31 | 01 a 18 | 10,00 |
+| 04 | 32 | 01 a 18 | 10,00 |
+| 04 | 33 | 01 a 18 | 10,00 |
+| 04 | 34 | 01 a 18 | 20,00 |
+| 04 | 35 | 01 a 18 | 20,00 |
+| 04 | 36 | 01 a 09 | 62,50 |
+| 04 | 36 | 10 a 18 | 20,00 |
+| 04 | 45 | 01 a 20 | 10,00 |
+| 04 | 46 | 01 a 20 | 10,00 |
+| 04 | 47 | 01 a 20 | 10,00 |
+| 04 | 48 | 01 a 20 | 10,00 |
+| 04 | 49 | 01 a 20 | 10,00 |
+| 04 | 50 | 01 a 20 | 20,00 |
+| 04 | 51 | 01 a 20 | 20,00 |
+| 04 | 52 | 01 a 10 | 62,50 |
+| 04 | 52 | 10 a 20 | 20,00 |
+| 04 | 139 | 01 a 15 | 50,00 |
+| 04 | 139-A | 01 | 20,00 |
+
+SETOR – 05
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 05 | 09 | 01 a 09 | 15,00 |
+| 05 | 09 | 10 a 18 | 62,50 |
+| 05 | 10 | 01 a 18 | 15,00 |
+| 05 | 11 | 01 a 18 | 15,00 |
+| 05 | 12 | 01 a 18 | 15,00 |
+| 05 | 13 | 01 a 18 | 15,00 |
+| 05 | 14 | 01 a 18 | 15,00 |
+| 05 | 15 | 01 a 18 | 15,00 |
+| 05 | 16 | 01 a 09 | 35,00 |
+| 05 | 16 | 10 a 18 | 15,00 |
+| 05 | 23 | 01 a 06 | 15,00 |
+| 05 | 23 | 07 a 10-B | 62,50 |
+| 05 | 23 | 11 a 13 | 15,00 |
+| 05 | 24 | 01 | 15,00 |
+| 05 | 25 | 01 a 18 | 15,00 |
+| 05 | 26 | 01 a 08 | 15,00 |
+| 05 | 27 | 01 a 08-B | 15,00 |
+| 05 | 28 | 01 a 04 | 35,00 |
+| 05 | 28 | 01 a 08-B | 15,00 |
+| 05 | 37 | 01 a 09 | 15,00 |
+| 05 | 37 | 10 a 18 | 62,50 |
+| 05 | 38 | 01 a 18 | 15,00 |
+| 05 | 39 | 01 a 18 | 15,00 |
+| 05 | 40 | 01 a 18 | 15,00 |
+| 05 | 41 | 01 a 18 | 15,00 |
+| 05 | 42 | 01 a 18 | 15,00 |
+| 05 | 43 | 01 a 18 | 15,00 |
+| 05 | 44 | 01 a 09 | 35,00 |
+| 05 | 44 | 10 a 18 | 15,00 |
+| 05 | 53 | 01 a 10 | 15,00 |
+| 05 | 53 | 11 a 20 | 62,50 |
+| 05 | 54 | 01 a 20 | 15,00 |
+| 05 | 55 | 01 a 20 | 15,00 |
+| 05 | 56 | 01 a 20 | 15,00 |
+| 05 | 57 | 01 a 20 | 15,00 |
+| 05 | 58 | 01 a 20 | 15,00 |
+| 05 | 59 | 01 a 20 | 15,00 |
+| 05 | 60 | 01 a 10 | 35,00 |
+| 05 | 60 | 11 a 20 | 15,00 |
+| 05 | 140 | 01-A a 12 | 50,00 |
+| 05 | 140 | 01-B a 01-C | 15,00 |
+| 05 | 141 | 1 | 15,00 |
+| 05 | 142 | 01 | 15,00 |
+| 05 | 143 | 01 | 15,00 |
+| 05 | 144 | 01 | 15,00 |
+| 05 | 145 | 01 | 15,00 |
+| 05 | 146 | 01 | 15,00 |
+| 05 | 147 | 01 | 15,00 |
+
+SETOR – 06
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 06 | 61 | 01 a 18 | 6,25 |
+| 06 | 62 | 01 a 18 | 6,25 |
+| 06 | 63-A | 01 a 12 | 6,25 |
+| 06 | 63-B | 01 a 12 | 6,25 |
+| 06 | 63-C | 01 a 12 | 6,25 |
+| 06 | 64-A | 01 a 12 | 6,25 |
+| 06 | 64-B | 01 a 12 | 6,25 |
+| 06 | 64-C | 01 a 12 | 6,25 |
+| 06 | 65 | 01 a 24 | 6,25 |
+| 06 | 66 | 01 a 08 | 6,25 |
+| 06 | 66 | 09 a 13 | 20,00 |
+| 06 | 66 | 14 a 24 | 6,25 |
+| 06 | 67 | 01 | 20,00 |
+| 06 | 78 | 01 a 18 | 6,25 |
+| 06 | 79 | 01 a 35 | 6,25 |
+| 06 | 80-A | 01 a 12 | 6,25 |
+| 06 | 80-B | 01 a 12 | 6,25 |
+| 06 | 80-C | 01 a 12 | 6,25 |
+| 06 | 81-A | 01 a 12 | 6,25 |
+| 06 | 81-B | 01 a 12 | 6,25 |
+| 06 | 81-C | 01 a 12 | 6,25 |
+| 06 | 82 | 01 a 24 | 6,25 |
+| 06 | 83 | 01 a 24 | 6,25 |
+| 06 | 84 | 01 | 6,25 |
+| 06 | 94 | 01 a 08 | 6,25 |
+| 06 | 95 | 01 | 6,25 |
+| 06 | 96 | 01 a 08 | 6,25 |
+| 06 | 97 | 01 | 6,25 |
+| 06 | 98 | 01 | 6,25 |
+| 06 | 99 | 01 | 6,25 |
+| 06 | 100 | 01 | 6,25 |
+| 06 | 101 | 01 | 6,25 |
+| 06 | 110 | 01 a 18 | 6,25 |
+| 06 | 111 | 01 a 18 | 6,25 |
+| 06 | 112 | 01 a 24 | 6,25 |
+| 06 | 113 | 01 a 24 | 6,25 |
+| 06 | 114 | 01 a 24 | 6,25 |
+| 06 | 115 | 01 a 24 | 6,25 |
+| 06 | 116-A | 01 a 12 | 6,25 |
+| 06 | 116-B | 01 a 12 | 6,25 |
+| 06 | 116-C | 01 a 12 | 6,25 |
+| 06 | 117 | 01 a 09 | 25,00 |
+| 06 | 117 | 10 a 24 | 6,25 |
+| 06 | 125 | 01 a 18 | 6,25 |
+| 06 | 126 | 01 a 18 | 6,25 |
+| 06 | 127-A | 01 a 12 | 6,25 |
+| 06 | 127-B | 01 a 12 | 6,25 |
+| 06 | 127-C | 01 a 12 | 6,25 |
+| 06 | 128-A | 01 a 12 | 6,25 |
+| 06 | 128-B | 01 a 12 | 6,25 |
+| 06 | 128-C | 01 a 12 | 6,25 |
+| 06 | 129-A | 01 a 12 | 6,25 |
+| 06 | 129-B | 01 a 12 | 6,25 |
+| 06 | 129-C | 01 a 12 | 6,25 |
+| 06 | 130-A | 01 a 12 | 6,25 |
+| 06 | 130-B | 01 a 12 | 6,25 |
+| 06 | 130-C | 01 a 12 | 6,25 |
+| 06 | 131-A | 01 a 12 | 6,25 |
+| 06 | 131-B | 01 a 12 | 6,25 |
+| 06 | 131-C | 01 a 12 | 6,25 |
+| 06 | 132 | 01 a 09 | 25,00 |
+| 06 | 132 | 10 a 24 | 6,25 |
+| 06 | 149 | 01 a 12 | 10,00 |
+| 06 | 150 | 01 a 12 | 10,00 |
+| 06 | 151 | 01 a 12 | 10,00 |
+| 06 | 152 | 01 a 12 | 10,00 |
+| 06 | 153 | 01 a 12 | 10,00 |
+| 06 | 154 | 01 a 12 | 10,00 |
+| 06 | 155 | 01 a 12 | 10,00 |
+| 06 | 156 | 01 a 12 | 10,00 |
+| 06 | 164 | 01 a 12 | 10,00 |
+| 06 | 165 | 01 a 12 | 10,00 |
+| 06 | 166 | 01 a 12 | 10,00 |
+| 06 | 167 | 01 a 12 | 10,00 |
+| 06 | 168 | 01 a 12 | 10,00 |
+| 06 | 169 | 01 a 12 | 10,00 |
+| 06 | 170 | 01 a 12 | 10,00 |
+| 06 | 171 | 01 a 12 | 10,00 |
+
+SETOR – 07
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 07 | 71 | 01 | 20,00 |
+| 07 | 72 | 01 a 18 | 20,00 |
+| 07 | 73 | 01 a 06 | 15,00 |
+| 07 | 73 | 07 a 10 | 20,00 |
+| 07 | 73 | 11 a 18 | 15,00 |
+| 07 | 74 | 01 a 06 | 15,00 |
+| 07 | 74 | 07 a 10 | 20,00 |
+| 07 | 74 | 11 a 18 | 15,00 |
+| 07 | 75 | 01 a 06 | 15,00 |
+| 07 | 75 | 07 a 10 | 20,00 |
+| 07 | 75 | 11 a 18 | 15,00 |
+| 07 | 76 | 01 a 06 | 15,00 |
+| 07 | 76 | 07 a 10 | 20,00 |
+| 07 | 76 | 11 a 18 | 15,00 |
+| 07 | 77 | 01 a 10 | 20,00 |
+| 07 | 77 | 11 a 18 | 15,00 |
+| 07 | 87 | 01 | 20,00 |
+| 07 | 88 | 01 a 24 | 20,00 |
+| 07 | 89 | 01 a 24 | 15,00 |
+| 07 | 90 | 01 a 24 | 15,00 |
+| 07 | 91 | 01 a 24 | 15,00 |
+| 07 | 92 | 01 a 24 | 15,00 |
+| 07 | 93 | 01 a 09 | 20,00 |
+| 07 | 93 | 10 a 24 | 15,00 |
+| 07 | 104 | 01 | 20,00 |
+| 07 | 105 | 01 | 15,00 |
+| 07 | 106 | 01 | 15,00 |
+| 07 | 107 | 01 | 15,00 |
+| 07 | 108 | 01 | 15,00 |
+| 07 | 109 | 01 | 15,00 |
+| 07 | 118 | 01 a 12 | 10,00 |
+| 07 | 118 | 13 a 21 | 25,00 |
+| 07 | 118 | 22 a 24 | 10,00 |
+| 07 | 119 | 01 a 24 | 10,00 |
+| 07 | 120 | 01 a 24 | 10,00 |
+| 07 | 121 | 01 a 24 | 10,00 |
+| 07 | 122 | 01 a 24 | 10,00 |
+| 07 | 123 | 01 a 24 | 10,00 |
+| 07 | 124 | 01 | 10,00 |
+| 07 | 124-A | 01 a 16 | 10,00 |
+| 07 | 124-B | 01 a 16 | 10,00 |
+| 07 | 124-C | 01 a 16 | 10,00 |
+| 07 | 133 | 01 a 12 | 10,00 |
+| 07 | 133 | 13 a 21 | 25,00 |
+| 07 | 133 | 22 a 24 | 10,00 |
+| 07 | 134-A | 01 a 12 | 10,00 |
+| 07 | 134-B | 01 a 12 | 10,00 |
+| 07 | 134-C | 01 a 12 | 10,00 |
+| 07 | 135-A | 01 a 12 | 10,00 |
+| 07 | 135-B | 01 a 12 | 10,00 |
+| 07 | 135-C | 01 a 12 | 10,00 |
+| 07 | 136-A | 01 a 12 | 10,00 |
+| 07 | 136-B | 01 a 12 | 10,00 |
+| 07 | 136-C | 01 a 12 | 10,00 |
+| 07 | 137-A | 01 a 12 | 10,00 |
+| 07 | 137-B | 01 a 12 | 10,00 |
+| 07 | 137-C | 01 a 12 | 10,00 |
+| 07 | 138-A | 01 a 12 | 10,00 |
+| 07 | 138-B | 01 a 12 | 10,00 |
+| 07 | 138-C | 01 a 12 | 10,00 |
+| 07 | 157 | 01 | 10,00 |
+| 07 | 158 | 01 a 16 | 10,00 |
+| 07 | 159 | 01 a 16 | 10,00 |
+| 07 | 160 | 01 a 16 | 10,00 |
+| 07 | 161 | 01 a 16 | 10,00 |
+| 07 | 162 | 01 a 16 | 10,00 |
+| 07 | 163 | 01 a 16 | 5,00 |
+| 07 | 163-A | 01 a 16 | 5,00 |
+| 07 | 163-B | 01 a 16 | 5,00 |
+| 07 | 172 | 01 a 20 | 5,00 |
+| 07 | 173 | 01 a 14 | 5,00 |
+| 07 | 174 | 01 a 14 | 5,00 |
+| 07 | 175 | 01 a 14 | 5,00 |
+| 07 | 176 | 01 a 14 | 5,00 |
+| 07 | 177 | 01 a 14 | 5,00 |
+| 07 | 178 | 01 a 14 | 5,00 |
+| 07 | 179 | 01 a 14 | 5,00 |
+| 07 | 180 | 01 a 14 | 5,00 |
+| 07 | 181 | 01 a 14 | 5,00 |
+| 07 | 182 | 01 a 14 | 5,00 |
+| 07 | 183 | 01 a 14 | 5,00 |
+| 07 | 184 | 01 a 14 | 5,00 |
+| 07 | 185 | 01 a 14 | 5,00 |
+
+SETOR – 08
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 08 | 01 | 01 a 04 | 5,00 |
+| 08 | 01 | 05 a 08 | 20,00 |
+| 08 | 02 | 01 a 08 | 5,00 |
+| 08 | 03 | 01 a 09 | 5,00 |
+| 08 | 04 | 01 | 20,00 |
+| 08 | 04 | 02 a 21 | 5,00 |
+| 08 | 04 | 22 a 25 | 20,00 |
+| 08 | 05 | 01 a 16 | 5,00 |
+| 08 | 06 | 01 | 20,00 |
+| 08 | 06 | 02 a 21 | 5,00 |
+| 08 | 06 | 22 a 25 | 20,00 |
+| 08 | 07 | 01 a 16 | 5,00 |
+| 08 | 08 | 01 | 15,00 |
+| 08 | 08 | 02 a 21 | 5,00 |
+| 08 | 08 | 22 a 25 | 15,00 |
+| 08 | 09 | 01 a 16 | 5,00 |
+| 08 | 10 | 01 a 05 | 5,00 |
+| 08 | 10 | 06 a 10 | 15,00 |
+| 08 | 11 | 01 | 5,00 |
+| 08 | 12 | 01 a 16 | 5,00 |
+| 08 | 13 | 01 | 15,00 |
+| 08 | 13 | 02 a 09 | 5,00 |
+| 08 | 13 | 10 | 15,00 |
+| 08 | 14 | 01 a 14 | 5,00 |
+| 08 | 15 | 01 | 15,00 |
+| 08 | 15 | 02 a 09 | 5,00 |
+| 08 | 15 | 10 | 15,00 |
+| 08 | 16 | 01 a 14 | 5,00 |
+| 08 | 17 | 01 a 14 | 5,00 |
+| 08 | 18 | 01 a 14 | 5,00 |
+| 08 | 19 | 01 a 14 | 5,00 |
+| 08 | 20 | 01 a 14 | 5,00 |
+
+SETOR – 09
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 09 | 01 | 01 a 04 | 20,00 |
+| 09 | 01 | 05 a 08 | 10,00 |
+| 09 | 02 | 01 a 10 | 5,00 |
+| 09 | 03 | 01 a 04 | 20,00 |
+| 09 | 03 | 05 a 08 | 10,00 |
+| 09 | 04 | 01 a 08 | 5,00 |
+| 09 | 05 | 01 a 04 | 20,00 |
+| 09 | 05 | 05 a 08 | 10,00 |
+| 09 | 06 | 01 a 03 | 5,00 |
+
+SETOR – 10
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 10 | 01 | 01 a 15 | 10,00 |
+| 10 | 02 | 01 a 08 | 10,00 |
+| 10 | 03 | 01 a 28 | 10,00 |
+| 10 | 03 | 29 a 36 | 20,00 |
+| 10 | 04 | 01 a 18 | 10,00 |
+| 10 | 05 | 01 a 18 | 10,00 |
+| 10 | 06 | 01 a 45 | 10,00 |
+| 10 | 07 | 01 a 30 | 10,00 |
+| 10 | 08 | 01 a 28 | 10,00 |
+| 10 | 09 | 01 a 13 | 10,00 |
+| 10 | 10 | 01 a 24 | 10,00 |
+| 10 | 11 | 01 a 09 | 10,00 |
+| 10 | 12 | 01 a 10 | 10,00 |
+| 10 | 13 | 01 a 10 | 10,00 |
+| 10 | 14 | 01 a 04 | 10,00 |
+| 10 | 15 | 01 a 13 | 10,00 |
+| 10 | 16 | 01 a 20 | 10,00 |
+| 10 | 17 | 01 a 20 | 10,00 |
+| 10 | 18 | 01 a 20 | 10,00 |
+| 10 | 19 | 01 | 10,00 |
+| 10 | 20 | 01 a 21 | 10,00 |
+| 10 | 21 | 01 a 25 | 10,00 |
+| 10 | 22 | 01 a 26 | 10,00 |
+| 10 | 23 | 01 a 18 | 10,00 |
+| 10 | 24 | 01 a 14 | 10,00 |
+| 10 | 25 | 01 a 20 | 10,00 |
+| 10 | 26 | 01 a 12 | 10,00 |
+| 10 | 27 | 01 a 17 | 10,00 |
+| 10 | 28 | 01 a 20 | 10,00 |
+| 10 | 29 | 01 a 20 | 10,00 |
+| 10 | 30 | 01 a 22 | 10,00 |
+| 10 | 31 | 01 | 10,00 |
+| 10 | 32 | 01 a 25 | 10,00 |
+| 10 | 33 | 01 a 25 | 10,00 |
+| 10 | 34 | 01 a 26 | 10,00 |
+| 10 | 35 | 01 a 18 | 10,00 |
+| 10 | 36 | 01 a 14 | 10,00 |
+| 10 | 37 | 01 a 20 | 10,00 |
+| 10 | 38 | 01 a 30 | 10,00 |
+| 10 | 39 | 01 a 10 | 5,00 |
+| 10 | 40 | 01 a 10 | 5,00 |
+| 10 | 41 | 01 a 10 | 5,00 |
+| 10 | 42 | 01 a 11 | 5,00 |
+| 10 | 43 | 01 | 5,00 |
+| 10 | 44 | 01 a 10 | 5,00 |
+| 10 | 45 | 01 a 12 | 5,00 |
+| 10 | 46 | 01 a 13 | 5,00 |
+| 10 | 47 | 01 a 09 | 5,00 |
+| 10 | 48 | 01 a 07 | 5,00 |
+| 10 | 49 | 01 a 10 | 5,00 |
+| 10 | 50 | 01 a 06 | 5,00 |
+| 10 | 999 | 01 | 20,00 |
+| 10 | 999 | 02 | 15,00 |
+| 10 | 999 | 03 | 15,00 |
+| 10 | 999 | 04 | 20,00 |
+| 10 | 999 | 05 | 20,00 |
+| 10 | 999 | 06 | 20,00 |
+| 10 | 999 | 07 | 15,00 |
+| 10 | 999 | 08 | 20,00 |
+| 10 | 999 | 09 | 20,00 |
+| 10 | 999 | 10 | 15,00 |
+| 10 | 999 | 11 | 15,00 |
+| 10 | 999 | 12 | 15,00 |
+| 10 | 999 | 13 | 15,00 |
+| 10 | 999 | 14 | 15,00 |
+| 10 | 999 | 15 | 15,00 |
+| 10 | 999 | 16 | 10,00 |
+| 10 | 999 | 17 | 10,00 |
+| 10 | 999 | 18 | 10,00 |
+| 10 | 999 | 19 | 10,00 |
+| 10 | 999 | 08-A | 10,00 |
+| 10 | 999 | 08-B | 10,00 |
+
+SETOR – 11
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 11 | 999 | 57 a 86 | 0,20 |
+| 11 | 999 | 87 | 4,00 |
+| 11 | 999 | 88-01 | 5,00 |
+
+SETOR – 12
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 12 | 999 | 01 a 09 | 0,30 |
+| 12 | 999 | 10 a 13 | 0,70 |
+| 12 | 999 | 14 a 16 e 18 | 2,00 |
+| 12 | 999 | 19 a 20 | 10,00 |
+| 12 | 999 | 21 a 26 | 0,30 |
+| 12 | 999 | 27 a 29 | 0,70 |
+| 12 | 999 | 30 a 33 | 2,00 |
+| 12 | 999 | 34 | 10,00 |
+| 12 | 999 | 35 a 45 | 0,30 |
+| 12 | 999 | 47 a 54 | 0,70 |
+| 12 | 999 | 17-B a 17-F | 6,00 |
+
+SETOR – 14
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| SETOR | QUADRA | LOTE | VALOR m² R$ |
+| 14 | 07 a 29 | TODOS | 2,50 |
+
+**TABELA II**
+
+**CARACTERÍSTICA E PADRÃO DE CONSTRUÇÃO**
+
+# CARACTERIZAÇÃO 1
+
+**RESIDENCIAL HORIZONTAL**
+
+Residência térreas e assobradadas, com ou sem subsolo
+
+**PADRÃO “A”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 80 m2 – UM PAVIMENTO**:
+
+Arquitetura modesta; vãos e aberturas pequenos; esquadrias pequenas e simples de ferro ou madeira.
+
+- Estrutura de alvenaria simples, ou madeira.
+
+- Acabamento externo: sem revestimento ou com revestimento rústico; pintura a cal.
+
+- Acabamento interno: paredes rebocadas; pisos de cimento ou de cacos cerâmicos; forro simples ou ausente; pintura a cal.
+
+- Dependência: máximo de dois dormitórios.
+
+- Instalações elétricas e hidráulicas: mínimas.
+
+- Cobertura geralmente em fibro-cimento.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “B”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 120 m2 – UM OU DOIS PAVIMENTOS**:
+
+- Arquitetura modesta; vãos e aberturas pequenos; esquadrias pequenas e simples de ferro ou madeira.
+
+- Estrutura de alvenaria ou de concreto armado revestido.
+
+- Acabamento externo: paredes rebocadas; pintura óleo, látex ou acrílica, .
+
+- Acabamento interno; paredes rebocadas, geralmente azulejos até meia altura; pisos de cerâmica ou tacos; forro de laje; pintura óleo, látex ou acrílica.
+
+- Dependência: máximo de três dormitórios; banheiro interno com até três peças, eventualmente um WC externo; abrigo externo para tanque; eventualmente abrigo para carro ou despejo externo.
+
+- Instalações elétricas e hidráulicas: simples e reduzidas.
+
+- Cobertura de fibrocimento ou telha de barro.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “C”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 300 m2 – UM OU DOIS PAVIMENTOS:**
+
+- Arquitetura simples; vãos médios (3 a 6 m); esquadrias comuns de ferro, madeira ou alumínio.
+
+- Estrutura de alvenaria ou concreto armado revestido.
+
+- Acabamento externo: paredes rebocadas ou revestidas com pastilhas, litocerâmicas ou pedras brutas; pintura à óleo, látex ou acrílica.
+
+- Acabamento interno: paredes rebocadas, massa corrida, azulejos simples; pisos cerâmicos, tacos ou carpete; forro de laje; armários embutidos; pintura à óleo, látex ou acrílica.
+
+- Dependências: até dois banheiros internos, eventualmente um WC externo; área de serviço com quarto de empregada; abrigo para carro.
+
+- Instalações elétricas e hidráulicas: compatíveis com o tamanho da edificação.
+
+- Cobertura com telha de barro.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “D”**
+
+**ÁREA BRUTA, NORMALMENTE, ACIMA DE 300 m2,**
+
+**UM OU MAIS PAVIMENTOS:**
+
+- Arquitetura: preocupação com estilo e forma; vãos grandes; esquadrias de madeira, ferro, alumínio ou alumínio anodizado, de forma, acabamento ou dimensões especiais.
+
+- Estrutura de alvenaria, concreto armado revestido ou aparente.
+
+- Acabamento externo: revestimento condicionado geralmente pela arquitetura, com emprego comum de: massa fina, pedras, cerâmicas, revestimentos que dispensam pintura; pintura à óleo, látex, acrílica, resinas ou similar.
+
+- Acabamento interno: massa corrida, azulejos decorados, lambris de madeira; pisos cerâmicos, de pedras polidas, tábuas corridas, carpete; forro de laje ou madeira nobre; armários embutidos; pintura à óleo, látex, acrílica ou similar.
+
+- Dependências: três ou mais banheiros com louças e metais de boa qualidade; até quatro das seguintes dependências: escritório, sala de TV ou som, biblioteca, área de serviço, abrigo para dois ou mais carros, salão de jogos, jardim de inverno.
+
+Dependências acessórias: até três das seguintes: jardins amplos, piscina, vestiário, sauna, quadra esportiva.
+
+1. instalações elétricas e hidráulicas: compatíveis com o tamanho da edificação.
+2. Cobertura telhas de barro especiais ou telhas especiais.
+
+**CARACTERIZAÇÃO 2**
+
+**RESIDENCIAL VERTICAL**
+
+**Prédios de apartamentos**
+
+**PADRÃO “A”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 60 m2**
+
+**EM GERAL, ATÉ QUATRO PAVIMENTOS:**
+
+- Arquitetura modesta; vãos e aberturas pequenos; esquadrias pequenas e simples de ferro ou madeira.
+
+- Estrutura de alvenaria auto-portante ou concreto armado.
+
+- Acabamento externo: sem revestimento ou com revestimento simples, pintura a cal ou especial substituindo o revestimento.
+
+- Acabamento interno: revestimento rústico; piso cimentado ou de cacos cerâmicos; pintura a cal ou similar e forro inexistente ou de madeira.
+
+- Dependências: ausência de quarto para empregada: ausência de garagem
+
+- Instalações elétricas e hidráulicas: mínimas; aparentes.
+
+- Cobertura com telha de barro.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “B”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 85 m2**
+
+**TRÊS OU MAIS PAVIMENTOS:**
+
+- Arquitetura modesta; vãos e aberturas pequenos; esquadrias pequenas e simples de ferro ou madeira.
+
+1. Estrutura de alvenaria auto-portante ou de concreto armado;
+2. Acabamento externo: paredes rebocadas; pintura á óleo, látex ou acrílica.
+
+- Acabamento interno: paredes rebocadas, azuleijos até meia altura; pisos de cerâmica ou tacos; forro laje, gesso ou pvc;
+
+- Dependências: até dois dormitórios; um banheiro e eventualmente WC, eventual existência de vagas de uso comum para estacionamento junto a pilotis.
+
+- Instalações elétricas e hidráulicas: simples e reduzidas.
+
+- Cobertura com telha de barro.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “C”**
+
+**ÁREA BRUTA, NORMALMENTE, ATÉ 200 m2**
+
+**TRES OU MAIS PAVIMENTOS:**
+
+- Arquitetura simples; vãos e aberturas médios; esquadrias de ferro, madeira ou alumínio.
+
+**-** Estrutura de concreto armado, revestido ou aparente.
+
+**-** Acabamento externo: paredes rebocadas, revestidas com pastilhas; pintura óleo, acrílica ou similar.
+
+- Acabamento interno: paredes rebocadas, massa corrida, azulejos simples ou decorados; pisos cerâmicos, granilite ou similares, tacos carpete; armários embutidos; pintura à óleo, látex ou acrílica, forro de laje ou gesso.
+
+**-** Dependências: até três dormitórios; até dois banheiros e eventualmente WC; geralmente com quarto de empregada; até uma vaga de garagem por apartamento.
+
+1. Dependências acessórias de uso comum: salão de festas, salão de jogos, jardins, “playground”.
+2. Instalações elétricas e hidráulicas: compatíveis com o tamanho da edificação.
+3. Cobertura especial ou com telhas de concreto.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “D”**
+
+**ÁREA BRUTA, NORMALMENTE, ACIMA DE 200 m2**
+
+**EM GERAL, CINCO OU MAIS PAVIMENTOS:**
+
+- Arquitetura: preocupação com estilo e forma; normalmente com sacada; eventualmente apartamentos duplex ou diferenciados de cobertura; esquadrias de ferro, madeira, alumínio ou alumínio anodizado.
+
+- Estrutura de concreto armado, revestido ou aparente.
+
+- Acabamento externo: paredes rebocadas, relevos ou revestimentos que dispensam pintura; pintura óleo, acrílica, resinas ou similares.
+
+- Acabamento interno: fino, com massa corrida, papel de parede, lambris de madeira, azulejos decorados; pisos cerâmicos ou de pedras polidas, tábuas corridas, carpete; armários embutidos; pintura à óleo, látex, resinas ou similar.
+
+- Dependências: três ou mais dormitórios; três ou mais banheiros, com louças e metais de alta qualidade, incluindo normalmente suíte, eventualmente com “closet”, lavabo; dependências para até dois empregados; até três vagas de garagem por apartamento; eventualmente com adega.
+
+- Dependências acessórias de uso comum: até quatro das seguintes: salão de festas, salão de jogos, jardins, “ play-ground”!, piscina, sauna, quadra esportiva, sistema de segurança.
+
+1. Elevadores: existência condicionada, em geral, pelo número de pavimentos.
+
+- Instalações elétricas e hidráulicas: completas compatíveis com tamanho da edificação.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**CARACTERIZAÇÃO 3**
+
+**Comercial**
+
+**Imóveis comerciais, industriais, de serviços ou mistos, com um ou mais pavimentos, com ou sem subsolo**
+
+**PADRÃO “A”**
+
+1. Arquitetura: vãos e aberturas pequenos; caixilho simples de ferro ou madeira; vidros comuns.
+2. Estrutura de alvenaria simples ou madeira.
+3. Acabamento externo: paredes rebocadas; pintura a cal ou látex.
+4. Acabamento interno: paredes rebocadas, barra lisa; piso cimentado ou cerâmico; forro simples ou ausente; pintura a cal ou látex.
+5. Instalações sanitárias: mínimas.
+6. Cobertura normalmente em fibrocimento.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “B”**
+
+1. Arquitetura: vãos médios ( em torno de 8 m ); caixilhos de ferro ou madeira, eventualmente de alumínio; vidros comuns.
+2. Estrutura de concreto armado, revestido.
+3. Acabamento externo: paredes rebocadas, pastilhas, litocerâmicas; pintura a óleo, látex ou acrílica.
+4. Acabamento interno: paredes rebocadas, revestidas com granilite, azulejos até meia altura; pisos cerâmicos, granilite, tacos, borracha; forro de laje, gesso ou PVC; pintura a óleo, látex ou acrílica.
+5. Circulação: corredores de circulação, escadas e/ou rampas estreitos.
+6. Instalações sanitárias: banheiros privativos ou de uso comum, compatíveis com o uso da edificação.
+7. Cobertura de fibrocimento ou telha de barro.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “C”**
+
+1. Arquitetura: preocupação com o estilo; grandes vãos; caixilhos de ferro, alumínio ou madeira; vidros temperados.
+2. Estrutura de concreto armado, revestido ou aparente.
+3. Acabamento externo: revestimentos com pedras rústicas ou polidas, relevos, painéis metálicos, revestimentos que dispensam pintura; pintura óleo, acrílica, resinas ou similar.
+4. Circulação: corredores de circulação, escada e/ou rampas largos; eventualmente com escadas rolantes e/ou elevadores.
+5. Instalações sanitárias banheiros sanitários ou de uso comum; louças e metais de boa qualidade.
+6. Dependências acessórias: existências de garagens ou vagas para estacionamento; eventual existência de plataformas para carga ou descarga.
+7. Instalações especiais: instalações para equipamentos de ar condicionado central, de comunicação interna e de segurança contra roubo; câmaras frigoríficas.
+
+**CARACTERIZAÇÃO 4**
+
+**Barracões, galpões, telheiros, postos de serviço, armazéns, depósitos**
+
+**PADRÃO “A”**
+
+1. Um pavimento.
+2. Pé direito até 4 m.
+3. Vãos até 5 m.
+4. Arquitetura: sem preocupação arquitetônica; fechamento lateral de até 50% em alvenaria de tijolos ou blocos; normalmente sem esquadrias; cobertura com telhas de barro ou de fibrocimento de qualidade inferior.
+5. Estrutura de madeira, eventualmente com pilares de alvenaria ou concreto; cobertura apoiada sobre estrutura simples de madeira.
+6. Revestimentos: acabamento rústico; normalmente com ausência de revestimentos; piso em terra batida ou simples cimentado; sem forro.
+7. Instalações hidráulicas, sanitárias e elétricas: mínimas.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “B”**
+
+1. Um pavimento.
+2. Pé direito até 6m.
+3. Vãos até 10m.
+4. Arquitetura: sem preocupação arquitetônica; fechamento lateral em alvenaria de tijolos ou blocos; esquadrias de madeira ou ferro, simples e reduzidas; coberturas com telhas de barro ou de fibrocimento.
+5. Estrutura de pequeno porte, de alvenaria, eventualmente com pilares e vigas de concreto armado ou aço; cobertura apoiada sobre estrutura de madeira ( tesouras ).
+6. Revestimento: paredes rebocadas; pisos de concreto simples ou cimentados; sem forro; pintura a cal ou látex.
+7. Instalações hidráulicas, sanitárias e elétricas: de qualidade inferior, simples e reduzidas.
+8. Outras dependências: eventualmente com escritório de pequenas dimensões.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “C”**
+
+1. Dois ou mais pavimentos.
+2. Pé direito até 6m.
+3. Vãos até 10m.
+4. Arquitetura: projeto simples; fechamento lateral em alvenaria de tijolos, blocos fibrocimento; esquadrias de madeira ou ferro; normalmente com cobertura de telhas de fibrocimento ou de barro.
+5. Estrutura visível ( elementos estruturais identificáveis ), normalmente de porte médio, de concreto armado ou metálica; estrutura de cobertura constituída por treliças simples de madeira ou metálicas.
+6. Revestimentos: paredes rebocadas; pisos simples ou modulados de concreto, cimentados ou cerâmicos; presença parcial de forro; pintura óleo ou acrílica.
+7. Instalações hidráulicas, sanitárias e elétricas de qualidade média, adequadas às necessidades mínimas; sanitários com poucas peças.
+8. Outras dependências: pequenas divisões para escritórios; eventualmente com refeitório e vestiário.
+9. Instalações gerais: uma das seguintes: casa de força, instalações hidráulicas para combate a incêndio, elevador para carga.
+10. Instalações especiais ( somente para industrias ): até duas das seguintes: reservatório enterrado ou semi-enterrado, reservatório elevado, estrutura para ponte rolante, fundações especiais para maquinas, tubulações para vapor, ar comprimido, gás;instalações frigoríficas.
+
+**CARACTERIZAÇÃO 5**
+
+**Especial**
+
+**Imóveis destinados a Escolas, Teatro e Hospitais, com um ou mais pavimentos, com ou sem subsolo**
+
+**PADRÃO “A”**
+
+1. Um pavimento.
+2. Pé direito até 4 m.
+3. Vãos até 5 m.
+4. Arquitetura: sem preocupação arquitetônica; paredes de tijolos ou blocos aparentes; normalmente sem esquadrias; cobertura com telhas de barro ou de fibrocimento de qualidade inferior.
+5. Estrutura com pilares de alvenaria ou concreto; cobertura apoiada sobre estrutura simples de madeira,
+6. Revestimentos: acabamento rústico; normalmente com ausência de revestimentos; piso em terra batida ou simples cimentado; sem forro.
+7. Sistemas de ventilação simples de teto ou de parede.
+8. Instalações hidráulicas, sanitárias e elétricas: mínimas.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “B”**
+
+1. Um pavimento.
+2. Pé direito até 6m.
+3. Vãos até 10m.
+4. Arquitetura: sem preocupação arquitetônica; fechamento lateral em alvenaria de tijolos ou blocos; esquadrias de madeira ou ferro, simples e reduzidas; coberturas com telhas de barro ou de fibrocimento, eventualmente zinco.
+5. Estrutura de alvenaria, eventualmente com pilares e vigas de concreto armado ou aço; cobertura apoiada sobre estrutura de madeira ( tesouras ).
+6. Revestimento: paredes rebocadas; pisos cimentados; com forro de madeira ou PVC; pintura a óleo, látex ou acrílica.
+7. Sistema de ventilação com ventiladores de teto ou de parede, eventualmente, ar condicionado de parede.
+8. Instalações hidráulicas e elétricas aparentes ou embutidas, simples e adequadas ao tamanho do imóvel.
+9. Outras dependências: eventualmente subdividindo em áreas de dimensões menores sob a mesma cobertura.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**PADRÃO “C”**
+
+1. Dois ou mais pavimentos.
+2. Pé direito até 6m.
+3. Vãos até 10m.
+4. Arquitetura: projeto com traços arquitetônicos, e; fechamento lateral em alvenaria de tijolos ou blocos; esquadrias especiais de vidros temperados ou Alumínio; normalmente com cobertura de telhas de de barro especiais ou Alumínio.
+5. Estrutura de concreto armado ou metálica; estrutura de cobertura constituída por treliças simples de madeira ou metálicas.
+6. Revestimentos: paredes rebocadas; com aplicação de massa corrida, pintura óleo, látex ou acrílica; pisos cerâmicos; forro de laje eventualmente revestido de gesso;
+7. Instalações hidráulicas e elétricas de boa qualidade, adequadas às necessidades da edificação; sanitários múltiplos e com acabamento compatível.
+8. Outras dependências: subdivisões para escritórios; salões de convenções, eventualmente com refeitório e vestiário.
+9. Instalações gerais: uma das seguintes: casa de força, instalações hidráulicas para combate a incêndio.
+10. Instalações especiais: instalações para equipamentos de ar condicionado central, de comunicação interna e de segurança contra roubo.
+
+**TABELA III**
+
+**VALORES UNITÁRIOS DE METRO QUADRADO DE CONSTRUÇÃO CORRESPONDENTES A CARACTERÍSTICAS E PADRÕES DA TABELA II**
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Caracterização | Tipo | ESTADO DA COSNTRUÇÃO (Vl/m²) | | | |
+| Ótimo | Bom | Regular | Ruim |
+| Casa | A | 150,00 | 125,00 | 100,00 | 50,00 |
+| Casa | B | 200,00 | 185,00 | 171,00 | 151,00 |
+| Casa | C | 350,00 | 301,00 | 251,00 | 201,00 |
+| Casa | D | 470,00 | 450,00 | 400,00 | 351,00 |
+| Apartamento | A | 150,00 | 130,00 | 120,00 | 100,00 |
+| Apartamento | B | 220,00 | 200,00 | 171,00 | 151,00 |
+| Apartamento | C | 350,00 | 300,00 | 251,00 | 221,00 |
+| Apartamento | D | 500,00 | 450,00 | 400,00 | 351,00 |
+| Telheiro | A | 35,00 | 33,00 | 32,00 | 30,00 |
+| Telheiro | B | 60,00 | 50,00 | 40,00 | 36,00 |
+| Telheiro | C | 80,00 | 75,00 | 70,00 | 61,00 |
+| Galpão | A | 35,00 | 33,00 | 32,00 | 30,00 |
+| Galpão | B | 60,00 | 50,00 | 40,00 | 36,00 |
+| Galpão | C | 80,00 | 75,00 | 70,00 | 61,00 |
+| Indústria | A | 35,00 | 33,00 | 32,00 | 30,00 |
+| Indústria | B | 60,00 | 50,00 | 40,00 | 36,00 |
+| Indústria | C | 80,00 | 75,00 | 70,00 | 61,00 |
+| Loja | A | 170,00 | 150,00 | 100,00 | 70,00 |
+| Loja | B | 300,00 | 250,00 | 200,00 | 171,00 |
+| Loja | C | 400,00 | 375,00 | 350,00 | 301,00 |
+| Especial | A | 120,00 | 90,00 | 70,00 | 50,00 |
+| Especial | B | 180,00 | 160,00 | 140,00 | 121,00 |
+| Especial | C | 280,00 | 250,00 | 220,00 | 181,00 |

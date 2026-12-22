@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2338.2014 (29.09) Proj. 104 2014 - tran
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE - UNIVERSITARIOS - imagens"
 ---
 # LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE - UNIVERSITARIOS
 
@@ -59,3 +61,9 @@ Lucas do Rio Verde/MT, 30 de setembro de 2014.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE - UNIVERSITARIOS - imagens/`:
+
+![LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE - UNIVERSITARIOS – imagem 1](LEI%20N.%202338.2014%20%2829.09%29%20Proj.%20104%202014%20-%20transporte%20-%20auxilio%20AUVERDE%20-%20UNIVERSITARIOS%20-%20imagens/imagem-01.jpg)

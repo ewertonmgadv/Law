@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4021 2026-PL 89 2026 - Permuta Imóvel - J
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2026/Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária - imagens"
 ---
 # Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária
 
@@ -81,3 +83,16 @@ Lucas do Rio Verde – MT, 23 de novembro de 2026.
 **ANEXO VII**
 
 **ANEXO VIII**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária - imagens/`:
+
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 1](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-01.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 2](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-02.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 3](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-03.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 4](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-04.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 5](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-05.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 6](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-06.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 7](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-07.jpg)
+![Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária – imagem 8](Lei%204021%202026-PL%2089%202026%20-%20Permuta%20Im%C3%B3vel%20-%20Jaime%20Seiti%20Fujii%20-%20Binotti%20Imobili%C3%A1ria%20-%20imagens/imagem-08.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2679 2017 Suplementação por excesso arre
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 17
+pasta_imagens: "Leis/Leis 2017/Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator - imagens"
 ---
 # Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator
 
@@ -82,3 +84,25 @@ Lucas do Verde-MT, 31 de agosto de 2017.
 | 1 | 04-ADMINISTRAÇÃO | 122 – ADMINISTRAÇÃO GERAL | 0301 – GESTÃO PÚBLICA ADMINISTRATIVO | 2213 – MANUTENÇÃO DO CENTRO DE ATENDIMENTO SOCIOEDUCATIVO | 2213 – MANUTENÇÃO DO CENTRO DE ATENDIMENTO SOCIOEDUCATIVO | MANTER O CENTRO DE ATENDIMENTO SOCIOEDUCATIVO |  |  |  | R$ 603.000,00 |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – TERMO DE CONVÊNIO Nº 001/2015/SEJUDH E TERCEIRO TERMO ADITIVO DE VALOR E DE VIGÊNCIA AO CONVÊNIO Nº 001/2015/SEJUDH**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator - imagens/`:
+
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 1](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-01.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 2](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-02.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 3](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-03.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 4](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-04.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 5](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-05.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 6](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-06.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 7](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-07.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 8](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-08.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 9](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-09.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 10](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-10.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 11](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-11.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 12](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-12.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 13](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-13.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 14](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-14.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 15](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-15.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 16](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-16.jpg)
+![Lei 2679 2017 Suplementação por excesso arrecadação Convênio do Menor Infrator – imagem 17](Lei%202679%202017%20Suplementa%C3%A7%C3%A3o%20por%20excesso%20arrecada%C3%A7%C3%A3o%20Conv%C3%AAnio%20do%20Menor%20Infrator%20-%20imagens/imagem-17.jpg)

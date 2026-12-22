@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2284.2014 (SAAE Suplementação R$ 200.
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2284.2014 (SAAE Suplementação R$ 200.000,00) - imagens"
 ---
 # LEI N. 2284.2014 (SAAE Suplementação R$ 200.000,00)
 
@@ -92,3 +94,9 @@ Lucas do Rio Verde/MT, 17 de junho de 2014.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 17 – SANEAMENTO | 512 – SANEAMENTO BÁSICO URBANO | 1302 – H2O PARA TODOS | 1192 – AMPLIAÇÃO DA REDE DE ÁGUA NO PERÍMETRO URBANO | 1192 – AMPLIAÇÃO DA REDE DE ÁGUA NO PERÍMETRO URBANO | AMPLIAR A REDE NO PERIMETRO URBANO | 200.000,00 |  |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2284.2014 (SAAE Suplementação R$ 200.000,00) - imagens/`:
+
+![LEI N. 2284.2014 (SAAE Suplementação R$ 200.000,00) – imagem 1](LEI%20N.%202284.2014%20%28SAAE%20Suplementa%C3%A7%C3%A3o%20R%24%20200.000%2C00%29%20-%20imagens/imagem-01.jpg)

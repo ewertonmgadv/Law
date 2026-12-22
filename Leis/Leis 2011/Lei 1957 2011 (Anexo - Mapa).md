@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2011/Lei 1957 2011 (Anexo - Mapa) - imagens"
 ---
 # Lei 1957 2011 (Anexo - Mapa)
 
@@ -69,3 +71,9 @@ OTAVIA 1INYV )
 JINAOUdA TVNOLLVINAI NSICOLNV NV AS CIINCOUA
 
 LINAOUdA TVNOLLVINAI NSICOLNV NV AS CIINAOUA
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1957 2011 (Anexo - Mapa) - imagens/`:
+
+![Lei 1957 2011 (Anexo - Mapa) – imagem 1](Lei%201957%202011%20%28Anexo%20-%20Mapa%29%20-%20imagens/pagina-001.jpg)

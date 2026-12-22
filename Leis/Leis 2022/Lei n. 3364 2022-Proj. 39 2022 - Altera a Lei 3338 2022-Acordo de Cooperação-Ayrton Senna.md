@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3364 2022-Proj. 39 2022 - Altera a Lei 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3364 2022-Proj. 39 2022 - Altera a Lei 3338 2022-Acordo de Cooperação-Ayrton Senna - imagens"
 ---
 # Lei n. 3364 2022-Proj. 39 2022 - Altera a Lei 3338 2022-Acordo de Cooperação-Ayrton Senna
 
@@ -365,3 +367,9 @@ Nome: Nome:
 RG: RG:
 
 CPF: CPF:
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3364 2022-Proj. 39 2022 - Altera a Lei 3338 2022-Acordo de Cooperação-Ayrton Senna - imagens/`:
+
+![Lei n. 3364 2022-Proj. 39 2022 - Altera a Lei 3338 2022-Acordo de Cooperação-Ayrton Senna – imagem 1](Lei%20n.%203364%202022-Proj.%2039%202022%20-%20Altera%20a%20Lei%203338%202022-Acordo%20de%20Coopera%C3%A7%C3%A3o-Ayrton%20Senna%20-%20imagens/imagem-01.jpg)

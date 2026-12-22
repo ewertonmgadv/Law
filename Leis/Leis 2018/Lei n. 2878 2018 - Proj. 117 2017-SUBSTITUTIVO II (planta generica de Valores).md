@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO II (planta generica de Valores) - imagens"
 ---
 # Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO II (planta generica de Valores)
 
@@ -386,3 +388,10 @@ CRECI/MT 5606 - CNAI 15185**
 **JORGE ZORTEA
 CPF 355.159.960-20
 CRECI/MT 5606 - CNAI 15185**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO II (planta generica de Valores) - imagens/`:
+
+![Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO II (planta generica de Valores) – imagem 1](Lei%20n.%202878%202018%20-%20Proj.%20117%202017-SUBSTITUTIVO%20II%20%28planta%20generica%20de%20Valores%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 2878 2018 - Proj. 117 2017-SUBSTITUTIVO II (planta generica de Valores) – imagem 2](Lei%20n.%202878%202018%20-%20Proj.%20117%202017-SUBSTITUTIVO%20II%20%28planta%20generica%20de%20Valores%29%20-%20imagens/imagem-02.jpg)

@@ -10,6 +10,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2011/Lei 1995 2011 Mapa Setores Urbanos - imagens"
 ---
 # Lei 1995 2011 Mapa Setores Urbanos
 
@@ -225,3 +227,9 @@ q
 1INAOUd TVNOLLVINAA MSITOLNY NY AS JIINAOAA
 
 1LINAO dd TVNOILVOINCAI MSICOLNY NY Ad JIINAOAA
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1995 2011 Mapa Setores Urbanos - imagens/`:
+
+![Lei 1995 2011 Mapa Setores Urbanos – imagem 1](Lei%201995%202011%20Mapa%20Setores%20Urbanos%20-%20imagens/pagina-001.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2364.2014 (01.12) Proj. 135 2014 (Suple
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2364.2014 (01.12) Proj. 135 2014 (Suplementação SAAE R$ 500.000,00 Excesso) - imagens"
 ---
 # LEI N. 2364.2014 (01.12) Proj. 135 2014 (Suplementação SAAE R$ 500.000,00 Excesso)
 
@@ -90,3 +92,9 @@ Lucas do Rio Verde/MT, 02 de dezembro de 2014.
 | 2 | 12 – EDUCA  ÇÃO | 361 – ENSINO FUNDAMEN  TAL | 1004 – ENSINO FUNDAMENTAL, APRENDER COM QUALIDADE | 258 – MANUTENÇÃO DO ENSINO SERIES FINAIS | 2258 – MANUTENÇÃO DO ENSINO SERIES FINAIS | MANTER O ENSINO FUNDAMENTAL SERIES FINAIS | 446.000,00 | 0,0 | 0,0 | 0,0 |
 
 **ANEXO IV – CÁLCULO PREVISÃO DE EXCESSO DE ARRECADAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2364.2014 (01.12) Proj. 135 2014 (Suplementação SAAE R$ 500.000,00 Excesso) - imagens/`:
+
+![LEI N. 2364.2014 (01.12) Proj. 135 2014 (Suplementação SAAE R$ 500.000,00 Excesso) – imagem 1](LEI%20N.%202364.2014%20%2801.12%29%20Proj.%20135%202014%20%28Suplementa%C3%A7%C3%A3o%20SAAE%20R%24%20500.000%2C00%20Excesso%29%20-%20imagens/imagem-01.jpg)

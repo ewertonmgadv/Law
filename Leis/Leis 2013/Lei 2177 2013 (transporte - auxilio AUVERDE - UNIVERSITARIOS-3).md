@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2177 2013 (transporte - auxilio AUVERDE - 
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2013/Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3) - imagens"
 ---
 # Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3)
 
@@ -59,3 +61,11 @@ Município de Lucas do Rio Verde/MT, 22 de outubro de 2013.
 **OTAVIANO OLAVO PIVETA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3) - imagens/`:
+
+![Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3) – imagem 1](Lei%202177%202013%20%28transporte%20-%20auxilio%20AUVERDE%20-%20UNIVERSITARIOS-3%29%20-%20imagens/imagem-01.jpg)
+![Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3) – imagem 2](Lei%202177%202013%20%28transporte%20-%20auxilio%20AUVERDE%20-%20UNIVERSITARIOS-3%29%20-%20imagens/imagem-02.jpg)
+![Lei 2177 2013 (transporte - auxilio AUVERDE - UNIVERSITARIOS-3) – imagem 3](Lei%202177%202013%20%28transporte%20-%20auxilio%20AUVERDE%20-%20UNIVERSITARIOS-3%29%20-%20imagens/imagem-03.jpg)

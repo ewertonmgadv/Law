@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3454 2022-Proj. 117 2022-Altera a estru
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3454 2022-Proj. 117 2022-Altera a estrutura administrativa Prefeitura - imagens"
 ---
 # Lei n. 3454 2022-Proj. 117 2022-Altera a estrutura administrativa Prefeitura
 
@@ -195,3 +197,9 @@ Lucas do Rio Verde – MT, 14 de dezembro de 2022.
 Anexo II
 
 Anexo V - Organograma da Secretaria Municipal de Desenvolvimento Econômico, Planejamento e Cidade
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3454 2022-Proj. 117 2022-Altera a estrutura administrativa Prefeitura - imagens/`:
+
+![Lei n. 3454 2022-Proj. 117 2022-Altera a estrutura administrativa Prefeitura – imagem 1](Lei%20n.%203454%202022-Proj.%20117%202022-Altera%20a%20estrutura%20administrativa%20Prefeitura%20-%20imagens/imagem-01.jpg)

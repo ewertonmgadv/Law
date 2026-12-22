@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2807 2018-(Suplementação por excesso 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2018/Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras - imagens"
 ---
 # Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras
 
@@ -83,3 +85,11 @@ Lucas do Verde-MT, 07 de junho de 2018.
 | 1 | 04- ADMINISTRAÇÃO | 122 – ADMINISTRAÇÃO GERAL | 0504 – PEÇAS, SERVIÇOS DE VEÍCULOS E MÁQUINAS PESADAS | 1163 – AQUISIÇÃO DE VEÍCULOS E MÁQUINAS PESADAS | 1163 – AQUISIÇÃO DE VEÍCULOS E MÁQUINAS PESADAS | ADQUIRIR VEÍCULOS E MÁQUINAS PESADAS | R$ 975.000,00 |  |  |  |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – CONVÊNIO Nº 858706 – CAIXA ECONÔMICA FEDERAL**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras - imagens/`:
+
+![Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras – imagem 1](Lei%20n.%202807%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20R%24%20975.000%2C00%29%20obras%20-%20imagens/imagem-01.jpg)
+![Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras – imagem 2](Lei%20n.%202807%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20R%24%20975.000%2C00%29%20obras%20-%20imagens/imagem-02.jpg)
+![Lei n. 2807 2018-(Suplementação por excesso R$ 975.000,00) obras – imagem 3](Lei%20n.%202807%202018-%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20R%24%20975.000%2C00%29%20obras%20-%20imagens/imagem-03.jpg)

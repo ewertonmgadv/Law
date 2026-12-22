@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2011/Lei 1978 2011 (Desafetação Área do Loteamen
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2011/Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) - imagens"
 ---
 # Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha)
 
@@ -54,3 +56,13 @@ Lucas do Rio Verde, 19 de outubro 2011.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) - imagens/`:
+
+![Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) – imagem 1](Lei%201978%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Cidade%20Velha%29%20-%20imagens/imagem-01.jpg)
+![Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) – imagem 2](Lei%201978%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Cidade%20Velha%29%20-%20imagens/imagem-02.jpg)
+![Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) – imagem 3](Lei%201978%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Cidade%20Velha%29%20-%20imagens/imagem-03.jpg)
+![Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) – imagem 4](Lei%201978%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Cidade%20Velha%29%20-%20imagens/imagem-04.jpg)
+![Lei 1978 2011 (Desafetação Área do Loteamento Cidade Velha) – imagem 5](Lei%201978%202011%20%28Desafeta%C3%A7%C3%A3o%20%C3%81rea%20do%20Loteamento%20Cidade%20Velha%29%20-%20imagens/imagem-05.jpg)

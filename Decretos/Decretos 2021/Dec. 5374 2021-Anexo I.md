@@ -1,0 +1,677 @@
+---
+titulo: "Dec. 5374 2021-Anexo I"
+tipo: "Decreto"
+numero: "5374"
+ano: 2021
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5374/d"
+anexo: true
+arquivo_original: "Decretos/Decretos 2021/Dec. 5374 2021-Anexo I.pdf"
+formato_original: "pdf"
+paginas: 9
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 5374 2021-Anexo I
+
+Anexo único - Escalonamento
+CÓDIGO
+| IBGE  | DENOMINAÇÃO  | FUNCIONAMENTO  | HORÁRIO  |
+| ----- | ------------ | -------------- | -------- |
+CNAE
+AGRICULTURA, PECUÁRIA, PRODUÇÃO
+| A   |     | CONFORME ALVARÁ  |     |
+| --- | --- | ---------------- | --- |
+FLORESTAL, PESCA E AQÜICULTURA
+| B  INDÚSTRIAS EXTRATIVAS        |     | CONFORME ALVARÁ  |     |
+| ------------------------------- | --- | ---------------- | --- |
+| C  INDÚSTRIAS DE TRANSFORMAÇÃO  |     | CONFORME ALVARÁ  |     |
+| D  ELETRICIDADE E GÁS           |     | CONFORME ALVARÁ  |     |
+ÁGUA, ESGOTO, ATIVIDADES DE GESTÃO DE
+| E   |     | CONFORME ALVARÁ  |     |
+| --- | --- | ---------------- | --- |
+RESÍDUOS E DESCONTAMINAÇÃO
+41  CONSTRUÇÃO DE EDIFÍCIOS  HORÁRIO DECRETO  05:00 às 20:00
+42  OBRAS DE INFRA-ESTRUTURA  HORÁRIO DECRETO  05:00 às 20:00
+SERVIÇOS ESPECIALIZADOS PARA
+| 43  |     | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| --- | --- | ---------------- | --------------- |
+CONSTRUÇÃO
+FECHAR
+| 451  COMÉRCIO DE VEÍCULOS AUTOMOTORES  |     | (QUARENTENA  |     |
+| -------------------------------------- | --- | ------------ | --- |
+OBRIGATÓRIA)
+MANUTENÇÃO E REPARAÇÃO DE VEÍCULOS
+| 452  |     | ESCALONADO  | 07:30 às 17:30  |
+| ---- | --- | ----------- | --------------- |
+AUTOMOTORES
+COMÉRCIO DE PEÇAS E ACESSÓRIOS PARA
+| 453  |     | ESCALONADO  | 08:00 às 18:00  |
+| ---- | --- | ----------- | --------------- |
+VEÍCULOS AUTOMOTORES
+COMÉRCIO, MANUTENÇÃO E REPARAÇÃO
+| 454  |     | ESCALONADO  | 09:00 às 19:00  |
+| ---- | --- | ----------- | --------------- |
+DE MOTOCICLETAS, PEÇAS E ACESSÓRIOS
+FECHAR
+REPRESENTANTES COMERCIAIS E AGENTES
+| 461  |     | (QUARENTENA  |     |
+| ---- | --- | ------------ | --- |
+DO COMÉRCIO, EXCETO DE VEÍCULOS
+OBRIGATÓRIA)
+COMÉRCIO ATACADISTA DE MATÉRIAS-
+| 462  |     | ESCALONADO  | 07:30 às 17:30  |
+| ---- | --- | ----------- | --------------- |
+PRIMAS AGRÍCOLAS E ANIMAIS VIVOS
+COMÉRCIO ATACADISTA DE
+EQUIPAMENTOS E PRODUTOS DE
+| 465  |     | ESCALONADO  | 07:30 às 17:30  |
+| ---- | --- | ----------- | --------------- |
+TECNOLOGIAS DE INFORMAÇÃO E
+COMUNICAÇÃO
+COMÉRCIO ATACADISTA DE MÁQUINAS,
+APARELHOS E EQUIPAMENTOS, EXCETO DE
+| 466  |     | ESCALONADO  | 07:00 às 17:00  |
+| ---- | --- | ----------- | --------------- |
+TECNOLOGIAS DE INFORMAÇÃO E
+COMUNICAÇÃO
+COMÉRCIO ATACADISTA DE MADEIRA,
+467  FERRAGENS, FERRAMENTAS, MATERIAL  ESCALONADO  08:00 às 18:00
+ELÉTRICO E MATERIAL DE CONSTRUÇÃO
+COMÉRCIO ATACADISTA ESPECIALIZADO EM
+| 468  |     | ESCALONADO  | 09:00 às 19:00  |
+| ---- | --- | ----------- | --------------- |
+OUTROS PRODUTOS
+COMÉRCIO ATACADISTA NÃO-
+| 469  |     | ESCALONADO  | 08:30 às 18:30  |
+| ---- | --- | ----------- | --------------- |
+ESPECIALIZADO
+COMÉRCIO ATACADISTA DE LEITE E
+| 4631  |     | CONFORME ALVARÁ  |     |
+| ----- | --- | ---------------- | --- |
+LATICÍNIOS
+
+COMÉRCIO ATACADISTA DE CEREAIS E
+4632  LEGUMINOSAS BENEFICIADOS, FARINHAS,  CONFORME ALVARÁ
+AMIDOS E FÉCULAS
+COMÉRCIO ATACADISTA DE
+| 4633  | CONFORME ALVARÁ  |     |
+| ----- | ---------------- | --- |
+HORTIFRUTIGRANJEIROS
+COMÉRCIO ATACADISTA DE CARNES,
+| 4634  | CONFORME ALVARÁ  |     |
+| ----- | ---------------- | --- |
+PRODUTOS DA CARNE E PESCADO
+FECHAR
+| 4635  COMÉRCIO ATACADISTA DE BEBIDAS  | (QUARENTENA  |     |
+| ------------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+FECHAR
+COMÉRCIO ATACADISTA DE PRODUTOS DO
+| 4636  | (QUARENTENA  |     |
+| ----- | ------------ | --- |
+FUMO
+OBRIGATÓRIA)
+COMÉRCIO ATACADISTA ESPECIALIZADO EM
+| 4637  PRODUTOS ALIMENTÍCIOS NÃO  | ESCALONADO  | 08:30 às 18:30  |
+| -------------------------------- | ----------- | --------------- |
+ESPECIFICADOS ANTERIORMENTE
+COMÉRCIO ATACADISTA DE PRODUTOS
+| 4639  | CONFORME ALVARÁ  |     |
+| ----- | ---------------- | --- |
+ALIMENTÍCIOS EM GERAL
+COMÉRCIO ATACADISTA DE PRODUTOS
+4644  FARMACÊUTICOS PARA USO HUMANO E  HORÁRIO DECRETO  05:00 às 20:00
+VETERINÁRIO
+COMÉRCIO ATACADISTA DE
+INSTRUMENTOS E MATERIAIS PARA USO
+| 46451  | CONFORME ALVARÁ  |     |
+| ------ | ---------------- | --- |
+MÉDICO, CIRÚRGICO, ORTOPÉDICO E
+ODONTOLÓGICO
+COMÉRCIO ATACADISTA DE COSMÉTICOS,
+46460  PRODUTOS DE PERFUMARIA E DE HIGIENE  ESCALONADO  09:00 às 19:00
+PESSOAL
+COMÉRCIO ATACADISTA DE  FECHAR
+| 46494  EQUIPAMENTOS E ARTIGOS DE USO  | (QUARENTENA  |     |
+| ------------------------------------- | ------------ | --- |
+PESSOAL E DOMÉSTICO  OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE COMBUSTÍVEIS
+| 473  | CONFORME ALVARÁ  |     |
+| ---- | ---------------- | --- |
+PARA VEÍCULOS AUTOMOTORES
+COMÉRCIO VAREJISTA DE MATERIAL DE
+| 474  | ESCALONADO  | 09:00 às 19:00  |
+| ---- | ----------- | --------------- |
+CONSTRUÇÃO
+COMÉRCIO VAREJISTA DE PRODUTOS
+FARMACÊUTICOS, PERFUMARIA E
+| 477  | CONFORME ALVARÁ  |     |
+| ---- | ---------------- | --- |
+COSMÉTICOS E ARTIGOS MÉDICOS,
+ÓPTICOS E ORTOPÉDICOS
+COMÉRCIO VAREJISTA DE MERCADORIAS
+EM GERAL, COM PREDOMINÂNCIA DE
+| 47113  | CONFORME ALVARÁ  |     |
+| ------ | ---------------- | --- |
+PRODUTOS ALIMENTÍCIOS -
+HIPERMERCADOS E SUPERMERCADOS
+
+COMÉRCIO VAREJISTA DE MERCADORIAS
+EM GERAL, COM PREDOMINÂNCIA DE
+| 47121  PRODUTOS ALIMENTÍCIOS -  |     |     | CONFORME ALVARÁ  |     |
+| ------------------------------- | --- | --- | ---------------- | --- |
+MINIMERCADOS, MERCEARIAS E
+ARMAZÉNS
+LOJAS DE DEPARTAMENTOS OU  FECHAR
+| 47130  MAGAZINES, EXCETO LOJAS FRANCAS  |     |     | (QUARENTENA  |     |
+| --------------------------------------- | --- | --- | ------------ | --- |
+(DUTY FREE)  OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE CARNES E
+| 47229  |     |     | CONFORME ALVARÁ  |     |
+| ------ | --- | --- | ---------------- | --- |
+PESCADOS - AÇOUGUES E PEIXARIAS
+FECHAR
+| 47237  COMÉRCIO VAREJISTA DE BEBIDAS  |     |     | (QUARENTENA  |     |
+| ------------------------------------- | --- | --- | ------------ | --- |
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE
+| 47245  |     |     | CONFORME ALVARÁ  |     |
+| ------ | --- | --- | ---------------- | --- |
+HORTIFRUTIGRANJEIROS
+COMÉRCIO VAREJISTA ESPECIALIZADO DE
+47512  EQUIPAMENTOS E SUPRIMENTOS DE  ESCALONADO  07:00 às 17:00
+INFORMÁTICA
+| COMÉRCIO  | VAREJISTA  | ESPECIALIZADO  | DE  |     |
+| --------- | ---------- | -------------- | --- | --- |
+47521  EQUIPAMENTOS  DE  TELEFONIA  E  ESCALONADO  09:00 às 19:00
+COMUNICAÇÃO
+COMÉRCIO VAREJISTA ESPECIALIZADO DE
+47539  ELETRODOMÉSTICOS E EQUIPAMENTOS DE  ESCALONADO  09:00 às 19:00
+ÁUDIO E VÍDEO
+COMÉRCIO VAREJISTA ESPECIALIZADO DE
+47547  MÓVEIS, COLCHOARIA E ARTIGOS DE  ESCALONADO  07:00 às 17:00
+ILUMINAÇÃO
+COMÉRCIO VAREJISTA ESPECIALIZADO DE  FECHAR
+| 47555  TECIDOS E ARTIGOS DE CAMA, MESA E  |     |     | (QUARENTENA  |     |
+| ----------------------------------------- | --- | --- | ------------ | --- |
+BANHO  OBRIGATÓRIA)
+FECHAR
+COMÉRCIO VAREJISTA ESPECIALIZADO DE
+| 47563  |     |     | (QUARENTENA  |     |
+| ------ | --- | --- | ------------ | --- |
+INSTRUMENTOS MUSICAIS E ACESSÓRIOS
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA ESPECIALIZADO DE
+PEÇAS E ACESSÓRIOS PARA APARELHOS
+47571  ELETROELETRÔNICOS PARA USO  ESCALONADO  09:00 às 19:00
+DOMÉSTICO, EXCETO INFORMÁTICA E
+COMUNICAÇÃO
+FECHAR
+COMÉRCIO VAREJISTA DE ARTIGOS
+| 47636  |     |     | (QUARENTENA  |     |
+| ------ | --- | --- | ------------ | --- |
+RECREATIVOS E ESPORTIVOS
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE ARTIGOS DO
+| 47814  |     |     | ESCALONADO  | 08:30 às 18:30  |
+| ------ | --- | --- | ----------- | --------------- |
+VESTUÁRIO E ACESSÓRIOS
+FECHAR
+47831  COMÉRCIO VAREJISTA DE JÓIAS E RELÓGIOS  (QUARENTENA
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE GÁS LIQÜEFEITO
+| 47849  |     |     | CONFORME ALVARÁ  |     |
+| ------ | --- | --- | ---------------- | --- |
+DE PETRÓLEO (GLP)
+FECHAR
+| 47857  COMÉRCIO VAREJISTA DE ARTIGOS USADOS  |     |     | (QUARENTENA  |     |
+| -------------------------------------------- | --- | --- | ------------ | --- |
+OBRIGATÓRIA)
+
+ PADARIA E CONFEITARIA COM
+| 4721102  | CONFORME ALVARÁ  |     |
+| -------- | ---------------- | --- |
+PREDOMINÂNCIA DE REVENDA
+COMÉRCIO VAREJISTA DE LATICÍNIOS E
+| 4721103  | CONFORME ALVARÁ  |     |
+| -------- | ---------------- | --- |
+FRIOS
+FECHAR
+LOJAS DE VARIEDADES, EXCETO LOJAS DE
+| 4721104  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+DEPARTAMENTOS OU MAGAZINES
+OBRIGATÓRIA)
+FECHAR
+| 4729601  TABACARIA  | (QUARENTENA  |     |
+| ------------------- | ------------ | --- |
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE MERCADORIAS
+| 4729602  | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| -------- | ---------------- | --------------- |
+EM LOJAS DE CONVENIÊNCIA
+COMÉRCIO VAREJISTA DE PRODUTOS
+ALIMENTÍCIOS EM GERAL OU
+4729699  ESPECIALIZADO EM PRODUTOS  ESCALONADO  08:30 às 18:30
+ALIMENTÍCIOS NÃO ESPECIFICADOS
+ANTERIORMENTE
+FECHAR
+COMÉRCIO VAREJISTA DE ARTIGOS DE
+| 4759801  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+TAPEÇARIA, CORTINAS E PERSIANAS
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE OUTROS ARTIGOS  FECHAR
+| 4759899  DE USO PESSOAL E DOMÉSTICO NÃO  | (QUARENTENA  |     |
+| ---------------------------------------- | ------------ | --- |
+ESPECIFICADOS ANTERIORMENTE  OBRIGATÓRIA)
+FECHAR
+| 4761001  COMÉRCIO VAREJISTA DE LIVROS  | (QUARENTENA  |     |
+| -------------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE JORNAIS E
+| 4761002  | ESCALONADO  | 09:00 às 19:00  |
+| -------- | ----------- | --------------- |
+REVISTAS
+COMÉRCIO VAREJISTA DE ARTIGOS DE
+| 4761003  | ESCALONADO  | 08:00 às 18:00  |
+| -------- | ----------- | --------------- |
+PAPELARIA
+4782201  COMÉRCIO VAREJISTA DE CALÇADOS  ESCALONADO  07:30 às 17:30
+FECHAR
+COMÉRCIO VAREJISTA DE ARTIGOS DE
+| 4782202  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+VIAGEM
+OBRIGATÓRIA)
+FECHAR
+COMÉRCIO VAREJISTA DE SUVENIRES,
+| 4789001  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+BIJUTERIAS E ARTESANATOS
+OBRIGATÓRIA)
+FECHAR
+COMÉRCIO VAREJISTA DE PLANTAS E
+| 4789002  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+FLORES NATURAIS
+OBRIGATÓRIA)
+FECHAR
+4789003  COMÉRCIO VAREJISTA DE OBJETOS DE ARTE  (QUARENTENA
+OBRIGATÓRIA)
+COMÉRCIO VAREJISTA DE ANIMAIS VIVOS E
+4789004  DE ARTIGOS E ALIMENTOS PARA ANIMAIS  ESCALONADO  07:00 às 17:00
+DE ESTIMAÇÃO
+COMÉRCIO VAREJISTA DE PRODUTOS
+| 4789005  | ESCALONADO  | 07:30 às 17:30  |
+| -------- | ----------- | --------------- |
+SANEANTES DOMISSANITÁRIOS
+COMÉRCIO VAREJISTA DE OUTROS  FECHAR
+| 4789007  PRODUTOS NÃO ESPECIFICADOS  | (QUARENTENA  |     |
+| ------------------------------------ | ------------ | --- |
+ANTERIORMENTE  OBRIGATÓRIA)
+
+FECHAR
+COMÉRCIO VAREJISTA DE FOGOS DE
+| 4789008  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+ARTIFÍCIO E ARTIGOS PIROTÉCNICOS
+OBRIGATÓRIA)
+FECHAR
+COMÉRCIO VAREJISTA DE ARTIGOS
+| 4789099  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+FOTOGRÁFICOS E PARA FILMAGEM
+OBRIGATÓRIA)
+| 493  TRANSPORTE RODOVIÁRIO DE CARGA  | CONFORME ALVARÁ  |     |
+| ------------------------------------ | ---------------- | --- |
+TRANSPORTE RODOVIÁRIO COLETIVO DE
+49213  PASSAGEIROS, COM ITINERÁRIO FIXO,  ESCALONADO  07:00 às 17:00
+MUNICIPAL E EM REGIÃO METROPOLITANA
+TRANSPORTE RODOVIÁRIO DE
+| 49230  | CONFORME ALVARÁ  |     |
+| ------ | ---------------- | --- |
+TÁXI/UBER/APP/MOTOTÁXI
+FECHAR
+| 49248  TRANSPORTE ESCOLAR  | (QUARENTENA  |     |
+| -------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+TRANSPORTE RODOVIÁRIO COLETIVO DE
+4929901  PASSAGEIROS, SOB REGIME DE  HORÁRIO DECRETO  05:00 às 20:00
+FRETAMENTO, MUNICIPAL
+TRANSPORTE RODOVIÁRIO COLETIVO DE
+PASSAGEIROS, SOB REGIME DE
+| 4929902  | CONFORME ALVARÁ  |     |
+| -------- | ---------------- | --- |
+FRETAMENTO, INTERMUNICIPAL,
+INTERESTADUAL E INTERNACIONAL
+ORGANIZAÇÃO DE EXCURSÕES EM
+FECHAR
+VEÍCULOS RODOVIÁRIOS PRÓPRIOS,
+| 4929904  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+INTERMUNICIPAL, INTERESTADUAL E
+OBRIGATÓRIA)
+INTERNACIONAL
+OUTROS TRANSPORTES RODOVIÁRIOS DE
+| 4929999  PASSAGEIROS NÃO ESPECIFICADOS  | CONFORME ALVARÁ  |     |
+| --------------------------------------- | ---------------- | --- |
+ANTERIORMENTE
+ARMAZENAMENTO E ATIVIDADES
+| 52  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+AUXILIARES DOS TRANSPORTES
+CORREIO E OUTRAS ATIVIDADES DE
+| 53  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+ENTREGA
+| 551  HOTÉIS E SIMILARES  | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| ------------------------ | ---------------- | --------------- |
+OUTROS TIPOS DE ALOJAMENTO NÃO
+| 559  | ESCALONADO  | 07:00 às 17:00  |
+| ---- | ----------- | --------------- |
+ESPECIFICADOS ANTERIORMENTE
+56121  SERVIÇOS AMBULANTES DE ALIMENTAÇÃO  HORÁRIO DECRETO  05:00 às 20:00
+5611201  RESTAURANTES E SIMILARES  HORÁRIO DECRETO  05:00 às 20:00
+FECHAR
+BARES E OUTROS ESTABELECIMENTOS
+| 5611202  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+ESPECIALIZADOS EM SERVIR BEBIDAS
+OBRIGATÓRIA)
+LANCHONETES, CASAS DE CHÁ, DE SUCOS E
+| 5611203  | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| -------- | ---------------- | --------------- |
+SIMILARES
+BARES E OUTROS ESTABELECIMENTOS  FECHAR
+5611204  ESPECIALIZADOS EM SERVIR BEBIDAS, SEM  (QUARENTENA
+ENTRETENIMENTO  OBRIGATÓRIA)
+BARES E OUTROS ESTABELECIMENTOS  FECHAR
+5611205  ESPECIALIZADOS EM SERVIR BEBIDAS, COM  (QUARENTENA
+ENTRETENIMENTO  OBRIGATÓRIA)
+
+ FORNECIMENTO DE ALIMENTOS
+5620101  PREPARADOS PREPONDERANTEMENTE  HORÁRIO DECRETO  05:00 às 20:00
+PARA EMPRESAS
+FECHAR
+SERVIÇOS DE ALIMENTAÇÃO PARA
+| 5620102  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+EVENTOS E RECEPÇÕES - BUFÊ
+OBRIGATÓRIA)
+CANTINAS - SERVIÇOS DE ALIMENTAÇÃO
+| 5620103  | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| -------- | ---------------- | --------------- |
+PRIVATIVOS
+ FORNECIMENTO DE ALIMENTOS
+5620104  PREPARADOS PREPONDERANTEMENTE  HORÁRIO DECRETO  05:00 às 20:00
+PARA CONSUMO DOMICILIAR
+EDIÇÃO E EDIÇÃO INTEGRADA À
+| 58  | ESCALONADO  | 07:30 às 17:30  |
+| --- | ----------- | --------------- |
+IMPRESSÃO
+FECHAR
+ATIVIDADES DE GRAVAÇÃO DE SOM E DE
+| 592  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+EDIÇÃO DE MÚSICA
+OBRIGATÓRIA)
+ATIVIDADES DE PRODUÇÃO
+59111  CINEMATOGRÁFICA, DE VÍDEOS E DE  ESCALONADO  07:00 às 17:00
+PROGRAMAS DE TELEVISÃO
+ATIVIDADES DE PÓS-PRODUÇÃO
+59120  CINEMATOGRÁFICA, DE VÍDEOS E DE  ESCALONADO  08:00 às 18:00
+PROGRAMAS DE TELEVISÃO
+| 60  ATIVIDADES DE RÁDIO E DE TELEVISÃO  | CONFORME ALVARÁ  |     |
+| --------------------------------------- | ---------------- | --- |
+| 61  TELECOMUNICAÇÕES                    | CONFORME ALVARÁ  |     |
+ATIVIDADES DOS SERVIÇOS DE
+62
+|     | ESCALONADO  | 08:30 às 18:30  |
+| --- | ----------- | --------------- |
+TECNOLOGIA DA INFORMAÇÃO
+ ATIVIDADES DE PRESTAÇÃO DE SERVIÇOS
+| 63  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+DE INFORMAÇÃO
+| 64  ATIVIDADES DE SERVIÇOS FINANCEIROS  | CONFORME ALVARÁ  |     |
+| --------------------------------------- | ---------------- | --- |
+SEGUROS, RESSEGUROS, PREVIDÊNCIA
+| 65  | ESCALONADO  | 08:30 às 18:30  |
+| --- | ----------- | --------------- |
+COMPLEMENTAR E PLANOS DE SAÚDE
+ATIVIDADES AUXILIARES DOS SERVIÇOS
+66  FINANCEIROS, SEGUROS, PREVIDÊNCIA,  ESCALONADO  09:00 às 19:00
+COMPLEMENTAR E PLANOS DE SAÚDE
+FECHAR
+| 68  ATIVIDADES IMOBILIÁRIAS  | (QUARENTENA  |     |
+| ---------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+ATIVIDADES DE CONTABILIDADE,
+692  CONSULTORIA E AUDITORIA CONTÁBIL E  ESCALONADO  07:00 às 17:00
+TRIBUTÁRIA
+69117  ATIVIDADES JURÍDICAS, EXCETO CARTÓRIOS  ESCALONADO  07:30 às 17:30
+| 69125  CARTÓRIOS  | ESCALONADO  | 07:00 às 17:00  |
+| ----------------- | ----------- | --------------- |
+FECHAR
+ATIVIDADES DE SEDES DE EMPRESAS E DE
+| 70  | (QUARENTENA  |     |
+| --- | ------------ | --- |
+CONSULTORIA EM GESTÃO EMPRESARIAL
+OBRIGATÓRIA)
+FECHAR
+SERVIÇOS DE ARQUITETURA E ENGENHARIA
+| 711  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+E ATIVIDADES TÉCNICAS RELACIONADAS
+OBRIGATÓRIA)
+| 712  TESTES E ANÁLISES TÉCNICAS  | ESCALONADO  | 07:30 às 17:30  |
+| -------------------------------- | ----------- | --------------- |
+
+ PESQUISA E DESENVOLVIMENTO
+| 72  | ESCALONADO  | 09:00 às 19:00  |
+| --- | ----------- | --------------- |
+CIENTÍFICO
+FECHAR
+| 73  PUBLICIDADE E PESQUISA DE MERCADO  | (QUARENTENA  |     |
+| -------------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+FECHAR
+| 742  ATIVIDADES FOTOGRÁFICAS E SIMILARES  | (QUARENTENA  |     |
+| ----------------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E  FECHAR
+| 749  TÉCNICAS NÃO ESPECIFICADAS  | (QUARENTENA  |     |
+| -------------------------------- | ------------ | --- |
+ANTERIORMENTE  OBRIGATÓRIA)
+| 75  ATIVIDADES VETERINÁRIAS  | ESCALONADO  | 09:00 às 19:00  |
+| ---------------------------- | ----------- | --------------- |
+LOCAÇÃO DE MEIOS DE TRANSPORTE SEM
+| 771  | CONFORME ALVARÁ  |     |
+| ---- | ---------------- | --- |
+CONDUTOR
+FECHAR
+ALUGUEL DE OBJETOS PESSOAIS E
+| 772  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+DOMÉSTICOS
+OBRIGATÓRIA)
+FECHAR
+ALUGUEL DE MÁQUINAS E EQUIPAMENTOS
+| 773  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+SEM OPERADOR
+OBRIGATÓRIA)
+FECHAR
+GESTÃO DE ATIVOS INTANGÍVEIS NÃO-
+| 774  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+FINANCEIROS
+OBRIGATÓRIA)
+SELEÇÃO, AGENCIAMENTO E LOCAÇÃO DE
+| 78  | ESCALONADO  | 08:00 às 18:00  |
+| --- | ----------- | --------------- |
+MÃO-DE-OBRA
+FECHAR
+AGÊNCIAS DE VIAGENS, OPERADORES
+| 79  | (QUARENTENA  |     |
+| --- | ------------ | --- |
+TURÍSTICOS E SERVIÇOS DE RESERVAS
+OBRIGATÓRIA)
+ATIVIDADES DE VIGILÂNCIA, SEGURANÇA E
+| 80  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+INVESTIGAÇÃO
+SERVIÇOS COMBINADOS PARA APOIO A
+| 811  | ESCALONADO  | 08:30 às 18:30  |
+| ---- | ----------- | --------------- |
+EDIFÍCIO
+| 812  ATIVIDADES DE LIMPEZA  | CONFORME ALVARÁ  |     |
+| --------------------------- | ---------------- | --- |
+FECHAR
+| 813  ATIVIDADES PAISAGÍSTICAS  | (QUARENTENA  |     |
+| ------------------------------ | ------------ | --- |
+OBRIGATÓRIA)
+FECHAR
+SERVIÇOS DE ESCRITÓRIO E APOIO
+| 821  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+ADMINISTRATIVO
+OBRIGATÓRIA)
+ATIVIDADES DE ORGANIZAÇÃO DE  FECHAR
+| 823  EVENTOS, EXCETO CULTURAIS E  | (QUARENTENA  |     |
+| --------------------------------- | ------------ | --- |
+ESPORTIVOS  OBRIGATÓRIA)
+FECHAR
+ATIVIDADES DE COBRANÇAS E
+| 82911  | (QUARENTENA  |     |
+| ------ | ------------ | --- |
+INFORMAÇÕES CADASTRAIS
+OBRIGATÓRIA)
+ENVASAMENTO E EMPACOTAMENTO SOB
+| 82920  | ESCALONADO  | 08:30 às 18:30  |
+| ------ | ----------- | --------------- |
+CONTRATO
+ SERVIÇOS DE LEVANTAMENTO DE FUNDOS
+| 8299706  | ESCALONADO  | 07:30 às 17:30  |
+| -------- | ----------- | --------------- |
+SOB CONTRATO
+
+OUTRAS ATIVIDADES DE SERVIÇOS  FECHAR
+| 8299799  PRESTADOS PRINCIPALMENTE ÀS  | (QUARENTENA  |     |
+| ------------------------------------- | ------------ | --- |
+EMPRESAS NÃO   OBRIGATÓRIA)
+ADMINISTRAÇÃO PÚBLICA, DEFESA E
+| 84  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+SEGURIDADE SOCIAL
+EDUCAÇÃO INFANTIL E ENSINO
+| 851  | EDUCAÇÃO ONLINE  |     |
+| ---- | ---------------- | --- |
+FUNDAMENTAL
+| 852  ENSINO MÉDIO       | EDUCAÇÃO ONLINE  |     |
+| ----------------------- | ---------------- | --- |
+| 853  EDUCAÇÃO SUPERIOR  | EDUCAÇÃO ONLINE  |     |
+EDUCAÇÃO PROFISSIONAL DE NÍVEL
+| 854  | EDUCAÇÃO ONLINE  |     |
+| ---- | ---------------- | --- |
+TÉCNICO E TECNOLÓGICO
+FECHAR
+| 855  ATIVIDADES DE APOIO À EDUCAÇÃO  | (QUARENTENA  |     |
+| ------------------------------------ | ------------ | --- |
+OBRIGATÓRIA)
+FECHAR
+| 859   OUTRAS ATIVIDADES DE ENSINO  | (QUARENTENA  |     |
+| ---------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+| 8599601  FORMAÇÃO DE CONDUTORES  | ESCALONADO  | 08:00 às 18:00  |
+| -------------------------------- | ----------- | --------------- |
+ATIVIDADES DE ATENÇÃO À SAÚDE
+| 86  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+HUMANA
+ATIVIDADES DE ATENÇÃO À SAÚDE
+HUMANA INTEGRADAS COM ASSISTÊNCIA
+| 87  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+SOCIAL, PRESTADAS EM RESIDÊNCIAS
+COLETIVAS E PARTICULARES
+SERVIÇOS DE ASSISTÊNCIA SOCIAL SEM
+| 88  | CONFORME ALVARÁ  |     |
+| --- | ---------------- | --- |
+ALOJAMENTO
+FECHAR
+ATIVIDADES ARTÍSTICAS, CRIATIVAS E DE
+| 90  | (QUARENTENA  |     |
+| --- | ------------ | --- |
+ESPETÁCULOS
+OBRIGATÓRIA)
+FECHAR
+ATIVIDADES ESPORTIVAS E DE RECREAÇÃO
+| 93  | (QUARENTENA  |     |
+| --- | ------------ | --- |
+E LAZER
+OBRIGATÓRIA)
+9313  ATIVIDADES DE CONDICIONAMENTO FÍSICO  CONFORME ALVARÁ
+ATIVIDADES DE ORGANIZAÇÕES  FECHAR
+| 941  ASSOCIATIVAS PATRONAIS, EMPRESARIAIS E  | (QUARENTENA  |     |
+| -------------------------------------------- | ------------ | --- |
+PROFISSIONAIS  OBRIGATÓRIA)
+FECHAR
+| 942  ATIVIDADES DE ORGANIZAÇÕES SINDICAIS  | (QUARENTENA  |     |
+| ------------------------------------------ | ------------ | --- |
+OBRIGATÓRIA)
+FECHAR
+ATIVIDADES DE ASSOCIAÇÕES DE DEFESA
+| 943  | (QUARENTENA  |     |
+| ---- | ------------ | --- |
+DE DIREITOS SOCIAIS
+OBRIGATÓRIA)
+94910  ATIVIDADES DE ORGANIZAÇÕES RELIGIOSAS  HORÁRIO DECRETO  05:00 às 20:00
+FECHAR
+| 94928  ATIVIDADES DE ORGANIZAÇÕES POLÍTICAS  | (QUARENTENA  |     |
+| -------------------------------------------- | ------------ | --- |
+OBRIGATÓRIA)
+ATIVIDADES DE ORGANIZAÇÕES  FECHAR
+| 94936  ASSOCIATIVAS LIGADAS À CULTURA E À  | (QUARENTENA  |     |
+| ------------------------------------------ | ------------ | --- |
+ARTE  OBRIGATÓRIA)
+
+FECHAR
+ATIVIDADES ASSOCIATIVAS NÃO
+| 94995  | (QUARENTENA  |     |
+| ------ | ------------ | --- |
+ESPECIFICADAS ANTERIORMENTE
+OBRIGATÓRIA)
+REPARAÇÃO E MANUTENÇÃO DE
+EQUIPAMENTOS DE INFORMÁTICA E
+| 95  | ESCALONADO  | 09:00 às 19:00  |
+| --- | ----------- | --------------- |
+COMUNICAÇÃO E DE OBJETOS PESSOAIS E
+DOMÉSTICOS
+96017  LAVANDERIAS, TINTURARIAS E TOALHEIROS  ESCALONADO  09:00 às 19:00
+CABELEIREIROS E OUTRAS ATIVIDADES DE
+| 96025  | ESCALONADO  | 09:00 às 19:00  |
+| ------ | ----------- | --------------- |
+TRATAMENTO DE BELEZA
+ATIVIDADES FUNERÁRIAS E SERVIÇOS
+| 96033  | CONFORME ALVARÁ  |     |
+| ------ | ---------------- | --- |
+RELACIONADOS
+FECHAR
+SERVIÇOS DE TATUAGEM E COLOCAÇÃO DE
+| 9609206  | (QUARENTENA  |     |
+| -------- | ------------ | --- |
+PIERCING
+OBRIGATÓRIA)
+9609207  ALOJAMENTO DE ANIMAIS DOMÉSTICOS  ESCALONADO  08:30 às 18:30
+HIGIENE E EMBELEZAMENTO DE ANIMAIS
+| 9609208  | ESCALONADO  | 08:00 às 18:00  |
+| -------- | ----------- | --------------- |
+DOMÉSTICOS (PET)
+OUTRAS ATIVIDADES DE SERVIÇOS  FECHAR
+| 9609299  PESSOAIS NÃO ESPECIFICADAS  | (QUARENTENA  |     |
+| ------------------------------------ | ------------ | --- |
+ANTERIORMENTE  OBRIGATÓRIA)
+| 97  SERVIÇOS DOMÉSTICOS  | HORÁRIO DECRETO  | 05:00 às 20:00  |
+| ------------------------ | ---------------- | --------------- |

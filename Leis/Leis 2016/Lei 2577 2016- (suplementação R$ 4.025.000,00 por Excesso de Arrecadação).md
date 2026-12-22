@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2577 2016- (suplementação R$ 4.025.000,0
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2577 2016- (suplementação R$ 4.025.000,00 por Excesso de Arrecadação) - imagens"
 ---
 # Lei 2577 2016- (suplementação R$ 4.025.000,00 por Excesso de Arrecadação)
 
@@ -174,3 +176,9 @@ Lucas do Rio Verde-MT, 30 de agosto de 2016.
 | 9 | 12 – Educação | 122-Admi-nistração Geral | 1010 – Salário Educação | 2086 – Manutenção Fundo Salario Educação | 2086 – Manutenção Fundo Salario Educação | Manter o Fundo Salario Educação |  |  | 275.000,00 |  |
 | 10 | 04 – Administração | 122 – Administração Geral | 1001 – Administração Educação | 2228 – Manutenção do Administrativo da Secretaria de Educação - FA | 2228 – Manutenção do Administrativo da Secre-taria de Educação - FA | Manter o Administrativo da Secretaria de Educação - FA |  |  | 537.000,00 |  |
 | 11 | 12 – Educação | 361 – Ensino Fundamental | 1004 – Ensino Fun-damental, Aprender Com Qualidade | 2258 – Manutenção de Ensino Fundamental Anos Finais | 2258 – Manutenção de Ensino Fundamental Anos Finais | Manter o Ensino Fundamental Anos Finais |  |  | 63.000,00 |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2577 2016- (suplementação R$ 4.025.000,00 por Excesso de Arrecadação) - imagens/`:
+
+![Lei 2577 2016- (suplementação R$ 4.025.000,00 por Excesso de Arrecadação) – imagem 1](Lei%202577%202016-%20%28suplementa%C3%A7%C3%A3o%20R%24%204.025.000%2C00%20por%20Excesso%20de%20Arrecada%C3%A7%C3%A3o%29%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3453 2022-Proj. 118 -Desafetação áre
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2022/Lei n. 3453 2022-Proj. 118 -Desafetação área próxima ao Bicicross construção de ETE - imagens"
 ---
 # Lei n. 3453 2022-Proj. 118 -Desafetação área próxima ao Bicicross construção de ETE
 
@@ -44,3 +46,10 @@ Lucas do Rio Verde-MT, 14 de dezembro de 2022.
 **ANEXO I**
 
 **MAPA DE LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3453 2022-Proj. 118 -Desafetação área próxima ao Bicicross construção de ETE - imagens/`:
+
+![Lei n. 3453 2022-Proj. 118 -Desafetação área próxima ao Bicicross construção de ETE – imagem 1](Lei%20n.%203453%202022-Proj.%20118%20-Desafeta%C3%A7%C3%A3o%20%C3%A1rea%20pr%C3%B3xima%20ao%20Bicicross%20constru%C3%A7%C3%A3o%20de%20ETE%20-%20imagens/imagem-01.jpg)
+![Lei n. 3453 2022-Proj. 118 -Desafetação área próxima ao Bicicross construção de ETE – imagem 2](Lei%20n.%203453%202022-Proj.%20118%20-Desafeta%C3%A7%C3%A3o%20%C3%A1rea%20pr%C3%B3xima%20ao%20Bicicross%20constru%C3%A7%C3%A3o%20de%20ETE%20-%20imagens/imagem-02.jpg)

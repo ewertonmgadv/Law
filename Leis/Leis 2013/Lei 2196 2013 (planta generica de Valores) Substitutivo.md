@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2196 2013 (planta generica de Valores) Sub
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2196 2013 (planta generica de Valores) Substitutivo - imagens"
 ---
 # Lei 2196 2013 (planta generica de Valores) Substitutivo
 
@@ -2783,3 +2785,9 @@ CORRESPONDENTES A CARACTERÍSTICAS E PADRÕES DA TABELA II
 |  |  |  |
 | --- | --- | --- |
 | **Douglas Puhl**  **CRECI - F 3518** | **Valni Roque Volpato**  **CRECI/MT 3890** | **Valdir Sbabo**  **CRECI F- 2525** |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2196 2013 (planta generica de Valores) Substitutivo - imagens/`:
+
+![Lei 2196 2013 (planta generica de Valores) Substitutivo – imagem 1](Lei%202196%202013%20%28planta%20generica%20de%20Valores%29%20Substitutivo%20-%20imagens/imagem-01.jpg)

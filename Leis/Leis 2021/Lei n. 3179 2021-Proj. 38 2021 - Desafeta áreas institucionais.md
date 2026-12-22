@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3179 2021-Proj. 38 2021 - Desafeta áre
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 15
+pasta_imagens: "Leis/Leis 2021/Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais - imagens"
 ---
 # Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais
 
@@ -85,3 +87,23 @@ Lucas do Rio Verde-MT, 19 de maio de 2021.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais - imagens/`:
+
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 1](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-01.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 2](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-02.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 3](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-03.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 4](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-04.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 5](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-05.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 6](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-06.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 7](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-07.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 8](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-08.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 9](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-09.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 10](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-10.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 11](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-11.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 12](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-12.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 13](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-13.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 14](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-14.jpg)
+![Lei n. 3179 2021-Proj. 38 2021 - Desafeta áreas institucionais – imagem 15](Lei%20n.%203179%202021-Proj.%2038%202021%20-%20Desafeta%20%C3%A1reas%20institucionais%20-%20imagens/imagem-15.jpg)

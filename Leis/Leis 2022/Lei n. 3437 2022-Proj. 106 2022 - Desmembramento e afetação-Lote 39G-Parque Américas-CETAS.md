@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3437 2022-Proj. 106 2022 - Desmembramen
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2022/Lei n. 3437 2022-Proj. 106 2022 - Desmembramento e afetação-Lote 39G-Parque Américas-CETAS - imagens"
 ---
 # Lei n. 3437 2022-Proj. 106 2022 - Desmembramento e afetação-Lote 39G-Parque Américas-CETAS
 
@@ -52,3 +54,10 @@ Lucas do Rio Verde-MT, 24 de novembro de 2022.
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3437 2022-Proj. 106 2022 - Desmembramento e afetação-Lote 39G-Parque Américas-CETAS - imagens/`:
+
+![Lei n. 3437 2022-Proj. 106 2022 - Desmembramento e afetação-Lote 39G-Parque Américas-CETAS – imagem 1](Lei%20n.%203437%202022-Proj.%20106%202022%20-%20Desmembramento%20e%20afeta%C3%A7%C3%A3o-Lote%2039G-Parque%20Am%C3%A9ricas-CETAS%20-%20imagens/imagem-01.jpg)
+![Lei n. 3437 2022-Proj. 106 2022 - Desmembramento e afetação-Lote 39G-Parque Américas-CETAS – imagem 2](Lei%20n.%203437%202022-Proj.%20106%202022%20-%20Desmembramento%20e%20afeta%C3%A7%C3%A3o-Lote%2039G-Parque%20Am%C3%A9ricas-CETAS%20-%20imagens/imagem-02.jpg)

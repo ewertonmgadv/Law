@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4001 2026-PL 67 2026 - Desafetação Anel 
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2026/Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros - imagens"
 ---
 # Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros
 
@@ -57,3 +59,12 @@ Prefeito Municipal
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros - imagens/`:
+
+![Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros – imagem 1](Lei%204001%202026-PL%2067%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20Im%C3%B3veis%20Corpo%20de%20Bombeiros%20-%20imagens/imagem-01.jpg)
+![Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros – imagem 2](Lei%204001%202026-PL%2067%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20Im%C3%B3veis%20Corpo%20de%20Bombeiros%20-%20imagens/imagem-02.jpg)
+![Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros – imagem 3](Lei%204001%202026-PL%2067%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20Im%C3%B3veis%20Corpo%20de%20Bombeiros%20-%20imagens/imagem-03.jpg)
+![Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros – imagem 4](Lei%204001%202026-PL%2067%202026%20-%20Desafeta%C3%A7%C3%A3o%20Anel%20Vi%C3%A1rio%20-%20Im%C3%B3veis%20Corpo%20de%20Bombeiros%20-%20imagens/imagem-04.jpg)

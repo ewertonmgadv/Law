@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2304.2014 (Fundação Nova Chance).docx
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2304.2014 (Fundação Nova Chance) - imagens"
 ---
 # LEI N. 2304.2014 (Fundação Nova Chance)
 
@@ -267,3 +269,9 @@ RG/CPF:
 2- Nome-
 
 RG/CPF:
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2304.2014 (Fundação Nova Chance) - imagens/`:
+
+![LEI N. 2304.2014 (Fundação Nova Chance) – imagem 1](LEI%20N.%202304.2014%20%28Funda%C3%A7%C3%A3o%20Nova%20Chance%29%20-%20imagens/imagem-01.jpg)

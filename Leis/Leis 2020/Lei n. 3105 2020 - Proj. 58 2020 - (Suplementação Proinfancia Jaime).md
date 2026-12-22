@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3105 2020 - Proj. 58 2020 - (Suplementa
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2020/Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime) - imagens"
 ---
 # Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime)
 
@@ -83,3 +85,11 @@ Lucas do Rio Verde/MT, 09 de outubro de 2020.
 | 1 | 12–EDUCAÇÃO | 365- EDUCAÇÃO INFANTIL | 1003 - EDUCAÇÃO INFANTIL, MAIS INFANCIA | 1348 - CONSTRUÇÃO DA CRECHE NO BAIRRO FUJI -CONVÊNIO FEDERAL | 1348- CONSTRUÇÃO DA CRECHE NO BAIRRO FUJI -CONVÊNIO FEDERAL | CONSTRUIR CRECHE |  |  | 2.286.582,71 |  |
 
 **ANEXO IV - TERMO DE COMPROMISSO 202002955-1**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime) - imagens/`:
+
+![Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime) – imagem 1](Lei%20n.%203105%202020%20-%20Proj.%2058%202020%20-%20%28Suplementa%C3%A7%C3%A3o%20Proinfancia%20Jaime%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime) – imagem 2](Lei%20n.%203105%202020%20-%20Proj.%2058%202020%20-%20%28Suplementa%C3%A7%C3%A3o%20Proinfancia%20Jaime%29%20-%20imagens/imagem-02.jpg)
+![Lei n. 3105 2020 - Proj. 58 2020 - (Suplementação Proinfancia Jaime) – imagem 3](Lei%20n.%203105%202020%20-%20Proj.%2058%202020%20-%20%28Suplementa%C3%A7%C3%A3o%20Proinfancia%20Jaime%29%20-%20imagens/imagem-03.jpg)

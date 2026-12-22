@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2771 2018-doação e afetação-Novo Te
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2018/Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho - imagens"
 ---
 # Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho
 
@@ -44,3 +46,11 @@ Lucas do Rio Verde, 16 de março de 2018.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho - imagens/`:
+
+![Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho – imagem 1](Lei%20n.%202771%202018-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-Novo%20Tempo-Futura%20sede-Justi%C3%A7a%20Trabalho%20-%20imagens/imagem-01.jpg)
+![Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho – imagem 2](Lei%20n.%202771%202018-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-Novo%20Tempo-Futura%20sede-Justi%C3%A7a%20Trabalho%20-%20imagens/imagem-02.jpg)
+![Lei n. 2771 2018-doação e afetação-Novo Tempo-Futura sede-Justiça Trabalho – imagem 3](Lei%20n.%202771%202018-doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-Novo%20Tempo-Futura%20sede-Justi%C3%A7a%20Trabalho%20-%20imagens/imagem-03.jpg)

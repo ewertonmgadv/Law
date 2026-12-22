@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1) - imagens"
 ---
 # LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1)
 
@@ -49,3 +51,10 @@ Lucas do Rio Verde - MT, 15 de setembro de 2015.
 **MAPA LOCALIZAÇÃO**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1) - imagens/`:
+
+![LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1) – imagem 1](LEI%20N.%202466%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2088.2015%20%2809.09%29%20Proj.%2071%202015%20centro%20espirita%20reviver%20%281%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1) – imagem 2](LEI%20N.%202466%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2088.2015%20%2809.09%29%20Proj.%2071%202015%20centro%20espirita%20reviver%20%281%29%20-%20imagens/imagem-02.jpg)

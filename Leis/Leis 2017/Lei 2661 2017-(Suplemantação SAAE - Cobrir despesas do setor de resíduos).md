@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2661 2017-(Suplemantação SAAE - Cobrir d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2661 2017-(Suplemantação SAAE - Cobrir despesas do setor de resíduos) - imagens"
 ---
 # Lei 2661 2017-(Suplemantação SAAE - Cobrir despesas do setor de resíduos)
 
@@ -82,3 +84,9 @@ Lucas do Rio Verde-MT, 04 de julho de 2017.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2661 2017-(Suplemantação SAAE - Cobrir despesas do setor de resíduos) - imagens/`:
+
+![Lei 2661 2017-(Suplemantação SAAE - Cobrir despesas do setor de resíduos) – imagem 1](Lei%202661%202017-%28Suplemanta%C3%A7%C3%A3o%20SAAE%20-%20Cobrir%20despesas%20do%20setor%20de%20res%C3%ADduos%29%20-%20imagens/imagem-01.jpg)

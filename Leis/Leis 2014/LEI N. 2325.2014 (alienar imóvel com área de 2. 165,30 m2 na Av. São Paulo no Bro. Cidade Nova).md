@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2325.2014 (alienar imóvel com área de
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2014/LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova) - imagens"
 ---
 # LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova)
 
@@ -33,3 +35,11 @@ Lucas do Rio Verde/MT, 16 de setembro de 2014.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova) - imagens/`:
+
+![LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova) – imagem 1](LEI%20N.%202325.2014%20%28alienar%20im%C3%B3vel%20com%20%C3%A1rea%20de%202.%20165%2C30%20m2%20na%20Av.%20S%C3%A3o%20Paulo%20no%20Bro.%20Cidade%20Nova%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova) – imagem 2](LEI%20N.%202325.2014%20%28alienar%20im%C3%B3vel%20com%20%C3%A1rea%20de%202.%20165%2C30%20m2%20na%20Av.%20S%C3%A3o%20Paulo%20no%20Bro.%20Cidade%20Nova%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova) – imagem 3](LEI%20N.%202325.2014%20%28alienar%20im%C3%B3vel%20com%20%C3%A1rea%20de%202.%20165%2C30%20m2%20na%20Av.%20S%C3%A3o%20Paulo%20no%20Bro.%20Cidade%20Nova%29%20-%20imagens/imagem-03.jpg)

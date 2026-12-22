@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2444 2015 - AUTÓGRAFO DE LEI N. 66.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2444 2015 - AUTÓGRAFO DE LEI N. 66.2015 (06.07) Proj. 58 2015 Suplementação R$ 400.000,00 por Excesso SAAE - imagens"
 ---
 # LEI N. 2444 2015 - AUTÓGRAFO DE LEI N. 66.2015 (06.07) Proj. 58 2015 Suplementação R$ 400.000,00 por Excesso SAAE
 
@@ -96,3 +98,9 @@ Lucas do Rio Verde-MT, 08 de julho de 2015.
 JULIANO HENDRIGO BORDONI MANZEPPI
 
 DIRETOR SAAE
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2444 2015 - AUTÓGRAFO DE LEI N. 66.2015 (06.07) Proj. 58 2015 Suplementação R$ 400.000,00 por Excesso SAAE - imagens/`:
+
+![LEI N. 2444 2015 - AUTÓGRAFO DE LEI N. 66.2015 (06.07) Proj. 58 2015 Suplementação R$ 400.000,00 por Excesso SAAE – imagem 1](LEI%20N.%202444%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2066.2015%20%2806.07%29%20Proj.%2058%202015%20Suplementa%C3%A7%C3%A3o%20R%24%20400.000%2C00%20por%20Excesso%20SAAE%20-%20imagens/imagem-01.jpg)

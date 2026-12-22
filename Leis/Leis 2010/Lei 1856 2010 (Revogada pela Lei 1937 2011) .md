@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2010/Lei 1856 2010 (Revogada pela Lei 1937 2011) .d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2010/Lei 1856 2010 (Revogada pela Lei 1937 2011)  - imagens"
 ---
 # Lei 1856 2010 (Revogada pela Lei 1937 2011) 
 
@@ -58,3 +60,16 @@ data_conversao: "2026-12-22"
 ~~~~
 
 ## ~~Prefeito Municipal~~
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1856 2010 (Revogada pela Lei 1937 2011)  - imagens/`:
+
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 1](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-01.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 2](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-02.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 3](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-03.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 4](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-04.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 5](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-05.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 6](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-06.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 7](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-07.jpg)
+![Lei 1856 2010 (Revogada pela Lei 1937 2011)  – imagem 8](Lei%201856%202010%20%28Revogada%20pela%20Lei%201937%202011%29%20%20-%20imagens/imagem-08.jpg)

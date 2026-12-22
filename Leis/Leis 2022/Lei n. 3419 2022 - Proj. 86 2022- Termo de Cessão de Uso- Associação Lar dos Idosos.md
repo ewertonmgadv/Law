@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3419 2022 - Proj. 86 2022- Termo de Ces
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3419 2022 - Proj. 86 2022- Termo de Cessão de Uso- Associação Lar dos Idosos - imagens"
 ---
 # Lei n. 3419 2022 - Proj. 86 2022- Termo de Cessão de Uso- Associação Lar dos Idosos
 
@@ -158,3 +160,9 @@ Nome:
 **ANEXO I**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3419 2022 - Proj. 86 2022- Termo de Cessão de Uso- Associação Lar dos Idosos - imagens/`:
+
+![Lei n. 3419 2022 - Proj. 86 2022- Termo de Cessão de Uso- Associação Lar dos Idosos – imagem 1](Lei%20n.%203419%202022%20-%20Proj.%2086%202022-%20Termo%20de%20Cess%C3%A3o%20de%20Uso-%20Associa%C3%A7%C3%A3o%20Lar%20dos%20Idosos%20-%20imagens/imagem-01.jpg)

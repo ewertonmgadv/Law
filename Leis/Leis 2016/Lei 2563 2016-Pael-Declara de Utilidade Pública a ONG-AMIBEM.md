@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2563 2016-Pael-Declara de Utilidade Públi
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2016/Lei 2563 2016-Pael-Declara de Utilidade Pública a ONG-AMIBEM - imagens"
 ---
 # Lei 2563 2016-Pael-Declara de Utilidade Pública a ONG-AMIBEM
 
@@ -31,3 +33,10 @@ Lucas do Rio Verde-MT, 30 de junho de 2016.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2563 2016-Pael-Declara de Utilidade Pública a ONG-AMIBEM - imagens/`:
+
+![Lei 2563 2016-Pael-Declara de Utilidade Pública a ONG-AMIBEM – imagem 1](Lei%202563%202016-Pael-Declara%20de%20Utilidade%20P%C3%BAblica%20a%20ONG-AMIBEM%20-%20imagens/imagem-01.jpg)
+![Lei 2563 2016-Pael-Declara de Utilidade Pública a ONG-AMIBEM – imagem 2](Lei%202563%202016-Pael-Declara%20de%20Utilidade%20P%C3%BAblica%20a%20ONG-AMIBEM%20-%20imagens/imagem-02.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2792 2018 - Proj.26 2018 -Permuta EMHA-
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2792 2018 - Proj.26 2018 -Permuta EMHA-construção ETE - imagens"
 ---
 # Lei n. 2792 2018 - Proj.26 2018 -Permuta EMHA-construção ETE
 
@@ -56,3 +58,9 @@ Lucas do Rio Verde-MT, 26 de abril de 2018.
 **Prefeito Municipal**
 
 **ANEXO ÚNICO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2792 2018 - Proj.26 2018 -Permuta EMHA-construção ETE - imagens/`:
+
+![Lei n. 2792 2018 - Proj.26 2018 -Permuta EMHA-construção ETE – imagem 1](Lei%20n.%202792%202018%20-%20Proj.26%202018%20-Permuta%20EMHA-constru%C3%A7%C3%A3o%20ETE%20-%20imagens/imagem-01.jpg)

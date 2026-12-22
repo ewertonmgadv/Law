@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3425 2022-Proj. 105 2022 - Doação im�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2022/Lei n. 3425 2022-Proj. 105 2022 - Doação imóvel-Escola Estadual - imagens"
 ---
 # Lei n. 3425 2022-Proj. 105 2022 - Doação imóvel-Escola Estadual
 
@@ -46,3 +48,10 @@ Lucas do Rio Verde-MT, 08 de novembro de 2022.
 **PROJETO DE LEI Nº 105/2022**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3425 2022-Proj. 105 2022 - Doação imóvel-Escola Estadual - imagens/`:
+
+![Lei n. 3425 2022-Proj. 105 2022 - Doação imóvel-Escola Estadual – imagem 1](Lei%20n.%203425%202022-Proj.%20105%202022%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel-Escola%20Estadual%20-%20imagens/imagem-01.jpg)
+![Lei n. 3425 2022-Proj. 105 2022 - Doação imóvel-Escola Estadual – imagem 2](Lei%20n.%203425%202022-Proj.%20105%202022%20-%20Doa%C3%A7%C3%A3o%20im%C3%B3vel-Escola%20Estadual%20-%20imagens/imagem-02.jpg)

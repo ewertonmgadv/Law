@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2871 2018 (cessão imóvel POLÍCIA MIL
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2871 2018 (cessão imóvel POLÍCIA MILITAR) - imagens"
 ---
 # Lei n. 2871 2018 (cessão imóvel POLÍCIA MILITAR)
 
@@ -138,3 +140,9 @@ Nome:
 Nome:
 
 *CPF:*
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2871 2018 (cessão imóvel POLÍCIA MILITAR) - imagens/`:
+
+![Lei n. 2871 2018 (cessão imóvel POLÍCIA MILITAR) – imagem 1](Lei%20n.%202871%202018%20%28cess%C3%A3o%20im%C3%B3vel%20POL%C3%8DCIA%20MILITAR%29%20-%20imagens/imagem-01.jpg)

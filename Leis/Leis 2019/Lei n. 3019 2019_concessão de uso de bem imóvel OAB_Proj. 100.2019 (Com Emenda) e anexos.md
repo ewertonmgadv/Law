@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 3019 2019_concessão de uso de bem imó
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2019/Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos - imagens"
 ---
 # Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos
 
@@ -96,3 +98,16 @@ ETPA 2
 **ANEXO I – MAPAS E MEMORIAIS**
 
 ETPA 2
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos - imagens/`:
+
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 1](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-01.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 2](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-02.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 3](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-03.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 4](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-04.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 5](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-05.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 6](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-06.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 7](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-07.jpg)
+![Lei n. 3019 2019_concessão de uso de bem imóvel OAB_Proj. 100.2019 (Com Emenda) e anexos – imagem 8](Lei%20n.%203019%202019_concess%C3%A3o%20de%20uso%20de%20bem%20im%C3%B3vel%20OAB_Proj.%20100.2019%20%28Com%20Emenda%29%20e%20anexos%20-%20imagens/imagem-08.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2288.2014 (rua dos canários p amor per
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 18
+pasta_imagens: "Leis/Leis 2014/LEI N. 2288.2014 (rua dos canários p amor perfeito) - imagens"
 ---
 # LEI N. 2288.2014 (rua dos canários p amor perfeito)
 
@@ -89,3 +91,26 @@ Lucas do Rio Verde/MT, 17 de junho de 2014.
 ****
 
 **ANEXO VI**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2288.2014 (rua dos canários p amor perfeito) - imagens/`:
+
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 1](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 2](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 3](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 4](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 5](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 6](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-06.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 7](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-07.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 8](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-08.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 9](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-09.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 10](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-10.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 11](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-11.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 12](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-12.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 13](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-13.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 14](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-14.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 15](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-15.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 16](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-16.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 17](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-17.jpg)
+![LEI N. 2288.2014 (rua dos canários p amor perfeito) – imagem 18](LEI%20N.%202288.2014%20%28rua%20dos%20can%C3%A1rios%20p%20amor%20perfeito%29%20-%20imagens/imagem-18.jpg)

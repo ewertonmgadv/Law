@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2581 2016 (suplementação excesso Estado 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/Lei 2581 2016 (suplementação excesso Estado Saúde Farmácia) - imagens"
 ---
 # Lei 2581 2016 (suplementação excesso Estado Saúde Farmácia)
 
@@ -86,3 +88,9 @@ Lucas do Rio Verde-MT, 22 de setembro de 2016.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 10-Saúde | 303-Suporte Profilático e Terapêutico | 0805 – Assistência Far-macêutica–Suporte Pro-filático e Terapêutico | 2134 – Manutenção do Programa Farmácia Básica | 2134 – Manuten-ção do Programa Farmácia Básica | Manter o Programa Farmácia Básica |  |  | 73.207,35 |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2581 2016 (suplementação excesso Estado Saúde Farmácia) - imagens/`:
+
+![Lei 2581 2016 (suplementação excesso Estado Saúde Farmácia) – imagem 1](Lei%202581%202016%20%28suplementa%C3%A7%C3%A3o%20excesso%20Estado%20Sa%C3%BAde%20Farm%C3%A1cia%29%20-%20imagens/imagem-01.jpg)

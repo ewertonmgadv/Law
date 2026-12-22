@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2984 2019 - Proj. 88 2019 (Suplementaç
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 7
+pasta_imagens: "Leis/Leis 2019/Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) - imagens"
 ---
 # Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos)
 
@@ -93,3 +95,15 @@ Lucas do Rio Verde/MT, 10 de outubro de 2019.
 ****
 
 **ANEXO V – CRONOGRAMA FINANCEIRO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) - imagens/`:
+
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 1](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-01.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 2](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-02.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 3](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-03.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 4](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-04.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 5](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-05.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 6](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-06.jpg)
+![Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos) – imagem 7](Lei%20n.%202984%202019%20-%20Proj.%2088%202019%20%28Suplementa%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito%20para%20Universaliza%C3%A7%C3%A3o%20do%20Esgoto%20e%20Aquisi%C3%A7%C3%A3o%20de%20usina%2C%20m%C3%A1quinas%20e%20equipamentos%29%20-%20imagens/imagem-07.jpg)

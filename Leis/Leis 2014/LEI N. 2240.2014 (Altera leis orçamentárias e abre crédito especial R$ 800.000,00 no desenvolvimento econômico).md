@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2240.2014 (Altera leis orçamentárias 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 12
+pasta_imagens: "Leis/Leis 2014/LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) - imagens"
 ---
 # LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico)
 
@@ -90,3 +92,20 @@ Lucas do Rio Verde/MT, 18 de março de 2014.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 04-Administração | 122 – ADMINISTRAÇÃO GERAL | 0701 – ADMINISTRATIVO ECONÔMICO | 2022 - MANUTENÇÃO DA SECRETARIA DESENVOLVIMENTO ECONÔMICO | 2022 - MANUTENÇÃO DA SECRETARIA DESENVOLVIMENTO ECONÔMICO | MANTER O SETOR ADMINISTRATIVO EM BOM FUNCIONAMENTO | 800.000,00 |  |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) - imagens/`:
+
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 1](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 2](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 3](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 4](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 5](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 6](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-06.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 7](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-07.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 8](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-08.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 9](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-09.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 10](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-10.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 11](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-11.jpg)
+![LEI N. 2240.2014 (Altera leis orçamentárias e abre crédito especial R$ 800.000,00 no desenvolvimento econômico) – imagem 12](LEI%20N.%202240.2014%20%28Altera%20leis%20or%C3%A7ament%C3%A1rias%20e%20abre%20cr%C3%A9dito%20especial%20R%24%20800.000%2C00%20no%20desenvolvimento%20econ%C3%B4mico%29%20-%20imagens/imagem-12.jpg)

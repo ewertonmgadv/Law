@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2716 2017-SAAE- excesso de arrecadação.d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2716 2017-SAAE- excesso de arrecadação - imagens"
 ---
 # Lei 2716 2017-SAAE- excesso de arrecadação
 
@@ -117,3 +119,9 @@ Lucas do Rio Verde-MT, 08 de novembro de 2017.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2716 2017-SAAE- excesso de arrecadação - imagens/`:
+
+![Lei 2716 2017-SAAE- excesso de arrecadação – imagem 1](Lei%202716%202017-SAAE-%20excesso%20de%20arrecada%C3%A7%C3%A3o%20-%20imagens/imagem-01.jpg)

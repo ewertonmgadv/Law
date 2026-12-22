@@ -10,6 +10,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2025/Lei 3917 2025-Proj.118 2025-ANEXOS ASSINADOS/ANEXO II - imagens"
 ---
 # ANEXO II
 
@@ -261,3 +263,9 @@ ZONA DE OCUPAÇÃO ESPECIAL - ZOE
 PRANCHA:
 ZONA DE CONTROLE ESPECIAL -ZCE
 ZONA ESPECIAL DE INTERESSE SOCIAL - ZEIS ÚNICA
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO II - imagens/`:
+
+![ANEXO II – imagem 1](ANEXO%20II%20-%20imagens/pagina-001.jpg)

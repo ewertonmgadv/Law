@@ -1,0 +1,81 @@
+---
+titulo: "Dec. 4128 2018 - nomear Conselho Curador e Fiscal - 2017 2019"
+tipo: "Decreto"
+numero: "4128"
+ano: 2018
+ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Curador e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4128/d"
+arquivo_original: "Decretos/Decretos 2018/Dec. 4128 2018 - nomear Conselho Curador e Fiscal - 2017 2019.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 4128 2018 - nomear Conselho Curador e Fiscal - 2017 2019
+
+**DECRETO N. 4.128, DE 06 DE NOVEMBRO DE 2018.**
+
+*Dispõe sobre a nomeação dos membros dos Conselhos Curador e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências.*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais que lhe são conferidas por Lei e,
+
+Considerando o disposto no art. 1º, VI da Lei n. 9.717, de 27 de novembro de 1998;
+
+Considerando o disposto no Art. 88 a 93 da Lei Municipal n. 2.134, de 25 de junho de 2013;
+
+Considerando a realização da eleição em 21 de agosto de 2017, nos termos dos artigos supracitados;
+
+Considerando ainda o Comando Interno Geral n. #12.00923/2018.
+
+**DECRETA:**
+
+**Art. 1º** Ficam nomeados como membros do Conselho Curador do Previlucas, para mandato de 02 (dois) anos, conforme o cargo para o qual foram designados ou eleitos:
+
+|  |  |
+| --- | --- |
+| **Indicados pelo Poder Executivo** | Titular – Andressa Luciana Frizzo |
+| Titular – Marli Aparecida de Andrade Nath |
+| Suplente – Zilda Maria Selinger |
+| **Indicados pelo Poder Legislativo** | Titular – Artêmio Denardin |
+| Suplente – Ana Paula Rycheski Portela |
+|  |
+| **Indicados pelo SAAE** | Titular - Sonia Alves Duarte Bueno |
+| Suplente - Meridiana Carnete Picoli |
+| **Eleitos em Assembleia Geral** | Titular – Julio Darcio Felizardo Franco |
+| Titular – Ícaro Osmar Martini Pessoa |
+| Suplente – Károle Graziela Sontag |
+| Suplente – Lidiane Mondenez Duarte |
+
+**Art. 2º** Ficam nomeados como membros do Conselho Fiscal do Previlucas, para mandato de 02 (dois) anos, conforme o cargo para o qual foram designados ou eleitos:
+
+|  |  |
+| --- | --- |
+| **Indicados pelo Poder Executivo** | Titular – Simone Ferreira Dias Garbossa |
+| Titular – Sirlei Amaro da Silva |
+| Suplente – Elizabete Teixeira dos Santos Oka |
+| **Indicados pelo Poder Legislativo** | Titular – Leonardo Borralho E. Cames |
+| Suplente – Guiomar Kátia dos Santos |
+|  | Titular – Andréia de Souza Brilhante Silva |
+| **Indicados pelo SAAE** | Suplente – José Gustavo dos Santos |
+| **Eleitos em Assembleia** | Titular – Liliane Barcelos Martins |
+| Titular – Vinicius Jose dos Santos |
+| Suplente – Arthur Yoshio Gemelli |
+| Suplente – José Paulo Ribeiro de Lima Junior |
+|  |
+
+**Art. 3º** Os servidores acima nomeados serão regidos pela Lei n. 2.134, de 25 de junho de 2013, e seus respectivos Regimentos Internos.
+
+**Art. 4º** Este decreto entra em vigor na data de sua publicação.
+
+**Art. 5º** Revogam-se as disposições em contrário, em especial o Decreto n. 4.083, de 01 de outubro de 2018.
+
+Lucas do Rio Verde-MT, 06 de novembro de 2018.
+
+**FLORI LUIZ BINOTTI**
+
+**Prefeito**
+
+***Publique-se; Registre-se. Cumpra-se.***
+
+**Juliana Tirloni Pinto**
+
+**Diretora Executiva do PREVILUCAS**

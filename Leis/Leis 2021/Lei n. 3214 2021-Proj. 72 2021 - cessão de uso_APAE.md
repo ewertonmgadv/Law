@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3214 2021-Proj. 72 2021 - cessão de us
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2021/Lei n. 3214 2021-Proj. 72 2021 - cessão de uso_APAE - imagens"
 ---
 # Lei n. 3214 2021-Proj. 72 2021 - cessão de uso_APAE
 
@@ -48,3 +50,9 @@ Lucas do Rio Verde-MT, 04 de agosto de 2021.
 *Projeto de Lei n. 72, de 05 de julho de 2021.*
 
 ## ANEXO ÚNICO
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3214 2021-Proj. 72 2021 - cessão de uso_APAE - imagens/`:
+
+![Lei n. 3214 2021-Proj. 72 2021 - cessão de uso_APAE – imagem 1](Lei%20n.%203214%202021-Proj.%2072%202021%20-%20cess%C3%A3o%20de%20uso_APAE%20-%20imagens/imagem-01.jpg)

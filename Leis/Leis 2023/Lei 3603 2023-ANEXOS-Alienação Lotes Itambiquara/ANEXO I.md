@@ -10,6 +10,8 @@ formato_original: "pdf"
 paginas: 25
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 25
+pasta_imagens: "Leis/Leis 2023/Lei 3603 2023-ANEXOS-Alienação Lotes Itambiquara/ANEXO I - imagens"
 ---
 # ANEXO I
 
@@ -2621,3 +2623,33 @@ ALIENAÇÃO
 (cid:1)
 (cid:1)
 (cid:1)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO I - imagens/`:
+
+![ANEXO I – imagem 1](ANEXO%20I%20-%20imagens/pagina-001.jpg)
+![ANEXO I – imagem 2](ANEXO%20I%20-%20imagens/pagina-002.jpg)
+![ANEXO I – imagem 3](ANEXO%20I%20-%20imagens/pagina-003.jpg)
+![ANEXO I – imagem 4](ANEXO%20I%20-%20imagens/pagina-004.jpg)
+![ANEXO I – imagem 5](ANEXO%20I%20-%20imagens/pagina-005.jpg)
+![ANEXO I – imagem 6](ANEXO%20I%20-%20imagens/pagina-006.jpg)
+![ANEXO I – imagem 7](ANEXO%20I%20-%20imagens/pagina-007.jpg)
+![ANEXO I – imagem 8](ANEXO%20I%20-%20imagens/pagina-008.jpg)
+![ANEXO I – imagem 9](ANEXO%20I%20-%20imagens/pagina-009.jpg)
+![ANEXO I – imagem 10](ANEXO%20I%20-%20imagens/pagina-010.jpg)
+![ANEXO I – imagem 11](ANEXO%20I%20-%20imagens/pagina-011.jpg)
+![ANEXO I – imagem 12](ANEXO%20I%20-%20imagens/pagina-012.jpg)
+![ANEXO I – imagem 13](ANEXO%20I%20-%20imagens/pagina-013.jpg)
+![ANEXO I – imagem 14](ANEXO%20I%20-%20imagens/pagina-014.jpg)
+![ANEXO I – imagem 15](ANEXO%20I%20-%20imagens/pagina-015.jpg)
+![ANEXO I – imagem 16](ANEXO%20I%20-%20imagens/pagina-016.jpg)
+![ANEXO I – imagem 17](ANEXO%20I%20-%20imagens/pagina-017.jpg)
+![ANEXO I – imagem 18](ANEXO%20I%20-%20imagens/pagina-018.jpg)
+![ANEXO I – imagem 19](ANEXO%20I%20-%20imagens/pagina-019.jpg)
+![ANEXO I – imagem 20](ANEXO%20I%20-%20imagens/pagina-020.jpg)
+![ANEXO I – imagem 21](ANEXO%20I%20-%20imagens/pagina-021.jpg)
+![ANEXO I – imagem 22](ANEXO%20I%20-%20imagens/pagina-022.jpg)
+![ANEXO I – imagem 23](ANEXO%20I%20-%20imagens/pagina-023.jpg)
+![ANEXO I – imagem 24](ANEXO%20I%20-%20imagens/pagina-024.jpg)
+![ANEXO I – imagem 25](ANEXO%20I%20-%20imagens/pagina-025.jpg)

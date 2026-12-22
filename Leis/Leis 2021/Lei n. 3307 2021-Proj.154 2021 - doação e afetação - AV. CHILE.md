@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3307 2021-Proj.154 2021 - doação e af
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2021/Lei n. 3307 2021-Proj.154 2021 - doação e afetação - AV. CHILE - imagens"
 ---
 # Lei n. 3307 2021-Proj.154 2021 - doação e afetação - AV. CHILE
 
@@ -42,3 +44,10 @@ Lucas do Rio Verde-MT, 16 de dezembro de 2021.
 *Projeto de Lei n. 154, de 07 de dezembro de 2021.*
 
 **ANEXO ÚNICO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3307 2021-Proj.154 2021 - doação e afetação - AV. CHILE - imagens/`:
+
+![Lei n. 3307 2021-Proj.154 2021 - doação e afetação - AV. CHILE – imagem 1](Lei%20n.%203307%202021-Proj.154%202021%20-%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20AV.%20CHILE%20-%20imagens/imagem-01.jpg)
+![Lei n. 3307 2021-Proj.154 2021 - doação e afetação - AV. CHILE – imagem 2](Lei%20n.%203307%202021-Proj.154%202021%20-%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20-%20AV.%20CHILE%20-%20imagens/imagem-02.jpg)

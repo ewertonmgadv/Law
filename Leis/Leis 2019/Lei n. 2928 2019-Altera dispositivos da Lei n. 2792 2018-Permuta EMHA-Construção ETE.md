@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2928 2019-Altera dispositivos da Lei n.
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2019/Lei n. 2928 2019-Altera dispositivos da Lei n. 2792 2018-Permuta EMHA-Construção ETE - imagens"
 ---
 # Lei n. 2928 2019-Altera dispositivos da Lei n. 2792 2018-Permuta EMHA-Construção ETE
 
@@ -63,3 +65,10 @@ Lucas do Rio Verde - MT, 17 de maio de 2019.
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2928 2019-Altera dispositivos da Lei n. 2792 2018-Permuta EMHA-Construção ETE - imagens/`:
+
+![Lei n. 2928 2019-Altera dispositivos da Lei n. 2792 2018-Permuta EMHA-Construção ETE – imagem 1](Lei%20n.%202928%202019-Altera%20dispositivos%20da%20Lei%20n.%202792%202018-Permuta%20EMHA-Constru%C3%A7%C3%A3o%20ETE%20-%20imagens/imagem-01.jpg)
+![Lei n. 2928 2019-Altera dispositivos da Lei n. 2792 2018-Permuta EMHA-Construção ETE – imagem 2](Lei%20n.%202928%202019-Altera%20dispositivos%20da%20Lei%20n.%202792%202018-Permuta%20EMHA-Constru%C3%A7%C3%A3o%20ETE%20-%20imagens/imagem-02.jpg)

@@ -1,0 +1,126 @@
+---
+titulo: "Dec. 3786 2018 - Abre crédito Suplementar-150.060,00"
+tipo: "Decreto"
+numero: "3786"
+ano: 2018
+data: "2018-01-31"
+ementa: "Abre crédito suplementar e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3786/d"
+arquivo_original: "Decretos/Decretos 2018/Dec. 3786 2018 - Abre crédito Suplementar-150.060,00.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 3786 2018 - Abre crédito Suplementar-150.060,00
+
+**DECRETO Nº 3786, DE 31 DE JANEIRO DE 2018.**
+
+*Abre crédito suplementar e dá outras providências.*
+
+**FLORI LUIZ BINOTTI**, Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal n.º 2735/2017.
+
+**DECRETA**
+
+**Art. 1º** Fica aberto no Orçamento do Município um crédito suplementar no valor de R$150.060,00 para atender as seguintes dotações:
+
+**SECRETARIA MUNICIPAL DE FINANÇAS**
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.04.10.04.129.0401.2212.000.4.4.90.52.00.0100000000 330,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.04.10.04.334.0402.2113.000.3.3.90.39.00.0100000000 8.980,00
+
+**SECRETARIA MUNICIPAL ASSISTÊNCIA SOCIAL**
+
+CONTRIBUIÇÕES
+
+02.09.10.04.122.0901.2039.000.3.3.50.41.00.0100000000 20.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇAO**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.10.10.12.361.1004.1318.000.3.3.90.39.00.0101000000 3.000,00
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO E CIDADE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.14.10.04.122.1401.2703.000.3.3.90.39.00.0100000000 50.000,00
+
+**SECRETARIA MUNICIPAL DE SEGURANÇA E TRANSITO**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.17.30.04.453.1705.2167.000.3.3.90.39.00.0100000000 67.750,00
+
+**Art. 2º** Para cumprimento do artigo anterior e de acordo com o art.43, parágrafo 1.º inciso III da Lei Federal nº 4.320/1964 ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+**SECRETARIA MUNICIPAL DE FINANÇAS**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.04.1004.129.0402.2033.000.3.3.90.39.00.0100 000000 -5.980,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA
+
+02.04.1004.129.0401.2212.000.3.3.90.36.00.0100 000000 -330,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA
+
+02.04.1004.129.0402.2033.000.3.3.90.36.00.0100 0 -3.000,00
+
+**SECRETARIA MUNICIPAL ASSISTÊNCIA SOCIAL**
+
+MATERIAL DE CONSUMO
+
+02.09.1014.241.0902.2042.000.3.3.90.30.00.0100 000000 -20.000,00
+
+**SECRETARIA MUNICIPAL DE EDUCAÇAO**
+
+OBRAS E INSTALAÇÕES
+
+02.10.1012.361.1004.1318.000.4.4.90.51.00.0101 000000 -3.000,00
+
+**SECRETARIA MUNICIPAL DE PLANEJAMENTO E CIDADE**
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.14.4016.482.1404.2176.000.3.3.90.39.00.0100 000000 -30.000,00
+
+INDENIZAÇÕES E RESTITUIÇÕES
+
+02.14.4016.482.1404.2176.000.4.4.90.93.00.0100 000000 -20.000,00
+
+**SECRETARIA MUNICIPAL DE SEGURANÇA E TRANSITO**
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.17.2006.122.1702.2131.000.4.4.90.52.00.0100 000000 -32.750,00
+
+EQUIPAMENTOS E MATERIAL PERMANENTE
+
+02.17.2006.182.1704.2376.000.4.4.90.52.00.0100 000000 -10.000,00
+
+OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+
+02.17.3015.122.1705.2077.000.3.3.90.39.00.0100 000000 -25.000,00
+
+**Art. 3º** Este decreto entra em vigor da data de sua publicação.
+
+**Art. 4º** Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Finanças do Município de Lucas do Rio Verde, Estado de Mato Grosso, 31 de janeiro de 2018.
+
+**FLORI LUIZ BINOTTI**
+
+**PREFEITO MUNICIPAL**
+
+***Registre-se e Publique-se.***
+
+## Giovanni Rodrigues da Silva
+
+**Secretário Municipal de Finanças**

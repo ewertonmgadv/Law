@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Es
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2022/Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 - imagens"
 ---
 # Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1
 
@@ -46,3 +48,13 @@ Lucas do Rio Verde-MT, 25 de novembro de 2022.
 **ANEXO** I
 
 **ANEXO II**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 - imagens/`:
+
+![Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 – imagem 1](Lei%20n.%203438%202022-Aut.%20126%20-%20Proj.%2092%202022%20-%20Estrada%20RURAL%20%20H1%20-%20imagens/imagem-01.jpg)
+![Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 – imagem 2](Lei%20n.%203438%202022-Aut.%20126%20-%20Proj.%2092%202022%20-%20Estrada%20RURAL%20%20H1%20-%20imagens/imagem-02.jpg)
+![Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 – imagem 3](Lei%20n.%203438%202022-Aut.%20126%20-%20Proj.%2092%202022%20-%20Estrada%20RURAL%20%20H1%20-%20imagens/imagem-03.jpg)
+![Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 – imagem 4](Lei%20n.%203438%202022-Aut.%20126%20-%20Proj.%2092%202022%20-%20Estrada%20RURAL%20%20H1%20-%20imagens/imagem-04.jpg)
+![Lei n. 3438 2022-Aut. 126 - Proj. 92 2022 - Estrada RURAL  H1 – imagem 5](Lei%20n.%203438%202022-Aut.%20126%20-%20Proj.%2092%202022%20-%20Estrada%20RURAL%20%20H1%20-%20imagens/imagem-05.jpg)

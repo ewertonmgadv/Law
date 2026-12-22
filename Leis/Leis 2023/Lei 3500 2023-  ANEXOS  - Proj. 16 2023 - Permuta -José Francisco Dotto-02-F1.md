@@ -11,6 +11,8 @@ paginas: 2
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2023/Lei 3500 2023-  ANEXOS  - Proj. 16 2023 - Permuta -José Francisco Dotto-02-F1 - imagens"
 ---
 # Lei 3500 2023-  ANEXOS  - Proj. 16 2023 - Permuta -José Francisco Dotto-02-F1
 
@@ -36,3 +38,10 @@ as Ag ir
 [| RESPONSÁVE
 
 JAN/2023
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3500 2023-  ANEXOS  - Proj. 16 2023 - Permuta -José Francisco Dotto-02-F1 - imagens/`:
+
+![Lei 3500 2023-  ANEXOS  - Proj. 16 2023 - Permuta -José Francisco Dotto-02-F1 – imagem 1](Lei%203500%202023-%20%20ANEXOS%20%20-%20Proj.%2016%202023%20-%20Permuta%20-Jos%C3%A9%20Francisco%20Dotto-02-F1%20-%20imagens/pagina-001.jpg)
+![Lei 3500 2023-  ANEXOS  - Proj. 16 2023 - Permuta -José Francisco Dotto-02-F1 – imagem 2](Lei%203500%202023-%20%20ANEXOS%20%20-%20Proj.%2016%202023%20-%20Permuta%20-Jos%C3%A9%20Francisco%20Dotto-02-F1%20-%20imagens/pagina-002.jpg)

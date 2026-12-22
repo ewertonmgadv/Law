@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2270.2014 (Manutenção estradas Cedro,
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2014/LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro) - imagens"
 ---
 # LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro)
 
@@ -55,3 +57,11 @@ Lucas do Rio Verde/MT, 15 de maio de 2014.
 **Mapa Assentamento do Cedro**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro) - imagens/`:
+
+![LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro) – imagem 1](LEI%20N.%202270.2014%20%28Manuten%C3%A7%C3%A3o%20estradas%20Cedro%2C%20Quat%C3%A1%20e%2030%20Novembro%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro) – imagem 2](LEI%20N.%202270.2014%20%28Manuten%C3%A7%C3%A3o%20estradas%20Cedro%2C%20Quat%C3%A1%20e%2030%20Novembro%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2270.2014 (Manutenção estradas Cedro, Quatá e 30 Novembro) – imagem 3](LEI%20N.%202270.2014%20%28Manuten%C3%A7%C3%A3o%20estradas%20Cedro%2C%20Quat%C3%A1%20e%2030%20Novembro%29%20-%20imagens/imagem-03.jpg)

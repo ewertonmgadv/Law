@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2119 2013 Convênio Agroestrada Setor B2.d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2013/Lei 2119 2013 Convênio Agroestrada Setor B2 - imagens"
 ---
 # Lei 2119 2013 Convênio Agroestrada Setor B2
 
@@ -109,3 +111,9 @@ Testemunhas:
 CPF N.: CPF N.
 
 **MAPA LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2119 2013 Convênio Agroestrada Setor B2 - imagens/`:
+
+![Lei 2119 2013 Convênio Agroestrada Setor B2 – imagem 1](Lei%202119%202013%20Conv%C3%AAnio%20Agroestrada%20Setor%20B2%20-%20imagens/imagem-01.jpg)

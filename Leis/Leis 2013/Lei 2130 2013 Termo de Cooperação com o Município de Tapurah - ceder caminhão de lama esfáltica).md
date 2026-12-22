@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2130 2013 Termo de Cooperação com o Muni
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2130 2013 Termo de Cooperação com o Município de Tapurah - ceder caminhão de lama esfáltica) - imagens"
 ---
 # Lei 2130 2013 Termo de Cooperação com o Município de Tapurah - ceder caminhão de lama esfáltica)
 
@@ -101,3 +103,10 @@ Testemunhas:
 CPF N.: CPF N.:
 
 **MAPA DE LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2130 2013 Termo de Cooperação com o Município de Tapurah - ceder caminhão de lama esfáltica) - imagens/`:
+
+![Lei 2130 2013 Termo de Cooperação com o Município de Tapurah - ceder caminhão de lama esfáltica) – imagem 1](Lei%202130%202013%20Termo%20de%20Coopera%C3%A7%C3%A3o%20com%20o%20Munic%C3%ADpio%20de%20Tapurah%20-%20ceder%20caminh%C3%A3o%20de%20lama%20esf%C3%A1ltica%29%20-%20imagens/imagem-01.jpg)
+![Lei 2130 2013 Termo de Cooperação com o Município de Tapurah - ceder caminhão de lama esfáltica) – imagem 2](Lei%202130%202013%20Termo%20de%20Coopera%C3%A7%C3%A3o%20com%20o%20Munic%C3%ADpio%20de%20Tapurah%20-%20ceder%20caminh%C3%A3o%20de%20lama%20esf%C3%A1ltica%29%20-%20imagens/imagem-02.jpg)

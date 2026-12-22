@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2020/Lei n. 3023 2020 - Proj. 03 2020 (suplementaç
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2020/Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde - imagens"
 ---
 # Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde
 
@@ -87,3 +89,16 @@ Lucas do Rio Verde/MT, 20 de janeiro de 2020.
 **ANEXO V – PORTARIAS Nº 3.084/2019 E Nº 3.339/2019**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde - imagens/`:
+
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 1](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-01.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 2](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-02.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 3](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-03.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 4](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-04.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 5](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-05.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 6](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-06.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 7](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-07.jpg)
+![Lei n. 3023 2020 - Proj. 03 2020 (suplementação por Superávit) - Saúde – imagem 8](Lei%20n.%203023%202020%20-%20Proj.%2003%202020%20%28suplementa%C3%A7%C3%A3o%20por%20Super%C3%A1vit%29%20-%20Sa%C3%BAde%20-%20imagens/imagem-08.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2536 2016 (Nova Estrutura Administrativa).
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 10
+pasta_imagens: "Leis/Leis 2016/Lei 2536 2016 (Nova Estrutura Administrativa) - imagens"
 ---
 # Lei 2536 2016 (Nova Estrutura Administrativa)
 
@@ -6693,3 +6695,18 @@ Emitir pareceres sobre assuntos relacionados às suas áreas de atuação;
 Reunir-se, sistematicamente, com seus subordinados, para avaliação dos trabalhos e execução;
 
 Desenvolver programas, projetos e atividades para o fomento do Ecoponto e submetê-los à aprovação do Secretário.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2536 2016 (Nova Estrutura Administrativa) - imagens/`:
+
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 1](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-01.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 2](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-02.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 3](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-03.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 4](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-04.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 5](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-05.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 6](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-06.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 7](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-07.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 8](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-08.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 9](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-09.jpg)
+![Lei 2536 2016 (Nova Estrutura Administrativa) – imagem 10](Lei%202536%202016%20%28Nova%20Estrutura%20Administrativa%29%20-%20imagens/imagem-10.jpg)

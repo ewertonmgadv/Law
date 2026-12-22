@@ -11,6 +11,8 @@ paginas: 5
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2022/Lei n. 3357 2022-Proj. 24 - ANEXOS-Afetação/ANEXO IV - imagens"
 ---
 # ANEXO IV
 
@@ -283,3 +285,13 @@ CAU A160822-3 30 SET HA
 —
 
 Municipal de Docas do Rio ida MT
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO IV - imagens/`:
+
+![ANEXO IV – imagem 1](ANEXO%20IV%20-%20imagens/pagina-001.jpg)
+![ANEXO IV – imagem 2](ANEXO%20IV%20-%20imagens/pagina-002.jpg)
+![ANEXO IV – imagem 3](ANEXO%20IV%20-%20imagens/pagina-003.jpg)
+![ANEXO IV – imagem 4](ANEXO%20IV%20-%20imagens/pagina-004.jpg)
+![ANEXO IV – imagem 5](ANEXO%20IV%20-%20imagens/pagina-005.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4002 2026-PL 68 2026 - Doação Imóvel SE
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2026/Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde Ocupacional - imagens"
 ---
 # Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde Ocupacional
 
@@ -49,3 +51,9 @@ Prefeito Municipal
 *Projeto de Lei nº 68/2026*
 
 **Anexo Único**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde Ocupacional - imagens/`:
+
+![Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde Ocupacional – imagem 1](Lei%204002%202026-PL%2068%202026%20-%20Doa%C3%A7%C3%A3o%20Im%C3%B3vel%20SESI%20-%20Cl%C3%ADnica%20de%20Sa%C3%BAde%20Ocupacional%20-%20imagens/imagem-01.jpg)

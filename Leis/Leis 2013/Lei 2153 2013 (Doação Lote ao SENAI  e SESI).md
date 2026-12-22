@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2153 2013 (Doação Lote ao SENAI  e SESI)
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2153 2013 (Doação Lote ao SENAI  e SESI) - imagens"
 ---
 # Lei 2153 2013 (Doação Lote ao SENAI  e SESI)
 
@@ -39,3 +41,10 @@ Município de Lucas do Rio Verde/MT, 11 de setembro de 2013.
 **OTAVIANO OLAVO PIVETA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2153 2013 (Doação Lote ao SENAI  e SESI) - imagens/`:
+
+![Lei 2153 2013 (Doação Lote ao SENAI  e SESI) – imagem 1](Lei%202153%202013%20%28Doa%C3%A7%C3%A3o%20Lote%20ao%20SENAI%20%20e%20SESI%29%20-%20imagens/imagem-01.jpg)
+![Lei 2153 2013 (Doação Lote ao SENAI  e SESI) – imagem 2](Lei%202153%202013%20%28Doa%C3%A7%C3%A3o%20Lote%20ao%20SENAI%20%20e%20SESI%29%20-%20imagens/imagem-02.jpg)

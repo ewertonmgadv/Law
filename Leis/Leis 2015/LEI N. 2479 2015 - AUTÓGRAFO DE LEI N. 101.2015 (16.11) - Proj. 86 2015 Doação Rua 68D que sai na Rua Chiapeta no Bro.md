@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2015/LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro - imagens"
 ---
 # LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro
 
@@ -43,3 +45,12 @@ Lucas do Rio Verde - MT, 17 de novembro de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro - imagens/`:
+
+![LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro – imagem 1](LEI%20N.%202479%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20101.2015%20%2816.11%29%20-%20Proj.%2086%202015%20Doa%C3%A7%C3%A3o%20Rua%2068D%20que%20sai%20na%20Rua%20Chiapeta%20no%20Bro%20-%20imagens/imagem-01.jpg)
+![LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro – imagem 2](LEI%20N.%202479%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20101.2015%20%2816.11%29%20-%20Proj.%2086%202015%20Doa%C3%A7%C3%A3o%20Rua%2068D%20que%20sai%20na%20Rua%20Chiapeta%20no%20Bro%20-%20imagens/imagem-02.jpg)
+![LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro – imagem 3](LEI%20N.%202479%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20101.2015%20%2816.11%29%20-%20Proj.%2086%202015%20Doa%C3%A7%C3%A3o%20Rua%2068D%20que%20sai%20na%20Rua%20Chiapeta%20no%20Bro%20-%20imagens/imagem-03.jpg)
+![LEI N. 2479 2015 - AUTÓGRAFO DE LEI N. 101.2015 (16.11) - Proj. 86 2015 Doação Rua 68D que sai na Rua Chiapeta no Bro – imagem 4](LEI%20N.%202479%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20101.2015%20%2816.11%29%20-%20Proj.%2086%202015%20Doa%C3%A7%C3%A3o%20Rua%2068D%20que%20sai%20na%20Rua%20Chiapeta%20no%20Bro%20-%20imagens/imagem-04.jpg)

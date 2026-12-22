@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 2022/Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta - imagens"
 ---
 # Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta
 
@@ -82,3 +84,14 @@ Lucas do Rio Verde-MT, 24 de novembro de 2022.
 **ANEXO VI**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta - imagens/`:
+
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 1](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-01.jpg)
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 2](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-02.jpg)
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 3](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-03.jpg)
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 4](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-04.jpg)
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 5](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-05.jpg)
+![Lei n. 3435 2022-Proj. 107 2022 - Lotes 10F e 10G Quadra 56-Venturini-Permuta – imagem 6](Lei%20n.%203435%202022-Proj.%20107%202022%20-%20Lotes%2010F%20e%2010G%20Quadra%2056-Venturini-Permuta%20-%20imagens/imagem-06.jpg)

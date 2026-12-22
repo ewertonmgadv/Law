@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis/Leis 2015/LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) - imagens"
 ---
 # LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini)
 
@@ -51,3 +53,14 @@ Lucas do Rio Verde - MT, 17 de novembro de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) - imagens/`:
+
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 1](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 2](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-02.jpg)
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 3](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-03.jpg)
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 4](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-04.jpg)
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 5](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-05.jpg)
+![LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini) – imagem 6](LEI%20N.%202481%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%20103.2015%20%2816.11%29%20-%20Proj.%2091%202015%20%28%20Aliena%20Im%C3%B3veis%20Projeto%20Habitacional-%20Venturini%29%20-%20imagens/imagem-06.jpg)

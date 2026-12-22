@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2842 2018 (Suplementação por superavi
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2842 2018 (Suplementação por superavit-SAAE-387.330,65) - imagens"
 ---
 # Lei n. 2842 2018 (Suplementação por superavit-SAAE-387.330,65)
 
@@ -108,3 +110,9 @@ Lucas do Rio Verde-MT, 05 de setembro de 2018.
 | 3 | 17-SANEAMENTO | 512-SANEAMENTO BÁSICO URBANO | 1303-TRABALHANDO DIA A DIA RUMO À UNIVERSALIZAÇÃO DO ESGOTO | 2024- TRABALHANDO DIA A DIA RUMO À UNIVERSALIZAÇÃO DO ESGOTO | 2024- MANUTENÇÃO DO SETOR DE ESGOTO DO SAAE | ASSEGURAR O NIVEL DE SATISFAÇÃO DA POPULAÇÃO, MEDIANTE TRATAMENTO DO ESGOTO SANITÁRIO, AUMENTANDO OS ÍNDICE DE SAÚDE E QUALIDADE DE VIDA PARA OS MUNÍCIPES DE LUCAS DO RIO VERDE | 150.000,00 |  |  |  |
 
 **ANEXO IV**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2842 2018 (Suplementação por superavit-SAAE-387.330,65) - imagens/`:
+
+![Lei n. 2842 2018 (Suplementação por superavit-SAAE-387.330,65) – imagem 1](Lei%20n.%202842%202018%20%28Suplementa%C3%A7%C3%A3o%20por%20superavit-SAAE-387.330%2C65%29%20-%20imagens/imagem-01.jpg)

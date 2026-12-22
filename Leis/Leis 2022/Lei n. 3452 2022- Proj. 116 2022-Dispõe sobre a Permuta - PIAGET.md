@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2022/Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET - imagens"
 ---
 # Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET
 
@@ -48,3 +50,12 @@ Lucas do Rio Verde-MT, 14 de dezembro de 2022.
 **ANEXO** I
 
 **ANEXO II**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET - imagens/`:
+
+![Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET – imagem 1](Lei%20n.%203452%202022-%20Proj.%20116%202022-Disp%C3%B5e%20sobre%20a%20Permuta%20-%20PIAGET%20-%20imagens/imagem-01.jpg)
+![Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET – imagem 2](Lei%20n.%203452%202022-%20Proj.%20116%202022-Disp%C3%B5e%20sobre%20a%20Permuta%20-%20PIAGET%20-%20imagens/imagem-02.jpg)
+![Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET – imagem 3](Lei%20n.%203452%202022-%20Proj.%20116%202022-Disp%C3%B5e%20sobre%20a%20Permuta%20-%20PIAGET%20-%20imagens/imagem-03.jpg)
+![Lei n. 3452 2022- Proj. 116 2022-Dispõe sobre a Permuta - PIAGET – imagem 4](Lei%20n.%203452%202022-%20Proj.%20116%202022-Disp%C3%B5e%20sobre%20a%20Permuta%20-%20PIAGET%20-%20imagens/imagem-04.jpg)

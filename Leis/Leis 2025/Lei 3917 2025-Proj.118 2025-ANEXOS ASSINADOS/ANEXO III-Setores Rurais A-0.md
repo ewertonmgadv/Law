@@ -10,6 +10,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2025/Lei 3917 2025-Proj.118 2025-ANEXOS ASSINADOS/ANEXO III-Setores Rurais A-0 - imagens"
 ---
 # ANEXO III-Setores Rurais A-0
 
@@ -456,3 +458,9 @@ P F a ze n d
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     | al m | in h a a |     |     |     |     |     |     |     | F a z e n d a      |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---- | -------- | --- | --- | --- | --- | --- | --- | --- | ------------------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |      |          |     |     |     |     |     |     |     | G u a r it a  II I |     |     |     |     |     |     |     |     |     |     |     |     |     |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO III-Setores Rurais A-0 - imagens/`:
+
+![ANEXO III-Setores Rurais A-0 – imagem 1](ANEXO%20III-Setores%20Rurais%20A-0%20-%20imagens/pagina-001.jpg)

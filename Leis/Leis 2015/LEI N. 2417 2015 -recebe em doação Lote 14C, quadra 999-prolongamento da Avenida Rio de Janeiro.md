@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2417 2015 -recebe em doação Lote 14C,
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2417 2015 -recebe em doação Lote 14C, quadra 999-prolongamento da Avenida Rio de Janeiro - imagens"
 ---
 # LEI N. 2417 2015 -recebe em doação Lote 14C, quadra 999-prolongamento da Avenida Rio de Janeiro
 
@@ -38,3 +40,10 @@ Lucas do Rio Verde – MT, 29 de abril de 2015.
 **Prefeito Municipal em Exercício**
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2417 2015 -recebe em doação Lote 14C, quadra 999-prolongamento da Avenida Rio de Janeiro - imagens/`:
+
+![LEI N. 2417 2015 -recebe em doação Lote 14C, quadra 999-prolongamento da Avenida Rio de Janeiro – imagem 1](LEI%20N.%202417%202015%20-recebe%20em%20doa%C3%A7%C3%A3o%20Lote%2014C%2C%20quadra%20999-prolongamento%20da%20Avenida%20Rio%20de%20Janeiro%20-%20imagens/imagem-01.jpg)
+![LEI N. 2417 2015 -recebe em doação Lote 14C, quadra 999-prolongamento da Avenida Rio de Janeiro – imagem 2](LEI%20N.%202417%202015%20-recebe%20em%20doa%C3%A7%C3%A3o%20Lote%2014C%2C%20quadra%20999-prolongamento%20da%20Avenida%20Rio%20de%20Janeiro%20-%20imagens/imagem-02.jpg)

@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2732 2017 ( Doação Lote  SEST SENAT).doc
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2017/Lei 2732 2017 ( Doação Lote  SEST SENAT) - imagens"
 ---
 # Lei 2732 2017 ( Doação Lote  SEST SENAT)
 
@@ -43,3 +45,10 @@ Lucas do Rio Verde, 19 de dezembro de 2017.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2732 2017 ( Doação Lote  SEST SENAT) - imagens/`:
+
+![Lei 2732 2017 ( Doação Lote  SEST SENAT) – imagem 1](Lei%202732%202017%20%28%20Doa%C3%A7%C3%A3o%20Lote%20%20SEST%20SENAT%29%20-%20imagens/imagem-01.jpg)
+![Lei 2732 2017 ( Doação Lote  SEST SENAT) – imagem 2](Lei%202732%202017%20%28%20Doa%C3%A7%C3%A3o%20Lote%20%20SEST%20SENAT%29%20-%20imagens/imagem-02.jpg)

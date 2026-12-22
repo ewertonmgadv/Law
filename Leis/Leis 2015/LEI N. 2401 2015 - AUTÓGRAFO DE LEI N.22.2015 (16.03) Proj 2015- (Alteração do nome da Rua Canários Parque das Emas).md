@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2401 2015 - AUTÓGRAFO DE LEI N.22.2015
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2401 2015 - AUTÓGRAFO DE LEI N.22.2015 (16.03) Proj 2015- (Alteração do nome da Rua Canários Parque das Emas) - imagens"
 ---
 # LEI N. 2401 2015 - AUTÓGRAFO DE LEI N.22.2015 (16.03) Proj 2015- (Alteração do nome da Rua Canários Parque das Emas)
 
@@ -36,3 +38,9 @@ Lucas do Rio Verde – MT, 18 de março de 2015.
 2. **Prefeito Municipal**
 
 MAPA DE LOCALIZAÇÃO
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2401 2015 - AUTÓGRAFO DE LEI N.22.2015 (16.03) Proj 2015- (Alteração do nome da Rua Canários Parque das Emas) - imagens/`:
+
+![LEI N. 2401 2015 - AUTÓGRAFO DE LEI N.22.2015 (16.03) Proj 2015- (Alteração do nome da Rua Canários Parque das Emas) – imagem 1](LEI%20N.%202401%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.22.2015%20%2816.03%29%20Proj%202015-%20%28Altera%C3%A7%C3%A3o%20do%20nome%20da%20Rua%20Can%C3%A1rios%20Parque%20das%20Emas%29%20-%20imagens/imagem-01.jpg)

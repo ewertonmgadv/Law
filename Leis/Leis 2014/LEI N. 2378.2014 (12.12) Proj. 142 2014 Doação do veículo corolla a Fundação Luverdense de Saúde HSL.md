@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2378.2014 (12.12) Proj. 142 2014 Doaç�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2378.2014 (12.12) Proj. 142 2014 Doação do veículo corolla a Fundação Luverdense de Saúde HSL - imagens"
 ---
 # LEI N. 2378.2014 (12.12) Proj. 142 2014 Doação do veículo corolla a Fundação Luverdense de Saúde HSL
 
@@ -80,3 +82,9 @@ Lucas do Rio Verde – MT, 12 de dezembro de 2014.
 **Nome: Nome:**
 
 **CPF: CPF**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2378.2014 (12.12) Proj. 142 2014 Doação do veículo corolla a Fundação Luverdense de Saúde HSL - imagens/`:
+
+![LEI N. 2378.2014 (12.12) Proj. 142 2014 Doação do veículo corolla a Fundação Luverdense de Saúde HSL – imagem 1](LEI%20N.%202378.2014%20%2812.12%29%20Proj.%20142%202014%20Doa%C3%A7%C3%A3o%20do%20ve%C3%ADculo%20corolla%20a%20Funda%C3%A7%C3%A3o%20Luverdense%20de%20Sa%C3%BAde%20HSL%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2910 2019 - Afetação Rua Têmis.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2019/Lei n. 2910 2019 - Afetação Rua Têmis - imagens"
 ---
 # Lei n. 2910 2019 - Afetação Rua Têmis
 
@@ -42,3 +44,12 @@ Lucas do Rio Verde-MT, 17 de abril de 2019.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2910 2019 - Afetação Rua Têmis - imagens/`:
+
+![Lei n. 2910 2019 - Afetação Rua Têmis – imagem 1](Lei%20n.%202910%202019%20-%20Afeta%C3%A7%C3%A3o%20Rua%20T%C3%AAmis%20-%20imagens/imagem-01.jpg)
+![Lei n. 2910 2019 - Afetação Rua Têmis – imagem 2](Lei%20n.%202910%202019%20-%20Afeta%C3%A7%C3%A3o%20Rua%20T%C3%AAmis%20-%20imagens/imagem-02.jpg)
+![Lei n. 2910 2019 - Afetação Rua Têmis – imagem 3](Lei%20n.%202910%202019%20-%20Afeta%C3%A7%C3%A3o%20Rua%20T%C3%AAmis%20-%20imagens/imagem-03.jpg)
+![Lei n. 2910 2019 - Afetação Rua Têmis – imagem 4](Lei%20n.%202910%202019%20-%20Afeta%C3%A7%C3%A3o%20Rua%20T%C3%AAmis%20-%20imagens/imagem-04.jpg)

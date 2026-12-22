@@ -8,6 +8,8 @@ paginas: 28
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 28
+pasta_imagens: "Leis/Leis 2012/Anexos Lei 2020 2012 - imagens"
 ---
 # Anexos Lei 2020 2012
 
@@ -1466,3 +1468,36 @@ vova on
 ge'sso" LL
 
 So vVHNI
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Anexos Lei 2020 2012 - imagens/`:
+
+![Anexos Lei 2020 2012 – imagem 1](Anexos%20Lei%202020%202012%20-%20imagens/pagina-001.jpg)
+![Anexos Lei 2020 2012 – imagem 2](Anexos%20Lei%202020%202012%20-%20imagens/pagina-002.jpg)
+![Anexos Lei 2020 2012 – imagem 3](Anexos%20Lei%202020%202012%20-%20imagens/pagina-003.jpg)
+![Anexos Lei 2020 2012 – imagem 4](Anexos%20Lei%202020%202012%20-%20imagens/pagina-004.jpg)
+![Anexos Lei 2020 2012 – imagem 5](Anexos%20Lei%202020%202012%20-%20imagens/pagina-005.jpg)
+![Anexos Lei 2020 2012 – imagem 6](Anexos%20Lei%202020%202012%20-%20imagens/pagina-006.jpg)
+![Anexos Lei 2020 2012 – imagem 7](Anexos%20Lei%202020%202012%20-%20imagens/pagina-007.jpg)
+![Anexos Lei 2020 2012 – imagem 8](Anexos%20Lei%202020%202012%20-%20imagens/pagina-008.jpg)
+![Anexos Lei 2020 2012 – imagem 9](Anexos%20Lei%202020%202012%20-%20imagens/pagina-009.jpg)
+![Anexos Lei 2020 2012 – imagem 10](Anexos%20Lei%202020%202012%20-%20imagens/pagina-010.jpg)
+![Anexos Lei 2020 2012 – imagem 11](Anexos%20Lei%202020%202012%20-%20imagens/pagina-011.jpg)
+![Anexos Lei 2020 2012 – imagem 12](Anexos%20Lei%202020%202012%20-%20imagens/pagina-012.jpg)
+![Anexos Lei 2020 2012 – imagem 13](Anexos%20Lei%202020%202012%20-%20imagens/pagina-013.jpg)
+![Anexos Lei 2020 2012 – imagem 14](Anexos%20Lei%202020%202012%20-%20imagens/pagina-014.jpg)
+![Anexos Lei 2020 2012 – imagem 15](Anexos%20Lei%202020%202012%20-%20imagens/pagina-015.jpg)
+![Anexos Lei 2020 2012 – imagem 16](Anexos%20Lei%202020%202012%20-%20imagens/pagina-016.jpg)
+![Anexos Lei 2020 2012 – imagem 17](Anexos%20Lei%202020%202012%20-%20imagens/pagina-017.jpg)
+![Anexos Lei 2020 2012 – imagem 18](Anexos%20Lei%202020%202012%20-%20imagens/pagina-018.jpg)
+![Anexos Lei 2020 2012 – imagem 19](Anexos%20Lei%202020%202012%20-%20imagens/pagina-019.jpg)
+![Anexos Lei 2020 2012 – imagem 20](Anexos%20Lei%202020%202012%20-%20imagens/pagina-020.jpg)
+![Anexos Lei 2020 2012 – imagem 21](Anexos%20Lei%202020%202012%20-%20imagens/pagina-021.jpg)
+![Anexos Lei 2020 2012 – imagem 22](Anexos%20Lei%202020%202012%20-%20imagens/pagina-022.jpg)
+![Anexos Lei 2020 2012 – imagem 23](Anexos%20Lei%202020%202012%20-%20imagens/pagina-023.jpg)
+![Anexos Lei 2020 2012 – imagem 24](Anexos%20Lei%202020%202012%20-%20imagens/pagina-024.jpg)
+![Anexos Lei 2020 2012 – imagem 25](Anexos%20Lei%202020%202012%20-%20imagens/pagina-025.jpg)
+![Anexos Lei 2020 2012 – imagem 26](Anexos%20Lei%202020%202012%20-%20imagens/pagina-026.jpg)
+![Anexos Lei 2020 2012 – imagem 27](Anexos%20Lei%202020%202012%20-%20imagens/pagina-027.jpg)
+![Anexos Lei 2020 2012 – imagem 28](Anexos%20Lei%202020%202012%20-%20imagens/pagina-028.jpg)

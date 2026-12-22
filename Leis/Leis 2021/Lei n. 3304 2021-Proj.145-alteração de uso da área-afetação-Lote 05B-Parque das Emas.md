@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3304 2021-Proj.145-alteração de uso d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 4
+pasta_imagens: "Leis/Leis 2021/Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas - imagens"
 ---
 # Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas
 
@@ -46,3 +48,12 @@ Prefeito Municipal
 *Projeto de Lei n. 145, de 18 de novembro de 2021.*
 
 ANEXO ÚNICO
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas - imagens/`:
+
+![Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas – imagem 1](Lei%20n.%203304%202021-Proj.145-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea-afeta%C3%A7%C3%A3o-Lote%2005B-Parque%20das%20Emas%20-%20imagens/imagem-01.jpg)
+![Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas – imagem 2](Lei%20n.%203304%202021-Proj.145-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea-afeta%C3%A7%C3%A3o-Lote%2005B-Parque%20das%20Emas%20-%20imagens/imagem-02.jpg)
+![Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas – imagem 3](Lei%20n.%203304%202021-Proj.145-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea-afeta%C3%A7%C3%A3o-Lote%2005B-Parque%20das%20Emas%20-%20imagens/imagem-03.jpg)
+![Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas – imagem 4](Lei%20n.%203304%202021-Proj.145-altera%C3%A7%C3%A3o%20de%20uso%20da%20%C3%A1rea-afeta%C3%A7%C3%A3o-Lote%2005B-Parque%20das%20Emas%20-%20imagens/imagem-04.jpg)

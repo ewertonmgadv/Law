@@ -11,6 +11,8 @@ paginas: 2
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2011/Lei 1963 2011 (Anexo I) - imagens"
 ---
 # Lei 1963 2011 (Anexo I)
 
@@ -62,3 +64,10 @@ Estado (UF): -MATO GROSSO (MT)
 Datas--======0====0.00000000no inn nounc cos osoc on cacaananeneonocancocoooronnanacanconenarocameneo 08/08/2011
 QUADRO DE ÁREA
 ÁREAI-==="====00000mnenceoncenannanaaaanonaanononooonorooossacoacanaaanooer 3.955,00m?
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1963 2011 (Anexo I) - imagens/`:
+
+![Lei 1963 2011 (Anexo I) – imagem 1](Lei%201963%202011%20%28Anexo%20I%29%20-%20imagens/pagina-001.jpg)
+![Lei 1963 2011 (Anexo I) – imagem 2](Lei%201963%202011%20%28Anexo%20I%29%20-%20imagens/pagina-002.jpg)

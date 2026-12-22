@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/LEI 2514 2016 (Superavit Saúde PSF) R$ 376.37
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2016/LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33 - imagens"
 ---
 # LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33
 
@@ -115,3 +117,9 @@ Lucas do Rio Verde-MT, 05 de fevereiro de 2016.
 | 2 | 10 – Saúde | 301 – Atenção Básica | 0803 – Atenção Básica | 1047 – Construção PSF XV Jaime Seiti Fujii I | 1047 – Construção PSF XV Jaime Seiti Fujii I | Construir o PSF XV Jaime Seiti Fujii I |  |  | 124.850,30 |  |
 
 **ANEXO IV**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33 - imagens/`:
+
+![LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33 – imagem 1](LEI%202514%202016%20%28Superavit%20Sa%C3%BAde%20PSF%29%20R%24%20376.378%2C33%20-%20imagens/imagem-01.jpg)

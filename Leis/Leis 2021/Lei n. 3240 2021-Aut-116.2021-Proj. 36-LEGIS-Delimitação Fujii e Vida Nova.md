@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-D
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2021/Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-Delimitação Fujii e Vida Nova - imagens"
 ---
 # Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-Delimitação Fujii e Vida Nova
 
@@ -40,3 +42,10 @@ Lucas do Rio Verde-MT, 24 de setembro de 2021.
 1. *Nome(s) do(s) autor(es) do Projeto de Lei: Plenário da Câmara de Vereadores*
 
 *Projeto de Lei n. 36, de 27 de agosto de 2021.*
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-Delimitação Fujii e Vida Nova - imagens/`:
+
+![Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-Delimitação Fujii e Vida Nova – imagem 1](Lei%20n.%203240%202021-Aut-116.2021-Proj.%2036-LEGIS-Delimita%C3%A7%C3%A3o%20Fujii%20e%20Vida%20Nova%20-%20imagens/imagem-01.jpg)
+![Lei n. 3240 2021-Aut-116.2021-Proj. 36-LEGIS-Delimitação Fujii e Vida Nova – imagem 2](Lei%20n.%203240%202021-Aut-116.2021-Proj.%2036-LEGIS-Delimita%C3%A7%C3%A3o%20Fujii%20e%20Vida%20Nova%20-%20imagens/imagem-02.jpg)

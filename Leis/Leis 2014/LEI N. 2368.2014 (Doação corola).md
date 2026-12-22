@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2368.2014 (Doação corola).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2014/LEI N. 2368.2014 (Doação corola) - imagens"
 ---
 # LEI N. 2368.2014 (Doação corola)
 
@@ -83,3 +85,9 @@ Prefeito Municipal em Exercício
 **Nome: Nome:**
 
 **CPF: CPF:**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2368.2014 (Doação corola) - imagens/`:
+
+![LEI N. 2368.2014 (Doação corola) – imagem 1](LEI%20N.%202368.2014%20%28Doa%C3%A7%C3%A3o%20corola%29%20-%20imagens/imagem-01.jpg)

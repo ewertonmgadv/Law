@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2021/Lei n. 3221 2021-Proj. 81 2021 - Afetação pr
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2021/Lei n. 3221 2021-Proj. 81 2021 - Afetação prolongamento-Rua Amor Perfeito - imagens"
 ---
 # Lei n. 3221 2021-Proj. 81 2021 - Afetação prolongamento-Rua Amor Perfeito
 
@@ -40,3 +42,9 @@ Prefeito Municipal
 *Projeto de Lei n. 81, de 26 de julho de 2021.*
 
 ANEXO ÚNICO
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3221 2021-Proj. 81 2021 - Afetação prolongamento-Rua Amor Perfeito - imagens/`:
+
+![Lei n. 3221 2021-Proj. 81 2021 - Afetação prolongamento-Rua Amor Perfeito – imagem 1](Lei%20n.%203221%202021-Proj.%2081%202021%20-%20Afeta%C3%A7%C3%A3o%20prolongamento-Rua%20Amor%20Perfeito%20-%20imagens/imagem-01.jpg)

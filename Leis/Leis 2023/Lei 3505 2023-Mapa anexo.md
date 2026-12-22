@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2023/Lei 3505 2023-Mapa anexo - imagens"
 ---
 # Lei 3505 2023-Mapa anexo
 
@@ -30,3 +32,9 @@ CAU: A160822-3
 CNPJ: 24.772.246/0001/40
 
 2.004,21 mê 01101
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3505 2023-Mapa anexo - imagens/`:
+
+![Lei 3505 2023-Mapa anexo – imagem 1](Lei%203505%202023-Mapa%20anexo%20-%20imagens/pagina-001.jpg)

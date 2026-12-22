@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2892 2019 - Doação Rua Flamingos.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2019/Lei n. 2892 2019 - Doação Rua Flamingos - imagens"
 ---
 # Lei n. 2892 2019 - Doação Rua Flamingos
 
@@ -42,3 +44,10 @@ Lucas do Rio Verde-MT, 08 de março de 2019.
 **ANEXO II**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2892 2019 - Doação Rua Flamingos - imagens/`:
+
+![Lei n. 2892 2019 - Doação Rua Flamingos – imagem 1](Lei%20n.%202892%202019%20-%20Doa%C3%A7%C3%A3o%20Rua%20Flamingos%20-%20imagens/imagem-01.jpg)
+![Lei n. 2892 2019 - Doação Rua Flamingos – imagem 2](Lei%20n.%202892%202019%20-%20Doa%C3%A7%C3%A3o%20Rua%20Flamingos%20-%20imagens/imagem-02.jpg)

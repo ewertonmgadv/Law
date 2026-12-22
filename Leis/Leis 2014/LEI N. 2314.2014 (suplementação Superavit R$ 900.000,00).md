@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2314.2014 (suplementação Superavit R$
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2314.2014 (suplementação Superavit R$ 900.000,00) - imagens"
 ---
 # LEI N. 2314.2014 (suplementação Superavit R$ 900.000,00)
 
@@ -92,3 +94,10 @@ Lucas do Rio Verde/MT, 19 de agosto de 2014.
 | **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
 | 1 | 22 - Indústria | 1661 – Promoção Industrial | 0702 – Empreendedor de Sucesso | 2032 –IMPLANTAÇÃO E GESTÃO DO CONDOMÍNIO ROSA | 2032 –IMPLANTAÇÃO E GESTÃO DO CONDOMÍNIO ROSA | IMPLANTAÇÃO E GESTÃO DO CONDOMÍNIO ROSA | 400.000,00 |  |  |  |
 | 2 | 15-Urbanismo | 451 -Infraestrutura Urbana | 0701 -Administrativo Econômico | 1301- CONSTRUÇÃO DO RESTAURANTE DO TRABALHADOR | 1301- CONSTRUÇÃO DO RESTAURANTE DO TRABALHADOR | CONSTRUÇÃO DO RESTAURANTE DO TRABALHADOR | 500.000,00 |  |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2314.2014 (suplementação Superavit R$ 900.000,00) - imagens/`:
+
+![LEI N. 2314.2014 (suplementação Superavit R$ 900.000,00) – imagem 1](LEI%20N.%202314.2014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20R%24%20900.000%2C00%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2314.2014 (suplementação Superavit R$ 900.000,00) – imagem 2](LEI%20N.%202314.2014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20R%24%20900.000%2C00%29%20-%20imagens/imagem-02.jpg)

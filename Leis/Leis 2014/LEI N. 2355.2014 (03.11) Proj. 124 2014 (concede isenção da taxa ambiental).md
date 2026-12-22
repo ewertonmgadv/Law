@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2355.2014 (03.11) Proj. 124 2014 (conce
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental) - imagens"
 ---
 # LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental)
 
@@ -41,3 +43,10 @@ Lucas do Rio Verde/MT, 04 de novembro de 2014.
 **MIGUEL VAZ RIBEIRO**
 
 **Prefeito Municipal em Exercício**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental) - imagens/`:
+
+![LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental) – imagem 1](LEI%20N.%202355.2014%20%2803.11%29%20Proj.%20124%202014%20%28concede%20isen%C3%A7%C3%A3o%20da%20taxa%20ambiental%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental) – imagem 2](LEI%20N.%202355.2014%20%2803.11%29%20Proj.%20124%202014%20%28concede%20isen%C3%A7%C3%A3o%20da%20taxa%20ambiental%29%20-%20imagens/imagem-02.jpg)

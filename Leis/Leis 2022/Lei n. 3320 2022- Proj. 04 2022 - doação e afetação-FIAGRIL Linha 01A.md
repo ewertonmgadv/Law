@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3320 2022- Proj. 04 2022 - doação e a
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3320 2022- Proj. 04 2022 - doação e afetação-FIAGRIL Linha 01A - imagens"
 ---
 # Lei n. 3320 2022- Proj. 04 2022 - doação e afetação-FIAGRIL Linha 01A
 
@@ -44,3 +46,9 @@ Lucas do Rio Verde-MT, 03 de março de 2022.
 **ANEXO ÚNICO**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3320 2022- Proj. 04 2022 - doação e afetação-FIAGRIL Linha 01A - imagens/`:
+
+![Lei n. 3320 2022- Proj. 04 2022 - doação e afetação-FIAGRIL Linha 01A – imagem 1](Lei%20n.%203320%202022-%20Proj.%2004%202022%20-%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o-FIAGRIL%20Linha%2001A%20-%20imagens/imagem-01.jpg)

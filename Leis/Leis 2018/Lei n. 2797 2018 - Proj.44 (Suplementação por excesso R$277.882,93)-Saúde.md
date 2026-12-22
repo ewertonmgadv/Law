@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2797 2018 - Proj.44 (Suplementação po
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2018/Lei n. 2797 2018 - Proj.44 (Suplementação por excesso R$277.882,93)-Saúde - imagens"
 ---
 # Lei n. 2797 2018 - Proj.44 (Suplementação por excesso R$277.882,93)-Saúde
 
@@ -83,3 +85,10 @@ Lucas do Verde-MT, 23 de maio de 2018.
 | 1 | 10- SAÚDE | 301 – Atenção Básica | 0803 – Atenção Básica | 2198 - Manutenção dos PSF’s | 2198 - Manutenção dos PSF’s | Manter os PSF’s | R$ 277.882,93 |  |  |  |
 
 **ANEXO IV – DEMONSTRATIVO DE EXCESSO DE ARRECADAÇÃO – PORTARIAS Nº 748/MS**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2797 2018 - Proj.44 (Suplementação por excesso R$277.882,93)-Saúde - imagens/`:
+
+![Lei n. 2797 2018 - Proj.44 (Suplementação por excesso R$277.882,93)-Saúde – imagem 1](Lei%20n.%202797%202018%20-%20Proj.44%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20R%24277.882%2C93%29-Sa%C3%BAde%20-%20imagens/imagem-01.jpg)
+![Lei n. 2797 2018 - Proj.44 (Suplementação por excesso R$277.882,93)-Saúde – imagem 2](Lei%20n.%202797%202018%20-%20Proj.44%20%28Suplementa%C3%A7%C3%A3o%20por%20excesso%20R%24277.882%2C93%29-Sa%C3%BAde%20-%20imagens/imagem-02.jpg)

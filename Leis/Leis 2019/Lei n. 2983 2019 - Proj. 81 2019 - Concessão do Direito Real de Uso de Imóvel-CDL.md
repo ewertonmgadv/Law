@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2019/Lei n. 2983 2019 - Proj. 81 2019 - Concessão 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2019/Lei n. 2983 2019 - Proj. 81 2019 - Concessão do Direito Real de Uso de Imóvel-CDL - imagens"
 ---
 # Lei n. 2983 2019 - Proj. 81 2019 - Concessão do Direito Real de Uso de Imóvel-CDL
 
@@ -176,3 +178,10 @@ Testemunhas:
 |  |  |
 | --- | --- |
 | Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2983 2019 - Proj. 81 2019 - Concessão do Direito Real de Uso de Imóvel-CDL - imagens/`:
+
+![Lei n. 2983 2019 - Proj. 81 2019 - Concessão do Direito Real de Uso de Imóvel-CDL – imagem 1](Lei%20n.%202983%202019%20-%20Proj.%2081%202019%20-%20Concess%C3%A3o%20do%20Direito%20Real%20de%20Uso%20de%20Im%C3%B3vel-CDL%20-%20imagens/imagem-01.jpg)
+![Lei n. 2983 2019 - Proj. 81 2019 - Concessão do Direito Real de Uso de Imóvel-CDL – imagem 2](Lei%20n.%202983%202019%20-%20Proj.%2081%202019%20-%20Concess%C3%A3o%20do%20Direito%20Real%20de%20Uso%20de%20Im%C3%B3vel-CDL%20-%20imagens/imagem-02.jpg)

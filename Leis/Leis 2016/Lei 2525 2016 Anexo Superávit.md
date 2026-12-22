@@ -11,6 +11,8 @@ paginas: 5
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis/Leis 2016/Lei 2525 2016 Anexo Superávit - imagens"
 ---
 # Lei 2525 2016 Anexo Superávit
 
@@ -104,3 +106,13 @@ nt OOTMO-S
 CAL Ane
 
 wa duralaxsistemas.com,.br OR
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2525 2016 Anexo Superávit - imagens/`:
+
+![Lei 2525 2016 Anexo Superávit – imagem 1](Lei%202525%202016%20Anexo%20Super%C3%A1vit%20-%20imagens/pagina-001.jpg)
+![Lei 2525 2016 Anexo Superávit – imagem 2](Lei%202525%202016%20Anexo%20Super%C3%A1vit%20-%20imagens/pagina-002.jpg)
+![Lei 2525 2016 Anexo Superávit – imagem 3](Lei%202525%202016%20Anexo%20Super%C3%A1vit%20-%20imagens/pagina-003.jpg)
+![Lei 2525 2016 Anexo Superávit – imagem 4](Lei%202525%202016%20Anexo%20Super%C3%A1vit%20-%20imagens/pagina-004.jpg)
+![Lei 2525 2016 Anexo Superávit – imagem 5](Lei%202525%202016%20Anexo%20Super%C3%A1vit%20-%20imagens/pagina-005.jpg)

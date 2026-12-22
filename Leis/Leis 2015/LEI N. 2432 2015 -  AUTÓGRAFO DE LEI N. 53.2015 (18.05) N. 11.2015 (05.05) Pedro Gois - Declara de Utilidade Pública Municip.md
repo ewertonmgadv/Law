@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2432 2015 -  AUTÓGRAFO DE LEI N. 53.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2432 2015 -  AUTÓGRAFO DE LEI N. 53.2015 (18.05) N. 11.2015 (05.05) Pedro Gois - Declara de Utilidade Pública Municip - imagens"
 ---
 # LEI N. 2432 2015 -  AUTÓGRAFO DE LEI N. 53.2015 (18.05) N. 11.2015 (05.05) Pedro Gois - Declara de Utilidade Pública Municip
 
@@ -31,3 +33,9 @@ Lucas do Rio Verde - MT, 21 de maio de 2015.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2432 2015 -  AUTÓGRAFO DE LEI N. 53.2015 (18.05) N. 11.2015 (05.05) Pedro Gois - Declara de Utilidade Pública Municip - imagens/`:
+
+![LEI N. 2432 2015 -  AUTÓGRAFO DE LEI N. 53.2015 (18.05) N. 11.2015 (05.05) Pedro Gois - Declara de Utilidade Pública Municip – imagem 1](LEI%20N.%202432%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2053.2015%20%2818.05%29%20N.%2011.2015%20%2805.05%29%20Pedro%20Gois%20-%20Declara%20de%20Utilidade%20P%C3%BAblica%20Municip%20-%20imagens/imagem-01.jpg)

@@ -11,6 +11,8 @@ paginas: 2
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2017/Lei 2631 2017- Anexo (suplementação Anulação dotação contrato de gestão) - imagens"
 ---
 # Lei 2631 2017- Anexo (suplementação Anulação dotação contrato de gestão)
 
@@ -402,3 +404,10 @@ ibivavoio 30 oLNSWnuiSNio
 OSSOJN) OJe Ay
 
 PJUOS op [eunqui
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2631 2017- Anexo (suplementação Anulação dotação contrato de gestão) - imagens/`:
+
+![Lei 2631 2017- Anexo (suplementação Anulação dotação contrato de gestão) – imagem 1](Lei%202631%202017-%20Anexo%20%28suplementa%C3%A7%C3%A3o%20Anula%C3%A7%C3%A3o%20dota%C3%A7%C3%A3o%20contrato%20de%20gest%C3%A3o%29%20-%20imagens/pagina-001.jpg)
+![Lei 2631 2017- Anexo (suplementação Anulação dotação contrato de gestão) – imagem 2](Lei%202631%202017-%20Anexo%20%28suplementa%C3%A7%C3%A3o%20Anula%C3%A7%C3%A3o%20dota%C3%A7%C3%A3o%20contrato%20de%20gest%C3%A3o%29%20-%20imagens/pagina-002.jpg)

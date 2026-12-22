@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2475 2015 -  AUTÓGRAFO DE LEI N. 96.20
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2015/LEI N. 2475 2015 -  AUTÓGRAFO DE LEI N. 96.2015 (19.10) Proj. 87 2015 (afetação rua industrial VI) - imagens"
 ---
 # LEI N. 2475 2015 -  AUTÓGRAFO DE LEI N. 96.2015 (19.10) Proj. 87 2015 (afetação rua industrial VI)
 
@@ -36,3 +38,9 @@ Lucas do Rio Verde – MT, 23 de outubro de 2015.
 **ANEXO I**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2475 2015 -  AUTÓGRAFO DE LEI N. 96.2015 (19.10) Proj. 87 2015 (afetação rua industrial VI) - imagens/`:
+
+![LEI N. 2475 2015 -  AUTÓGRAFO DE LEI N. 96.2015 (19.10) Proj. 87 2015 (afetação rua industrial VI) – imagem 1](LEI%20N.%202475%202015%20-%20%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2096.2015%20%2819.10%29%20Proj.%2087%202015%20%28afeta%C3%A7%C3%A3o%20rua%20industrial%20VI%29%20-%20imagens/imagem-01.jpg)

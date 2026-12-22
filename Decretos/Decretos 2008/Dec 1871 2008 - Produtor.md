@@ -1,0 +1,50 @@
+---
+titulo: "Dec 1871 2008 - Produtor"
+tipo: "Decreto"
+numero: "1871"
+ano: 2008
+data: "2008-10-16"
+ementa: "Abre Crédito Especial e da outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1871/d"
+arquivo_original: "Decretos/Decretos 2008/Dec 1871 2008 - Produtor.doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec 1871 2008 - Produtor
+
+**DECRETO Nº. 1871, DE 16 DE OUTUBRO DE 2008.**
+
+*Abre Crédito Especial e da outras providências.*
+
+**MARINO JOSE FRANZ**, Prefeito Municipal de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei nº. 1612/2008,
+
+**DECRETA**
+
+**Art. 1º** Fica aberto um crédito especial no orçamento vigente no valor de R$ 146.250,00 (cento e quarenta e seis mil duzentos e cinqüenta reais), para atender a seguinte dotação orçamentária:
+
+**SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE**
+
+DESPESAS DE CAPITAL
+
+Cód. Geral: 06.00100.20.606.0070.1424.44.90.51.00.00.301
+
+Obras e Instalações 146.250,00
+
+**Art. 2º** Para atender o crédito aberto no artigo anterior serão usados os recursos provenientes de excesso de arrecadação referente ao convênio nº 266403-86/2008, firmado junto ao Ministério da Agricultura, Pecuária e Abastecimento em conformidade com o artigo 43, parágrafo 1º, inciso II, da Lei 4320/64.
+
+**Art. 3º** Este decreto entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+Lucas do Rio Verde - MT, 16 de outubro de 2008.
+
+**MARINO JOSE FRANZ**
+
+**Prefeito Municipal**
+
+**JORGE ANTONIO ANDRETTA**
+
+**Secretário Municipal de Planejamento, Orçamento e Finanças**
+
+# Registre-se e Publique-se

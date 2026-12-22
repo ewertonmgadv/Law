@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2012/Lei 2084 2012 (Unidade de conservação Parque
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2012/Lei 2084 2012 (Unidade de conservação Parque Municipal Bromildo Lawisch) - imagens"
 ---
 # Lei 2084 2012 (Unidade de conservação Parque Municipal Bromildo Lawisch)
 
@@ -67,3 +69,10 @@ Lucas do Rio Verde, 20 de dezembro de 2012.
 **ANEXO I**
 
 **MAPA DE LOCALIZAÇÃO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2084 2012 (Unidade de conservação Parque Municipal Bromildo Lawisch) - imagens/`:
+
+![Lei 2084 2012 (Unidade de conservação Parque Municipal Bromildo Lawisch) – imagem 1](Lei%202084%202012%20%28Unidade%20de%20conserva%C3%A7%C3%A3o%20Parque%20Municipal%20Bromildo%20Lawisch%29%20-%20imagens/imagem-01.jpg)
+![Lei 2084 2012 (Unidade de conservação Parque Municipal Bromildo Lawisch) – imagem 2](Lei%202084%202012%20%28Unidade%20de%20conserva%C3%A7%C3%A3o%20Parque%20Municipal%20Bromildo%20Lawisch%29%20-%20imagens/imagem-02.jpg)

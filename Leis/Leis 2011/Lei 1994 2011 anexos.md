@@ -11,6 +11,8 @@ paginas: 13
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis/Leis 2011/Lei 1994 2011 anexos - imagens"
 ---
 # Lei 1994 2011 anexos
 
@@ -608,3 +610,21 @@ ARQ. E URB, CREA 170183765-0
 AVENIDA "A"
 
 COME pago nr Gean nora
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 1994 2011 anexos - imagens/`:
+
+![Lei 1994 2011 anexos – imagem 1](Lei%201994%202011%20anexos%20-%20imagens/pagina-001.jpg)
+![Lei 1994 2011 anexos – imagem 2](Lei%201994%202011%20anexos%20-%20imagens/pagina-002.jpg)
+![Lei 1994 2011 anexos – imagem 3](Lei%201994%202011%20anexos%20-%20imagens/pagina-003.jpg)
+![Lei 1994 2011 anexos – imagem 4](Lei%201994%202011%20anexos%20-%20imagens/pagina-004.jpg)
+![Lei 1994 2011 anexos – imagem 5](Lei%201994%202011%20anexos%20-%20imagens/pagina-005.jpg)
+![Lei 1994 2011 anexos – imagem 6](Lei%201994%202011%20anexos%20-%20imagens/pagina-006.jpg)
+![Lei 1994 2011 anexos – imagem 7](Lei%201994%202011%20anexos%20-%20imagens/pagina-007.jpg)
+![Lei 1994 2011 anexos – imagem 8](Lei%201994%202011%20anexos%20-%20imagens/pagina-008.jpg)
+![Lei 1994 2011 anexos – imagem 9](Lei%201994%202011%20anexos%20-%20imagens/pagina-009.jpg)
+![Lei 1994 2011 anexos – imagem 10](Lei%201994%202011%20anexos%20-%20imagens/pagina-010.jpg)
+![Lei 1994 2011 anexos – imagem 11](Lei%201994%202011%20anexos%20-%20imagens/pagina-011.jpg)
+![Lei 1994 2011 anexos – imagem 12](Lei%201994%202011%20anexos%20-%20imagens/pagina-012.jpg)
+![Lei 1994 2011 anexos – imagem 13](Lei%201994%202011%20anexos%20-%20imagens/pagina-013.jpg)

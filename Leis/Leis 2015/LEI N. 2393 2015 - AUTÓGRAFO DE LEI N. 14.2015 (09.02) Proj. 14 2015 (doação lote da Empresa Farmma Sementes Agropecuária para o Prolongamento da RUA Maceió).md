@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.2015 (09.02) Proj. 14 2015 (doação lote da Empresa Farmma Sementes Agropecuária para o Prolongamento da RUA Maceió) - imagens"
 ---
 # LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.2015 (09.02) Proj. 14 2015 (doação lote da Empresa Farmma Sementes Agropecuária para o Prolongamento da RUA Maceió)
 
@@ -36,3 +38,10 @@ Lucas do Rio Verde – MT, 09 de fevereiro de 2015.
 Prefeito Municipal
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.2015 (09.02) Proj. 14 2015 (doação lote da Empresa Farmma Sementes Agropecuária para o Prolongamento da RUA Maceió) - imagens/`:
+
+![LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.2015 (09.02) Proj. 14 2015 (doação lote da Empresa Farmma Sementes Agropecuária para o Prolongamento da RUA Maceió) – imagem 1](LEI%20N.%202393%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2014.2015%20%2809.02%29%20Proj.%2014%202015%20%28doa%C3%A7%C3%A3o%20lote%20da%20Empresa%20Farmma%20Sementes%20Agropecu%C3%A1ria%20para%20o%20Prolongamento%20da%20RUA%20Macei%C3%B3%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2393 2015 - AUTÓGRAFO DE LEI N. 14.2015 (09.02) Proj. 14 2015 (doação lote da Empresa Farmma Sementes Agropecuária para o Prolongamento da RUA Maceió) – imagem 2](LEI%20N.%202393%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2014.2015%20%2809.02%29%20Proj.%2014%202015%20%28doa%C3%A7%C3%A3o%20lote%20da%20Empresa%20Farmma%20Sementes%20Agropecu%C3%A1ria%20para%20o%20Prolongamento%20da%20RUA%20Macei%C3%B3%29%20-%20imagens/imagem-02.jpg)

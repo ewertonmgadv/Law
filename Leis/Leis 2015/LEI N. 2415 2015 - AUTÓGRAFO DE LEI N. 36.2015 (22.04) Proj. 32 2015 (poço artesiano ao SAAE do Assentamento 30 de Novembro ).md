@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.2015 (22.04) Proj. 32 2015 (poço artesiano ao SAAE do Assentamento 30 de Novembro ) - imagens"
 ---
 # LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.2015 (22.04) Proj. 32 2015 (poço artesiano ao SAAE do Assentamento 30 de Novembro )
 
@@ -41,3 +43,10 @@ Lucas do Rio Verde – MT, 29 de abril de 2015.
 **ANEXO**
 
 **MAPA**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.2015 (22.04) Proj. 32 2015 (poço artesiano ao SAAE do Assentamento 30 de Novembro ) - imagens/`:
+
+![LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.2015 (22.04) Proj. 32 2015 (poço artesiano ao SAAE do Assentamento 30 de Novembro ) – imagem 1](LEI%20N.%202415%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2036.2015%20%2822.04%29%20Proj.%2032%202015%20%28po%C3%A7o%20artesiano%20ao%20SAAE%20do%20Assentamento%2030%20de%20Novembro%20%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2415 2015 - AUTÓGRAFO DE LEI N. 36.2015 (22.04) Proj. 32 2015 (poço artesiano ao SAAE do Assentamento 30 de Novembro ) – imagem 2](LEI%20N.%202415%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2036.2015%20%2822.04%29%20Proj.%2032%202015%20%28po%C3%A7o%20artesiano%20ao%20SAAE%20do%20Assentamento%2030%20de%20Novembro%20%29%20-%20imagens/imagem-02.jpg)

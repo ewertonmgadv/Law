@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2672 2017 (doação SENAI).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 15
+pasta_imagens: "Leis/Leis 2017/Lei 2672 2017 (doação SENAI) - imagens"
 ---
 # Lei 2672 2017 (doação SENAI)
 
@@ -93,3 +95,23 @@ Lucas do Rio Verde, 10 de agosto de 2017.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2672 2017 (doação SENAI) - imagens/`:
+
+![Lei 2672 2017 (doação SENAI) – imagem 1](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-01.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 2](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-02.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 3](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-03.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 4](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-04.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 5](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-05.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 6](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-06.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 7](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-07.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 8](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-08.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 9](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-09.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 10](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-10.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 11](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-11.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 12](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-12.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 13](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-13.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 14](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-14.jpg)
+![Lei 2672 2017 (doação SENAI) – imagem 15](Lei%202672%202017%20%28doa%C3%A7%C3%A3o%20SENAI%29%20-%20imagens/imagem-15.jpg)

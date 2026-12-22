@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2189 2013 (desafetar, afetar, unificar e d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 14
+pasta_imagens: "Leis/Leis 2013/Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 - imagens"
 ---
 # Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11
 
@@ -45,3 +47,22 @@ Município de Lucas do Rio Verde/MT, 26 de novembro de 2013.
 **OTAVIANO OLAVO PIVETA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 - imagens/`:
+
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 1](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-01.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 2](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-02.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 3](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-03.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 4](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-04.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 5](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-05.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 6](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-06.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 7](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-07.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 8](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-08.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 9](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-09.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 10](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-10.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 11](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-11.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 12](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-12.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 13](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-13.jpg)
+![Lei 2189 2013 (desafetar, afetar, unificar e desmembrar imóvel no Pq. das Emas) CORRIGIDO EBERSON 08.11 – imagem 14](Lei%202189%202013%20%28desafetar%2C%20afetar%2C%20unificar%20e%20desmembrar%20im%C3%B3vel%20no%20Pq.%20das%20Emas%29%20CORRIGIDO%20EBERSON%2008.11%20-%20imagens/imagem-14.jpg)

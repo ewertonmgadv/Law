@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 4030 2026-PL 96 2026 - Autoriza a Desmembr
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 7
+pasta_imagens: "Leis/Leis 2026/Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada - imagens"
 ---
 # Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada
 
@@ -69,3 +71,15 @@ Lucas do Rio Verde – MT, 08 de dezembro de 2026.
 **ANEXO VI**
 
 **ANEXO VII**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada - imagens/`:
+
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 1](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-01.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 2](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-02.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 3](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-03.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 4](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-04.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 5](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-05.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 6](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-06.jpg)
+![Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada – imagem 7](Lei%204030%202026-PL%2096%202026%20-%20Autoriza%20a%20Desmembrar%20e%20Unificar%20Im%C3%B3veis%20-%20Bairro%20Alvorada%20-%20imagens/imagem-07.jpg)

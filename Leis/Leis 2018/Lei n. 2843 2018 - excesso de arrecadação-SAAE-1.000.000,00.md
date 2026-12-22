@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2843 2018 - excesso de arrecadação-SA
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2843 2018 - excesso de arrecadação-SAAE-1.000.000,00 - imagens"
 ---
 # Lei n. 2843 2018 - excesso de arrecadação-SAAE-1.000.000,00
 
@@ -101,3 +103,9 @@ Lucas do Rio Verde - MT, 05 de setembro de 2018.
 | 3 | 17-SANEAMENTO | 512-SANEAMENTO BÁSICO URBANO | 1303 -TRABALHANDO DIA A DIA RUMO À UNIVERSALIZAÇÃO DO ESGOTO | 1015-REESTRUTURAÇÃO E AMPLIAÇÃO DO SISTEMA DE ESGOTO | 1015-REESTRUTURAÇÃO E AMPLIAÇÃO DO SISTEMA DE ESGOTO | ASSEGURAR O NIVEL DE SATISFAÇÃO DA POPULAÇÃO, MEDIANTE TRATAMENTO DO ESGOTO SANITÁRIO, AUMENTANDO OS ÍNDICE DE SAÚDE E QUALIDADE DE VIDA PARA OS MUNÍCIPES DE LUCAS DO RIO VERDE. | R$ 725.000,00 |  |  |  |
 
 **ANEXO IV**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2843 2018 - excesso de arrecadação-SAAE-1.000.000,00 - imagens/`:
+
+![Lei n. 2843 2018 - excesso de arrecadação-SAAE-1.000.000,00 – imagem 1](Lei%20n.%202843%202018%20-%20excesso%20de%20arrecada%C3%A7%C3%A3o-SAAE-1.000.000%2C00%20-%20imagens/imagem-01.jpg)

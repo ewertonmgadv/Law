@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2015/LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.201
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2015/LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.2015 (15.06) Proj. 35 2015 (Alienação 385 lotes para loteamento fechado) - imagens"
 ---
 # LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.2015 (15.06) Proj. 35 2015 (Alienação 385 lotes para loteamento fechado)
 
@@ -37,3 +39,10 @@ Lucas do Rio Verde - MT, 17 de junho de 2015.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.2015 (15.06) Proj. 35 2015 (Alienação 385 lotes para loteamento fechado) - imagens/`:
+
+![LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.2015 (15.06) Proj. 35 2015 (Alienação 385 lotes para loteamento fechado) – imagem 1](LEI%20N.%202433%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2056.2015%20%2815.06%29%20Proj.%2035%202015%20%28Aliena%C3%A7%C3%A3o%20385%20lotes%20para%20loteamento%20fechado%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2433 2015 - AUTÓGRAFO DE LEI N. 56.2015 (15.06) Proj. 35 2015 (Alienação 385 lotes para loteamento fechado) – imagem 2](LEI%20N.%202433%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20N.%2056.2015%20%2815.06%29%20Proj.%2035%202015%20%28Aliena%C3%A7%C3%A3o%20385%20lotes%20para%20loteamento%20fechado%29%20-%20imagens/imagem-02.jpg)

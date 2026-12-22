@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2108 2013 Cessão de Uso de Terreno ao SEB
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2013/Lei 2108 2013 Cessão de Uso de Terreno ao SEBRAE com Mapa anexo I - imagens"
 ---
 # Lei 2108 2013 Cessão de Uso de Terreno ao SEBRAE com Mapa anexo I
 
@@ -47,3 +49,10 @@ Lucas do Rio Verde, 10 de Abril de 2013.
 **Prefeito Municipal**
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2108 2013 Cessão de Uso de Terreno ao SEBRAE com Mapa anexo I - imagens/`:
+
+![Lei 2108 2013 Cessão de Uso de Terreno ao SEBRAE com Mapa anexo I – imagem 1](Lei%202108%202013%20Cess%C3%A3o%20de%20Uso%20de%20Terreno%20ao%20SEBRAE%20com%20Mapa%20anexo%20I%20-%20imagens/imagem-01.jpg)
+![Lei 2108 2013 Cessão de Uso de Terreno ao SEBRAE com Mapa anexo I – imagem 2](Lei%202108%202013%20Cess%C3%A3o%20de%20Uso%20de%20Terreno%20ao%20SEBRAE%20com%20Mapa%20anexo%20I%20-%20imagens/imagem-02.jpg)

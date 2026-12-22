@@ -11,6 +11,8 @@ paginas: 13
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis/Leis 2023/Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos - imagens"
 ---
 # Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos
 
@@ -723,3 +725,21 @@ www.lucasdorioverde.mt.gov.br
 Av. América do Sul, 2.500 S, Parque dos Buritis
 CEP: 78455-000, Lucas do Rio Verde - MT
 CNPJ 24.772.246/0001-40
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos - imagens/`:
+
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 1](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-001.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 2](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-002.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 3](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-003.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 4](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-004.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 5](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-005.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 6](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-006.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 7](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-007.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 8](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-008.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 9](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-009.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 10](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-010.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 11](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-011.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 12](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-012.jpg)
+![Lei 3593 2023-ANEXOS-Proj. 108 2023-Anexos – imagem 13](Lei%203593%202023-ANEXOS-Proj.%20108%202023-Anexos%20-%20imagens/pagina-013.jpg)

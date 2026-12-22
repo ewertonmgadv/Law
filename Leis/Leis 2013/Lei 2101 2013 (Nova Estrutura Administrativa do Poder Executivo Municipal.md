@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2013/Lei 2101 2013 (Nova Estrutura Administrativa d
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis/Leis 2013/Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal - imagens"
 ---
 # Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal
 
@@ -1163,3 +1165,21 @@ Lucas do Rio Verde, 1º de Abril de 2013.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal - imagens/`:
+
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 1](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-01.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 2](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-02.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 3](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-03.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 4](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-04.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 5](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-05.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 6](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-06.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 7](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-07.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 8](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-08.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 9](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-09.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 10](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-10.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 11](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-11.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 12](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-12.jpg)
+![Lei 2101 2013 (Nova Estrutura Administrativa do Poder Executivo Municipal – imagem 13](Lei%202101%202013%20%28Nova%20Estrutura%20Administrativa%20do%20Poder%20Executivo%20Municipal%20-%20imagens/imagem-13.jpg)

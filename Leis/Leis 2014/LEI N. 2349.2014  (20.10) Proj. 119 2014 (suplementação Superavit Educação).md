@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2349.2014  (20.10) Proj. 119 2014 (supl
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2349.2014  (20.10) Proj. 119 2014 (suplementação Superavit Educação) - imagens"
 ---
 # LEI N. 2349.2014  (20.10) Proj. 119 2014 (suplementação Superavit Educação)
 
@@ -86,3 +88,10 @@ Lucas do Rio Verde/MT, 21 de outubro de 2014.
 | 1 | 12 – EDUCAÇÃO | 361 –  ENSINO FUNDA-  MENTAL | 1004 – ENSINO FUNDAMENTAL, APRENDER COM QUALIDADE | 2058 - MANUTENÇÃO DE ENSINO FUNDAMENTAL SÉRIES INICIAIS | 2058 - MANUTENÇÃO DE ENSINO FUNDAMENTAL SÉRIES INICIAIS | MANTER O ENSINO FUNDAMENTAL SÉRIES INICIAIS | 800.000,00 |  |  |  |
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2349.2014  (20.10) Proj. 119 2014 (suplementação Superavit Educação) - imagens/`:
+
+![LEI N. 2349.2014  (20.10) Proj. 119 2014 (suplementação Superavit Educação) – imagem 1](LEI%20N.%202349.2014%20%20%2820.10%29%20Proj.%20119%202014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20Educa%C3%A7%C3%A3o%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2349.2014  (20.10) Proj. 119 2014 (suplementação Superavit Educação) – imagem 2](LEI%20N.%202349.2014%20%20%2820.10%29%20Proj.%20119%202014%20%28suplementa%C3%A7%C3%A3o%20Superavit%20Educa%C3%A7%C3%A3o%29%20-%20imagens/imagem-02.jpg)

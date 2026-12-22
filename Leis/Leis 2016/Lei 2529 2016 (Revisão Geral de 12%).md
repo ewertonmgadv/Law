@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2529 2016 (Revisão Geral de 12%).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2016/Lei 2529 2016 (Revisão Geral de 12%) - imagens"
 ---
 # Lei 2529 2016 (Revisão Geral de 12%)
 
@@ -33,3 +35,10 @@ Lucas do Rio Verde-MT, 29 de março de 2016.
 **OTAVIANO OLAVO PIVETTA**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2529 2016 (Revisão Geral de 12%) - imagens/`:
+
+![Lei 2529 2016 (Revisão Geral de 12%) – imagem 1](Lei%202529%202016%20%28Revis%C3%A3o%20Geral%20de%2012%25%29%20-%20imagens/imagem-01.jpg)
+![Lei 2529 2016 (Revisão Geral de 12%) – imagem 2](Lei%202529%202016%20%28Revis%C3%A3o%20Geral%20de%2012%25%29%20-%20imagens/imagem-02.jpg)

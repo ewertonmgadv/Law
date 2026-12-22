@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2018/Lei n. 2820 2018 - Concessão lote Loja Maçon
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2018/Lei n. 2820 2018 - Concessão lote Loja Maçonica - Colunas do Rio Verde - imagens"
 ---
 # Lei n. 2820 2018 - Concessão lote Loja Maçonica - Colunas do Rio Verde
 
@@ -52,3 +54,9 @@ Lucas do Rio Verde, 25 de junho de 2018.
 **ANEXO ÚNICO**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 2820 2018 - Concessão lote Loja Maçonica - Colunas do Rio Verde - imagens/`:
+
+![Lei n. 2820 2018 - Concessão lote Loja Maçonica - Colunas do Rio Verde – imagem 1](Lei%20n.%202820%202018%20-%20Concess%C3%A3o%20lote%20Loja%20Ma%C3%A7onica%20-%20Colunas%20do%20Rio%20Verde%20-%20imagens/imagem-01.jpg)

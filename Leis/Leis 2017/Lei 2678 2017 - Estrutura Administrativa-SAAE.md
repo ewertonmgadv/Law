@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2678 2017 - Estrutura Administrativa-SAAE.
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2678 2017 - Estrutura Administrativa-SAAE - imagens"
 ---
 # Lei 2678 2017 - Estrutura Administrativa-SAAE
 
@@ -301,3 +303,9 @@ DESCRIÇÃO DOS CARGOS EM COMISSÃO**
 |  |
 | --- |
 | **ASSESSOR ADJUNTO:**   1. Exercer atividades de acordo com determinação do assessor ou de outro superior hierárquico; 2. Executar todos os tipos de serviços que são pertinentes ao respectivo órgão; 3. Assessorar OS departamentos, divisões e setores nos aspectos administrativos; 4. Dar agilidade as unidades da autarquia, assessorando de forma operacional; 5. Prestar ao superior imediato, informações e esclarecimentos sobre assuntos em fase final de decisão; 6. Desempenhar as demais atividades que lhe forem delegadas pelo seu chefe imediato; |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2678 2017 - Estrutura Administrativa-SAAE - imagens/`:
+
+![Lei 2678 2017 - Estrutura Administrativa-SAAE – imagem 1](Lei%202678%202017%20-%20Estrutura%20Administrativa-SAAE%20-%20imagens/imagem-01.jpg)

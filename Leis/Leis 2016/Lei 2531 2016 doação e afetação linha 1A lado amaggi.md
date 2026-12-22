@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2016/Lei 2531 2016 doação e afetação linha 1A l
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2016/Lei 2531 2016 doação e afetação linha 1A lado amaggi - imagens"
 ---
 # Lei 2531 2016 doação e afetação linha 1A lado amaggi
 
@@ -43,3 +45,11 @@ Lucas do Rio Verde-MT, 30 de março de 2016.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2531 2016 doação e afetação linha 1A lado amaggi - imagens/`:
+
+![Lei 2531 2016 doação e afetação linha 1A lado amaggi – imagem 1](Lei%202531%202016%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%20lado%20amaggi%20-%20imagens/imagem-01.jpg)
+![Lei 2531 2016 doação e afetação linha 1A lado amaggi – imagem 2](Lei%202531%202016%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%20lado%20amaggi%20-%20imagens/imagem-02.jpg)
+![Lei 2531 2016 doação e afetação linha 1A lado amaggi – imagem 3](Lei%202531%202016%20doa%C3%A7%C3%A3o%20e%20afeta%C3%A7%C3%A3o%20linha%201A%20lado%20amaggi%20-%20imagens/imagem-03.jpg)

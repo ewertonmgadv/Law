@@ -10,6 +10,8 @@ formato_original: "doc"
 aviso: "Documento Word com o ato escaneado em imagem; texto obtido por OCR, pode conter erros. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 1996/LEI 448 (Revogada pela lei 477 1997) - imagens"
 ---
 # LEI 448 (Revogada pela lei 477 1997)
 
@@ -182,3 +184,11 @@ dotação orçamentária própria.
 
 revogadas as disposições em contrário.
 GABINETE EITO, 03 de julho de 1996.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI 448 (Revogada pela lei 477 1997) - imagens/`:
+
+![LEI 448 (Revogada pela lei 477 1997) – imagem 1](LEI%20448%20%28Revogada%20pela%20lei%20477%201997%29%20-%20imagens/imagem-01.jpg)
+![LEI 448 (Revogada pela lei 477 1997) – imagem 2](LEI%20448%20%28Revogada%20pela%20lei%20477%201997%29%20-%20imagens/imagem-02.jpg)
+![LEI 448 (Revogada pela lei 477 1997) – imagem 3](LEI%20448%20%28Revogada%20pela%20lei%20477%201997%29%20-%20imagens/imagem-03.jpg)

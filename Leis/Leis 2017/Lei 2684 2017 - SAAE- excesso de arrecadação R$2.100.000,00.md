@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2684 2017 - SAAE- excesso de arrecadação
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2017/Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00 - imagens"
 ---
 # Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00
 
@@ -143,3 +145,9 @@ Lucas do Rio Verde-MT, 05 de setembro de 2017.
 **ANEXO IV**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00 - imagens/`:
+
+![Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00 – imagem 1](Lei%202684%202017%20-%20SAAE-%20excesso%20de%20arrecada%C3%A7%C3%A3o%20R%242.100.000%2C00%20-%20imagens/imagem-01.jpg)

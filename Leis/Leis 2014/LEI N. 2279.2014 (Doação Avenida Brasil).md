@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2014/LEI N. 2279.2014 (Doação Avenida Brasil).doc
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis/Leis 2014/LEI N. 2279.2014 (Doação Avenida Brasil) - imagens"
 ---
 # LEI N. 2279.2014 (Doação Avenida Brasil)
 
@@ -35,3 +37,10 @@ Lucas do Rio Verde/MT, 03 de junho de 2014.
 **Prefeito Municipal**
 
 **ANEXO I**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `LEI N. 2279.2014 (Doação Avenida Brasil) - imagens/`:
+
+![LEI N. 2279.2014 (Doação Avenida Brasil) – imagem 1](LEI%20N.%202279.2014%20%28Doa%C3%A7%C3%A3o%20Avenida%20Brasil%29%20-%20imagens/imagem-01.jpg)
+![LEI N. 2279.2014 (Doação Avenida Brasil) – imagem 2](LEI%20N.%202279.2014%20%28Doa%C3%A7%C3%A3o%20Avenida%20Brasil%29%20-%20imagens/imagem-02.jpg)

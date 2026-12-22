@@ -11,6 +11,8 @@ paginas: 1
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 metodo_conversao: "ocr"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2009/LDO15-12-2009/2-6Anexo_II_Rela06_CAPA-LDO_II_6 - imagens"
 ---
 # 2-6Anexo_II_Rela06_CAPA-LDO_II_6
 
@@ -19,3 +21,9 @@ LDO
 ANEXO H
 
 RELATÓRIO VI
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `2-6Anexo_II_Rela06_CAPA-LDO_II_6 - imagens/`:
+
+![2-6Anexo_II_Rela06_CAPA-LDO_II_6 – imagem 1](2-6Anexo_II_Rela06_CAPA-LDO_II_6%20-%20imagens/pagina-001.jpg)

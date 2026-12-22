@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2705 2017-Cessão de imóvel-Fundação Ri
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis/Leis 2017/Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde - imagens"
 ---
 # Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde
 
@@ -117,3 +119,11 @@ Lucas do Rio Verde MT, 17 de outubro de 2017.
 **2) Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
 **CPF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde - imagens/`:
+
+![Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde – imagem 1](Lei%202705%202017-Cess%C3%A3o%20de%20im%C3%B3vel-Funda%C3%A7%C3%A3o%20Rio%20Verde%20-%20imagens/imagem-01.jpg)
+![Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde – imagem 2](Lei%202705%202017-Cess%C3%A3o%20de%20im%C3%B3vel-Funda%C3%A7%C3%A3o%20Rio%20Verde%20-%20imagens/imagem-02.jpg)
+![Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde – imagem 3](Lei%202705%202017-Cess%C3%A3o%20de%20im%C3%B3vel-Funda%C3%A7%C3%A3o%20Rio%20Verde%20-%20imagens/imagem-03.jpg)

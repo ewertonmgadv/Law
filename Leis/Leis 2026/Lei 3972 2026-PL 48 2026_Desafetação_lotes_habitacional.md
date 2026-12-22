@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2026/Lei 3972 2026-PL 48 2026_Desafetação_lotes_h
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis/Leis 2026/Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional - imagens"
 ---
 # Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional
 
@@ -81,3 +83,16 @@ Lucas do Rio Verde-MT, 14 de julho de 2026.
 **ANEXO VIII**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional - imagens/`:
+
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 1](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-01.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 2](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-02.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 3](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-03.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 4](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-04.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 5](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-05.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 6](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-06.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 7](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-07.jpg)
+![Lei 3972 2026-PL 48 2026_Desafetação_lotes_habitacional – imagem 8](Lei%203972%202026-PL%2048%202026_Desafeta%C3%A7%C3%A3o_lotes_habitacional%20-%20imagens/imagem-08.jpg)

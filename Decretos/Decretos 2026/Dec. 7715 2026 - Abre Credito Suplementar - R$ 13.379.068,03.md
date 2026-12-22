@@ -1,0 +1,717 @@
+---
+titulo: "Dec. 7715 2026 - Abre Credito Suplementar - R$ 13.379.068,03"
+tipo: "Decreto"
+numero: "7715"
+ano: 2026
+ementa: "Abre Crédito Suplementar e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7715/d"
+arquivo_original: "Decretos/Decretos 2026/Dec. 7715 2026 - Abre Credito Suplementar - R$ 13.379.068,03.docx"
+formato_original: "docx"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Dec. 7715 2026 - Abre Credito Suplementar - R$ 13.379.068,03
+
+DECRETO Nº 7.715, DE 11 DE DEZEMBRO DE 2026.
+
+*Abre Crédito Suplementar e dá outras Providências.*
+
+O **PREFEITO DO MUNICÍPIO DE LUCAS DO RIO VERDE**, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei Municipal nº 3.906, de 08 de dezembro de 2025,
+
+DECRETA:
+
+Art. 1º Fica aberto no Orçamento do Município um crédito suplementar no valor de R$ 13.379.068,03 **(Treze milhões, trezentos e setenta e nove mil, sessenta e oito reais e três centavos)** para atender às seguintes dotações:
+
+SECRETARIA MUNICIPAL DE GOVERNO E ADMINISTRAÇÃO
+
+Aplicações Diretas
+
+03.100.04.122.0300.2031.3.1.90.00.00.00.1.500.0000000 R$ 25.215,00
+
+Aplicações Diretas
+
+03.100.26.782.0300.2859.3.1.90.00.00.00.1.500.0000000 R$ 39.405,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.100.26.782.0300.2859.3.1.91.00.00.00.1.500.0000000 R$ 3.349,00
+
+Aplicações Diretas
+
+03.200.04.126.0300.2126.3.1.90.00.00.00.1.500.0000000 R$ 58.570,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.200.04.126.0300.2126.3.1.91.00.00.00.1.500.0000000 R$ 4.022,00
+
+Aplicações Diretas
+
+03.300.04.122.0300.2129.3.1.90.00.00.00.1.500.0000000 R$ 257.065,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.300.04.122.0300.2129.3.1.91.00.00.00.1.500.0000000 R$ 44.579,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.400.04.122.0300.2127.3.1.91.00.00.00.1.500.0000000 R$ 700,00
+
+Aplicações Diretas
+
+03.700.14.422.0300.2182.3.1.90.00.00.00.1.500.0000000 R$ 24.344,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.700.14.422.0300.2182.3.1.91.00.00.00.1.500.0000000 R$ 17.276,00
+
+SECRETARIA MUNICIPAL DE FAZENDA
+
+Aplicações Diretas
+
+04.200.04.123.0400.2212.3.1.90.00.00.00.1.500.0000000 R$ 18.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.200.04.123.0400.2380.3.1.91.00.00.00.1.500.0000000 R$ 2.100,00
+
+Aplicações Diretas
+
+04.300.04.129.0400.2845.3.1.90.00.00.00.1.500.0000000 R$ 7.100,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.300.04.129.0400.2845.3.1.91.00.00.00.1.500.0000000 R$ 1.500,00
+
+Aplicações Diretas
+
+04.400.04.129.0400.2186.3.1.90.00.00.00.1.500.0000000 R$ 3.130,00
+
+Aplicações Diretas
+
+04.500.04.129.0400.2033.3.1.90.00.00.00.1.500.0000000 R$ 100,00
+
+Aplicações Diretas
+
+04.600.04.122.0400.2005.3.1.90.00.00.00.1.500.0000000 R$ 1.575,00
+
+SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS
+
+Aplicações Diretas
+
+05.100.04.122.0500.2140.3.1.90.00.00.00.1.500.0000000 R$ 15.500,00
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.3.3.90.00.00.00.1.501.0000000 R$ 86.404,18
+
+Aplicações Diretas
+
+05.600.22.662.0500.2365.3.3.90.00.00.00.1.500.0000000 R$ 143.744,14
+
+SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE
+
+Aplicações Diretas
+
+06.300.18.122.0601.2763.3.1.90.00.00.00.1.500.0000000 R$ 33.800,00
+
+SECRETARIA M. DE DESENVOLVIMENTO ECONOMICO, PLANEJAMENTO E CIDADE
+
+Aplicações Diretas
+
+07.100.04.122.0700.2022.3.1.90.00.00.00.1.500.0000000 R$ 350,00
+
+Aplicações Diretas
+
+07.100.11.334.0700.2064.3.1.90.00.00.00.1.500.0000000 R$ 1.210,00
+
+Aplicações Diretas
+
+07.200.04.122.0714.2109.3.1.90.00.00.00.1.500.0000000 R$ 2.100,00
+
+Aplicações Diretas
+
+07.200.15.121.0714.2703.3.1.90.00.00.00.1.500.0000000 R$ 7.000,00
+
+SECRETARIA MUNICIPAL DE SAUDE
+
+Aplicações Diretas
+
+08.200.10.301.0800.2196.3.1.90.00.00.00.1.600.0000600 R$ 64.500,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2196.3.1.90.00.00.00.1.604.0000000 R$ 164.420,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+08.200.10.301.0800.2196.3.1.91.00.00.00.1.600.0000600 R$ 343,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2198.3.1.90.00.00.00.1.600.0000600 R$ 153.988,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+08.200.10.301.0800.2198.3.1.91.00.00.00.1.500.1002000 R$ 1.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+08.200.10.301.0800.2198.3.1.91.00.00.00.1.600.0000600 R$ 71.299,00
+
+Aplicações Diretas
+
+08.200.10.305.0800.2197.3.1.90.00.00.00.1.600.0000605 R$ 25.600,00
+
+SECRETARIA MUNICIPAL DE ASSISTENCIA SOCIAL E HABITAÇÃO
+
+Aplicações Diretas
+
+09.100.08.122.0900.2039.3.1.90.00.00.00.1.500.0000000 R$ 268.470,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+09.100.08.122.0900.2039.3.1.91.00.00.00.1.500.0000000 R$ 18.185,00
+
+Aplicações Diretas
+
+09.100.08.243.0900.2041.3.1.90.00.00.00.1.500.0000000 R$ 24.189,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+09.100.08.244.0900.2836.3.1.91.00.00.00.1.500.0000000 R$ 605,00
+
+Aplicações Diretas
+
+09.100.14.244.0900.2050.3.1.90.00.00.00.1.500.0000000 R$ 2.100,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2018.3.1.90.00.00.00.1.500.0000000 R$ 101.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+09.200.08.245.0900.2018.3.1.91.00.00.00.1.500.0000000 R$ 76.030,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2018.4.4.90.00.00.00.1.660.0000000 R$ 5.050,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2045.3.1.90.00.00.00.1.500.0000000 R$ 347.400,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2045.3.1.90.00.00.00.1.660.0000000 R$ 42.744,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+09.200.08.245.0900.2045.3.1.91.00.00.00.1.500.0000000 R$ 16.600,00
+
+SECRETARIA MUNICIPAL DE EDUCAÇÃO
+
+Aplicações Diretas
+
+10.100.12.122.1000.2388.3.1.90.00.00.00.1.500.1001000 R$ 115.700,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+10.100.12.122.1000.2388.3.1.91.00.00.00.1.500.1001000 R$ 13.923,00
+
+Aplicações Diretas
+
+10.200.12.361.1000.2059.3.1.90.00.00.00.1.540.1070000 R$ 125.500,00
+
+Aplicações Diretas
+
+10.200.12.365.1000.2091.3.1.90.00.00.00.1.540.1070000 R$ 17.463,00
+
+Aplicações Diretas
+
+10.300.12.122.1000.2056.3.1.90.00.00.00.1.500.1001000 R$ 1.490.125,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2058.3.1.90.00.00.00.1.500.1001000 R$ 216.939,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+10.300.12.361.1000.2058.3.1.91.00.00.00.1.500.1001000 R$ 569.392,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+10.300.12.365.1000.1026.4.4.90.00.00.00.1.540.1071000 R$ 5.000.000,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2057.3.1.90.00.00.00.1.500.1001000 R$ 1.314.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+10.300.12.365.1000.2057.3.1.91.00.00.00.1.500.1001000 R$ 178.500,00
+
+Aplicações Diretas
+
+10.300.12.365.1000.2089.3.1.90.00.00.00.1.500.1001000 R$ 888.800,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+10.300.12.365.1000.2089.3.1.91.00.00.00.1.500.1001000 R$ 4.790,00
+
+SECRETARIA MUNICIPAL DE ESPORTE E LAZER
+
+Aplicações Diretas
+
+11.100.27.812.1100.2171.3.1.90.00.00.00.1.500.0000000 R$ 710.438,00
+
+SECRETARIA MUNICIPAL DE SECULTURA E TURISMO
+
+Aplicações Diretas
+
+15.100.04.122.1500.2714.3.1.90.00.00.00.1.500.0000000 R$ 201.500,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+15.100.04.122.1500.2714.3.1.91.00.00.00.1.500.0000000 R$ 4.015,00
+
+Aplicações Diretas
+
+15.400.23.695.1500.2724.3.1.90.00.00.00.1.500.0000000 R$ 52.500,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+15.400.23.695.1500.2724.3.1.91.00.00.00.1.500.0000000 R$ 380,00
+
+SECRETARIA MUNICIPAL DE SEGURANÇA PÚBLICA
+
+Aplicações Diretas
+
+17.100.06.122.1700.2387.3.1.90.00.00.00.1.500.0000000 R$ 29.350,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+17.100.06.122.1700.2387.3.1.91.00.00.00.1.500.0000000 R$ 89,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+17.100.06.181.1700.2824.3.1.91.00.00.00.1.500.0000000 R$ 1.300,00
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.1.90.00.00.00.1.500.0000000 R$ 47.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+17.200.06.181.1700.2131.3.1.91.00.00.00.1.500.0000000 R$ 213,00
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.3.90.00.00.00.1.500.0000000 R$ 175.649,07
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.3.90.00.00.00.1.501.0000000 R$ 13.705,80
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.3.90.00.00.00.2.500.0000000 R$ 21.960,44
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.3.90.00.00.00.2.501.0000000 R$ 4.174,40
+
+Art. 2º Para cumprimento do art. 1º, e de acordo com o inciso III, § 1º, do art. 43, da Lei Federal nº 4.320, de 17 de março de 1964, ficam parcialmente anuladas as seguintes dotações orçamentárias:
+
+GABINETE DO PREFEITO
+
+Aplicações Diretas
+
+02.100.04.122.0200.2001.3.1.90.00.00.00.1.500.0000000 R$ 54.700,00
+
+Aplicações Diretas
+
+02.500.04.122.0200.2130.3.1.90.00.00.00.1.500.0000000 R$ 10.000,00
+
+SECRETARIA MUNICIPAL DE GOVERNO E ADMINISTRAÇÃO
+
+Aplicações Diretas
+
+03.100.04.122.0300.2031.3.1.90.00.00.00.1.500.0000000 R$ 61.335,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.100.04.122.0300.2031.3.1.91.00.00.00.1.500.0000000 R$ 4.000,00
+
+Aplicações Diretas
+
+03.100.04.122.0300.2031.3.3.90.00.00.00.1.500.0000000 R$ 77.508,00
+
+Aplicações Diretas
+
+03.100.04.122.0300.2174.3.1.90.00.00.00.1.500.0000000 R$ 16.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+03.100.04.122.0300.2174.3.1.91.00.00.00.1.500.0000000 R$ 8.000,00
+
+Aplicações Diretas
+
+03.300.04.122.0300.2129.3.3.90.00.00.00.1.500.0000000 R$ 8.000,00
+
+Aplicações Diretas
+
+03.400.04.122.0300.2127.3.1.90.00.00.00.1.500.0000000 R$ 2.990,00
+
+Aplicações Diretas
+
+03.500.04.131.0300.2175.3.1.90.00.00.00.1.500.0000000 R$ 6.911,00
+
+SECRETARIA MUNICIPAL DE FAZENDA
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.100.04.129.0400.2391.3.3.90.00.00.00.1.500.0000000 R$ 165.500,00
+
+Aplicações Diretas
+
+04.200.04.123.0400.2380.3.1.90.00.00.00.1.500.0000000 R$ 2.100,00
+
+Aplicações Diretas
+
+04.300.04.129.0400.2008.3.1.90.00.00.00.1.500.0000000 R$ 13.000,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.300.04.129.0400.2008.3.1.91.00.00.00.1.500.0000000 R$ 8.305,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.400.04.129.0400.2186.3.1.91.00.00.00.1.500.0000000 R$ 1.500,00
+
+Aplicação Direta Decorrente de Operação Entre Órgãos
+
+04.600.04.122.0400.2005.3.3.90.00.00.00.1.500.0000000 R$ 8.135,00
+
+SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.3.1.90.00.00.00.1.500.0000000 R$ 56.300,00
+
+Aplicações Diretas
+
+05.100.15.451.0500.2166.4.4.90.00.00.00.1.500.0000000 R$ 47.551,75
+
+Aplicações Diretas
+
+05.100.15.451.0500.2168.3.3.90.00.00.00.1.500.0000000 R$ 4.718,99
+
+Aplicações Diretas
+
+05.100.17.512.0500.1050.3.3.90.00.00.00.1.501.0000000 R$ 4.975,53
+
+Aplicações Diretas
+
+05.100.17.512.0500.1050.4.4.90.00.00.00.1.501.0000000 R$ 23.448,47
+
+Aplicações Diretas
+
+05.100.25.752.0500.2137.4.4.90.00.00.00.1.501.0000000 R$ 12.490,62
+
+Aplicações Diretas
+
+05.200.26.782.0500.2139.3.3.90.00.00.00.1.500.0000000 R$ 36.934,42
+
+Aplicações Diretas
+
+05.500.15.451.0500.1067.3.3.90.00.00.00.1.501.0000000 R$ 44.048,27
+
+Aplicações Diretas
+
+05.500.15.451.0500.1067.4.4.90.00.00.00.1.500.0000000 R$ 10.763,98
+
+Aplicações Diretas
+
+05.700.15.452.0500.2165.3.3.90.00.00.00.1.500.0000000 R$ 43.000,00
+
+Aplicações Diretas
+
+05.800.15.451.0500.1068.3.3.90.00.00.00.1.500.0000000 R$ 775,00
+
+Aplicações Diretas
+
+05.800.15.451.0500.1068.4.4.90.00.00.00.1.501.0000000 R$ 1.441,29
+
+SECRETARIA M. DE DESENVOLVIMENTO ECONOMICO, PLANEJAMENTO E CIDADE
+
+Aplicações Diretas
+
+07.100.04.122.0700.2022.3.1.91.00.00.00.1.500.0000000 R$ 350,00
+
+Transferências a Instituições Privadas Sem Fins Lucrativos
+
+07.100.04.122.0700.2313.3.3.50.00.00.00.1.500.0000000 R$ 59.000,00
+
+Aplicações Diretas
+
+07.100.04.332.0700.2038.3.3.90.00.00.00.1.500.0000000 R$ 25.000,00
+
+Aplicações Diretas
+
+07.100.04.332.0700.2038.4.4.90.00.00.00.1.500.0000000 R$ 60.024,00
+
+Transferências a Instituições Privadas Sem Fins Lucrativos
+
+07.100.11.334.0700.2019.3.3.50.00.00.00.1.500.0000000 R$ 17.853,53
+
+Aplicações Diretas
+
+07.100.11.334.0700.2019.3.3.90.00.00.00.1.500.0000000 R$ 13.500,00
+
+Aplicações Diretas
+
+07.100.26.781.0700.2023.3.3.90.00.00.00.1.500.0000000 R$ 13.006,47
+
+Aplicação Direta Decorrente de Operação
+
+07.200.04.122.0714.2109.3.1.91.00.00.00.1.500.0000000 R$ 1.000,00
+
+Aplicações Diretas
+
+07.200.15.121.0714.2703.3.3.90.00.00.00.1.500.0000000 R$ 10.000,00
+
+Aplicações Diretas
+
+07.400.19.126.0707.2371.3.1.90.00.00.00.1.500.0000000 R$ 2.310,00
+
+Aplicações Diretas
+
+07.700.19.572.0707.2705.3.3.90.00.00.00.1.500.0000000 R$ 8.600,00
+
+SECRETARIA MUNICIPAL DE SAUDE
+
+Transferências a Consórcios Públicos
+
+08.200.10.301.0800.2198.3.3.71.00.00.00.1.600.0000600 R$ 3.531,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2370.3.3.90.00.00.00.1.600.0000600 R$ 286.599,00
+
+Aplicações Diretas
+
+08.200.10.301.0800.2370.3.3.90.00.00.00.1.604.0000000 R$ 164.000,00
+
+Aplicações Diretas
+
+08.200.10.303.0800.2134.3.1.90.00.00.00.1.500.1002000 R$ 1.000,00
+
+Aplicações Diretas
+
+08.200.10.305.0800.2152.3.1.90.00.00.00.1.600.0000605 R$ 25.600,00
+
+Aplicações Diretas
+
+08.200.10.305.0800.2197.3.1.90.00.00.00.1.604.0000000 R$ 420,00
+
+SECRETARIA MUNICIPAL DE ASSISTENCIA SOCIAL E HABITAÇÃO
+
+Aplicações Diretas
+
+09.100.08.122.0900.2039.3.3.90.00.00.00.1.500.0000000 R$ 6.885,00
+
+Aplicações Diretas
+
+09.100.08.122.0900.2039.4.4.90.00.00.00.1.500.0000000 R$ 21.000,00
+
+Aplicações Diretas
+
+09.100.08.122.0900.2046.3.3.90.00.00.00.1.500.0000000 R$ 33.115,00
+
+Aplicação Direta Decorrente de Operação
+
+09.100.08.243.0900.2041.3.1.91.00.00.00.1.500.0000000 R$ 15.900,00
+
+Aplicações Diretas
+
+09.100.08.244.0900.2836.3.1.90.00.00.00.1.500.0000000 R$ 118.014,00
+
+Aplicação Direta Decorrente de Operação
+
+09.100.08.244.0900.2836.3.1.91.00.00.00.1.500.0000000 R$ 18.185,00
+
+Aplicações Diretas
+
+09.100.14.244.0900.2050.3.1.90.00.00.00.1.500.0000000 R$ 3.000,00
+
+Aplicação Direta Decorrente de Operação
+
+09.100.14.244.0900.2050.3.1.91.00.00.00.1.500.0000000 R$ 1.500,00
+
+Aplicações Diretas
+
+09.200.08.122.0900.2122.3.1.90.00.00.00.1.500.0000000 R$ 170.000,00
+
+Aplicação Direta Decorrente de Operação
+
+09.200.08.122.0900.2122.3.1.91.00.00.00.1.500.0000000 R$ 12.000,00
+
+Aplicações Diretas
+
+09.200.08.122.0900.2122.3.3.90.00.00.00.1.500.0000000 R$ 6.000,00
+
+Aplicações Diretas
+
+09.200.08.243.0900.2798.3.1.90.00.00.00.1.500.0000000 R$ 8.000,00
+
+Aplicações Diretas
+
+09.200.08.244.0900.2048.3.3.90.00.00.00.1.500.0000000 R$ 58.000,00
+
+Aplicações Diretas
+
+09.200.08.244.0900.2832.3.1.90.00.00.00.1.500.0000000 R$ 146.000,00
+
+Aplicação Direta Decorrente de Operação
+
+09.200.08.244.0900.2832.3.1.91.00.00.00.1.500.0000000 R$ 35.000,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2018.3.3.90.00.00.00.1.500.0000000 R$ 15.000,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2018.3.3.90.00.00.00.1.660.0000000 R$ 7.658,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2045.3.3.90.00.00.00.1.500.0000000 R$ 20.000,00
+
+Aplicações Diretas
+
+09.200.08.245.0900.2045.4.4.90.00.00.00.1.660.0000000 R$ 40.136,00
+
+Aplicações Diretas
+
+09.400.08.122.0900.2176.3.1.90.00.00.00.1.500.0000000 R$ 191.680,00
+
+Aplicação Direta Decorrente de Operação
+
+09.400.08.122.0900.2176.3.1.91.00.00.00.1.500.0000000 R$ 10.000,00
+
+SECRETARIA MUNICIPAL DE EDUCAÇÃO
+
+Aplicações Diretas
+
+10.100.04.306.1000.2388.3.1.90.00.00.00.1.500.1001000 R$ 115.700,00
+
+Aplicação Direta Decorrente de Operação
+
+10.100.04.306.1000.2388.3.1.91.00.00.00.1.500.1001000 R$ 13.923,00
+
+Aplicações Diretas
+
+10.100.12.122.1000.2388.3.1.90.00.00.00.1.500.1001000 R$ 470.000,00
+
+Aplicação Direta Decorrente de Operação
+
+10.100.12.122.1000.2388.3.1.91.00.00.00.1.500.1001000 R$ 1.100,00
+
+Aplicações Diretas
+
+10.200.12.361.1000.2059.3.1.90.00.00.00.1.500.1001000 R$ 17.504,00
+
+Aplicações Diretas
+
+10.200.12.361.1000.2059.3.1.90.00.00.00.1.540.1070000 R$ 17.463,00
+
+Aplicação Direta Decorrente de Operação
+
+10.200.12.361.1000.2059.3.1.91.00.00.00.1.540.1070000 R$ 125.500,00
+
+Aplicações Diretas
+
+10.200.12.365.1000.2091.3.1.90.00.00.00.1.500.1001000 R$ 3.608.942,00
+
+Aplicação Direta Decorrente de Operação
+
+10.200.12.365.1000.2091.3.1.91.00.00.00.1.500.1001000 R$ 425.000,00
+
+Aplicações Diretas
+
+10.200.12.365.1000.2093.3.1.90.00.00.00.1.540.1071000 R$ 5.000.000,00
+
+Aplicações Diretas
+
+10.300.12.361.1000.2085.3.1.90.00.00.00.1.500.1001000 R$ 130.000,00
+
+Aplicação Direta Decorrente de Operação
+
+10.300.12.361.1000.2085.3.1.91.00.00.00.1.500.1001000 R$ 10.000,00
+
+SECRETARIA MUNICIPAL DE ESPORTE E LAZER
+
+Aplicações Diretas
+
+11.100.27.812.1100.2171.3.1.91.00.00.00.1.500.0000000 R$ 70.000,00
+
+SECRETARIA MUNICIPAL DE SEGURANÇA PÚBLICA
+
+Aplicações Diretas
+
+17.100.06.181.1700.2824.3.1.90.00.00.00.1.500.0000000 R$ 106.000,00
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.1.90.00.00.00.1.500.0000000 R$ 23.047,00
+
+Aplicações Diretas
+
+17.200.06.181.1700.2131.3.3.90.00.00.00.1.500.0000000 R$ 68.000,00
+
+Aplicações Diretas
+
+17.400.06.122.1700.2227.3.3.90.00.00.00.1.500.0000000 R$ 75.649,07
+
+Aplicações Diretas
+
+17.400.06.122.1700.2227.3.3.90.00.00.00.1.501.0000000 R$ 13.705,80
+
+Aplicações Diretas
+
+17.400.06.122.1700.2227.3.3.90.00.00.00.2.500.0000000 R$ 21.960,44
+
+Aplicações Diretas
+
+17.400.06.122.1700.2227.3.3.90.00.00.00.2.501.0000000 R$ 4.174,40
+
+ENCARGOS GERAIS DO MUNICIPIO
+
+Aplicações Diretas
+
+97.200.28.846.9999.0003.3.3.90.00.00.00.1.500.0000000 R$ 429.000,00
+
+Aplicações Diretas
+
+97.200.28.846.9999.0003.4.4.90.00.00.00.1.500.0000000 R$ 241.100,00
+
+Aplicações Diretas
+
+97.200.28.846.9999.0007.3.3.90.00.00.00.1.500.0000000 R$ 28.000,00
+
+Art. 3º Este decreto entra em vigor da data de sua publicação.
+
+Art. 4º Revogam-se as disposições em contrário.
+
+Secretaria Municipal de Fazenda do Município de Lucas do Rio Verde, Estado de Mato Grosso, 11 de dezembro de 2026.
+
+**MIGUEL VAZ RIBEIRO**
+
+**Prefeito Municipal**
+
+**GIOVANNI RODRIGUES DA SILVA**
+
+**Secretário Municipal de Fazenda**
+
+*Publique-se; Registre-se; Cumpra-se.*

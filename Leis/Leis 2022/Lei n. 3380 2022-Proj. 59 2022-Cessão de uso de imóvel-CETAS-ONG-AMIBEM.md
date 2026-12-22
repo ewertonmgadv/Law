@@ -10,6 +10,8 @@ arquivo_original: "Leis/Leis 2022/Lei n. 3380 2022-Proj. 59 2022-Cessão de uso 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis/Leis 2022/Lei n. 3380 2022-Proj. 59 2022-Cessão de uso de imóvel-CETAS-ONG-AMIBEM - imagens"
 ---
 # Lei n. 3380 2022-Proj. 59 2022-Cessão de uso de imóvel-CETAS-ONG-AMIBEM
 
@@ -150,3 +152,9 @@ Nome:
 *CPF:*
 
 # ANEXO I
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei n. 3380 2022-Proj. 59 2022-Cessão de uso de imóvel-CETAS-ONG-AMIBEM - imagens/`:
+
+![Lei n. 3380 2022-Proj. 59 2022-Cessão de uso de imóvel-CETAS-ONG-AMIBEM – imagem 1](Lei%20n.%203380%202022-Proj.%2059%202022-Cess%C3%A3o%20de%20uso%20de%20im%C3%B3vel-CETAS-ONG-AMIBEM%20-%20imagens/imagem-01.jpg)

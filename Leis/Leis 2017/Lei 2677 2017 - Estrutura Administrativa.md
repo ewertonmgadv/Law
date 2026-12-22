@@ -9,6 +9,8 @@ arquivo_original: "Leis/Leis 2017/Lei 2677 2017 - Estrutura Administrativa.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 14
+pasta_imagens: "Leis/Leis 2017/Lei 2677 2017 - Estrutura Administrativa - imagens"
 ---
 # Lei 2677 2017 - Estrutura Administrativa
 
@@ -1460,3 +1462,22 @@ Lucas do Rio Verde-MT, 31 de agosto de 2017.
 |  |
 | --- |
 | **Assistente Adjunto:**   1. Exercer atividades de acordo com determinação do assistente ou de outro superior hierárquico superior; 2. Trabalhar de forma a auxiliar nos diversos aspectos de organização de setor; 3. Arquivar documentos; 4. Realizar entregar de documentos; imprimir, encadernar; xerocar; redigir ofícios e declarações; 5. Realizar atendimentos nos setores; 6. Organizar papeis; 7. Elaborar relatórios; 8. Atuar de forma geral na organização do setor para qual foi designado; 9. Auxiliar no monitoramento das atividades do setor; 10. Cooperar com instrutores e administração pela boa condução de suas atividades; 11. Zelar pela ordem e disciplina do setor; 12. Executar tarefas afins e de interesse da municipalidade; |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 2677 2017 - Estrutura Administrativa - imagens/`:
+
+![Lei 2677 2017 - Estrutura Administrativa – imagem 1](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-01.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 2](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-02.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 3](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-03.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 4](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-04.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 5](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-05.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 6](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-06.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 7](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-07.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 8](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-08.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 9](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-09.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 10](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-10.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 11](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-11.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 12](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-12.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 13](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-13.jpg)
+![Lei 2677 2017 - Estrutura Administrativa – imagem 14](Lei%202677%202017%20-%20Estrutura%20Administrativa%20-%20imagens/imagem-14.jpg)
