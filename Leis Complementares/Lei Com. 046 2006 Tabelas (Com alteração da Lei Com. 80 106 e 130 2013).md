@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 046 2006 Tabelas (Com alteraçã
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013) - imagens"
 ---
 # Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013)
 
@@ -1367,3 +1369,10 @@ OUTROS
 | 1401 A 1500 | 4,003 |
 | 1501 A 1700 | 4,536 |
 | 1701 A ACIMA | 7,019 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013) - imagens/`:
+
+![Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013) – imagem 1](Lei%20Com.%20046%202006%20Tabelas%20%28Com%20altera%C3%A7%C3%A3o%20da%20Lei%20Com.%2080%20106%20e%20130%202013%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013) – imagem 2](Lei%20Com.%20046%202006%20Tabelas%20%28Com%20altera%C3%A7%C3%A3o%20da%20Lei%20Com.%2080%20106%20e%20130%202013%29%20-%20imagens/imagem-02.jpg)

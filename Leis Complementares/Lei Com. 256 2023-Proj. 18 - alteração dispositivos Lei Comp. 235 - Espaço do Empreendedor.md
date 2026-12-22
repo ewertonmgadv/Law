@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 256 2023-Proj. 18 - alteração 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor - imagens"
 ---
 # Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor
 
@@ -349,3 +351,10 @@ INDUSTRIAL VI
 | **46** | 1 | 26.699,38 | 7,74 | 206.653,20 |
 | 2 | 22.592,07 | 7,74 | 174.862,62 |
 | **47** | 1 | 138.877,40 |  | ÁREA VERDE/APP |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor - imagens/`:
+
+![Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor – imagem 1](Lei%20Com.%20256%202023-Proj.%2018%20-%20altera%C3%A7%C3%A3o%20dispositivos%20Lei%20Comp.%20235%20-%20Espa%C3%A7o%20do%20Empreendedor%20-%20imagens/imagem-01.jpg)
+![Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor – imagem 2](Lei%20Com.%20256%202023-Proj.%2018%20-%20altera%C3%A7%C3%A3o%20dispositivos%20Lei%20Comp.%20235%20-%20Espa%C3%A7o%20do%20Empreendedor%20-%20imagens/imagem-02.jpg)

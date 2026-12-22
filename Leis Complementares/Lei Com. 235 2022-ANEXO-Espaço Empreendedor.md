@@ -8,6 +8,8 @@ arquivo_original: "Leis Complementares/Lei Com. 235 2022-ANEXO-Espaço Empreende
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis Complementares/Lei Com. 235 2022-ANEXO-Espaço Empreendedor - imagens"
 ---
 # Lei Com. 235 2022-ANEXO-Espaço Empreendedor
 
@@ -704,3 +706,11 @@ Local e data.
 Assinatura do Responsável
 
 Identificação da Empresa
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 235 2022-ANEXO-Espaço Empreendedor - imagens/`:
+
+![Lei Com. 235 2022-ANEXO-Espaço Empreendedor – imagem 1](Lei%20Com.%20235%202022-ANEXO-Espa%C3%A7o%20Empreendedor%20-%20imagens/imagem-01.jpg)
+![Lei Com. 235 2022-ANEXO-Espaço Empreendedor – imagem 2](Lei%20Com.%20235%202022-ANEXO-Espa%C3%A7o%20Empreendedor%20-%20imagens/imagem-02.jpg)
+![Lei Com. 235 2022-ANEXO-Espaço Empreendedor – imagem 3](Lei%20Com.%20235%202022-ANEXO-Espa%C3%A7o%20Empreendedor%20-%20imagens/imagem-03.jpg)

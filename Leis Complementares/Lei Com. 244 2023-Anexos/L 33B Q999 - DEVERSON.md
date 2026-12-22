@@ -9,6 +9,8 @@ paginas: 16
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 16
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - DEVERSON - imagens"
 ---
 # L 33B Q999 - DEVERSON
 
@@ -749,3 +751,24 @@ x a - Exceto H a! ad AN AEE pefeabetata Cod Ato(s): 176
 ISSQN: R$0,96
 
 Certidão Digital com validade de 30 dias
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `L 33B Q999 - DEVERSON - imagens/`:
+
+![L 33B Q999 - DEVERSON – imagem 1](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-001.jpg)
+![L 33B Q999 - DEVERSON – imagem 2](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-002.jpg)
+![L 33B Q999 - DEVERSON – imagem 3](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-003.jpg)
+![L 33B Q999 - DEVERSON – imagem 4](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-004.jpg)
+![L 33B Q999 - DEVERSON – imagem 5](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-005.jpg)
+![L 33B Q999 - DEVERSON – imagem 6](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-006.jpg)
+![L 33B Q999 - DEVERSON – imagem 7](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-007.jpg)
+![L 33B Q999 - DEVERSON – imagem 8](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-008.jpg)
+![L 33B Q999 - DEVERSON – imagem 9](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-009.jpg)
+![L 33B Q999 - DEVERSON – imagem 10](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-010.jpg)
+![L 33B Q999 - DEVERSON – imagem 11](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-011.jpg)
+![L 33B Q999 - DEVERSON – imagem 12](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-012.jpg)
+![L 33B Q999 - DEVERSON – imagem 13](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-013.jpg)
+![L 33B Q999 - DEVERSON – imagem 14](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-014.jpg)
+![L 33B Q999 - DEVERSON – imagem 15](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-015.jpg)
+![L 33B Q999 - DEVERSON – imagem 16](L%2033B%20Q999%20-%20DEVERSON%20-%20imagens/pagina-016.jpg)

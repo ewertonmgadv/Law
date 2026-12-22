@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEM
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre - imagens"
 ---
 # Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre
 
@@ -778,3 +780,10 @@ Local e data
 Assinatura do Responsável
 
 Identificação da Empresa
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre - imagens/`:
+
+![Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre – imagem 1](Lei%20Com.%20149%202015%20-%20AUT%C3%93GRAFO%20DE%20COMPLEMENTAR%20N.%2006.2015%20%2819.10%29%20Proj.%20Com.%2009%202015%20%28Espa%C3%A7o%20Empreendedor%29%20%28inclus%C3%A3o%20de%20%C3%A1re%20-%20imagens/imagem-01.jpg)
+![Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre – imagem 2](Lei%20Com.%20149%202015%20-%20AUT%C3%93GRAFO%20DE%20COMPLEMENTAR%20N.%2006.2015%20%2819.10%29%20Proj.%20Com.%2009%202015%20%28Espa%C3%A7o%20Empreendedor%29%20%28inclus%C3%A3o%20de%20%C3%A1re%20-%20imagens/imagem-02.jpg)

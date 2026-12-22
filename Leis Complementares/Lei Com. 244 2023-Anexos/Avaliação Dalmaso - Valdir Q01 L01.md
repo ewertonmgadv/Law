@@ -9,6 +9,8 @@ paginas: 6
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 6
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L01 - imagens"
 ---
 # Avaliação Dalmaso - Valdir Q01 L01
 
@@ -231,3 +233,14 @@ CRECI-MT F-02
 Pd
 
 Página 5
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Avaliação Dalmaso - Valdir Q01 L01 - imagens/`:
+
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 1](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-001.jpg)
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 2](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-002.jpg)
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 3](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-003.jpg)
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 4](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-004.jpg)
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 5](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-005.jpg)
+![Avaliação Dalmaso - Valdir Q01 L01 – imagem 6](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L01%20-%20imagens/pagina-006.jpg)

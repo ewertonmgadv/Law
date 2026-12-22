@@ -9,6 +9,8 @@ paginas: 17
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 17
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L08 - imagens"
 ---
 # Avaliação Dalmaso - Aragão Q01 L08
 
@@ -606,3 +608,25 @@ Certidão Digital com validade de 30 dias
 s CNAI 24.135, e-mail aragao.imoveisQereci.org.br, Contato 65-99974-6979
 
 Página 17 de 17
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Avaliação Dalmaso - Aragão Q01 L08 - imagens/`:
+
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 1](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-001.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 2](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-002.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 3](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-003.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 4](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-004.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 5](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-005.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 6](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-006.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 7](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-007.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 8](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-008.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 9](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-009.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 10](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-010.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 11](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-011.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 12](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-012.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 13](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-013.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 14](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-014.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 15](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-015.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 16](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-016.jpg)
+![Avaliação Dalmaso - Aragão Q01 L08 – imagem 17](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Arag%C3%A3o%20Q01%20L08%20-%20imagens/pagina-017.jpg)

@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 179 2018 - Altera Lei Comp. 57 2
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo - imagens"
 ---
 # Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo
 
@@ -96,3 +98,9 @@ Lucas do Rio Verde-MT, 20 de março de 2018.
 **LEI COMPLEMENTAR N. 179/2018**
 
 ***(Suprimido-Emenda Supressiva n.01/2018)***
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo - imagens/`:
+
+![Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo – imagem 1](Lei%20Com.%20179%202018%20-%20Altera%20Lei%20Comp.%2057%202007%2C%20Zoneamento%20uso%20e%20ocupa%C3%A7%C3%A3o%20solo%20-%20imagens/imagem-01.jpg)

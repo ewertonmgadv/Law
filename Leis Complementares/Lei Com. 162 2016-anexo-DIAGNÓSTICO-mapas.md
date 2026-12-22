@@ -10,6 +10,8 @@ paginas: 33
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 33
+pasta_imagens: "Leis Complementares/Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas - imagens"
 ---
 # Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas
 
@@ -1434,3 +1436,41 @@ Limite das Zonas E entre 45,01 e 55% Bim: SIRGAS 200 7
 0 Deciinação Magnética: «22,23
 | outros Municípios mm ES iene
 100% 0 0.125),25 os 2.75 is to
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas - imagens/`:
+
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 1](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-001.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 2](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-002.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 3](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-003.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 4](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-004.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 5](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-005.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 6](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-006.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 7](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-007.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 8](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-008.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 9](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-009.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 10](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-010.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 11](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-011.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 12](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-012.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 13](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-013.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 14](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-014.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 15](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-015.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 16](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-016.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 17](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-017.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 18](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-018.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 19](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-019.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 20](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-020.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 21](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-021.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 22](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-022.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 23](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-023.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 24](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-024.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 25](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-025.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 26](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-026.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 27](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-027.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 28](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-028.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 29](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-029.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 30](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-030.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 31](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-031.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 32](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-032.jpg)
+![Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas – imagem 33](Lei%20Com.%20162%202016-anexo-DIAGN%C3%93STICO-mapas%20-%20imagens/pagina-033.jpg)

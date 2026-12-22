@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 112 2012 (Altera lei setor  indu
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 112 2012 (Altera lei setor  industrial triel) - imagens"
 ---
 # Lei Com. 112 2012 (Altera lei setor  industrial triel)
 
@@ -105,3 +107,9 @@ TABELA I- SETOR INDUSTRIAL EXISTENTE
 **MAPA DO SETOR INDUSTRIAL DE LUCAS DO RIO VERDE**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 112 2012 (Altera lei setor  industrial triel) - imagens/`:
+
+![Lei Com. 112 2012 (Altera lei setor  industrial triel) – imagem 1](Lei%20Com.%20112%202012%20%28Altera%20lei%20setor%20%20industrial%20triel%29%20-%20imagens/imagem-01.jpg)

@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 209 2020- Proj. Com. 14 2019 - Z
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO - imagens"
 ---
 # Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO
 
@@ -69,3 +71,9 @@ Prefeito Municipal
 | **(\*\*\*\*)** | Para os lotes com testada voltada para Rodovias Federal e Estadual, deverá ser respeitado a faixa de domínio bem como o recuo mínimo de 15,00 m (quinze metros), desde que não haja projeção de via marginal. | | | | | | | | | | |
 | (\*\*\*\*\*) | \*\*\*\*\* Para efeito de Outorga Onerosa do Direito de Construir - OODC, até que suas diretrizes sejam definidas via ato do Poder Executivo, considerar-se-á o seguinte cálculo:  **CT = VV x AC**  Considera-se: **CT = valor da contrapartida**  **VV = valor venal**  **AC = área construída dos pavimentos adquiridos via OODC**  \*\*\*\*\* Nas zonas residenciais, acima de 3 pavimentos construídos, adotar-se-á nos recuos onde existir aberturas para ventilação e/ou iluminação, a fórmula H/6, porém nunca inferior ao definido nos recuos mínimos para cada zona.  \*\*\*\*\* Nas zonas de comércio e serviço e de ocupação especial, acima de 5 pavimentos construídos, adotar-se-á nos recuos onde existir aberturas para ventilação e/ou iluminação, a fórmula H/10, porém nunca inferior ao definido nos recuos mínimos para cada zona. | | | | | | | | | | |
 | **(\*\*\*\*\*\*)** | Excetuando as áreas constantes na Zona de Controle Especial (ZCE) e na Zona de Comércio e Serviço 02 (ZCS02) OS LOTES LOCALIZADOS NOS Bairro Pioneiro, Centro, Menino Deus, Alvorada, Rio Verde, Jardim das Palmeiras, Veneza, Cidade Nova, Jardim Primaveras será permitido parcelamento com o lote mínimo de 320,00m² e testada mínima de 08,00 m. | | | | | | | | | | |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO - imagens/`:
+
+![Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO – imagem 1](Lei%20Com.%20209%202020-%20Proj.%20Com.%2014%202019%20-%20ZONEAMENTO%20-%20imagens/imagem-01.jpg)

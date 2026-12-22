@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023 - imagens"
 ---
 # Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023
 
@@ -6323,3 +6325,9 @@ e
 b
 e
 l
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023 - imagens/`:
+
+![Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023 – imagem 1](Lei%20Com.%20252%202023-Proj.%20Com.%2009%202023-ANEXO%20I%202023%20-%20imagens/pagina-001.jpg)

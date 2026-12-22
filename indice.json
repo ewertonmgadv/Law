@@ -495,6 +495,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 11,
+  "pasta_imagens": "Leis Complementares/Lei Com. 030 2002 (Reforma Administrativa) - imagens",
   "caminho": "Leis Complementares/Lei Com. 030 2002 (Reforma Administrativa).md"
  },
  {
@@ -975,6 +977,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013) - imagens",
   "caminho": "Leis Complementares/Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013).md"
  },
  {
@@ -1030,6 +1034,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009) - imagens",
   "caminho": "Leis Complementares/Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009).md"
  },
  {
@@ -1041,6 +1047,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 049 2007 (setor insdustrial) - imagens",
   "caminho": "Leis Complementares/Lei Com. 049 2007 (setor insdustrial).md"
  },
  {
@@ -1096,6 +1104,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 054 2007 (Lei de Perimetro Urbano) - imagens",
   "caminho": "Leis Complementares/Lei Com. 054 2007 (Lei de Perimetro Urbano).md"
  },
  {
@@ -1107,6 +1117,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) - imagens",
   "caminho": "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ).md"
  },
  {
@@ -1118,6 +1130,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário) - imagens",
   "caminho": "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário).md"
  },
  {
@@ -1151,6 +1165,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13) - imagens",
   "caminho": "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13).md"
  },
  {
@@ -1162,6 +1178,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo) - imagens",
   "caminho": "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo).md"
  },
  {
@@ -1474,6 +1492,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 079 2009 (Alteração Lei Com. 49 2007) - imagens",
   "caminho": "Leis Complementares/Lei Com. 079 2009 (Alteração Lei Com. 49 2007).md"
  },
  {
@@ -1553,6 +1573,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009) - imagens",
   "caminho": "Leis Complementares/Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009).md"
  },
  {
@@ -1575,6 +1597,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 088 2010  - Com alteração da Lei Complementar 112 2012 - imagens",
   "caminho": "Leis Complementares/Lei Com. 088 2010  - Com alteração da Lei Complementar 112 2012.md"
  },
  {
@@ -1600,6 +1624,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010) - imagens",
   "caminho": "Leis Complementares/Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010).md"
  },
  {
@@ -1612,6 +1638,8 @@
   "paginas": 10,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 10,
+  "pasta_imagens": "Leis Complementares/Lei Com. 089 2010 (Alteração do Lei Zoneamento) - imagens",
   "caminho": "Leis Complementares/Lei Com. 089 2010 (Alteração do Lei Zoneamento).md"
  },
  {
@@ -1634,6 +1662,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 091 2010 (PCCS alteração saae) - imagens",
   "caminho": "Leis Complementares/Lei Com. 091 2010 (PCCS alteração saae).md"
  },
  {
@@ -1744,6 +1774,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 100 2011 (Alteração Lei Com. 74 2009) - imagens",
   "caminho": "Leis Complementares/Lei Com. 100 2011 (Alteração Lei Com. 74 2009).md"
  },
  {
@@ -1755,6 +1787,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 101 2011 (Alteração Lei Com. 54 2007) - imagens",
   "caminho": "Leis Complementares/Lei Com. 101 2011 (Alteração Lei Com. 54 2007).md"
  },
  {
@@ -1766,6 +1800,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 102 2011 (Alteração Lei Com. 55 2007) - imagens",
   "caminho": "Leis Complementares/Lei Com. 102 2011 (Alteração Lei Com. 55 2007).md"
  },
  {
@@ -1909,6 +1945,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 112 2012 (Altera lei setor  industrial triel) - imagens",
   "caminho": "Leis Complementares/Lei Com. 112 2012 (Altera lei setor  industrial triel).md"
  },
  {
@@ -1955,6 +1993,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA) - imagens",
   "caminho": "Leis Complementares/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA).md"
  },
  {
@@ -1999,6 +2039,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância) - imagens",
   "caminho": "Leis Complementares/Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância).md"
  },
  {
@@ -2021,6 +2063,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 - imagens",
   "caminho": "Leis Complementares/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03.md"
  },
  {
@@ -2121,6 +2165,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12 - imagens",
   "caminho": "Leis Complementares/Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12.md"
  },
  {
@@ -2154,6 +2200,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017) - imagens",
   "caminho": "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017).md"
  },
  {
@@ -2165,6 +2213,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (doc) - imagens",
   "caminho": "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (doc).md"
  },
  {
@@ -2276,6 +2326,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1 - imagens",
   "caminho": "Leis Complementares/Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1.md"
  },
  {
@@ -2299,6 +2351,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II - imagens",
   "caminho": "Leis Complementares/Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II.md"
  },
  {
@@ -2366,6 +2420,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1 - imagens",
   "caminho": "Leis Complementares/Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1.md"
  },
  {
@@ -2388,6 +2444,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre - imagens",
   "caminho": "Leis Complementares/Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre.md"
  },
  {
@@ -2399,6 +2457,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2 - imagens",
   "caminho": "Leis Complementares/Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2.md"
  },
  {
@@ -2445,6 +2505,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 5,
+  "pasta_imagens": "Leis Complementares/Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo - imagens",
   "caminho": "Leis Complementares/Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo.md"
  },
  {
@@ -2500,6 +2562,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com alteração)12 02 2016 - imagens",
   "caminho": "Leis Complementares/Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com alteração)12 02 2016.md"
  },
  {
@@ -2511,6 +2575,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 159 2016 (Lei de Sistema Viário-com alteração) 12 02 2016 - imagens",
   "caminho": "Leis Complementares/Lei Com. 159 2016 (Lei de Sistema Viário-com alteração) 12 02 2016.md"
  },
  {
@@ -2522,6 +2588,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 5,
+  "pasta_imagens": "Leis Complementares/Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) - imagens",
   "caminho": "Leis Complementares/Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006).md"
  },
  {
@@ -2571,6 +2639,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 184,
+  "pasta_imagens": "Leis Complementares/Lei Com. 162 2016-anexo-DIAGNOSTICO - imagens",
   "caminho": "Leis Complementares/Lei Com. 162 2016-anexo-DIAGNOSTICO.md"
  },
  {
@@ -2585,6 +2655,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 33,
+  "pasta_imagens": "Leis Complementares/Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas - imagens",
   "caminho": "Leis Complementares/Lei Com. 162 2016-anexo-DIAGNÓSTICO-mapas.md"
  },
  {
@@ -2599,6 +2671,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 103,
+  "pasta_imagens": "Leis Complementares/Lei Com. 162 2016-anexo-PLANO DE AÇÕES - imagens",
   "caminho": "Leis Complementares/Lei Com. 162 2016-anexo-PLANO DE AÇÕES.md"
  },
  {
@@ -2613,6 +2687,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 83,
+  "pasta_imagens": "Leis Complementares/Lei Com. 162 2016-anexo-PROGNOSTICO - imagens",
   "caminho": "Leis Complementares/Lei Com. 162 2016-anexo-PROGNOSTICO.md"
  },
  {
@@ -2657,6 +2733,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano) - imagens",
   "caminho": "Leis Complementares/Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano).md"
  },
  {
@@ -2668,6 +2746,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 3,
+  "pasta_imagens": "Leis Complementares/Lei Com. 167 2016-Proj. Lei 10- Sistema Viário - imagens",
   "caminho": "Leis Complementares/Lei Com. 167 2016-Proj. Lei 10- Sistema Viário.md"
  },
  {
@@ -2713,6 +2793,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 171 2017-REFIS 2017 - imagens",
   "caminho": "Leis Complementares/Lei Com. 171 2017-REFIS 2017.md"
  },
  {
@@ -2802,6 +2884,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo - imagens",
   "caminho": "Leis Complementares/Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo.md"
  },
  {
@@ -2868,6 +2952,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor ) - imagens",
   "caminho": "Leis Complementares/Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor ).md"
  },
  {
@@ -3011,6 +3097,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO - imagens",
   "caminho": "Leis Complementares/Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO.md"
  },
  {
@@ -3086,6 +3174,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor - imagens",
   "caminho": "Leis Complementares/Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor.md"
  },
  {
@@ -3119,6 +3209,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO - imagens",
   "caminho": "Leis Complementares/Lei Com. 209 2020- Proj. Com. 14 2019 - ZONEAMENTO.md"
  },
  {
@@ -3427,6 +3519,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007 - imagens",
   "caminho": "Leis Complementares/Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007.md"
  },
  {
@@ -3475,6 +3569,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 230 2022-ANEXO-Proj. Com. 11 2022 - imagens",
   "caminho": "Leis Complementares/Lei Com. 230 2022-ANEXO-Proj. Com. 11 2022.md"
  },
  {
@@ -3511,6 +3607,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 231 2022-ANEXO- ALTERA SISTEMA VIÁRIO 2022 - imagens",
   "caminho": "Leis Complementares/Lei Com. 231 2022-ANEXO- ALTERA SISTEMA VIÁRIO 2022.md"
  },
  {
@@ -3606,6 +3704,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 3,
+  "pasta_imagens": "Leis Complementares/Lei Com. 235 2022-ANEXO-Espaço Empreendedor - imagens",
   "caminho": "Leis Complementares/Lei Com. 235 2022-ANEXO-Espaço Empreendedor.md"
  },
  {
@@ -3717,6 +3817,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_III_OUC-PRANCHA - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_III_OUC-PRANCHA.md"
  },
  {
@@ -3741,6 +3843,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_I_OUC - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_I_OUC.md"
  },
  {
@@ -3754,6 +3858,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 15,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L01 - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L01.md"
  },
  {
@@ -3767,6 +3873,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 17,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L08 - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L08.md"
  },
  {
@@ -3780,6 +3888,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 17,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L09 - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Aragão Q01 L09.md"
  },
  {
@@ -3793,6 +3903,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 12,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Juliano Q999 L32A - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Juliano Q999 L32A.md"
  },
  {
@@ -3806,6 +3918,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 6,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L01 - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L01.md"
  },
  {
@@ -3819,6 +3933,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 13,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L08 - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L08.md"
  },
  {
@@ -3832,6 +3948,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 13,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L09A - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L09A.md"
  },
  {
@@ -3845,6 +3963,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 8,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q999 L32A - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q999 L32A.md"
  },
  {
@@ -3858,6 +3978,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 7,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - ARAGÃO - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - ARAGÃO.md"
  },
  {
@@ -3871,6 +3993,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 16,
+  "pasta_imagens": "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - DEVERSON - imagens",
   "caminho": "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - DEVERSON.md"
  },
  {
@@ -3976,6 +4100,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 250 2023-Proj. Com. 11-Anexo I-Perímetro e Expansão Urbana 2023 - imagens",
   "caminho": "Leis Complementares/Lei Com. 250 2023-Proj. Com. 11-Anexo I-Perímetro e Expansão Urbana 2023.md"
  },
  {
@@ -4011,6 +4137,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023 - imagens",
   "caminho": "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023.md"
  },
  {
@@ -4066,6 +4194,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor - imagens",
   "caminho": "Leis Complementares/Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor.md"
  },
  {
@@ -4179,6 +4309,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo - imagens",
   "caminho": "Leis Complementares/Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo.md"
  },
  {
@@ -4190,6 +4322,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara - imagens",
   "caminho": "Leis Complementares/Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara.md"
  },
  {
@@ -4407,6 +4541,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor - imagens",
   "caminho": "Leis Complementares/Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor.md"
  },
  {
@@ -4431,6 +4567,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA A - imagens",
   "caminho": "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA A.md"
  },
  {
@@ -4444,6 +4582,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA B  - imagens",
   "caminho": "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA B .md"
  },
  {
@@ -4467,6 +4607,8 @@
   "formato_original": "docx",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024- Mapa A - imagens",
   "caminho": "Leis Complementares/Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024- Mapa A.md"
  },
  {
@@ -4479,6 +4621,8 @@
   "formato_original": "docx",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024-Mapa B - imagens",
   "caminho": "Leis Complementares/Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024-Mapa B.md"
  },
  {
@@ -4525,6 +4669,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024 - imagens",
   "caminho": "Leis Complementares/Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024.md"
  },
  {
@@ -4549,6 +4695,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento - imagens",
   "caminho": "Leis Complementares/Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento.md"
  },
  {
@@ -4582,6 +4730,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 277 2024-Proj. Com. 16  2024 - Zoneamento Groslândia - imagens",
   "caminho": "Leis Complementares/Lei Com. 277 2024-Proj. Com. 16  2024 - Zoneamento Groslândia.md"
  },
  {
@@ -5130,7 +5280,9 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo I - mapa do macrozoneamento da sede do Município (1).md"
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo I - mapa do macrozoneamento da sede do Município (1) - imagens",
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo I - mapa do macrozoneamento da sede do Município (1).md"
  },
  {
   "titulo": "Anexo II - memoriais descritivos do macrozoneamento da sede do Município",
@@ -5142,7 +5294,7 @@
   "paginas": 40,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo II - memoriais descritivos do macrozoneamento da sede do Município.md"
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo II - memoriais descritivos do macrozoneamento da sede do Município.md"
  },
  {
   "titulo": "Anexo III - mapa da área do perímetro urbano do Distrito de Groslândia",
@@ -5154,7 +5306,9 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo III - mapa da área do perímetro urbano do Distrito de Groslândia.md"
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo III - mapa da área do perímetro urbano do Distrito de Groslândia - imagens",
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo III - mapa da área do perímetro urbano do Distrito de Groslândia.md"
  },
  {
   "titulo": "Anexo IV - memorial descritivo da área do perímetro urbano do Distrito de Groslândia",
@@ -5166,7 +5320,7 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo IV - memorial descritivo da área do perímetro urbano do Distrito de Groslândia.md"
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo IV - memorial descritivo da área do perímetro urbano do Distrito de Groslândia.md"
  },
  {
   "titulo": "Anexo V - mapa da área do perímetro urbano da Agrovila Itambiquara",
@@ -5178,7 +5332,9 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo V - mapa da área do perímetro urbano da Agrovila Itambiquara.md"
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo V - mapa da área do perímetro urbano da Agrovila Itambiquara - imagens",
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo V - mapa da área do perímetro urbano da Agrovila Itambiquara.md"
  },
  {
   "titulo": "Anexo VI - memorial descritivo da área do perímetro urbano da Agrovila Itambiquara",
@@ -5190,7 +5346,7 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo VI - memorial descritivo da área do perímetro urbano da Agrovila Itambiquara.md"
+  "caminho": "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo VI - memorial descritivo da área do perímetro urbano da Agrovila Itambiquara.md"
  },
  {
   "titulo": "Lei Com. 299 2026 - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007",
@@ -5214,6 +5370,8 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário - imagens",
   "caminho": "Leis Complementares/Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário.md"
  },
  {
@@ -5248,7 +5406,9 @@
   "paginas": 1,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_I.md"
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_I - imagens",
+  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_I.md"
  },
  {
   "titulo": "ANEXO_II",
@@ -5260,7 +5420,7 @@
   "paginas": 3,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_II.md"
+  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_II.md"
  },
  {
   "titulo": "ANEXO_III",
@@ -5272,7 +5432,7 @@
   "paginas": 3,
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
-  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_III.md"
+  "caminho": "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_III.md"
  },
  {
   "titulo": "Lei Com. 302 2026 - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo",
@@ -5480,6 +5640,8 @@
   "formato_original": "docx",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores - imagens",
   "caminho": "Leis Complementares/Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores.md"
  },
  {
@@ -5593,6 +5755,8 @@
   "metodo_conversao": "ocr",
   "aviso": "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original.",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Lei Com. 74 2009-ANEXO I - LEI. 74-2009 - imagens",
   "caminho": "Leis Complementares/Lei Com. 74 2009-ANEXO I - LEI. 74-2009.md"
  },
  {
@@ -5810,6 +5974,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 121 2013/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 - imagens",
   "caminho": "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 121 2013/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03.md"
  },
  {
@@ -6187,6 +6353,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Perimetro Urbano/Lei Com. 054 2007 (Lei de Perimetro Urbano) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Perimetro Urbano/Lei Com. 054 2007 (Lei de Perimetro Urbano).md"
  },
  {
@@ -6198,6 +6366,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Perimetro Urbano/Lei Com. 101 2011 (Alteração Lei Com. 54 2007) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Perimetro Urbano/Lei Com. 101 2011 (Alteração Lei Com. 54 2007).md"
  },
  {
@@ -6220,6 +6390,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ).md"
  },
  {
@@ -6231,6 +6403,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 102 2011 (Alteração Lei Com. 55 2007) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 102 2011 (Alteração Lei Com. 55 2007).md"
  },
  {
@@ -6242,6 +6416,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011).md"
  },
  {
@@ -6275,6 +6451,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 100 2011 (Alteração Lei Com. 74 2009) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 100 2011 (Alteração Lei Com. 74 2009).md"
  },
  {
@@ -6286,6 +6464,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 1,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA) - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA).md"
  },
  {
@@ -6309,6 +6489,8 @@
   "formato_original": "doc",
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
+  "imagens": 2,
+  "pasta_imagens": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com alteração)12 02 2016 - imagens",
   "caminho": "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com alteração)12 02 2016.md"
  },
  {

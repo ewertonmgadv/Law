@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA B  - imagens"
 ---
 # Lei Com. 270 2024-ANEXO I -MAPA B 
 
@@ -343,3 +345,9 @@ LIMITE DO LOTEAMENTO
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |              |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     | P29 |     |     | P28 |     |     | 329°35'51" |     |     |     | 191,00 |     | 148.873,05  | 253.215,37  |     |     |     |                                      |                      |     |     |                                 |                          |
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |              |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |            |     |     |     |        |     |             |             |     |     |     |                                      | ISABELA VINHAL GODOY |     |     | MUNICÍPIO DE LUCAS DO RIO VERDE |                          |
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |              |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     | P28 |     |     | P27 |     |     | 59°35'51"  |     |     |     | 280,00 |     | 149.114,548 | 253.357,073 |     |     |     | Arquiteta e Urbanista CAU: A161076-7 |                      |     |     |                                 | CNPJ: 24.772.245/0001-40 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 270 2024-ANEXO I -MAPA B  - imagens/`:
+
+![Lei Com. 270 2024-ANEXO I -MAPA B  – imagem 1](Lei%20Com.%20270%202024-ANEXO%20I%20-MAPA%20B%20%20-%20imagens/pagina-001.jpg)

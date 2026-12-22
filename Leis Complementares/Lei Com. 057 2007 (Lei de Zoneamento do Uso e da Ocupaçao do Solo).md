@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do U
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo) - imagens"
 ---
 # Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo)
 
@@ -511,3 +513,9 @@ Lucas do Rio Verde, 11 de dezembro de 2007.
 **MARINO JOSÉ FRANZ**
 
 ### Prefeito Municipal
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo) - imagens/`:
+
+![Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo) – imagem 1](Lei%20Com.%20057%202007%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%29%20-%20imagens/imagem-01.jpg)

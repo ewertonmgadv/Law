@@ -6,6 +6,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO - imagens"
 ---
 # Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO
 
@@ -381,3 +383,9 @@ FAZENDASANTAANA-LOTE56
 (cid:45)(cid:50)(cid:173)(cid:50)(cid:3)(cid:38)(cid:36)(cid:53)(cid:47)(cid:50)(cid:54)(cid:3)(cid:57)(cid:40)(cid:49)(cid:55)(cid:56)(cid:53)(cid:44)(cid:49)(cid:44)
 (cid:48)(cid:36)(cid:55)(cid:53)(cid:203)(cid:38)(cid:56)(cid:47)(cid:36)(cid:3)(cid:81)(cid:158)(cid:3)(cid:20)(cid:21)(cid:17)(cid:25)(cid:23)(cid:20)
 (cid:38)(cid:207)(cid:39)(cid:44)(cid:42)(cid:50)(cid:3)(cid:44)(cid:49)(cid:38)(cid:53)(cid:36)(cid:29)(cid:3)(cid:28)(cid:19)(cid:20)(cid:17)(cid:23)(cid:19)(cid:26)(cid:17)(cid:19)(cid:19)(cid:22)(cid:17)(cid:22)(cid:20)(cid:19)(cid:16)(cid:23)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO - imagens/`:
+
+![Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO – imagem 1](Lei%20Com.%20197%202019_MAPA-AP%C3%93S%20ALTERA%C3%87%C3%83O%20-%20imagens/pagina-001.jpg)

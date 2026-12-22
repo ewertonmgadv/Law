@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 185 2018 - (altera Lei Com 132-e
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor ) - imagens"
 ---
 # Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor )
 
@@ -185,3 +187,9 @@ Lucas do Rio Verde-MT, 14 de setembro de 2018.
 |  | 02 | 41.553,45 | 7,74 | 321.623,70 |  |  |
 | **46** |  | 01 | 49.291,50 | 7,74 | 381.516,21 |  |  |
 | **47** |  | 01 | 138.877,40 | ÁREA VERDE/APP | |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor ) - imagens/`:
+
+![Lei Com. 185 2018 - (altera Lei Com 132-espaço do empreendedor ) – imagem 1](Lei%20Com.%20185%202018%20-%20%28altera%20Lei%20Com%20132-espa%C3%A7o%20do%20empreendedor%20%29%20-%20imagens/imagem-01.jpg)

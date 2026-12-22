@@ -9,6 +9,8 @@ paginas: 8
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 8
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q999 L32A - imagens"
 ---
 # Avaliação Dalmaso - Valdir Q999 L32A
 
@@ -396,3 +398,16 @@ BIT.
 «&* o
 
 Ernsast
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Avaliação Dalmaso - Valdir Q999 L32A - imagens/`:
+
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 1](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-001.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 2](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-002.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 3](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-003.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 4](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-004.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 5](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-005.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 6](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-006.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 7](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-007.jpg)
+![Avaliação Dalmaso - Valdir Q999 L32A – imagem 8](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q999%20L32A%20-%20imagens/pagina-008.jpg)

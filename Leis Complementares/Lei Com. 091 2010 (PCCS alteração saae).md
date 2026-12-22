@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 091 2010 (PCCS alteração saae)
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 091 2010 (PCCS alteração saae) - imagens"
 ---
 # Lei Com. 091 2010 (PCCS alteração saae)
 
@@ -355,3 +357,9 @@ Lucas do Rio Verde, 09 de dezembro de 2010.
 | --- |
 | Encanador |
 | Operador de Sistemas |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 091 2010 (PCCS alteração saae) - imagens/`:
+
+![Lei Com. 091 2010 (PCCS alteração saae) – imagem 1](Lei%20Com.%20091%202010%20%28PCCS%20altera%C3%A7%C3%A3o%20saae%29%20-%20imagens/imagem-01.jpg)

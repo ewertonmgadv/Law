@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 261 2023-Proj. Com. 23 2023 - Zo
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara - imagens"
 ---
 # Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara
 
@@ -154,3 +156,9 @@ Lucas do Rio Verde-MT, 12 de dezembro de 2023.
 | **Zona Industrial** | ZI 03 | 4 | 85% | 15% | 2,8 | 4,00 (\*) | Obedecendo limites do Código de Obras e Edificações | 20,00 | 1000,00 |
 | **OBSERVAÇÃO** | | | | | | | | | |
 | **(\*)** | Para os lotes de esquinas deverá ser exigido o recuo em ambas as testadas, sendo 100% (cem por cento) para o recuo frontal e 50% (cinquenta por cento) para o recuo lateral, desde que não seja inferior a 1,50 m (um metro e cinquenta centímetros) | | | | | | | | |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara - imagens/`:
+
+![Lei Com. 261 2023-Proj. Com. 23 2023 - Zoneamento Itambiquara – imagem 1](Lei%20Com.%20261%202023-Proj.%20Com.%2023%202023%20-%20Zoneamento%20Itambiquara%20-%20imagens/imagem-01.jpg)

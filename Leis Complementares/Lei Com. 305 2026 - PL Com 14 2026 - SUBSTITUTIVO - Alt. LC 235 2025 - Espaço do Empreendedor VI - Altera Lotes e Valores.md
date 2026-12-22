@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 305 2026 - PL Com 14 2026 - SUBS
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores - imagens"
 ---
 # Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores
 
@@ -201,3 +203,9 @@ LEI COMPLEMENTAR MUNICIPAL N. 235/2022
 | **Quadra** | **Lote** | **Area (m²)** | **Valor em UFL/m²** | **Valor total do lote em UFL** |
 | 47 | 01 | 100.551,76 | - | - |
 | 02 | 38.324,45 | - | - |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores - imagens/`:
+
+![Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores – imagem 1](Lei%20Com.%20305%202026%20-%20PL%20Com%2014%202026%20-%20SUBSTITUTIVO%20-%20Alt.%20LC%20235%202025%20-%20Espa%C3%A7o%20do%20Empreendedor%20VI%20-%20Altera%20Lotes%20e%20Valores%20-%20imagens/imagem-01.jpg)

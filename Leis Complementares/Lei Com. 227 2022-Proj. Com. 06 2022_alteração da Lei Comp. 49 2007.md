@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 227 2022-Proj. Com. 06 2022_alte
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007 - imagens"
 ---
 # Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007
 
@@ -105,3 +107,9 @@ TABELA II- SETOR INDUSTRIAL AMPLIAÇÃO
 | 41 | 16 | 1.221,47 | 2,90 | 3.542,26 |
 | 41 | 6 a 12 e 17 a 23 | 1000,00 | 2,43 | 2.430 |
 | 41 – Loteamento Luiz Carlos Tessele Junior II | - | 4.996,64 | 2,43 | 12.141,84 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007 - imagens/`:
+
+![Lei Com. 227 2022-Proj. Com. 06 2022_alteração da Lei Comp. 49 2007 – imagem 1](Lei%20Com.%20227%202022-Proj.%20Com.%2006%202022_altera%C3%A7%C3%A3o%20da%20Lei%20Comp.%2049%202007%20-%20imagens/imagem-01.jpg)

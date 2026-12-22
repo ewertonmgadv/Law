@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do U
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13) - imagens"
 ---
 # Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13)
 
@@ -527,3 +529,10 @@ Lucas do Rio Verde, 11 de dezembro de 2007.
 Alterado pela Lei Complementar nº 100/2011
 
 Alterada Pela Lei Complementar 128/2013
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13) - imagens/`:
+
+![Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13) – imagem 1](Lei%20Com.%20057%202007%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%20-%20alt%20Leis%2074%2009%20100%2011%20128%2013%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - alt Leis 74 09 100 11 128 13) – imagem 2](Lei%20Com.%20057%202007%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%20-%20alt%20Leis%2074%2009%20100%2011%20128%2013%29%20-%20imagens/imagem-02.jpg)

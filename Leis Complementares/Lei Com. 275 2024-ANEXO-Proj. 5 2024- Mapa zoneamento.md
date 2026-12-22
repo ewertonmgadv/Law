@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento - imagens"
 ---
 # Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento
 
@@ -260,3 +262,9 @@ ZONA DE OCUPAÇÃO ESPECIAL - ZOE
 PRANCHA:
 ZONA DE CONTROLE ESPECIAL -ZCE
 ZONA ESPECIAL DE INTERESSE SOCIAL - ZEIS ÚNICA
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento - imagens/`:
+
+![Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento – imagem 1](Lei%20Com.%20275%202024-ANEXO-Proj.%205%202024-%20Mapa%20zoneamento%20-%20imagens/pagina-001.jpg)

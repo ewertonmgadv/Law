@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 167 2016-Proj. Lei 10- Sistema V
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 3
+pasta_imagens: "Leis Complementares/Lei Com. 167 2016-Proj. Lei 10- Sistema Viário - imagens"
 ---
 # Lei Com. 167 2016-Proj. Lei 10- Sistema Viário
 
@@ -68,3 +70,11 @@ Lucas do Rio Verde-MT, 13 de dezembro de 2016.
  **Anexo II-B**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 167 2016-Proj. Lei 10- Sistema Viário - imagens/`:
+
+![Lei Com. 167 2016-Proj. Lei 10- Sistema Viário – imagem 1](Lei%20Com.%20167%202016-Proj.%20Lei%2010-%20Sistema%20Vi%C3%A1rio%20-%20imagens/imagem-01.jpg)
+![Lei Com. 167 2016-Proj. Lei 10- Sistema Viário – imagem 2](Lei%20Com.%20167%202016-Proj.%20Lei%2010-%20Sistema%20Vi%C3%A1rio%20-%20imagens/imagem-02.jpg)
+![Lei Com. 167 2016-Proj. Lei 10- Sistema Viário – imagem 3](Lei%20Com.%20167%202016-Proj.%20Lei%2010-%20Sistema%20Vi%C3%A1rio%20-%20imagens/imagem-03.jpg)

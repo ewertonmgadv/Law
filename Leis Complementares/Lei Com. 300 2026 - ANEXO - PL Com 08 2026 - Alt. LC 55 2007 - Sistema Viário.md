@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário - imagens"
 ---
 # Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário
 
@@ -215,3 +217,9 @@ ARQUITETA E URBANISTA
 CAU: A250361-1
 | FERROVIA - PROJETADA |     |     |     |     |     |     |     |     |     |     |     |     |     |     |     | 1 cm = 400,00 m |     |     |     |     |     |     |     |     |
 | -------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário - imagens/`:
+
+![Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário – imagem 1](Lei%20Com.%20300%202026%20-%20ANEXO%20-%20PL%20Com%2008%202026%20-%20Alt.%20LC%2055%202007%20-%20Sistema%20Vi%C3%A1rio%20-%20imagens/pagina-001.jpg)

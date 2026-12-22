@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 160 2016 (Altera Tabela  IV da L
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis Complementares/Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) - imagens"
 ---
 # Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006)
 
@@ -39,3 +41,13 @@ Lucas do Rio Verde-MT, 30 de março de 2016.
 ****
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) - imagens/`:
+
+![Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) – imagem 1](Lei%20Com.%20160%202016%20%28Altera%20Tabela%20%20IV%20da%20Lei%20Comp.%20n.%2046.2006%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) – imagem 2](Lei%20Com.%20160%202016%20%28Altera%20Tabela%20%20IV%20da%20Lei%20Comp.%20n.%2046.2006%29%20-%20imagens/imagem-02.jpg)
+![Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) – imagem 3](Lei%20Com.%20160%202016%20%28Altera%20Tabela%20%20IV%20da%20Lei%20Comp.%20n.%2046.2006%29%20-%20imagens/imagem-03.jpg)
+![Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) – imagem 4](Lei%20Com.%20160%202016%20%28Altera%20Tabela%20%20IV%20da%20Lei%20Comp.%20n.%2046.2006%29%20-%20imagens/imagem-04.jpg)
+![Lei Com. 160 2016 (Altera Tabela  IV da Lei Comp. n. 46.2006) – imagem 5](Lei%20Com.%20160%202016%20%28Altera%20Tabela%20%20IV%20da%20Lei%20Comp.%20n.%2046.2006%29%20-%20imagens/imagem-05.jpg)

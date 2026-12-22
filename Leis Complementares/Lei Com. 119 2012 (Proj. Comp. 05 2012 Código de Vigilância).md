@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 119 2012 (Proj. Comp. 05 2012 C�
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância) - imagens"
 ---
 # Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância)
 
@@ -1935,3 +1937,9 @@ Lucas do Rio Verde, 21 de dezembro de 2012.
 **ANEXO II**
 
 **MODELO DE ALVARÁ SANITÁRIO**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância) - imagens/`:
+
+![Lei Com. 119 2012 (Proj. Comp. 05 2012 Código de Vigilância) – imagem 1](Lei%20Com.%20119%202012%20%28Proj.%20Comp.%2005%202012%20C%C3%B3digo%20de%20Vigil%C3%A2ncia%29%20-%20imagens/imagem-01.jpg)

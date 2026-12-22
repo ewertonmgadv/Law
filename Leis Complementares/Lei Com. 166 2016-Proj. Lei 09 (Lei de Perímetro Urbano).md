@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 166 2016-Proj. Lei 09 (Lei de Pe
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano) - imagens"
 ---
 # Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano)
 
@@ -73,3 +75,9 @@ Inicia-se a descrição deste perímetro no vértice **M-01,** situado na margem
 **MAPA DO PERÍMETRO E EXPANSÃO URBANA 01 E 02 E DO DISTRITO INDUSTRIAL SENADOR ATTÍLIO FONTANA**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano) - imagens/`:
+
+![Lei Com. 166 2016-Proj. Lei 09 (Lei de Perímetro Urbano) – imagem 1](Lei%20Com.%20166%202016-Proj.%20Lei%2009%20%28Lei%20de%20Per%C3%ADmetro%20Urbano%29%20-%20imagens/imagem-01.jpg)

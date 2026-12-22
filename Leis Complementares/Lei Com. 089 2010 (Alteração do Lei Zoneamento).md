@@ -8,6 +8,8 @@ formato_original: "pdf"
 paginas: 10
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 10
+pasta_imagens: "Leis Complementares/Lei Com. 089 2010 (Alteração do Lei Zoneamento) - imagens"
 ---
 # Lei Com. 089 2010 (Alteração do Lei Zoneamento)
 
@@ -219,3 +221,18 @@ haja projeção de via marginal.
 Coeficiente de aproveitamento e máximo para efeito de outorga onerosa.
 (******)  Excetuando as áreas constantes na Zona de Controle Especial (ZCE) e na Zona de Comércio e Serviço 02 (ZCS02) OS LOTES LOCALIZADOS NOS Bairro Pioneiro, Centro, Menino
 Deus, Alvorada e Cidade Nova será permitido parcelamento com o lote mínimo de 360,00m² e testada mínima de 10,00 m.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 089 2010 (Alteração do Lei Zoneamento) - imagens/`:
+
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 1](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-001.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 2](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-002.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 3](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-003.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 4](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-004.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 5](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-005.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 6](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-006.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 7](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-007.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 8](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-008.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 9](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-009.jpg)
+![Lei Com. 089 2010 (Alteração do Lei Zoneamento) – imagem 10](Lei%20Com.%20089%202010%20%28Altera%C3%A7%C3%A3o%20do%20Lei%20Zoneamento%29%20-%20imagens/pagina-010.jpg)

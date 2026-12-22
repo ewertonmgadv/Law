@@ -41,4 +41,12 @@ Campos opcionais:
 - **Versões compiladas.** Há vários arquivos para a mesma lei: o texto original e versões "com alteração da Lei X". O texto compilado mais recente costuma ter "com alterações" no título.
 - **Metadados vêm do nome do arquivo.** Número e ano foram extraídos do nome do arquivo. Em caso de dúvida, vale o texto do próprio ato.
 - **Textos de OCR.** Arquivos com `metodo_conversao: "ocr"` podem ter palavras trocadas. Use-os para localizar o ato e confira o original.
-- **Mapas e plantas.** Mapas e plantas não têm texto útil. Os respectivos `.md` trazem apenas o pouco texto que existe nas imagens.
+- **Mapas, plantas e anexos visuais.** Têm versões em imagem JPEG leve, numa pasta ao lado do `.md`, com o nome `<nome do arquivo> - imagens/`:
+  - páginas de PDF viram `pagina-001.jpg`, `pagina-002.jpg`...
+  - figuras embutidas em documentos Word viram `imagem-01.jpg`...
+
+  O `.md` correspondente traz no cabeçalho `imagens: N` e `pasta_imagens: "..."`, e no final uma seção **"Imagens do documento"** com os links. Para achar um mapa:
+  1. procure em `indice.json` os itens com o campo `imagens`;
+  2. abra a pasta indicada em `pasta_imagens`.
+
+  Os mapas têm até 3500 px no lado maior; as páginas escaneadas, até 1600 px.

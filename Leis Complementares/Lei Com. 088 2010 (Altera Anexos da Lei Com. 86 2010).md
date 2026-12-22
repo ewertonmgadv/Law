@@ -8,6 +8,8 @@ arquivo_original: "Leis Complementares/Lei Com. 088 2010 (Altera Anexos da Lei C
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010) - imagens"
 ---
 # Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010)
 
@@ -104,3 +106,9 @@ TABELA I- SETOR INDUSTRIAL EXISTENTE
 **MAPA DO SETOR INDUSTRIAL DE LUCAS DO RIO VERDE**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010) - imagens/`:
+
+![Lei Com. 088 2010 (Altera Anexos da Lei Com. 86 2010) – imagem 1](Lei%20Com.%20088%202010%20%28Altera%20Anexos%20da%20Lei%20Com.%2086%202010%29%20-%20imagens/imagem-01.jpg)

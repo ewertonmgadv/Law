@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 140 2014 (CALLAI - Altera PCVV D
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1 - imagens"
 ---
 # Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1
 
@@ -1812,3 +1814,9 @@ Não atendeu ao esperado 00 pontos
 |  | |
 |  | |
 | Data: | Assinatura |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1 - imagens/`:
+
+![Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1 – imagem 1](Lei%20Com.%20140%202014%20%28CALLAI%20-%20Altera%20PCVV%20DA%20C%C3%82MARA%20DE%20VEREADORES%20DE%20LRV%20-%20MT%20%28pccs%20com%20novos%20efetivos%29%20SUBSTITUTIVO%2029.08-1%20-%20imagens/imagem-01.jpg)

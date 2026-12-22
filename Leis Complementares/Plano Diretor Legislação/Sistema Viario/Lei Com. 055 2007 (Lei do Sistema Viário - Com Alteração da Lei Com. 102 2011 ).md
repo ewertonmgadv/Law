@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Plano Diretor Legislação/Sistema Viario
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) - imagens"
 ---
 # Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 )
 
@@ -301,3 +303,10 @@ Lucas do Rio Verde, 11 de dezembro de 2007.
 **Prefeito Municipal**
 
 Alterado pela Lei Complementar nº 102/2011
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) - imagens/`:
+
+![Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) – imagem 1](Lei%20Com.%20055%202007%20%28Lei%20do%20Sistema%20Vi%C3%A1rio%20-%20Com%20Altera%C3%A7%C3%A3o%20da%20Lei%20Com.%20102%202011%20%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ) – imagem 2](Lei%20Com.%20055%202007%20%28Lei%20do%20Sistema%20Vi%C3%A1rio%20-%20Com%20Altera%C3%A7%C3%A3o%20da%20Lei%20Com.%20102%202011%20%29%20-%20imagens/imagem-02.jpg)

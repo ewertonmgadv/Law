@@ -8,6 +8,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_III_OUC-PRANCHA - imagens"
 ---
 # ANEXO_III_OUC-PRANCHA
 
@@ -102,3 +104,9 @@ ISABELA GODOY MUNICÍPIO DE LUCAS DO RIO VERDE
 Arquiteta e Urbanista
 CNPJ: 24.772.246/0001-40
 CAU - A686280
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `ANEXO_III_OUC-PRANCHA - imagens/`:
+
+![ANEXO_III_OUC-PRANCHA – imagem 1](ANEXO_III_OUC-PRANCHA%20-%20imagens/pagina-001.jpg)

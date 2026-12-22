@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 171 2017-REFIS 2017.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 171 2017-REFIS 2017 - imagens"
 ---
 # Lei Com. 171 2017-REFIS 2017
 
@@ -162,3 +164,9 @@ Lucas do Rio Verde-MT, 14 de março de 2017.
 **Prefeito Municipal**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 171 2017-REFIS 2017 - imagens/`:
+
+![Lei Com. 171 2017-REFIS 2017 – imagem 1](Lei%20Com.%20171%202017-REFIS%202017%20-%20imagens/imagem-01.jpg)

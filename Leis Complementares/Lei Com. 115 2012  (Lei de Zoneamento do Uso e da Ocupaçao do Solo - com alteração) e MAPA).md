@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 115 2012  (Lei de Zoneamento do 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA) - imagens"
 ---
 # Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA)
 
@@ -55,3 +57,9 @@ Lucas do Rio Verde, 13 de dezembro de 2012.
 **(MAPA DO ZONEAMENTO DO USO E DA OCUPAÇÃO DO SOLO)**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA) - imagens/`:
+
+![Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA) – imagem 1](Lei%20Com.%20115%202012%20%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%20-%20com%20altera%C3%A7%C3%A3o%29%20e%20MAPA%29%20-%20imagens/imagem-01.jpg)

@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 049 2007 (setor insdustrial com 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009) - imagens"
 ---
 # Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009)
 
@@ -446,3 +448,9 @@ TABELA II- SETOR INDUSTRIAL AMPLIAÇÃO
 | 41 – Loteamento Luiz Carlos Tessele Junior II | - | 4.996,64 | 2,43 | 12.141,84 |
 
 (Redação dada pela Lei Complementar nº 69/2009)
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009) - imagens/`:
+
+![Lei Com. 049 2007 (setor insdustrial com alteração Lei Com. 69 2009) – imagem 1](Lei%20Com.%20049%202007%20%28setor%20insdustrial%20com%20altera%C3%A7%C3%A3o%20Lei%20Com.%2069%202009%29%20-%20imagens/imagem-01.jpg)

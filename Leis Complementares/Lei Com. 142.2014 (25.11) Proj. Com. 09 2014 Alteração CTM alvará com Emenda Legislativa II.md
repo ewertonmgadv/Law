@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 142.2014 (25.11) Proj. Com. 09 2
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II - imagens"
 ---
 # Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II
 
@@ -160,3 +162,9 @@ Lucas do Rio Verde/MT, 26 de novembro de 2014.
 |  |  |  |
 | 52 | Acima de R$ 12.000.000,00 | 2.000 | R$ 19.940,00 | 67 | R$ 1.335.980,00 |  |  | 72 | R$ 20.640,00 | ############# |  |  |
 |  |  |  |  |  |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II - imagens/`:
+
+![Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II – imagem 1](Lei%20Com.%20142.2014%20%2825.11%29%20Proj.%20Com.%2009%202014%20Altera%C3%A7%C3%A3o%20CTM%20alvar%C3%A1%20com%20Emenda%20Legislativa%20II%20-%20imagens/imagem-01.jpg)

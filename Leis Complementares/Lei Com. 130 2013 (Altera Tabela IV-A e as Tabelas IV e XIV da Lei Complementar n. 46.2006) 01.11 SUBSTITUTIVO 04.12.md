@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 130 2013 (Altera Tabela IV-A e a
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12 - imagens"
 ---
 # Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12
 
@@ -95,3 +97,10 @@ Lucas do Rio Verde/MT, 17 de dezembro de 2013.
 | 10-Fornecimento de notas fiscais por unidade | 0,04 |
 | 11-Depósito de entulho no Aterro Sanitário:  a) Por carga (carreta e caminhão caçamba)  b) Por carga (caçamba e caminhonete) | 1,00  0,50 |
 | 12-Tratamento de resíduos provenientes de limpa-fossa (por tonelada) (lagoa de tratamento) | 0,53 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12 - imagens/`:
+
+![Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12 – imagem 1](Lei%20Com.%20130%202013%20%28Altera%20Tabela%20IV-A%20e%20as%20Tabelas%20IV%20e%20XIV%20da%20Lei%20Complementar%20n.%2046.2006%29%2001.11%20SUBSTITUTIVO%2004.12%20-%20imagens/imagem-01.jpg)
+![Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12 – imagem 2](Lei%20Com.%20130%202013%20%28Altera%20Tabela%20IV-A%20e%20as%20Tabelas%20IV%20e%20XIV%20da%20Lei%20Complementar%20n.%2046.2006%29%2001.11%20SUBSTITUTIVO%2004.12%20-%20imagens/imagem-02.jpg)

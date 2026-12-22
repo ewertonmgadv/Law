@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 121 2013 (Alteração PCCS) subs
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 - imagens"
 ---
 # Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03
 
@@ -3709,3 +3711,10 @@ Atua em atividades de planejamento, elaboração, coordenação, acompanhamento,
 * Dar ciência a Secretaria Municipal de Educação e Cultura sobre qualquer alteração no calendário escolar;
 * Fazer cumprir a Proposta Curricular da Rede Municipal de Ensino;
 * Entregar nos prazos previstos todos os documentos solicitados pela Secretaria Municipal de Educação e Cultura, cabível de penalização pelo não cumprimento.
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 - imagens/`:
+
+![Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 – imagem 1](Lei%20Com.%20121%202013%20%28Altera%C3%A7%C3%A3o%20PCCS%29%20substitutivo%2026.03%20-%20imagens/imagem-01.jpg)
+![Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03 – imagem 2](Lei%20Com.%20121%202013%20%28Altera%C3%A7%C3%A3o%20PCCS%29%20substitutivo%2026.03%20-%20imagens/imagem-02.jpg)

@@ -9,6 +9,8 @@ paginas: 13
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 13
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/Avaliação Dalmaso - Valdir Q01 L09A - imagens"
 ---
 # Avaliação Dalmaso - Valdir Q01 L09A
 
@@ -316,3 +318,21 @@ op ogsnpuos B BISIA UIS opua) a S90INqLuIE sens dp osn ou “IstIg op tueIdnT 9P
 e org 68/CL/LL 3Q NO — 68/CL/Z IA L896N IVIRIILSINIA VISVLHOS VIId VOIDIHNO DIA
 
 If 5 HSV 0d VNVHILM IAVAISHIANN
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Avaliação Dalmaso - Valdir Q01 L09A - imagens/`:
+
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 1](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-001.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 2](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-002.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 3](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-003.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 4](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-004.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 5](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-005.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 6](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-006.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 7](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-007.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 8](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-008.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 9](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-009.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 10](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-010.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 11](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-011.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 12](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-012.jpg)
+![Avaliação Dalmaso - Valdir Q01 L09A – imagem 13](Avalia%C3%A7%C3%A3o%20Dalmaso%20-%20Valdir%20Q01%20L09A%20-%20imagens/pagina-013.jpg)

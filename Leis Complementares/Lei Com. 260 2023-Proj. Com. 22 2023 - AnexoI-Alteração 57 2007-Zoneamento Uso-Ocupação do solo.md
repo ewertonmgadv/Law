@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo - imagens"
 ---
 # Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo
 
@@ -143,3 +145,9 @@ MAPA DO ZONEAMENTO DO USO E DA OCUPAÇÃO DO SOLO URBANO
 | --- | --- | --- | --- | ----- | --- | --- | ------------------ | --- | --- | --- | --- | --- | --- | --- |
  Município de Lucas do Rio Verde
 Estado de Mato Grosso                       Outubro /   2  0  2  3                                   1 : 65.000
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo - imagens/`:
+
+![Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo – imagem 1](Lei%20Com.%20260%202023-Proj.%20Com.%2022%202023%20-%20AnexoI-Altera%C3%A7%C3%A3o%2057%202007-Zoneamento%20Uso-Ocupa%C3%A7%C3%A3o%20do%20solo%20-%20imagens/pagina-001.jpg)

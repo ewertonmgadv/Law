@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 049 2007 (setor insdustrial).doc
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 049 2007 (setor insdustrial) - imagens"
 ---
 # Lei Com. 049 2007 (setor insdustrial)
 
@@ -383,3 +385,9 @@ Lucas do Rio Verde, \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_.
 | 41 | 15 | 1.175,52 | 2,90 | 3.409,01 |
 | 41 | 16 | 1.221,47 | 2,90 | 3.542,26 |
 | 41 | 6 a 12 e 17 a 23 | 1000,00 | 2,43 | 2.430 |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 049 2007 (setor insdustrial) - imagens/`:
+
+![Lei Com. 049 2007 (setor insdustrial) – imagem 1](Lei%20Com.%20049%202007%20%28setor%20insdustrial%29%20-%20imagens/imagem-01.jpg)

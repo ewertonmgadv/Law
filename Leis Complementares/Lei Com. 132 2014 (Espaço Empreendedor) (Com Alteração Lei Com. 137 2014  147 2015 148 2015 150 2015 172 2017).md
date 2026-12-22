@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017) - imagens"
 ---
 # Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017)
 
@@ -1941,3 +1943,10 @@ Especificar os incentivos fiscais recebidos do Município, do Estado ou da Uniã
 Local e data.
 
 Assinatura do Responsável
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017) - imagens/`:
+
+![Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017) – imagem 1](Lei%20Com.%20132%202014%20%28Espa%C3%A7o%20Empreendedor%29%20%28Com%20Altera%C3%A7%C3%A3o%20Lei%20Com.%20137%202014%20%20147%202015%20148%202015%20150%202015%20172%202017%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017) – imagem 2](Lei%20Com.%20132%202014%20%28Espa%C3%A7o%20Empreendedor%29%20%28Com%20Altera%C3%A7%C3%A3o%20Lei%20Com.%20137%202014%20%20147%202015%20148%202015%20150%202015%20172%202017%29%20-%20imagens/imagem-02.jpg)

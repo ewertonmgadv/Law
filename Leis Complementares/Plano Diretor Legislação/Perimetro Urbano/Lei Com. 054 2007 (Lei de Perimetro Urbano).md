@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Plano Diretor Legislação/Perimetro Urba
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Plano Diretor Legislação/Perimetro Urbano/Lei Com. 054 2007 (Lei de Perimetro Urbano) - imagens"
 ---
 # Lei Com. 054 2007 (Lei de Perimetro Urbano)
 
@@ -91,3 +93,9 @@ Partindo do marco M-1, cravado nas margens da estrada Linha 21 e em comum com o 
 **ANEXO VI**
 
 **MAPA DO PERÍMETRO DO DISTRITO DE GROSLÂNDIA**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 054 2007 (Lei de Perimetro Urbano) - imagens/`:
+
+![Lei Com. 054 2007 (Lei de Perimetro Urbano) – imagem 1](Lei%20Com.%20054%202007%20%28Lei%20de%20Perimetro%20Urbano%29%20-%20imagens/imagem-01.jpg)

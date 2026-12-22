@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 150 2015 - AUTÓGRAFO DE LEI COM
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2 - imagens"
 ---
 # Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2
 
@@ -775,3 +777,9 @@ Local e data.
 Assinatura do Responsável
 
 Identificação da Empresa
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2 - imagens/`:
+
+![Lei Com. 150 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 08.2015 (16.11) - Proj. Com. 10 2015 (Espaço Empreendedor) (inclusão de%2 – imagem 1](Lei%20Com.%20150%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20COMPLEMENTAR%20N.%2008.2015%20%2816.11%29%20-%20Proj.%20Com.%2010%202015%20%28Espa%C3%A7o%20Empreendedor%29%20%28inclus%C3%A3o%20de%252%20-%20imagens/imagem-01.jpg)

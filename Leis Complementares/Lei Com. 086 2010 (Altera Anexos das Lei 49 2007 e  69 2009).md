@@ -8,6 +8,8 @@ arquivo_original: "Leis Complementares/Lei Com. 086 2010 (Altera Anexos das Lei 
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009) - imagens"
 ---
 # Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009)
 
@@ -110,3 +112,10 @@ TABELA II- SETOR INDUSTRIAL AMPLIAÇÃO
 **MAPA DO SETOR INDUSTRIAL DE LUCAS DO RIO VERDE**
 
 ****
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009) - imagens/`:
+
+![Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009) – imagem 1](Lei%20Com.%20086%202010%20%28Altera%20Anexos%20das%20Lei%2049%202007%20e%20%2069%202009%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009) – imagem 2](Lei%20Com.%20086%202010%20%28Altera%20Anexos%20das%20Lei%2049%202007%20e%20%2069%202009%29%20-%20imagens/imagem-02.jpg)

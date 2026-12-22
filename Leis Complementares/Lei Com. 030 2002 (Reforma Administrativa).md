@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 030 2002 (Reforma Administrativa
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 11
+pasta_imagens: "Leis Complementares/Lei Com. 030 2002 (Reforma Administrativa) - imagens"
 ---
 # Lei Com. 030 2002 (Reforma Administrativa)
 
@@ -899,3 +901,19 @@ b) Gari/Braçal
 **19)- Técnico em Enfermagem**
 
 1. Agente Especial de Saúde
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 030 2002 (Reforma Administrativa) - imagens/`:
+
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 1](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 2](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-02.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 3](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-03.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 4](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-04.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 5](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-05.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 6](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-06.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 7](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-07.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 8](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-08.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 9](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-09.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 10](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-10.jpg)
+![Lei Com. 030 2002 (Reforma Administrativa) – imagem 11](Lei%20Com.%20030%202002%20%28Reforma%20Administrativa%29%20-%20imagens/imagem-11.jpg)

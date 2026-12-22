@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Plano Diretor Legislação/Sistema Viario
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Plano Diretor Legislação/Sistema Viario/Lei Com. 102 2011 (Alteração Lei Com. 55 2007) - imagens"
 ---
 # Lei Com. 102 2011 (Alteração Lei Com. 55 2007)
 
@@ -49,3 +51,9 @@ Lucas do Rio Verde, 27 de setembro de 2011.
 **MARINO JOSÉ FRANZ**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 102 2011 (Alteração Lei Com. 55 2007) - imagens/`:
+
+![Lei Com. 102 2011 (Alteração Lei Com. 55 2007) – imagem 1](Lei%20Com.%20102%202011%20%28Altera%C3%A7%C3%A3o%20Lei%20Com.%2055%202007%29%20-%20imagens/imagem-01.jpg)

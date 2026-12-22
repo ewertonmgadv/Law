@@ -9,6 +9,8 @@ paginas: 7
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 7
+pasta_imagens: "Leis Complementares/Lei Com. 244 2023-Anexos/L 33B Q999 - ARAGÃO - imagens"
 ---
 # L 33B Q999 - ARAGÃO
 
@@ -345,3 +347,15 @@ no R$ 0,96
 Certidão Digital co
 
 m validade de 30 dias
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `L 33B Q999 - ARAGÃO - imagens/`:
+
+![L 33B Q999 - ARAGÃO – imagem 1](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-001.jpg)
+![L 33B Q999 - ARAGÃO – imagem 2](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-002.jpg)
+![L 33B Q999 - ARAGÃO – imagem 3](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-003.jpg)
+![L 33B Q999 - ARAGÃO – imagem 4](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-004.jpg)
+![L 33B Q999 - ARAGÃO – imagem 5](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-005.jpg)
+![L 33B Q999 - ARAGÃO – imagem 6](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-006.jpg)
+![L 33B Q999 - ARAGÃO – imagem 7](L%2033B%20Q999%20-%20ARAG%C3%83O%20-%20imagens/pagina-007.jpg)

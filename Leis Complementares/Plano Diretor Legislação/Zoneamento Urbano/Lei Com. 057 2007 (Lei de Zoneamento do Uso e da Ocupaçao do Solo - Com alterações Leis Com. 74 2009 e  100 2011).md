@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Plano Diretor Legislação/Zoneamento Urb
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011) - imagens"
 ---
 # Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011)
 
@@ -525,3 +527,10 @@ Lucas do Rio Verde, 11 de dezembro de 2007.
 ### Prefeito Municipal
 
 Alterado pela Lei Complementar nº 100/2011
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011) - imagens/`:
+
+![Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011) – imagem 1](Lei%20Com.%20057%202007%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%20-%20Com%20altera%C3%A7%C3%B5es%20Leis%20Com.%2074%202009%20e%20%20100%202011%29%20-%20imagens/imagem-01.jpg)
+![Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011) – imagem 2](Lei%20Com.%20057%202007%20%28Lei%20de%20Zoneamento%20do%20Uso%20e%20da%20Ocupa%C3%A7ao%20do%20Solo%20-%20Com%20altera%C3%A7%C3%B5es%20Leis%20Com.%2074%202009%20e%20%20100%202011%29%20-%20imagens/imagem-02.jpg)

@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 268 2024-Proj. Com 06 2024 - Alt
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor - imagens"
 ---
 # Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor
 
@@ -346,3 +348,10 @@ Valores dos imóveis do Espaço do Empreendedor, compreendidos pelos Loteamentos
 | 46 | 01 | 49.291,48 | 7,74 | 381.516,05 |  |  |  |
 | 47 | 01 | 100.551,76 | ÁREA VERDE | |  | |  |
 | 02 | 38.324,45 | APP | |  | |  |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor - imagens/`:
+
+![Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor – imagem 1](Lei%20Com.%20268%202024-Proj.%20Com%2006%202024%20-%20Altera%20Lei%20Comp.%20235-2022-Espa%C3%A7o%20do%20Empreendedor%20-%20imagens/imagem-01.jpg)
+![Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor – imagem 2](Lei%20Com.%20268%202024-Proj.%20Com%2006%202024%20-%20Altera%20Lei%20Comp.%20235-2022-Espa%C3%A7o%20do%20Empreendedor%20-%20imagens/imagem-02.jpg)

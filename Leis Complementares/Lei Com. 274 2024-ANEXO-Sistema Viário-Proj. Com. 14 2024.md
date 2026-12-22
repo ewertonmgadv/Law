@@ -9,6 +9,8 @@ formato_original: "pdf"
 paginas: 1
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024 - imagens"
 ---
 # Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024
 
@@ -261,3 +263,9 @@ PRANCHA:
 VIA LOCAL - PROJETADA
 VIA MARGINAL - EXISTENTE
 ÚNICA
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024 - imagens/`:
+
+![Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024 – imagem 1](Lei%20Com.%20274%202024-ANEXO-Sistema%20Vi%C3%A1rio-Proj.%20Com.%2014%202024%20-%20imagens/pagina-001.jpg)

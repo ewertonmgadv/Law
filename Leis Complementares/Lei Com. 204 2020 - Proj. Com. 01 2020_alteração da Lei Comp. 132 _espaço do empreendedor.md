@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 204 2020 - Proj. Com. 01 2020_al
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor - imagens"
 ---
 # Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor
 
@@ -91,3 +93,9 @@ LOTE 01E, DA QUADRA 26A, SETOR 40
 | **QUADRA** | **LOTE** | **ÁREA EM M²** | **Valor em UFL/M²** | **Valor total do lote em UFL** |
 | **26B** | **02** | **54.328,45** | **2,93** | **159.090,91** |
 | **26A** | **01E** | **35.000,45** | **2,93** | **102.551,32** |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor - imagens/`:
+
+![Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor – imagem 1](Lei%20Com.%20204%202020%20-%20Proj.%20Com.%2001%202020_altera%C3%A7%C3%A3o%20da%20Lei%20Comp.%20132%20_espa%C3%A7o%20do%20empreendedor%20-%20imagens/imagem-01.jpg)

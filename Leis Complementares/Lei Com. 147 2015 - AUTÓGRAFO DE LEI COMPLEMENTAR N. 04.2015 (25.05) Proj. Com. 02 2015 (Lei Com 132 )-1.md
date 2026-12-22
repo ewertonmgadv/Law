@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 147 2015 - AUTÓGRAFO DE LEI COM
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 2
+pasta_imagens: "Leis Complementares/Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1 - imagens"
 ---
 # Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1
 
@@ -359,3 +361,10 @@ Valores dos imóveis do Espaço do Empreendedor, compreendidos pelos Loteamentos
 | **46** |  | 01 | 26.699,38 | 7,74 | 206.653,20 |
 |  | 02 | 22.592,07 | 7,74 | 174.862,62 |
 | **47** |  | 01 | 138.877,40 | ÁREA VERDE/APP | |
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1 - imagens/`:
+
+![Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1 – imagem 1](Lei%20Com.%20147%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20COMPLEMENTAR%20N.%2004.2015%20%2825.05%29%20Proj.%20Com.%2002%202015%20%28Lei%20Com%20132%20%29-1%20-%20imagens/imagem-01.jpg)
+![Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1 – imagem 2](Lei%20Com.%20147%202015%20-%20AUT%C3%93GRAFO%20DE%20LEI%20COMPLEMENTAR%20N.%2004.2015%20%2825.05%29%20Proj.%20Com.%2002%202015%20%28Lei%20Com%20132%20%29-1%20-%20imagens/imagem-02.jpg)

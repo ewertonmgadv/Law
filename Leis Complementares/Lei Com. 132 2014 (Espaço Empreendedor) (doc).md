@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor).
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (doc) - imagens"
 ---
 # Lei Com. 132 2014 (Espaço Empreendedor)
 
@@ -812,3 +814,9 @@ Local e data
 Assinatura do Responsável
 
 Identificação da Empresa
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 132 2014 (Espaço Empreendedor) (doc) - imagens/`:
+
+![Lei Com. 132 2014 (Espaço Empreendedor) (doc) – imagem 1](Lei%20Com.%20132%202014%20%28Espa%C3%A7o%20Empreendedor%29%20%28doc%29%20-%20imagens/imagem-01.jpg)

@@ -10,6 +10,8 @@ paginas: 1
 metodo_conversao: "ocr"
 aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 74 2009-ANEXO I - LEI. 74-2009 - imagens"
 ---
 # Lei Com. 74 2009-ANEXO I - LEI. 74-2009
 
@@ -45,3 +47,9 @@ Junho / 2009
 
 Escala:
 1 : 40.000
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 74 2009-ANEXO I - LEI. 74-2009 - imagens/`:
+
+![Lei Com. 74 2009-ANEXO I - LEI. 74-2009 – imagem 1](Lei%20Com.%2074%202009-ANEXO%20I%20-%20LEI.%2074-2009%20-%20imagens/pagina-001.jpg)

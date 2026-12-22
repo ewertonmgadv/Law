@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 5
+pasta_imagens: "Leis Complementares/Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo - imagens"
 ---
 # Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo
 
@@ -39,3 +41,13 @@ Lucas do Rio Verde - MT, 02 de dezembro de 2015.
 **MIGUEL VAZ RIBEIRO**
 
 **Vice-Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo - imagens/`:
+
+![Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo – imagem 1](Lei%20Com.%20153%202015-%20AUT%C3%93GRAFO%20DE%20LEI%20COMP%20N.%2010.2015%20%2802.12%29%20-%20Proj.%20Com.%2012%202015%20%28Altera%20Tabela%20III%20e%20%20IV%20-revo%20-%20imagens/imagem-01.jpg)
+![Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo – imagem 2](Lei%20Com.%20153%202015-%20AUT%C3%93GRAFO%20DE%20LEI%20COMP%20N.%2010.2015%20%2802.12%29%20-%20Proj.%20Com.%2012%202015%20%28Altera%20Tabela%20III%20e%20%20IV%20-revo%20-%20imagens/imagem-02.jpg)
+![Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo – imagem 3](Lei%20Com.%20153%202015-%20AUT%C3%93GRAFO%20DE%20LEI%20COMP%20N.%2010.2015%20%2802.12%29%20-%20Proj.%20Com.%2012%202015%20%28Altera%20Tabela%20III%20e%20%20IV%20-revo%20-%20imagens/imagem-03.jpg)
+![Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo – imagem 4](Lei%20Com.%20153%202015-%20AUT%C3%93GRAFO%20DE%20LEI%20COMP%20N.%2010.2015%20%2802.12%29%20-%20Proj.%20Com.%2012%202015%20%28Altera%20Tabela%20III%20e%20%20IV%20-revo%20-%20imagens/imagem-04.jpg)
+![Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo – imagem 5](Lei%20Com.%20153%202015-%20AUT%C3%93GRAFO%20DE%20LEI%20COMP%20N.%2010.2015%20%2802.12%29%20-%20Proj.%20Com.%2012%202015%20%28Altera%20Tabela%20III%20e%20%20IV%20-revo%20-%20imagens/imagem-05.jpg)

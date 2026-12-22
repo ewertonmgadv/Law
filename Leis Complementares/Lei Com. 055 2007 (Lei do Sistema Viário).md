@@ -7,6 +7,8 @@ arquivo_original: "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+imagens: 1
+pasta_imagens: "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário) - imagens"
 ---
 # Lei Com. 055 2007 (Lei do Sistema Viário)
 
@@ -283,3 +285,9 @@ Lucas do Rio Verde, 11 de dezembro de 2007.
 **MARINO JOSÉ FRANZ**
 
 **Prefeito Municipal**
+
+## Imagens do documento
+
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei Com. 055 2007 (Lei do Sistema Viário) - imagens/`:
+
+![Lei Com. 055 2007 (Lei do Sistema Viário) – imagem 1](Lei%20Com.%20055%202007%20%28Lei%20do%20Sistema%20Vi%C3%A1rio%29%20-%20imagens/imagem-01.jpg)
