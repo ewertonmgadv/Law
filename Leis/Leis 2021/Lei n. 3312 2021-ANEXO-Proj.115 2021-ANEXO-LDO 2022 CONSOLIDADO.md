@@ -1,0 +1,1806 @@
+---
+titulo: "Lei n. 3312 2021-ANEXO-Proj.115 2021-ANEXO-LDO 2022 CONSOLIDADO"
+tipo: "Lei Ordinária"
+numero: "3312"
+ano: 2021
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3312/l"
+anexo: true
+arquivo_original: "Leis/Leis 2021/Lei n. 3312 2021-ANEXO-Proj.115 2021-ANEXO-LDO 2022 CONSOLIDADO.pdf"
+formato_original: "pdf"
+paginas: 53
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Lei n. 3312 2021-ANEXO-Proj.115 2021-ANEXO-LDO 2022 CONSOLIDADO
+
+1
+2022
+ANEXO 1 –
+Relatório Metas e
+Prioridades
+
+2
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:27:24   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 1   |
+Orgão 01 - CAMARA MUNICIPAL
+Unidade 01100 - CAMARA MUNICIPAL
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0100 PROGRAMA DE GESTÃO E MANUTENÇÃO DA CAMARA MUNICIPAL
+2188 MANUTENÇÃO DA CÂMARA LEGISLATIVA DE LUCAS DO RIO VERDE                                                     C   A  M   A   R  A MANTIDA MÊ 01 031 12 5.040.000,00 0,00 5.040.000,00
+2343 CONSTRUÇÃO E EQUIPAGEM DA NOVA SEDE DA CÂMARA LEGISLATIVA                                             U   N  I D   A  D   E    C ONSTRUIDA UN 01 031 5 10.000,00 0,00 10.000,00
+2381 AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE                                                                   E  Q   U IPAMENTO/MATERIAL PERMANENTEU ANDQUIRI0D1O 031 1 250.000,00 0,00 250.000,00
+2382 REALIZAÇÃO DO CONCURSO PÚBLICO NO PODER LEGISLATIVO                                                           C  O   N   C  URSO/PROCESSOS SELETIVOS REUANLIZADOS01 031 1 50.000,00 0,00 50.000,00
+2803 AMPLIAÇÃO, REFORMA E MANUTENÇÃO DO PRÉDIO DO PODER LEGISLATIVO                                   U  N   I D  A   D  E     C  O   N STRUIDA, REFORMADA OUU ANMPLIAD0A1 031 1 150.000,00 0,00 150.000,00
+|     | Total da Ações:  | 20  | 5.500.000,00 | 0,00              | 5.500.000,00 |
+| --- | ---------------- | --- | ------------ | ----------------- | ------------ |
+|     | Total por Órgão: | 20  | 5.500.000,00 | 0,00 5.500.000,00 |              |
+www.duralexsistemas.com.br 1
+
+3
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:27:27   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 2   |
+Orgão 02 - GABINETE DO PREFEITO
+Unidade 02100 - GABINETE DO PREFEITO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2001 MANUTENÇÃO DO GABINETE DO PREFEITO E VICE PREFEITO                                                               U   N  I D ADE MANTIDA MÊ 04 122 12 548.374,19 0,00 548.374,19
+2828 MANUTENÇÃO DA DIRETORIA DE GOVERNO                                                                                       UNIDADE MANTIDA MÊ 04 122 12 1.401.330,06 0,00 1.401.330,06
+|     | Total da Ações: | 24  | 1.949.704,25 | 0,00 | 1.949.704,25 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 02200 - PROCURADORIA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2004 MANUTENÇÃO DA PROCURADORIA MUNICIPAL                                                                                     UNIDADE MANTIDA MÊ 04 122 12 933.540,09 0,00 933.540,09
+|     | Total da Ações: | 12  | 933.540,09 | 0,00 | 933.540,09 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 02300 - CONTROLADORIA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2011 MANUTENÇÃO DA CONTROLADORIA INTERNA                                                                                      UNIDADE MANTIDA MÊ 04 124 12 531.723,46 0,00 531.723,46
+|     | Total da Ações: | 12  | 531.723,46 | 0,00 | 531.723,46 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 02400 - GERÊNCIA DE CONTRATOS E CONVÊNIOS E PRESTAÇÃO DE CONTAS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2109 MANUTENÇÃO DO DEPARTAMENTO DE CONVÊNIOS                                                                                U NIDADE MANTIDA MÊ 04 122 12 328.153,60 0,00 328.153,60
+|     | Total da Ações: | 12  | 328.153,60 | 0,00 | 328.153,60 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 02500 - OUVIDORIA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2130 MANUTENÇÃO DA OUVIDORIA MUNICIPAL E DO SIC                                                                               UNIDADE MANTIDA MÊ 04 122 12 198.486,19 0,00 198.486,19
+|     | Total da Ações: | 12  | 198.486,19 | 0,00 | 198.486,19 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 02700 - DEPARTAMENTO DE COMUNICAÇÃO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0200 PROGRAMA DE GESTÃO E MANUTENÇÃO DO GABINETE
+2175 MANUTENÇÃO DO DEPARTAMENTO DE COMUNICAÇÃO                                                                          U   N  IDADE MANTIDA MÊ 04 131 12 1.593.369,82 0,00 1.593.369,82
+|     | Total da Ações: | 12  | 1.593.369,82 | 0,00 | 1.593.369,82 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+www.duralexsistemas.com.br 2
+
+4
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |                  |     |              | Data.: 30/09/2021 |     |
+| ---------------------------------------- | ---------------- | --- | ------------ | ----------------- | --- |
+|                                          |                  |     |              | Hora.: 07:27:40   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |                  |     |              | Página.:          | 3   |
+|                                          | Total por Órgão: | 0   | 5.534.977,41 | 0,00 5.534.977,41 |     |
+www.duralexsistemas.com.br 3
+
+5
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:27:42   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 4   |
+Orgão 03 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO
+Unidade 03100 - GABINETE DO SECRETÁRIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0300 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. ADMINISTRAÇÃO
+2031 MANUTENÇÃO GERAL DA SECRETARIA DE ADMINISTRAÇÃO                                                                  U  N   I D ADE MANTIDA MÊ 04 122 12 4.275.944,59 0,00 4.275.944,59
+2064 MANUTENÇÃO DO SINE                                                                                                       UNIDADE MANTIDA MÊ 11 334 12 354.092,31 0,00 354.092,31
+2082 MANUTENÇÃO GERAL DO PAÇO                                                                                                 UNIDADE MANTIDA MÊ 04 122 12 2.509.457,11 0,00 2.509.457,11
+2174 MANUTENÇÃO DO DEPARTAMENTO DE ALMOXARIFADO E PATRIMÔNIO                                              U  N   I D  A   D  E     M  ANTIDA MÊ 04 122 12 634.044,69 0,00 634.044,69
+2244 MANUTENÇÃO DE PUBLICIDADE OFICIAL                                                                                        PUBLICIDADE REALIZADA MÊ 24 131 12 49.000,00 0,00 49.000,00
+2859 MANUTENÇÃO DO DEPARTAMENTO DE GESTÃO DA FROTA                                                                   U   N  I D  ADE MANTIDA MÊ 26 782 12 167.479,32 0,00 167.479,32
+2860 MANUTENÇÃO DE TAXAS E ENCARGOS DA PREVIDÊNCIA COMPLEMENTAR                                       T  A   X  A   S    E    E   N  C  ARGOS DA PREVIDÊNCIA CGORMPLEM0E4NTAR1 M2A2NTIDOS 1 10.000,00 0,00 10.000,00
+|     | Total da Ações: | 73  | 8.000.018,02 | 0,00 | 8.000.018,02 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 03200 - DEPARTAMENTO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÕES
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0300 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. ADMINISTRAÇÃO
+2126 MANUTENÇÃO DO DEPARTAMENTO TECNOLOGIA DA INFORMAÇÃO                                                    U   N   I D  A   D  E    MANTIDA MÊ 04 126 12 1.153.750,56 0,00 1.153.750,56
+|     | Total da Ações: | 12  | 1.153.750,56 | 0,00 | 1.153.750,56 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 03300 - DEPARTAMENTO DE RECURSOS HUMANOS E GESTÃO DE PESSOAS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0300 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. ADMINISTRAÇÃO
+2129 MANUTENÇÃO DO DEPARTAMENTO DE GESTÃO DE PESSOAS                                                              U   N  I D   A  DE MANTIDA MÊ 04 122 12 698.052,39 0,00 698.052,39
+|     | Total da Ações: | 12  | 698.052,39 | 0,00 | 698.052,39 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 03400 - DEPARTAMENTO DE LICITAÇÃO,COMPRAS E CONTRATO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0300 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. ADMINISTRAÇÃO
+2127 MANUTENÇÃO DO DEPARTAMENTO DE LICITAÇÕES, CONTRATOS E COMPRAS                                 U  N   I D   A  D   E    M   A  N   T IDA MÊ 04 122 12 944.618,43 0,00 944.618,43
+|     | Total da Ações: | 12  | 944.618,43 | 0,00 | 944.618,43 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 03700 - FUNDO MUNICIPAL  DE   DEFESA  DOS  DIREITOS  DIFUSOS  -   FMDD/PROCON
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0300 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. ADMINISTRAÇÃO
+2182 MANUTENÇÃO DO PROCON                                                                                                     UNIDADE MANTIDA MÊ 14 422 12 478.771,54 0,00 478.771,54
+2192 MANUTENÇÃO DO FUNDO DE DEFESA DO CONSUMIDOR-PROCON                                                       F  U   N  D   O     D O PROCOM MANTIDO                  G   R             1  4  422 1 100,00 0,00 100,00
+|     | Total da Ações: | 13  | 478.871,54 | 0,00 | 478.871,54 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+www.duralexsistemas.com.br 4
+
+6
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |                  |     |               | Data.: 30/09/2021  |     |
+| ---------------------------------------- | ---------------- | --- | ------------- | ------------------ | --- |
+|                                          |                  |     |               | Hora.: 07:27:52    |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |                  |     |               | Página.:           | 5   |
+|                                          | Total por Órgão: | 0   | 11.275.310,94 | 0,00 11.275.310,94 |     |
+www.duralexsistemas.com.br 5
+
+7
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:27:54   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 6   |
+Orgão 04 - SECRETARIA MUNICIPAL DE FINANÇAS
+Unidade 04100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2245 MANUTENÇÃO DE PUBLICIDADE OFICIAL                                                                                        PUBLICIDADE REALIZADA MÊ 24 131 12 93.100,00 0,00 93.100,00
+9999 RESERVA DE CONTINGÊNCIA E OPERAÇÕES ESPECIAIS
+9001 MANUTENÇÃO DO PASEP                                                                                                      RECURSOS  PASEP GARANTIDO               U   N             2  8   846 1 3.704.876,20 0,00 3.704.876,20
+|     | Total da Ações: | 13  | 3.797.976,20 | 0,00 | 3.797.976,20 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 04200 - DEPARTAMENTO FINANCEIRO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2212 MANUTENÇÃO DO SETOR TESOURARIA                                                                                           UNIDADE MANTIDA MÊ 04 123 12 593.991,72 0,00 593.991,72
+2380 MANUTENÇÃO GERAL DA SECRETARIA DE FINANÇAS                                                                             U NIDADE MANTIDA MÊ 04 123 12 1.706.356,40 0,00 1.706.356,40
+|     | Total da Ações: | 24  | 2.300.348,12 | 0,00 | 2.300.348,12 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 04300 - DEPARTAMENTO DE TRIBUTAÇÃO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2008 MANUTENÇÃO DO SETOR DE TRIBUTOS                                                                                          UNIDADE MANTIDA MÊ 04 129 12 632.496,41 0,00 632.496,41
+2845 MANUTENÇÃO DO SETOR DE DÍVIDA ATIVA                                                                                      UNIDADE MANTIDA MÊ 04 129 12 328.035,40 0,00 328.035,40
+|     | Total da Ações: | 24  | 960.531,81 | 0,00 | 960.531,81 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 04400 - DEPARTAMENTO DE FISCALIZAÇÃO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2186 MANUTENÇÃO DO SETOR DE FISCALIZAÇÃO                                                                                      UNIDADE MANTIDA MÊ 04 129 12 579.875,31 0,00 579.875,31
+|     |     | 12  | 579.875,31 | 0,00 | 579.875,31 |
+| --- | --- | --- | ---------- | ---- | ---------- |
+Total da Ações:
+Unidade 04500 - DEPARTAMENTO DE FOMENTO DE RECEITA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2033 MANUTENÇÃO DO SETOR DE RECEITAS                                                                                          UNIDADE MANTIDA MÊ 04 129 12 192.787,56 0,00 192.787,56
+|     | Total da Ações: | 12  | 192.787,56 | 0,00 | 192.787,56 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+www.duralexsistemas.com.br 6
+
+8
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:28:07   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 7   |
+Unidade 04600 - DEPARTAMENTO CONTABIL
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0400 PROGRAMA DE GESTÃO E MANUTENÇÃO DA SEC. FINANÇAS
+2005 MANUTENÇÃO DO SETOR CONTÁBIL                                                                                             UNIDADE MANTIDA MÊ 04 122 12 765.051,70 0,00 765.051,70
+2848 MANUTENÇÃO DO SETOR DE LIQUIDAÇÃO                                                                                        UNIDADE MANTIDA MÊ 04 122 12 187.621,00 0,00 187.621,00
+|     | Total da Ações:  | 24  | 952.672,70   | 0,00              | 952.672,70 |
+| --- | ---------------- | --- | ------------ | ----------------- | ---------- |
+|     | Total por Órgão: | 24  | 8.784.191,70 | 0,00 8.784.191,70 |            |
+www.duralexsistemas.com.br 7
+
+9
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:28:10
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 8
+Orgão 05 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E OBRAS
+Unidade 05100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+1050 APOIO AO PROGRAMA UNIVERSALIZAÇÃO DO SANEAMENTO - AMPLIAÇÃO DA REDE P R O G R A M A O U A CAO MANTIDO MÊ 17 512 12 4.016.350,00 0,00 4.016.350,00
+1063 IMPLANTAÇÃO DO ESTACIONAMENTO PARA CAMINHÕES FORA DO PERÍMETRO URBANO U N I D A D E C O N S T R U I DA UN 15 451 1 4.804.900,00 0,00 4.804.900,00
+1066 INFRAESTRUTURA DO DISTRITO INDUSTRIAL V E VI PROJETO IMPLANTADO UN 15 451 1 2.343.000,00 0,00 2.343.000,00
+2137 MANUTENÇÃO E AMPLIAÇÃO DA REDE DE ENERGIA E ILUMINAÇÃO PÚBLICA I N F R A E S T R U TURA URBANA UN 25 752 1 7.850.231,20 0,00 7.850.231,20
+2140 MANUTENÇÃO GERAL DA SECRETARIA DE INFRAESTRUTURA E OBRAS U N I D A D E M ANTIDA MÊ 04 122 12 2.427.562,50 0,00 2.427.562,50
+2166 MANUTENÇÃO E CONSERVAÇÃO DE INFRAESTRUTURA I N F RAESTRUTURA RODOVIARIA KM 15 451 1 12.779.761,76 0,00 12.779.761,76
+2216 MANUTENÇÃO E CONSTRUÇÃO DE CICLOVIAS INTERLIGADAS I N F R AESTRUTURA URBANA UN 15 451 1 860.100,00 0,00 860.100,00
+2226 MANUTENÇÃO DO PROJETO REEDUCANDOS PROJETO APOIADO MÊ 15 451 1 540.200,50 0,00 540.200,50
+2246 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 186.200,00 0,00 186.200,00
+9999 RESERVA DE CONTINGÊNCIA E OPERAÇÕES ESPECIAIS
+9002 MANUTENÇÃO DA AMORTIZAÇÃO DA DÍVIDA DÍVIDA E ENCARGOS AMORTIZADOS G R 2 8 843 1 5.389.481,78 0,00 5.389.481,78
+Total da Ações: 43 41.197.787,74 0,00 41.197.787,74
+Unidade 05200 - DEPARTAMENTO ADMINISTRATIVO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+2139 MANUTENÇÃO DO SETOR DE PEÇAS E SERVIÇOS DE VEICULOS U N I D A DE MANTIDA MÊ 26 782 12 6.131.650,00 0,00 6.131.650,00
+Total da Ações: 12 6.131.650,00 0,00 6.131.650,00
+Unidade 05300 - DEPARTAMENTO DE PÁTIO E OBRAS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+1051 AQUISIÇÃO DE VEÍCULOS E MÁQUINAS PESADAS EQUIPAMENTO/MATERIAL PERMANENTEU ANDQUIRI2D6O 782 12 1.694.100,00 0,00 1.694.100,00
+1052 AQUISIÇÃO E CONTROLE DE COMBUSTÍVEL UNIDADE MANTIDA MÊ 26 782 12 2.487.809,95 0,00 2.487.809,95
+Total da Ações: 24 4.181.909,95 0,00 4.181.909,95
+Unidade 05400 - DEPARTAMENTO DE ENGENHARIA E ARQUITETURA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+2161 MANUTENÇÃO DO SETOR DE FISCALIZAÇÃO, ENGENHARIA E ARQUITETURA U N I D A D E M A NTIDA MÊ 04 122 12 1.123.344,60 0,00 1.123.344,60
+Total da Ações: 12 1.123.344,60 0,00 1.123.344,60
+www.duralexsistemas.com.br 8
+
+10
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |     |
+| ---------------------------------------- | --- | --- | --- | ----------------- | --- |
+|                                          |     |     |     | Hora.: 07:28:20   |     |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 9   |
+Unidade 05500 - DEPARTAMENTO DE PAVIMENTAÇÃO ASFÁLTICA E OBRAS COMPLEMENTARES
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+1058 CONSTRUÇÃO PROLONGAMENTO AV. BRASIL                                                                                      UNIDADE CONSTRUIDA UN 15 451 1 1.507.943,30 0,00 1.507.943,30
+1059 CONSTRUÇÃO PROLONGAMENTO AV. PARÁ                                                                                        UNIDADE CONSTRUIDA UN 15 451 1 1.993.343,10 0,00 1.993.343,10
+1067 PAVIMENTAÇÃO ASFÁLTICA E OBRAS COMPLEMENTARES                                                                     P  A   V IMENTACAO REALIZADA M² 15 451 1 6.024.790,92 0,00 6.024.790,92
+1069 RECUPERAÇÃO DA MT 449 - AV. DAS INDÚSTRIAS                                                                               PAVIMENTACAO REALIZADA M² 15 451 1 940.700,00 0,00 940.700,00
+|     | Total da Ações: | 4   | 10.466.777,32 | 0,00 10.466.777,32 |     |
+| --- | --------------- | --- | ------------- | ------------------ | --- |
+Unidade 05600 - DEPARTAMENTO DE PRODUÇÃO DE ARTEFATOS E CONCRETO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+2365 MANUTENÇÃO E AMPLIAÇÃO DA FABRICA DE ARTEFATOS DE CONCRETO                                          U  N   I D  A   D  E     M   ANTIDA MÊ 22 662 12 139.650,00 0,00 139.650,00
+|     | Total da Ações: | 12  | 139.650,00 | 0,00 | 139.650,00 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 05700 - DEPARTAMENTO DE ARBORIZAÇÃO, JARDINAGEM E LIMPEZA URBANA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+2165 MANUTENÇÃO DA LIMPEZA URBANA - RURAL E PODA DE ÁRVORES                                                     R  U   A  S     A  TENDIDAS UN 15 452 1 11.135.000,00 0,00 11.135.000,00
+|     | Total da Ações: | 1   | 11.135.000,00 | 0,00 11.135.000,00 |     |
+| --- | --------------- | --- | ------------- | ------------------ | --- |
+Unidade 05800 - DEPARTAMENTO DE ESTRADAS VICINAIS E SERVIÇOS RURAIS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0500 OBRAS E SERVIÇOS
+1068 CONSTRUÇÃO E MANUTENÇÃO NAS ESTRADAS VICINAIS, PONTES E BUEIROS                                 P   A  V  I M   E   N  T   A  C   AO REALIZADA M² 15 451 1 7.765.482,97 0,00 7.765.482,97
+|     | Total da Ações:  | 1   | 7.765.482,97  | 0,00               | 7.765.482,97 |
+| --- | ---------------- | --- | ------------- | ------------------ | ------------ |
+|     | Total por Órgão: | 18  | 82.141.602,58 | 0,00 82.141.602,58 |              |
+www.duralexsistemas.com.br 9
+
+11
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:28:30
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 10
+Orgão 06 - SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE
+Unidade 06100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0600 AGRICULTURA SUSTENTÁVEL
+2363 MANUTENÇÃO DA INSPEÇÃO MUNICIPAL E SELO DE ORIGEM P R O GRAMA OU ACAO MANTIDO MÊ 20 125 12 55.831,00 0,00 55.831,00
+2766 HORTO MUNICIPAL CLEUSA INES CEOLIN BUZANELLO HORTO MANTIDO MÊ 20 541 12 325.850,00 0,00 325.850,00
+0601 GESTÃO AMBIENTAL
+1013 MANUTENÇÃO DO SETOR DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS - CONSTRUÇÃO CIVIL E PUONDIDAASD E M A N T I D A MÊ 18 541 12 1.111.075,00 0,00 1.111.075,00
+2247 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 186.200,00 0,00 186.200,00
+2362 MANUTENÇÃO DO LICENCIAMENTO AMBIENTAL UNIDADE MANTIDA MÊ 18 541 12 350.960,00 0,00 350.960,00
+2773 MANUTENÇÃO DA LIMPEZA DE LOTES E PLANTIO DE GRAMA U N I DADE MANTIDA MÊ 18 541 12 450.000,00 0,00 450.000,00
+2784 MANUTENÇÃO DE AÇÕES DE PROTEÇÃO AOS ANIMAIS A NIMAIS PROTEGIDOS MÊ 18 541 12 307.965,00 0,00 307.965,00
+Total da Ações: 84 2.787.881,00 0,00 2.787.881,00
+Unidade 06200 - DEPARTAMENTO DE AGRICULTURA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0600 AGRICULTURA SUSTENTÁVEL
+1034 AQUISIÇÃO DE MÁQUINAS E EQUIPAMENTOS PARA AGRICULTURA FAMILIAR E Q U I P A M E N TO/MATERIAL PERMANENTEU ANDQUIRI2D0O 608 1 143.374,00 0,00 143.374,00
+2063 MANUTENÇÃO GERAL DO SETOR DE AGRICULTURA UNIDADE MANTIDA MÊ 20 122 12 1.144.879,71 0,00 1.144.879,71
+2804 MANUTENÇÃO E APOIO AO AGRONEGÓCIO FAMILIAR PRODUTOR ATENDIDO MÊ 20 608 12 216.041,00 0,00 216.041,00
+2808 MANUTENÇÃO, CONSTRUÇÃO E IMPLANTAÇÃO DE MERCADO DO PRODUTOR E PONTOS DE FEIRPAR O D U T O R A T E N D I D O MÊ 20 692 12 131.320,00 0,00 131.320,00
+Total da Ações: 37 1.635.614,71 0,00 1.635.614,71
+Unidade 06300 - DEPARTAMENTO DE MEIO AMBIENTE
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0601 GESTÃO AMBIENTAL
+2233 MANUTENÇÃO DO PROGRAMA LUCAS DO RIO VERDE LEGAL P R O G RAMA OU ACAO MANTIDO MÊ 18 543 12 168.620,00 0,00 168.620,00
+2725 MANUTENÇÃO DE AÇÕES PREVENTIVAS DE COMBATE AS QUEIMADAS U N I D A D E M ANTIDA MÊ 18 542 12 370.850,00 0,00 370.850,00
+2763 MANUTENÇÃO GERAL DO SETOR DE MEIO AMBIENTE U NIDADE MANTIDA MÊ 18 122 12 1.703.720,00 0,00 1.703.720,00
+2769 MANUTENÇÃO DE UNIDADES DE CONSERVAÇÃO UNIDADE MANTIDA MÊ 18 541 12 308.000,00 0,00 308.000,00
+Total da Ações: 48 2.551.190,00 0,00 2.551.190,00
+www.duralexsistemas.com.br 10
+
+12
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:28:38 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 11       |
+Unidade 06400 - FUNDO MUNICIPAL DO MEIO AMBIENTE
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0601 GESTÃO AMBIENTAL
+2806 MANUTENÇÃO DO FUNDO MUNICIPAL DE MEIO AMBIENTE                                                                     U   N  IDADE MANTIDA MÊ 18 122 12 9.907,33 0,00 9.907,33
+|     | Total da Ações:  | 12  | 9.907,33     | 0,00              | 9.907,33 |
+| --- | ---------------- | --- | ------------ | ----------------- | -------- |
+|     | Total por Órgão: | 12  | 6.984.593,04 | 0,00 6.984.593,04 |          |
+www.duralexsistemas.com.br 11
+
+13
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:28:41
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 12
+Orgão 07 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO
+Unidade 07100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0700 LUCAS FORTE DE NOVO
+1017 GESTÃO DO DISTRITO INDUSTRIAL ESPAÇO DO EMPREENDEDOR E M P R E SARIO ATENDIDO MÊ 23 691 12 21.828,13 0,00 21.828,13
+2019 APOIO A QUALIFICAÇÃO E FORMAÇÃO DA MÃO-DE-OBRA LUVERDENSE C U R S O E CAPACITAÇAO OFERTADO UN 11 334 5 452.153,91 0,00 452.153,91
+2022 MANUTENÇÃO GERAL DA SECRETARIA DESENVOLVIMENTO ECONÔMICO U N I D A D E M A NTIDA MÊ 04 122 12 1.794.471,72 0,00 1.794.471,72
+2032 IMPLANTAÇÃO E GESTÃO INCUBADOURA DE EMPRESAS E M PRESARIO ATENDIDO MÊ 23 691 12 759.861,20 0,00 759.861,20
+2036 MANUTENÇÃO CONSÓRCIO DO ALTO TELES PIRES CONSORCIO ATENDIDO MÊ 10 302 12 49.653,43 0,00 49.653,43
+2038 IMPLEMENTAÇÃO E GESTÃO DO RESTAURANTE DO TRABALHADOR P R O J E T O IMPLANTADO UN 04 332 1 709.300,01 0,00 709.300,01
+2065 MANUTENÇÃO DA GALERIA DE SERVIÇOS UNIDADE MANTIDA MÊ 23 691 12 239.833,14 0,00 239.833,14
+2080 MANUTENÇÃO DO CORREIO DO TÉSSELE CONVÊNIO 029/2015 U N I D ADE MANTIDA MÊ 04 122 12 14.843,62 0,00 14.843,62
+2205 IMPLANTAÇÃO DO INDUSTRIAL LIMPO PROJETO IMPLANTADO UN 15 661 1 1.148,43 0,00 1.148,43
+2248 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 93.100,00 0,00 93.100,00
+2364 MANUTENÇÃO DO ESPAÇO DO MICROEMPREENDEDOR LUVERDENSE U N I D A D E M ANTIDA MÊ 23 691 12 143.405,44 0,00 143.405,44
+Total da Ações: 103 4.279.599,03 0,00 4.279.599,03
+Unidade 07200 - DEPARTAMENTO DE TURISMO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0700 LUCAS FORTE DE NOVO
+1038 IMPLANTAÇÃO E IMPLEMENTAÇÃO DA SINALIZAÇÃO TURÍSTICAS R U A S ATENDIDAS UN 15 452 1 3.452,80 0,00 3.452,80
+2020 PROMOÇÃO DE EVENTOS DE NEGÓCIO EM LUCAS DO RIO VERDE E V E N T O REALIZADO UN 23 691 5 172.914,22 0,00 172.914,22
+2023 MANUTENÇÃO DO AEROPORTO BOM FUTURO UNIDADE MANTIDA MÊ 26 781 12 597.802,74 0,00 597.802,74
+2724 MANUTENÇÃO DO DEPARTAMENTO DE TURISMO UNIDADE MANTIDA MÊ 23 695 12 164.365,45 0,00 164.365,45
+2781 MANUTENÇÃO DO TURISMO DE EVENTOS, TECNOLOGICO, DE NEGOCIO, AVENTURA E ECOTURISUMNOID A D E M A N T I D A MÊ 23 695 12 110.000,00 0,00 110.000,00
+Total da Ações: 42 1.048.535,21 0,00 1.048.535,21
+Total por Órgão: 145 5.328.134,24 0,00 5.328.134,24
+www.duralexsistemas.com.br 12
+
+14
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:28:46
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 13
+Orgão 08 - SECRETARIA MUNICIPAL DE SAÚDE
+Unidade 08100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0800 SAÚDE EM AÇÃO
+2156 MANUTENÇÃO DA GESTÃO ADMINISTRATIVA DO SUS UNIDADE MANTIDA MÊ 10 122 12 6.243.257,12 0,00 6.243.257,12
+2224 MANUTENÇÃO GERAL DA SECRETARIA DE SAÚDE- SERVIÇOS ADMINISTRATIVOS - FA(FUNÇÃO ADUMNIIDNAISDTER AMÇAÃNOT)ID A MÊ 04 122 12 1.669.381,00 0,00 1.669.381,00
+2249 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 186.200,00 0,00 186.200,00
+2317 MANUTENÇÃO DE CONTRIBUIÇÕES DAS ENTIDADES SEM FINS LUCRATIVO R E P A S S E E FETUADO MÊ 10 302 12 200.900,00 0,00 200.900,00
+2814 AÇÕES DE SAÚDE PARA O ENFRENTAMENTO DO CORONAVÍRUS - COVID-19 U S U A R I O S D O SERV. DE SAUDE ATENDIDMOÊ 10 122 1 1.862,00 0,00 1.862,00
+Total da Ações: 49 8.301.600,12 0,00 8.301.600,12
+Unidade 08200 - FUNDO MUNICIPAL DE SAUDE
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0800 SAÚDE EM AÇÃO
+1007 CONSTRUÇÃO E EQUIPAGEM CAPS UNIDADE CONSTRUIDA UN 10 302 1 200.980,00 0,00 200.980,00
+1015 CONSTRUÇÃO E EQUIPAGEM DO PSF XIX UNIDADE CONSTRUIDA UN 10 301 1 3.000,00 0,00 3.000,00
+1031 REFORMA E EQUIPAGEM DO ESPAÇO SAÚDE UNIDADE ADEQUADA/REFORMADA UN 10 122 1 1.163.785,00 0,00 1.163.785,00
+1032 CONSTRUÇÃO E EQUIPAGEM PSF XVIII UNIDADE ADEQUADA/REFORMADA UN 10 301 1 1.430.000,00 0,00 1.430.000,00
+1033 AMPLIAÇÃO E REFORMA DAS UNIDADES DE SAÚDE UNIDADE ADEQUADA/REFORMADA UN 10 301 1 108.780,00 0,00 108.780,00
+1039 CONSTRUÇÃO DO LABORATÓRIO MUNICIPAL E COLETA DE SANGUE U N I D A D E CONSTRUIDA UN 10 302 1 1.121.000,00 0,00 1.121.000,00
+2117 REPASSE CONVENIO - IAC CONVEIO REALIZADO UN 10 302 1 277.683,75 0,00 277.683,75
+2134 MANUTENÇÃO DO PROGRAMA FARMÁCIA BÁSICA PROGRAMA OU ACAO MANTIDO MÊ 10 303 1 2.331.640,80 0,00 2.331.640,80
+2143 MANUTENÇÃO SENTENÇAS JUDICIAS SENTENCAS JUDICIAIS ATENDIDAS MÊ 10 122 1 490.000,00 0,00 490.000,00
+2144 MANUTENÇÃO DA MAC - MÉDIA E ALTA COMPLEXIDADE U NIDADE MANTIDA MÊ 10 302 12 10.104.924,75 0,00 10.104.924,75
+2152 MANUTENÇÃO DA VIGILÂNCIA AMBIENTAL, EPIDEMIOLÓGICA E SAÚDE DO TRABALHADOR U N I D A D E M A N T I D A MÊ 10 305 12 1.544.297,60 0,00 1.544.297,60
+2154 MANUTENÇÃO DA VIGILÂNCIA SANITÁRIA UNIDADE MANTIDA MÊ 10 304 12 863.377,10 0,00 863.377,10
+2198 MANUTENÇÃO DA ATENÇÃO BÁSICA UNIDADE MANTIDA MÊ 10 301 12 25.504.866,71 0,00 25.504.866,71
+2200 MANUTENÇÃO DE VEÍCULOS VEICULOS MANTIDOS MÊ 10 301 1 1.042.720,00 0,00 1.042.720,00
+2202 MANUTENÇÃO DA ASSISTÊNCIA HOSPITALAR - AIHS UNIDADE MANTIDA MÊ 10 302 12 1.300.000,00 0,00 1.300.000,00
+2274 REPASSE CONSORCIO DE SAÚDE/PAICI CONSORCIO ATENDIDO MÊ 10 302 1 3.133.636,41 0,00 3.133.636,41
+2370 MANUTENÇÃO DA OSCIP REPASSE EFETUADO MÊ 10 301 1 9.170.598,58 0,00 9.170.598,58
+2372 MANUTENÇÃO DOS SERVIÇOS CONTRATUALIZADOS E FOMENTOS U N I D A D E MANTIDA MÊ 10 302 1 39.927.959,58 0,00 39.927.959,58
+2825 AÇÕES DE SAÚDE PARA O ENFRENTAMENTO DO COVID-19 - ATENÇÃO BÁSICA U S U A R I O S D O SERV. DE SAUDE ATENDIDMOÊ 10 301 12 402.927,00 0,00 402.927,00
+2826 AÇÕES DE SAÚDE PARA O ENFRENTAMENTO DO COVID-19 NA MAC U S U A R I OS DO SERV. DE SAUDE ATENDIDMOÊ 10 302 12 2.560.712,14 0,00 2.560.712,14
+Total da Ações: 97 102.682.889,42 0,00 102.682.889,42
+Total por Órgão: 146 110.984.489,54 0,00 110.984.489,54
+www.duralexsistemas.com.br 13
+
+15
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:28:50
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 14
+Orgão 09 - SECRETARIA MUNICIPAL ASSISTÊNCIA SOCIAL
+Unidade 09100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+2250 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 93.100,00 0,00 93.100,00
+2796 MANUTENÇÃO DE CONTRIBUIÇÕES- CLUBE DO IDOSO, BOM SAMARITANO E DEMAIS INSTITUIÇÕERSE P A S S E E F E T U A D O MÊ 08 244 12 298.900,00 0,00 298.900,00
+Total da Ações: 24 392.000,00 0,00 392.000,00
+Unidade 09200 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+1003 REFORMA E AMPLIAÇÃO DE ESTRUTURA FISICA DE ASSISTÊNCIA SOCIAL U N I D A D E CONSTRUIDA UN 08 244 1 288.000,00 0,00 288.000,00
+1009 REALIZAÇÃO DE DIAGNÓSTICO SOCIAL PROGRAMA OU ACAO MANTIDO MÊ 08 244 12 446.880,00 0,00 446.880,00
+1045 CONSTRUÇÃO E EQUIPAGEM DE ESTRUTURA FISICA DE ASSISTÊNCIA SOCIAL U N I D A D E C O NSTRUIDA UN 08 244 1 851.363,67 0,00 851.363,67
+2018 MANUTENÇÃO - PISO BASICO VARIAVEL – SCFV UNIDADE MANTIDA MÊ 08 301 12 62.841,99 0,00 62.841,99
+2021 MANUTENÇÃO DO CREAS - SERVIÇOS ESPECIALIZADOS - PFMC - MSE U N I D A D E MANTIDA MÊ 08 243 12 8.382,93 0,00 8.382,93
+2039 MANUTENÇAO GERAL DA SECRETARIA DE ASSISTÊNCIA SOCIAL U N I D A DE MANTIDA MÊ 08 122 12 1.764.318,30 0,00 1.764.318,30
+2040 MANUTENÇÃO DO FUNDO PARTILHADO DE INVESTIMENTOS SOCIAIS P R O J E T O APOIADO MÊ 08 122 12 2.891,00 0,00 2.891,00
+2042 MANUTENÇÃO DE ESPAÇOS E AÇÕES DE ASSISTÊNCIA AO IDOSO I D O S O S ATENDIDO MÊ 08 241 12 43.757,00 0,00 43.757,00
+2045 MANUTENÇÃO DO CREAS - SERVIÇOS ESPECIALIZADOS – PFMC U N I D A DE MANTIDA MÊ 08 244 12 34.775,94 0,00 34.775,94
+2048 MANUTENÇÃO DE APOIO A FAMILIAS EM SITUAÇÃO DE VULNERABILIDADE U N I D A D E M ANTIDA MÊ 08 301 12 345.842,00 0,00 345.842,00
+2051 MANUTENÇÃO DE APOIO AS PESSOAS COM DEFICIÊNCIA U N IDADE MANTIDA MÊ 14 242 12 2.842,00 0,00 2.842,00
+2052 MANUTENÇÃO DE APOIO AO PROGRAMA BOLSA FAMÍLIA U N IDADE MANTIDA MÊ 08 244 12 69.259,40 0,00 69.259,40
+2055 MANUTENÇÃO DO PAIF - SERVIÇO DE PROTEÇÃO E ATEND. INTEGRAL À FAMILIA - FIXO U N I D A D E M A N T IDA MÊ 08 301 12 31.881,45 0,00 31.881,45
+2070 MANUTENÇÃO - PROGRAMA NACIONAL DE PROMOÇÃO DO ACESSO AO MUNDO DO TRABALHO - AUCNEIDSASDUEA SM A N T I D A MÊ 08 244 12 1.862,00 0,00 1.862,00
+2072 MANUTENÇÃO DO BPC NA ESCOLA - QUESTIONÁRIO A SER APLICADO U N I D A D E MANTIDA MÊ 08 243 12 2.000,00 0,00 2.000,00
+2263 MANUTENÇÃO P/ EQUIPE VOLANTE DO PAIF - PROG. ATENÇÃO INTEGRADA A FAMILIA - PBVII U N I D A D E M A N T I D A MÊ 08 301 12 17.079,38 0,00 17.079,38
+2264 MANUTENÇÃO P/ APRIMORAMENTO ÍNDICE DE GESTÃO DESCENTRALIZADA SUAS U N I D A D E M A N T I DA MÊ 08 244 12 2.793,00 0,00 2.793,00
+2797 MANUTENÇÃO DO FEAS - FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL U N I D A D E MANTIDA MÊ 08 244 12 31.855,29 0,00 31.855,29
+2815 AÇÕES DE ASSISTÊNCIA SOCIAL PARA ENFRENTAMENTO DO CORONAVÍRUS- COVID-19 U S U A R I O S D O S E R V. DE SAUDE ATENDIDMOÊ 08 122 12 93.100,00 0,00 93.100,00
+2831 MANUTENÇÃO DA UNIDADE DA CASA CIDADÃ UNIDADE MANTIDA MÊ 08 244 12 443.386,30 0,00 443.386,30
+2832 MANUTENÇÃO DA UNIDADE DO CADASTRO ÚNCIO PROGRAMA OU ACAO MANTIDO MÊ 08 244 12 507.346,00 0,00 507.346,00
+2833 MANUTENÇÃO DA UNIDADE DO CENTRO DE MULTIPLO USO- JAIME SEITTI FUJJI U N I D A D E M A NTIDA MÊ 08 244 12 10.598,70 0,00 10.598,70
+2834 MANUTENÇÃO DA UNIDADE DO CRAS UNIDADE MANTIDA MÊ 08 244 12 1.161.447,00 0,00 1.161.447,00
+2835 MANUTENÇÃO DA UNIDADE DO CREAS UNIDADE MANTIDA MÊ 08 244 12 729.708,00 0,00 729.708,00
+Total da Ações: 266 6.954.211,35 0,00 6.954.211,35
+www.duralexsistemas.com.br 14
+
+16
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:28:57 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 15       |
+Unidade 09300 - FUNDO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+2041 MANUTENÇÃO DO CONSELHO TUTELAR                                                                                           CONSELHO ATENDIDO MÊ 08 243 12 428.091,44 0,00 428.091,44
+2043 MANUTENÇÃO DO FUNDO MUNICIPAL DA CRIANÇA E ADOLESCENTE                                                   C  R   I A  N   C  A  /ADOLESCENTE ATENDIDOS MÊ 08 243 12 296.000,00 0,00 296.000,00
+2044 MANUTENÇÃO DA CASA LAR CRIANÇA E ADOLESCENTE                                                                         C  R IANCA/ADOLESCENTE ATENDIDOS MÊ 08 243 12 595.321,51 0,00 595.321,51
+2798 MANUTENÇÃO DO PROGRAMA CRIANÇA FELIZ                                                                                     PROGRAMA OU ACAO MANTIDO MÊ 08 243 12 158.282,25 0,00 158.282,25
+|     | Total da Ações: | 48  | 1.477.695,20 | 0,00 | 1.477.695,20 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 09400 - FUNDO MUNICIPAL DE HABITAÇÃO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+2176 MANUTENÇÃO DO DEPARTAMENTO DE HABITAÇÃO                                                                                 UNIDADE MANTIDA MÊ 08 122 12 433.041,35 0,00 433.041,35
+|     | Total da Ações: | 12  | 433.041,35 | 0,00 | 433.041,35 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 09500 - FUNDO MUNICIPAL DOS DIREITOS DA MULHER
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+2050 MANUTENÇÃO DO CENTRO DE REF. DE ATENDIMENTO A MULHER - CRAM                                         U   N   I D  A   D  E     M  ANTIDA MÊ 14 244 12 3.822,00 0,00 3.822,00
+2204 MANUTENÇÃO DO FUNDO MUNICIPAL DOS DIREITOS DA MULHER                                                        U   N  I D   A  D E MANTIDA MÊ 08 244 12 931,00 0,00 931,00
+2335 MANUTENÇÃO DA CASA DE PASSAGEM DA MULHER LUVERDENSE                                                      U   N  I D   A  D   E  MANTIDA MÊ 08 244 12 250.184,20 0,00 250.184,20
+2836 MANUTENÇÃO DA UNIDADE DO NUCLEO DE ATENDIMENTO A MULHER VITIMA DE VIOLÊNCIA        U   N  I D   A  D   E    M   A   N  T   I D  A       MÊ 08 244 12 143.860,08 0,00 143.860,08
+|     |     | 48  | 398.797,28 | 0,00 | 398.797,28 |
+| --- | --- | --- | ---------- | ---- | ---------- |
+Total da Ações:
+Unidade 09600 - FUNDO MUNICIPAL DOS DIREITOS DA PESSOA IDOSA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+0900 ASSISTÊNCIA SOCIAL E HABITAÇÃO
+2818 MANUTENÇÃO DO FUNDO MUNICIPAL DOS DIREITOS DA PESSOA IDOSA                                            I D   O   S  O   S    A   TENDIDO MÊ 08 241 12 8.358,90 0,00 8.358,90
+|     | Total da Ações:  | 12  | 8.358,90     | 0,00              | 8.358,90 |
+| --- | ---------------- | --- | ------------ | ----------------- | -------- |
+|     | Total por Órgão: | 120 | 9.664.104,08 | 0,00 9.664.104,08 |          |
+www.duralexsistemas.com.br 15
+
+17
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:29:16
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 16
+Orgão 10 - SECRETARIA MUNICIPAL DE EDUCAÇAO
+Unidade 10100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1000 EDUCAÇÃO EM AÇÃO
+2056 MANUTENÇÃO GERAL DA SECRETARIA DE EDUCAÇÃO- FUNÇÃO EDUCAÇÃO U N I D A D E M A N TIDA MÊ 12 122 12 4.487.078,08 0,00 4.487.078,08
+2228 MANUTENÇÃO GERAL DA SECRETARIA DE EDUCAÇÃO - FA(FUNÇÃO ADMINISTRAÇÃO) U N I D A D E M A N T I D A MÊ 04 122 12 3.772.839,28 0,00 3.772.839,28
+2251 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 186.200,00 0,00 186.200,00
+2388 MANUTENÇÃO DA PADARIA ESCOLAR PADARIA MANTIDA MÊ 04 306 12 881.698,55 0,00 881.698,55
+2791 MANUTENÇÃO DO MUSEU DO CERRADO MUSEU MANTIDO MÊ 13 391 12 17.620,00 0,00 17.620,00
+Total da Ações: 60 9.345.435,91 0,00 9.345.435,91
+Unidade 10200 - FUNDO DE MANU. E DESENV. DA EDUCAÇÃO BASICA E DE VALORIZAÇAO PROF.DA EDUCAÇAO -FUNDEB
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1000 EDUCAÇÃO EM AÇÃO
+1057 CONSTRUÇÃO E EQUIPAGEM DA ESCOLA NO LOTEAMENTO VIDA NOVA IV U N I D A D E C ONSTRUIDA UN 12 361 1 10.645.780,00 0,00 10.645.780,00
+2059 MANUTENÇÃO DO ENSINO FUNDAMENTAL - FUNDEB ALUNO ATENDIDO MÊ 12 361 12 45.336.814,24 0,00 45.336.814,24
+2091 MANUTENÇÃO DAS CRECHES - FUNDEB UNIDADE ESCOLAR ATENDIDA MÊ 12 365 12 17.167.595,37 0,00 17.167.595,37
+2093 MANUTENÇÃO DA PRÉ-ESCOLA - FUNDEB UNIDADE ESCOLAR ATENDIDA MÊ 12 365 12 17.531.658,48 0,00 17.531.658,48
+Total da Ações: 37 90.681.848,09 0,00 90.681.848,09
+www.duralexsistemas.com.br 16
+
+18
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:29:22
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 17
+Unidade 10300 - FUNDO MUNICIPAL DE EDUCACAO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1000 EDUCAÇÃO EM AÇÃO
+1004 CONSTRUÇÃO, AMPLIAÇÃO E EQUIPAGEM DE ESCOLAS DE ENSINO FUNDAMENTAL U N I D A D E C O N S T RUIDA, REFORMADA OUU ANMPLIAD1A2 361 1 193.011,00 0,00 193.011,00
+1005 CONSTRUÇÃO, AMPLIAÇÃO E EQUIPAGEM DE ESCOLAS DA EDUCAÇÃO INFANTIL U N I D A D E C O N S TRUIDA, REFORMADA OUU ANMPLIAD1A2 365 1 193.011,00 0,00 193.011,00
+1012 OFERTA DE CURSO UNIVERSITÁRIO CURSO E CAPACITAÇAO OFERTADO UN 12 364 5 409.660,16 0,00 409.660,16
+1016 APOIO A PROJETOS DE INCENTIVO A ACADEMICOS CARENTES P R O J ETO APOIADO MÊ 12 364 12 83.394,48 0,00 83.394,48
+1018 APOIO AO PROJETO DE NATAÇÃO NÓS PODEMOS NADAR P R OJETO APOIADO MÊ 04 812 12 245.000,00 0,00 245.000,00
+1021 CONSTRUÇÃO E EQUIPAGEM DA ESCOLA DO BAIRRO DALMÁSO - CONVENIO ESTADO U N I D A D E C O N S T R UIDA UN 12 361 1 490.000,00 0,00 490.000,00
+1025 AMPLIAÇÃO E EQUIPAGEM DA CRECHE ANJO DA GUARDA U N IDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD1A2 365 1 382.200,00 0,00 382.200,00
+1026 CONSTRUÇÃO E EQUIPAGEM DA CRECHE MENINO JESUS U N IDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD1A2 365 1 1.000,00 0,00 1.000,00
+1027 CONSTRUÇÃO E EQUIPAGEM DO CEI DARCY RIBEIRO UNIDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD1A2 365 1 1.864.070,00 0,00 1.864.070,00
+1028 CONSTRUÇÃO E EQUIPAGEM DO CEI IRMÃ DULCE UNIDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD1A2 365 1 2.326.118,50 0,00 2.326.118,50
+1029 AMPLIAÇÃO DA COZINHA E ALMOXARIFADO DO CEI AQUARELA U N I D ADE ADEQUADA/REFORMADA UN 12 365 1 980,00 0,00 980,00
+1030 AMPLIAÇÃO E EQUIPAGEM DA CRECHE IRMÃS CARMELITAS U N I DADE ADEQUADA/REFORMADA UN 12 365 1 490,00 0,00 490,00
+1046 CONSTRUÇÃO DE GINÁSIO E PISCINA COM VESTIÁRIO PARA CORA CORALINA U N I D A D E C O NSTRUIDA UN 12 361 1 980.000,00 0,00 980.000,00
+1047 AMPLIAÇÃO E EQUIPAGEM DA ESCOLA MENINO DEUS U NIDADE CONSTRUIDA UN 12 361 1 1.000,00 0,00 1.000,00
+1048 CONSTRUÇÃO E EQUIPAGEM DA ESCOLA ÉRICO VERISSIMO U N I D ADE CONSTRUIDA UN 12 361 1 989,31 0,00 989,31
+1049 CONSTRUÇÃO E EQUIPAGEM DA SEDE DA UFMT UNIDADE CONSTRUIDA UN 12 364 1 980,00 0,00 980,00
+1053 CONSTRUÇÃO E EQUIPAGEM DA ESCOLA BAIRRO BANDEIRANTES U N I D A D E CONSTRUIDA UN 12 361 1 2.501.000,00 0,00 2.501.000,00
+1055 CONSTRUÇÃO DO CENTRO DE FORMAÇÃO UNIDADE CONSTRUIDA UN 12 128 1 1.000,00 0,00 1.000,00
+2057 MANUTENÇÃO DAS CRECHES UNIDADE ESCOLAR ATENDIDA MÊ 12 365 12 4.838.368,96 0,00 4.838.368,96
+2058 MANUTENÇÃO DO ENSINO FUNDAMENTAL UNIDADE ESCOLAR ATENDIDA MÊ 12 361 12 7.030.303,24 0,00 7.030.303,24
+2067 MANUTENÇÃO DOS CONSELHOS UNIDADE MANTIDA MÊ 04 122 12 13.500,00 0,00 13.500,00
+2076 MANUTENÇÃO DA ALIMENTAÇÃO ESCOLAR DAS CRECHES A L U NO ATENDIDO MÊ 04 306 10 1.069.312,65 0,00 1.069.312,65
+2079 FORMAÇÃO CONTINUADA DOS PROFISSIONAIS DA EDUCAÇÃO C U R S O E CAPACITAÇAO OFERTADO UN 12 128 1 573.943,81 0,00 573.943,81
+2085 MANUTENÇÃO DO TRANSPORTE ESCOLAR ALUNO ATENDIDO MÊ 12 361 1 3.178.914,29 0,00 3.178.914,29
+2088 MANUTENÇÃO DA UNIVERSIDADE ABERTA DO BRASIL - UAB A L U NO ATENDIDO MÊ 12 364 1 64.740,83 0,00 64.740,83
+2089 MANUTENÇÃO DA PRÉ-ESCOLA UNIDADE ESCOLAR ATENDIDA MÊ 12 365 12 3.669.740,71 0,00 3.669.740,71
+2095 MANUTENÇÃO DA ALIMENTAÇÃO ESCOLAR DO ENSINO FUNDAMENTAL A L U N O A T E NDIDO MÊ 04 306 1 1.648.298,09 0,00 1.648.298,09
+2158 MANUTENÇÃO DA ALIMENTAÇÃO ESCOLAR DAS PRÉ-ESCOLA A L U N O ATENDIDO MÊ 04 306 1 805.699,04 0,00 805.699,04
+2207 MANUTENÇÃO DA CONTRIBUIÇÃO PARA APAE UNIDADE MANTIDA MÊ 12 367 12 1.372.000,00 0,00 1.372.000,00
+2802 MANUTENÇÃO DO PROGRAMA ANJOS DA ESCOLA PROGRAMA OU ACAO MANTIDO MÊ 12 122 1 197.372,00 0,00 197.372,00
+Total da Ações: 120 34.136.098,07 0,00 34.136.098,07
+www.duralexsistemas.com.br 17
+
+19
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:29:27 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 18       |
+Unidade 10500 - FUNDO MUNICIPAL DE CIENCIA, INOVAÇÃO E TECNOLOGIA EDUCACIONAL
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1000 EDUCAÇÃO EM AÇÃO
+2822 MANUTENÇÃO DO FUNDO MUNICIPAL DE CIENCIA, INOVAÇÃO E TECNOLOGIA EDUCACIONAL       U   N   I D  A   D  E     M   A  N   T  I D  A        MÊ 12 573 12 18.620,00 0,00 18.620,00
+|     | Total da Ações:  | 12  | 18.620,00      | 0,00                | 18.620,00 |
+| --- | ---------------- | --- | -------------- | ------------------- | --------- |
+|     | Total por Órgão: | 12  | 134.182.002,07 | 0,00 134.182.002,07 |           |
+www.duralexsistemas.com.br 18
+
+20
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:29:30 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 19       |
+Orgão 11 - SECRETARIA MUNICIPAL DE ESPORTE E LAZER
+Unidade 11100 - GABINETE DO SECRETARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1100 VIVA LUCAS
+1010 AMPLIAÇÕES, REFORMAS E REVITALIZAÇÕES                                                                                    UNIDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD2A7 812 1 499.525,80 0,00 499.525,80
+1014 AQUISIÇÃO DE VEÍCULO E MATERIAL PERMANENTE                                                                              EQUIPAMENTO/MATERIAL PERMANENTEU ANDQUIRI2D7O 451 1 579.926,52 0,00 579.926,52
+1019 CONSTRUÇÃO DO CENTRO DE EVENTO ESPORTIVO MULTIUSO                                                            U  N   I D   A  DE CONSTRUIDA UN 27 812 1 138.800,00 0,00 138.800,00
+1020 CONSTRUÇÃO DE ESPAÇOS PARA PRÁTICA DE ESPORTE E LAZER                                                      U  N   I D   A  D  E CONSTRUIDA UN 27 812 1 299.000,00 0,00 299.000,00
+2123 REALIZAÇÃO  DE PPROCESSO SELETIVO SIMPLIFICADO                                                                         C ONCURSO/PROCESSOS SELETIVOS REUANLIZADOS04 122 1 18.620,00 0,00 18.620,00
+2171 MANUTENÇÃO GERAL DA SECRETARIA DE ESPORTE E LAZER                                                              U   N   I D  ADE MANTIDA MÊ 27 812 12 3.014.548,01 0,00 3.014.548,01
+2185 MANUTENÇÃO DE EVENTOS DE ESPORTE E LAZER                                                                                UNIDADE MANTIDA MÊ 27 812 12 1.607.970,94 0,00 1.607.970,94
+2252 MANUTENÇÃO DE PUBLICIDADE OFICIAL                                                                                        PUBLICIDADE REALIZADA MÊ 24 131 12 100.000,00 0,00 100.000,00
+2318 APOIO A PROJETOS DE ESPORTE E LAZER                                                                                      PROJETO APOIADO MÊ 27 813 12 726.859,37 0,00 726.859,37
+|     | Total da Ações: | 53  | 6.985.250,64 | 0,00 | 6.985.250,64 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 11200 - FUNDO MUNICIPAL DE ESPORTE E LAZER
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1100 VIVA LUCAS
+2062 MANUTENÇÃO DO FUNDO MUNICIPAL DE ESPORTE E LAZER                                                                 U  N   I D ADE MANTIDA MÊ 27 812 12 15.000,00 0,00 15.000,00
+|     | Total da Ações:  | 12  | 15.000,00    | 0,00 | 15.000,00    |
+| --- | ---------------- | --- | ------------ | ---- | ------------ |
+|     | Total por Órgão: | 65  | 7.000.250,64 | 0,00 | 7.000.250,64 |
+www.duralexsistemas.com.br 19
+
+21
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:29:35 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 20       |
+Orgão 12 - PREVILUCAS-INSTITUTO MUNICIPAL DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DE LUCAS DO RIO VERDE
+Unidade 12100 - ADMINISTRAÇÃO GERAL
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1200 PROGRAMA DE GESTÃO E MANUTENÇÃO DA PREVILUCAS
+2060 CAPACITAÇÃO E VALORIZAÇÃO DOS SERVIDORES E CONSELHEIROS DO PREVILUCAS                   C   U  R   S  O     E    C   A  P   A  C   I T AÇAO OFERTADO UN 09 272 1 301.000,00 0,00 301.000,00
+2061 MANUNTENÇÃO BENEFÍCIOS PREVIDENCIÁRIOS                                                                                   UNIDADE MANTIDA MÊ 09 272 1 10.930.000,00 0,00 10.930.000,00
+2068 REALIZAÇÃO DE CONCURSO PÚBLICO PREVILUCAS                                                                               CONCURSO/PROCESSOS SELETIVOS REUANLIZADOS09 272 1 28.000,00 0,00 28.000,00
+2189 MANUTENÇÃO GERAL DA PREVILUCAS                                                                                           UNIDADE MANTIDA MÊ 09 272 1 2.475.162,29 0,00 2.475.162,29
+9990 RESERVA DE CONTIGÊNCIA DO RPPS                                                                                           RESERVA ORÇAMENTÁRIA DO RPPS MANGTRIDO 99 997 1 23.388.866,71 0,00 23.388.866,71
+|     | Total da Ações:  | 5   | 37.123.029,00 | 0,00               | 37.123.029,00 |
+| --- | ---------------- | --- | ------------- | ------------------ | ------------- |
+|     | Total por Órgão: | 5   | 37.123.029,00 | 0,00 37.123.029,00 |               |
+www.duralexsistemas.com.br 20
+
+22
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:29:39
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 21
+Orgão 13 - SAAE - SERVIÇO AUTONOMO DE AGUA E ESGOTO
+Unidade 13100 - DEPARTAMENTO ADMINISTRATIVO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1300 SANEAMENTO PARA TODOS
+1070 REALIZAÇÃO DE CONCURSO PÚBLICO CONCURSO/PROCESSOS SELETIVOS REUANLIZADOS04 128 1 2.000,00 0,00 2.000,00
+2010 CAPACITAÇÃO E TREINAMENTO DOS SERVIDORES DO SAAE U N I D ADE ATENDIDA UN 17 128 1 170.000,00 0,00 170.000,00
+2013 IMPLEMENTAÇÃO DO SISTEMA OPERACIONAL PARA A ADMINISTRAÇÃO DO SAAE U N I D A D E A T E N DIDA UN 04 122 1 20.000,00 0,00 20.000,00
+2014 MANUTENÇÃO GERAL DO SAAE UNIDADE ATENDIDA UN 04 122 1 5.100.000,00 0,00 5.100.000,00
+2015 MANUTENÇÃO DAS NORMAS DE SEGURANÇA E MEDICINA DO TRABALHO U N I D A D E A T ENDIDA UN 04 122 1 140.000,00 0,00 140.000,00
+2028 MANUTENÇÃO DOS PROJETOS DE CONSCIENTIZAÇÃO DAS ATIVIDADES DO SAAE U N I D A D E A T E N D IDA UN 04 122 1 30.154,58 0,00 30.154,58
+2215 REALIZAÇÃO DE PROCESSO SELETIVO SIMPLIFICADO CONCURSO/PROCESSOS SELETIVOS REUANLIZADOS04 122 1 1.000,00 0,00 1.000,00
+9991 RESERVA DE CONTIGÊNCIA SAAE EVENTOS INESPERADOS, RESERVA DE CGORNTIGÊN9C9IA PR9E9F9EITURA GER1IDOS 26.000,00 0,00 26.000,00
+Total da Ações: 8 5.489.154,58 0,00 5.489.154,58
+Unidade 13200 - DEPARTAMENTO DO SISTEMA DE AGUA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1300 SANEAMENTO PARA TODOS
+1071 REESTRUTURAÇÃO DA REDE DO SISTEMA DE DISTRIBUIÇÃO DE ÁGUA U N I D A D E CONSTRUIDA, REFORMADA OUU ANMPLIAD1A7 512 1 100.000,00 0,00 100.000,00
+1072 CONSTRUÇÃO DE POÇOS E RESERVATÓRIOS DE ÁGUA DO PERÍMETRO URBANO U N I D A D E C O N S T RUIDA UN 17 512 1 80.000,00 0,00 80.000,00
+1073 CONSTRUÇÃO DE POÇOS E RESERVATÓRIOS DE ÁGUA RURAL U N I D A DE CONSTRUIDA UN 17 511 1 10.000,00 0,00 10.000,00
+1074 AMPLIAÇÃO DA REDE DE ÁGUA NO PERÍMETRO URBANO U N IDADE CONSTRUIDA, REFORMADA OUU ANMPLIAD1A7 512 1 50.000,00 0,00 50.000,00
+1075 REESTRUTURAÇÃO E AMPLIAÇÃO DO SISTEMA DE ESGOTO U N I D ADE MANTIDA MÊ 17 512 1 600.000,00 0,00 600.000,00
+2016 MANUTENÇÃO DO SETOR DA ÁGUA UNIDADE MANTIDA MÊ 17 512 1 5.840.000,00 0,00 5.840.000,00
+Total da Ações: 6 6.680.000,00 0,00 6.680.000,00
+Unidade 13300 - DEPARTAMENTO ESGOTO SANITARIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1300 SANEAMENTO PARA TODOS
+2024 MANUTENÇÃO DO SETOR DE ESGOTO DO SAAE UNIDADE MANTIDA MÊ 17 128 1 1.726.000,00 0,00 1.726.000,00
+Total da Ações: 1 1.726.000,00 0,00 1.726.000,00
+www.duralexsistemas.com.br 21
+
+23
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:29:55 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 22       |
+Unidade 13500 - DEPARTAMENTO DE RESIDUOS SOLIDOS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1300 SANEAMENTO PARA TODOS
+2026 MANUTENÇÃO DO SETOR DE RESÍDUOS SÓLIDOS                                                                                 UNIDADE MANTIDA MÊ 17 512 1 12.260.000,00 0,00 12.260.000,00
+2027 MANUTENÇÃO DO ATERRO SANITÁRIO                                                                                           UNIDADE MANTIDA MÊ 17 512 1 20.000,00 0,00 20.000,00
+2141 MANUTENÇÃO DO SETOR DE ECOPONTO                                                                                          UNIDADE MANTIDA MÊ 17 512 1 422.000,00 0,00 422.000,00
+|     | Total da Ações:  | 3   | 12.702.000,00 | 0,00               | 12.702.000,00 |
+| --- | ---------------- | --- | ------------- | ------------------ | ------------- |
+|     | Total por Órgão: | 3   | 26.597.154,58 | 0,00 26.597.154,58 |               |
+www.duralexsistemas.com.br 22
+
+24
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:30:05 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 23       |
+Orgão 14 - SECRETARIA MUNICIPAL DE PLANEJAMENTO E CIDADE
+Unidade 14100 - GABINETE DO SECRETÁRIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1400 PLANEJAMNETO E CIDADE
+1065 IMPLANTAÇÃO PROJETO ENERGIA SOLAR LUCAS                                                                                  PROJETO IMPLANTADO UN 25 751 1 4.000,00 0,00 4.000,00
+2177 MANUTENÇÃO E REVITALIZAÇÃO DO CEMITÉRIO, CAPELA, GAVETÁRIO E OSSARIO                          U  N   I D  A   D  E     M   A  N   T IDA MÊ 15 451 12 915.482,88 0,00 915.482,88
+2253 MANUTENÇÃO DE PUBLICIDADE OFICIAL                                                                                        PUBLICIDADE REALIZADA MÊ 24 131 12 46.550,00 0,00 46.550,00
+2313 MANUTENÇÃO DE APOIO AS COMUNIDADES E ASSOCIAÇÕES-CONTRIBUIÇÕES                                R  E   P  A   S  S  E     E  F  E   T UADO MÊ 04 122 12 343.000,00 0,00 343.000,00
+2368 MANUTENÇÃO DO DEPARTAMENTO DE URBANISMO E PROJETOS                                                        U  N   I D   A  D   E MANTIDA MÊ 15 127 12 1.694.893,52 0,00 1.694.893,52
+2371 MANUTENÇÃO DO DEPARTAMENTO DE GEOTECNOLOGIA                                                                      U  N   I D ADE MANTIDA MÊ 04 126 12 369.615,92 0,00 369.615,92
+|     | Total da Ações: | 61  | 3.373.542,32 | 0,00 | 3.373.542,32 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 14200 - DEPARTAMENTO DE GESTÃO DA CASA DOS CONSELHOS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1400 PLANEJAMNETO E CIDADE
+2369 MANUTENÇÃO DA CASA DOS CONSELHOS                                                                                         CONSELHO ATENDIDO MÊ 04 122 12 157.914,80 0,00 157.914,80
+|     | Total da Ações: | 12  | 157.914,80 | 0,00 | 157.914,80 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 14300 - DEPARTAMENTO DE ORCAMENTO E PLANEJAMENTO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1400 PLANEJAMNETO E CIDADE
+2703 MANUTENÇÃO GERAL DA SECRETARIA DE PLANEJAMENTO E CIDADE                                                 U  N   I D  A   D  E    MANTIDA MÊ 15 121 12 1.542.563,29 0,00 1.542.563,29
+|     | Total da Ações: | 12  | 1.542.563,29 | 0,00 | 1.542.563,29 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 14500 - FUNDO MUNICIPAL DE DESENVOLVIMENTO URBANO-OODC
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1400 PLANEJAMNETO E CIDADE
+2813 MANUTENÇÃO DO FUNDO MUNICIPAL DE DESENVOLVIMENTO URBANO-OODC                                  U  N   I D  A   D  E     M   A  N   T IDA MÊ 15 127 12 1.911,00 0,00 1.911,00
+|     | Total da Ações:  | 12  | 1.911,00     | 0,00              | 1.911,00 |
+| --- | ---------------- | --- | ------------ | ----------------- | -------- |
+|     | Total por Órgão: | 97  | 5.075.931,41 | 0,00 5.075.931,41 |          |
+www.duralexsistemas.com.br 23
+
+25
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:30:14 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 24       |
+Orgão 15 - SECRETARIA MUNICIPAL DE CULTURA
+Unidade 15100 - GABINETE DO SECRETÁRIO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1500 VIVA CULTURA
+2714 MANUTENÇÃO GERAL DA SECRETARIA DE CULTURA                                                                               UNIDADE MANTIDA MÊ 04 122 12 2.219.480,00 0,00 2.219.480,00
+|     | Total da Ações: | 12  | 2.219.480,00 | 0,00 | 2.219.480,00 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 15200 - DEPARTAMENTO DE CULTURA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1500 VIVA CULTURA
+1023 CONSTRUÇÃO DO COMPLEXO CULTURAL-TEATRO, MUSEU E BIBLIOTECA                                          U  N   I D  A   D  E     C  O NSTRUIDA UN 13 392 1 710.000,00 0,00 710.000,00
+1024 EQUIPAMENTO E MANUTENÇÃO DO COMPLEXO CULTURAL                                                                   E  Q   U   IPAMENTO/MATERIAL PERMANENTEU ANDQUIRI1D3O 392 5 10.000,00 0,00 10.000,00
+2009 IMPLEMENTAÇÃO E MANUTENÇÃO DE EVENTOS                                                                                    EVENTO REALIZADO UN 13 392 1 650.740,00 0,00 650.740,00
+2029 MANUTENÇÃO DOS MONUMENTOS LUCAS                                                                                          UNIDADE MANTIDA MÊ 13 392 12 48.412,00 0,00 48.412,00
+2066 MANUTENÇÃO DA BIBLIOTECA MUNICIPAL                                                                                       BIBLIOTECA MANTIDA MÊ 13 392 1 93.100,00 0,00 93.100,00
+2084 MANUTENÇÃO, REFORMA E EQUIPAGEM DO MUSEU                                                                               U NIDADE MANTIDA MÊ 13 392 12 90.000,00 0,00 90.000,00
+2254 MANUTENÇÃO DE PUBLICIDADE OFICIAL                                                                                        PUBLICIDADE REALIZADA MÊ 24 131 12 93.100,00 0,00 93.100,00
+2799 MANUTENÇÃO DA ORQUESTRA MUNICIPAL                                                                                        ORQUESTA MANTIDA MÊ 13 392 12 55.860,00 0,00 55.860,00
+2801 CRIAÇÃO E MANUTENÇÃO DA COMPANHIA DE DANÇA E TEATRO                                                          U  N   I D  A   DE MANTIDA MÊ 13 392 12 37.240,00 0,00 37.240,00
+2837 MANUTENÇÃO DAS OFICINAS E PONTOS DE CULTURA                                                                            O RQUESTA MANTIDA MÊ 13 392 12 1.160.000,00 0,00 1.160.000,00
+|     | Total da Ações: | 80  | 2.948.452,00 | 0,00 | 2.948.452,00 |
+| --- | --------------- | --- | ------------ | ---- | ------------ |
+Unidade 15300 - FUNDO MUNICIPAL DE INCENTIVO Á CULTURA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1500 VIVA CULTURA
+2713 MANUTENÇÃO DO FUNDO MUNICIPAL DE INCENTIVO À CULTURA - PROMIC                                       U   N   I D  A   D  E     M  ANTIDA MÊ 13 392 12 135.730,00 0,00 135.730,00
+|     | Total da Ações:  | 12  | 135.730,00   | 0,00              | 135.730,00 |
+| --- | ---------------- | --- | ------------ | ----------------- | ---------- |
+|     | Total por Órgão: | 104 | 5.303.662,00 | 0,00 5.303.662,00 |            |
+www.duralexsistemas.com.br 24
+
+26
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 07:30:21
+Anexo I - Metas e Prioridades LDO - 2022 Página.: 25
+Orgão 17 - SECRETARIA MUNICIPAL DE SEGURANÇA E TRÂNSITO
+Unidade 17100 - GABINETE DE SECRETARIA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1700 SEGURANÇA UM DIREITO E UM DEVER
+2255 MANUTENÇÃO DE PUBLICIDADE OFICIAL PUBLICIDADE REALIZADA MÊ 24 131 12 102.410,00 0,00 102.410,00
+2387 MANUTENÇÃO GERAL DA SECRETARIA DE SEGURANÇA E TRÂNSITO U N I D A D E MANTIDA MÊ 04 122 12 2.131.500,00 0,00 2.131.500,00
+2824 MANUTENÇÃO DA GUARDA DE PATRIMÔNIO UNIDADE MANTIDA MÊ 06 181 12 1.333.045,00 0,00 1.333.045,00
+Total da Ações: 36 3.566.955,00 0,00 3.566.955,00
+Unidade 17200 - DEPARTAMENTO DE SEGURANÇA
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1700 SEGURANÇA UM DIREITO E UM DEVER
+1040 CONSTRUÇÃO DO PRÉDIO DO 13º BATALHÃO DE POLÍCIA MILITAR U N I D A DE CONSTRUIDA UN 06 451 1 802.000,00 0,00 802.000,00
+1054 CONSTRUÇÃO DO BATALHÃO DE CAVALARIA UNIDADE CONSTRUIDA UN 06 181 1 20.000,00 0,00 20.000,00
+1062 IMPLANTAÇÃO DA “CIDADE DA POLÍCIA” POPULACAO ATENDIDA MÊ 06 181 12 20.000,00 0,00 20.000,00
+2131 MANUTENÇÃO DA GUARDA MUNICIPAL UNIDADE MANTIDA MÊ 06 181 12 4.802.150,00 0,00 4.802.150,00
+2374 IMPLANTAÇÃO E MANUTENÇÃO DA CORREGEDORIA E OUVIDORIA - GUARDA MUNICIPAL C O R R E G E D O R I A E OUVIDORIA IMPLANTAUDNA 04 125 1 9.310,00 0,00 9.310,00
+2376 MANUTENÇÃO DO DEPARTAMENTO DE DEFESA CIVIL MUNICIPAL U N I D A DE MANTIDA MÊ 04 182 12 140.000,00 0,00 140.000,00
+2811 AQUISIÇÃO E MANUTENÇÃO DO DEPARTAMENTO DE MONITORAMENTO – CIOSP E Q U I P A M E N T O / MATERIAL PERMANENTEU ANDQUIRI0D6O 183 5 557.100,00 0,00 557.100,00
+Total da Ações: 44 6.350.560,00 0,00 6.350.560,00
+Unidade 17300 - DEPARTAMENTO DE TRÂNSITO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1700 SEGURANÇA UM DIREITO E UM DEVER
+1001 MANUTENÇÃO DO ESTACIONAMENTO PARA CAMINHÕES FORA DO PERÍMETRO URBANO U N I D A D E C O N S T R U I D A UN 15 451 1 2.000,00 0,00 2.000,00
+1701 SEGURANÇA E MOBILIDADE
+1002 CONSTRUÇÃO DO TERMINAL DE INTEGRAÇÃO DE PASSAGEIROS U N I D A D E CONSTRUIDA UN 15 453 1 774.200,00 0,00 774.200,00
+1036 CONSTRUÇÃO DE NOVOS ABRIGOS DE ÔNIBUS UNIDADE CONSTRUIDA UN 15 451 1 150.000,00 0,00 150.000,00
+1060 EDUCAÇÃO PARA O TRÂNSITO PROGRAMA OU ACAO MANTIDO MÊ 04 782 1 188.943,17 0,00 188.943,17
+1064 IMPLANTAÇÃO E REVITALIZAÇÃO DO BINÁRIO PROGRAMA OU ACAO MANTIDO MÊ 15 782 1 200.000,00 0,00 200.000,00
+2077 MANUTENÇÃO E ELABORAÇÃO DE PROJETOS VOLTADOS A ACESSIBILIDADE, MOBILIDADE URBAPNRAO EJ TERTOÂN ASPITOOIA D O MÊ 04 122 12 110.000,00 0,00 110.000,00
+2167 MANUTENÇÃO DA SINALIZAÇÃO VIÁRIA RUAS ATENDIDAS UN 15 782 1 1.621.000,00 0,00 1.621.000,00
+2853 MANUTENÇÃO DOS ABRIGOS DE ÔNIBUS UNIDADE MANTIDA MÊ 15 451 12 173.100,00 0,00 173.100,00
+Total da Ações: 30 3.219.243,17 0,00 3.219.243,17
+www.duralexsistemas.com.br 25
+
+27
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     | Hora.:            | 07:30:29 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     | Página.:          | 26       |
+Unidade 17400 - FUNDO MUNICIPAL DE SEGURANÇA E TRÂNSITO
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1700 SEGURANÇA UM DIREITO E UM DEVER
+2227 MANUTENÇÃO DO FUNDO DO CONSELHO DE SEGURANÇA                                                                    C   O   N  SELHO ATENDIDO MÊ 06 122 12 900.200,00 0,00 900.200,00
+|     | Total da Ações: | 12  | 900.200,00 | 0,00 | 900.200,00 |
+| --- | --------------- | --- | ---------- | ---- | ---------- |
+Unidade 17500 - FUNDO MUNICIPAL ANTI DROGAS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+1700 SEGURANÇA UM DIREITO E UM DEVER
+2125 MANUTENÇÃO DO FUNDO ANTI DROGAS                                                                                          PROGRAMA OU ACAO MANTIDO MÊ 14 422 1 3.000,00 0,00 3.000,00
+|     | Total da Ações:  | 1   | 3.000,00      | 0,00               | 3.000,00 |
+| --- | ---------------- | --- | ------------- | ------------------ | -------- |
+|     | Total por Órgão: | 13  | 14.039.958,17 | 0,00 14.039.958,17 |          |
+www.duralexsistemas.com.br 26
+
+28
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                                          |     |     |     |     |     | Data.: 30/09/2021 |          |
+| ---------------------------------------- | --- | --- | --- | --- | --- | ----------------- | -------- |
+|                                          |     |     |     |     |     | Hora.:            | 07:30:34 |
+| Anexo I - Metas e Prioridades LDO - 2022 |     |     |     |     |     | Página.:          | 27       |
+Orgão 99 - OPERAÇÕES ESPECIAIS
+Unidade 99999 - OPERAÇÕES ESPECIAIS
+Código Programa\ Ações Produto U.Med. Fun.S.Fun Metas Físicas Metas Financeiras Valor Rural Valor Urbano
+9999 RESERVA DE CONTINGÊNCIA E OPERAÇÕES ESPECIAIS
+9998 RESERVA DE CONTIGÊNCIA PARA ADEQUAÇÃO ORÇAMENTÁRIA                                                         E   V  E   N  T  O S INESPERADOS, RESERVA DE CGORNTIGÊN9C9IA PR9E9F9EITURA GER1IDOS 1.791.000,00 0,00 1.791.000,00
+9999 RESERVA DE CONTIGÊNCIA PREFEITURA                                                                                        EVENTOS INESPERADOS, RESERVA DE CGORNTIGÊN9C9IA PR9E9F9EITURA GER1IDOS 852.603,80 0,00 852.603,80
+|                    |                             |                                 | Total da Ações:  | 2   | 2.643.603,80   | 0,00                | 2.643.603,80 |
+| ------------------ | --------------------------- | ------------------------------- | ---------------- | --- | -------------- | ------------------- | ------------ |
+|                    |                             |                                 | Total por Órgão: | 2   | 2.643.603,80   | 0,00 2.643.603,80   |              |
+|                    |                             |                                 | Total:           |     | 478.162.995,20 | 0,00 478.162.995,20 |              |
+| Miguel Vaz Ribeiro | Adercio Nogueira Neponoceno | Welligton Willem Nogueira Souto |                  |     |                |                     |              |
+| Prefeito Municipal | Contador                    | Secr. de Planejamento e Cidade  |                  |     |                |                     |              |
+CRC MT 007113/O-9
+|     | www.duralexsistemas.com.br |     |     |     |     |     | 27  |
+| --- | -------------------------- | --- | --- | --- | --- | --- | --- |
+
+29
+2022
+ANEXO 2 –
+Relatório de
+Metas Fiscais
+
+30
+MUNICÍPIO DE LUCAS DO RIO VERDE - MT
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+MEMÓRIA DE CÁLCULO - RESULTADO PRIMÁRIO (ACIMA DA LINHA)
+2022
+2019 2020 2021 Metas Fiscais
+ESPECIFICAÇÃO
+Meta Fiscal Meta Fiscal Meta Fiscal 2022 2023 2024
+RECEITAS CORRENTES (I) 261.138.757,84 290.452.758,27 312.947.310,06 437.607.072,63 473.952.246,66 521.329.801,14
+Impostos, Taxas e Contribuições de Melhoria 6 2.227.432,90 7 3.202.231,35 8 3.885.944,61 108.686.553,85 119.555.209,28 131.510.730,14
+Contribuições 1 1.162.285,07 1 1.770.614,21 1 6.013.120,09 1 8.368.179,00 2 0.204.996,90 2 2.225.495,59
+Receita Patrimonial 7 .838.656,06 8 .053.339,64 1 0.021.105,11 1 0.481.484,34 1 1.528.608,66 1 2.681.469,53
+Aplicações Financeiras (II) 7 .754.175,16 7 .964.619,42 9 .988.304,75 1 0.404.736,02 1 1.444.185,51 1 2.588.604,06
+Outras Receitas Patrimoniais 84.480,90 88.720,22 32.800,36 76.748,32 84.423,15 92.865,47
+Receita de Serviços 17.382.737,11 1 8.769.085,86 2 0.125.874,14 2 2.478.418,59 2 4.726.260,44 2 7.198.886,49
+Transferências Correntes 161.318.769,51 176.121.257,75 181.287.471,65 275.125.842,48 295.223.927,60 324.728.661,19
+Demais Receitas Correntes 1 .208.877,19 2 .536.229,46 1 .613.794,46 2 .466.594,37 2 .713.243,78 2 .984.558,20
+Outras Receitas Financeiras(IIB) 81.600,59 3 68.111,84 4 04.923,02 4 45.415,33
+Receitas Correntes Restantes 1 .208.877,19 2 .454.628,87 1 .613.794,46 2 .098.482,53 2 .308.320,76 2 .539.142,87
+RECEITAS PRIMÁRIAS CORRENTES (III) = (I-II-IIB) 253.384.582,68 282.406.538,26 302.959.005,31 426.834.224,77 462.103.138,13 508.295.781,75
+RECEITAS DE CAPITAL (IV) 2 3.587.838,42 5 6.157.137,90 5 4.639.789,94 2 5.287.689,57 2 2.015.504,61 2 4.301.143,07
+Operações de Crédito (V) 72.100,00 25.436.322,31 5 .035.000,00 24.500,00 110,00 121,00
+Amortização de Empréstimos (VI)
+Alienação de Ativos 17.506.238,42 1 4.603.441,59 1 6.371.447,94 1 5.473.033,28 1 7.020.336,61 1 8.722.370,27
+Receitas de Alienação de Investimentos(VII) 5 .145.847,42
+Outras Alienações de Bens 1 2.360.391,00 1 4.603.441,59 1 6.371.447,94 1 5.473.033,28 1 7.020.336,61 1 8.722.370,27
+Transferência de Capital 6 .009.500,00 1 6.117.374,00 3 3.233.342,00 9 .790.156,29 4 .995.058,00 5 .578.651,80
+Outras Receitas de Capital
+RECEITAS PRIMÁRIAS DE CAPITAL (VIII) = (IV-V-VI-VII) 1 8.369.891,00 3 0.720.815,59 4 9.604.789,94 2 5.263.189,57 2 2.015.394,61 2 4.301.022,07
+RECEITAS INTRAORÇAMENTÁRIAS (IX) 1 2.360.391,00 1 4.521.841,00 1 4.412.900,00 1 5.268.233,00 1 6.795.056,30 1 8.474.561,93
+RECEITA TOTAL (X) = (I + IV + IX) 297.086.987,26 361.131.737,17 382.000.000,00 478.162.995,20 512.762.807,57 564.105.506,14
+RECEITAS PRIMÁRIAS (XI) = (III+VIII) 271.754.473,68 313.127.353,85 352.563.795,25 452.097.414,34 484.118.532,74 532.596.803,82
+DESPESAS CORRENTES (XII) 238.816.454,27 267.193.390,73 268.489.689,45 362.831.705,29 393.801.524,16 440.787.016,82
+Pessoal e Encargos Sociais 124.877.809,12 141.020.746,21 130.611.464,78 157.949.250,62 174.096.146,66 195.210.084,36
+Juros e Encargos da Dívida (XIII) 2 .300.000,00 3 .462.928,57 2 .273.048,92 2 .300.000,00 2 .100.000,00
+Outras Despesas Correntes 113.938.645,15 123.872.644,52 134.415.296,10 202.609.405,75 217.405.377,50 243.476.932,46
+DESPESAS PRIMÁRIAS CORRENTES (XIV) = (XII - XIII) 238.816.454,27 264.893.390,73 265.026.760,88 360.558.656,37 391.501.524,16 438.687.016,82
+DESPESAS DE CAPITAL (XV) 44.915.801,68 7 7.891.816,30 7 8.225.458,60 7 4.846.571,11 7 1.519.521,72 7 1.249.563,36
+Investimentos 4 4.915.801,68 7 7.891.816,30 7 7.044.199,94 7 1.730.138,25 6 8.050.521,72 6 7.780.563,36
+Inversões Financeiras (XVI)
+Amortização da Dívida (XVII) 1 .181.258,66 3 .116.432,86 3 .469.000,00 3 .469.000,00
+Demais Inversões Financeiras
+DESPESAS PRIMÁRIAS DE CAPITAL (XVIII) = (XV-XVI-XVII) 44.915.801,68 7 7.891.816,30 7 7.044.199,94 7 1.730.138,25 6 8.050.521,72 6 7.780.563,36
+DESPESAS INTRA-ORÇAMENTÁRIAS (XIX) 1 2.537.725,15 1 4.426.248,29 1 6.368.213,53 1 7.853.070,46
+PAGAMENTO DE RESTOS A PAGAR DE DESP. PRIMÁRIAS (XX)* 13.255.731,31 1 5.944.675,14 4 0.000.000,00 4 4.000.000,00 4 8.400.000,00 5 3.240.000,00
+RESERVA DE CONTINGÊNCIA / RPPS 1 3.354.731,31 1 6.046.530,14 2 2.747.126,80 2 6.058.470,51 3 1.073.548,16 3 4.215.856,51
+RESERVA DE CONTINGÊNCIA / RPPS (XXI) 1 3.255.731,31 1 5.944.675,14 2 2.645.126,80 2 3.388.866,71 2 5.727.552,01 2 8.300.307,18
+DEMAIS RESERVA DE CONTINGÊNCIA 99.000,00 1 01.855,00 1 02.000,00 2 .669.603,80 5 .345.996,15 5 .915.549,33
+DESPESA TOTAL (XII + XV + XIX + XX + XXI) 310.342.718,57 377.076.412,31 422.000.000,00 522.162.995,20 561.162.807,57 617.345.507,15
+DESPESAS PRIMÁRIAS (XXII) = (XIV + XVIII + XX + XXI) 297.086.987,26 358.831.737,17 382.172.960,82 478.958.398,42 513.298.042,03 565.623.129,51
+RESULTADO PRIMÁRIO - ACIMA DA LINHA (XI - XXI) (25.332.513,58) (45.704.383,32) (29.609.165,57) (26.860.984,08) (29.179.509,29) (33.026.325,69)
+Fonte: PREFEITURA DO MUNICÍPIO DE LUCAS DO RIO VERDE - MT 30/09/2021
+Notas Explicativas:
+a) O cálculo da Meta de Resultado Primário obedeceu à metodologia estabelecida pelo Governo Federal, por meio das Portarias expedidas pela Secretaria do Tesouro Nacional – STN, relativas às normas de Contabilidade Pública.
+*b) Foram incluídas junto a meta da despesa projeção de gastos com recursos de Superávit Financeiro, tendo em vista o histórico de despesas primárias financiadas com Superávit.
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+Prefeito Municipal CRC MT 007113/O-9 Secr. de Planejamento e Cidade
+
+31
+MUNICÍPIO DE LUCAS DO RIO VERDE - MT
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+METAS ANUAIS
+2022
+AMF – Demonstrativo 1 (LRF, art. 4o, § 1o) (em R$)
+2022 2023 2024
+Valor % PIB % RCL Valor % PIB % RCL Valor % PIB % RCL
+ESPECIFICAÇÃO Valor Constante Valor Constante Valor Constante
+Corrente (a / PIB) (a / RCL) Corrente (b / PIB) (b / RCL) Corrente (c / PIB) (c / RCL)
+(a) x 100 x 100 (b) x 100 x 100 (c) x 100 x 100
+Receita Total 478.162.995 4 50.162.865 0,241% 114,988% 512.762.808 4 58.657.094 0,243% 113,945% 564.105.506 479.732.091 0,252% 113,963%
+Receitas Primárias (I) 452.097.414 4 25.623.625 0,228% 108,719% 484.118.533 4 33.035.306 0,230% 107,580% 532.596.804 452.936.154 0,238% 107,597%
+Receitas Primárias Correntes 426.834.225 4 01.839.790 0,216% 102,644% 462.103.138 4 13.342.932 0,219% 102,688% 508.295.782 432.269.842 0,227% 102,688%
+Impostos, Taxas e Contribuições de Melhoria 108.686.554 1 02.322.118 0,055% 26,137% 119.555.209 1 06.939.981 0,057% 26,567% 131.510.730 111.840.634 0,059% 26,568%
+Contribuições 18.368.179 1 7.292.580 0,009% 4,417% 20.204.997 1 8.073.006 0,010% 4,490% 22.225.496 18.901.222 0,010% 4,490%
+Transferências Correntes 275.125.842 2 59.015.103 0,139% 66,162% 295.223.928 2 64.072.485 0,140% 65,604% 324.728.661 276.158.906 0,145% 65,603%
+Demais Receitas Primárias Correntes 24.653.649 2 3.209.988 0,012% 5,929% 27.119.004 2 4.257.461 0,013% 6,026% 29.830.895 25.369.080 0,013% 6,027%
+Receitas Primárias de Capital 25.263.190 2 3.783.835 0,013% 6,075% 22.015.395 1 9.692.374 0,010% 4,892% 24.301.022 20.666.312 0,011% 4,909%
+Despesa Total 522.162.995 4 91.586.326 0,264% 125,569% 561.162.808 5 01.950.022 0,266% 124,701% 617.345.507 525.008.970 0,275% 124,719%
+Despesas Primárias (II) 478.958.398 4 50.911.691 0,242% 115,179% 513.298.042 4 59.135.852 0,244% 114,064% 565.623.130 481.022.723 0,252% 114,270%
+Despesas Primárias Correntes 360.558.656 3 39.445.167 0,182% 86,706% 391.501.524 3 50.191.061 0,186% 86,999% 438.687.017 373.072.479 0,196% 88,625%
+Pessoal e Encargos Sociais 157.949.251 1 48.700.104 0,080% 37,983% 174.096.147 1 55.725.867 0,083% 38,687% 195.210.084 166.012.458 0,087% 39,437%
+Outras Despesas Correntes 202.609.406 1 90.745.063 0,102% 48,723% 217.405.378 1 94.465.194 0,103% 48,312% 243.476.932 207.060.021 0,109% 49,188%
+Despesas Primárias de Capital 71.730.138 6 7.529.786 0,036% 17,250% 68.050.522 6 0.869.966 0,032% 15,122% 67.780.563 57.642.606 0,030% 13,693%
+Pagamento de Restos a Pagar de Despesas Primárias* 44.000.000 4 1.423.461 0,022% 10,581% 48.400.000 4 3.292.928 0,023% 10,755% 53.240.000 45.276.879 0,024% 10,756%
+Resultado Primário (III) = (I – II) (26.860.984) (25.288.066) -0,014% -6,459% (29.179.509) (26.100.545) -0,014% -6,484% (33.026.326) (28.086.569) -0,015% -6,672%
+Juros, Encargos e Variações Monetárias Ativos (IV) 10.404.736 9 .795.459 0,005% 2,502% 11.444.186 1 0.236.618 0,005% 2,543% 12.588.604 10.705.723 0,006% 2,543%
+Juros, Encargos e Variações Monetárias Passivos (V) 2.273.049 2 .139.944 0,001% 0,547% 2.300.000 2 .057.309 0,001% 0,511% 2.100.000 1.785.902 0,001% 0,424%
+Resultado Nominal (18.729.297) (17.632.552) -0,009% -4,504% (20.035.324) (17.921.236) -0,010% -4,452% (22.537.722) (19.166.748) -0,010% -4,553%
+Dívida Pública Consolidada 30.785.599 2 8.982.864 0,016% 7,403% 27.316.471 2 4.434.091 0,013% 6,070% 23.847.344 20.280.490 0,011% 4,818%
+Dívida Consolidada Líquida 30.785.599 2 8.982.864 0,016% 7,403% 27.316.471 2 4.434.091 0,013% 6,070% 23.847.344 20.280.490 0,011% 4,818%
+Receitas Primárias advindas de PPP (IV) - - 0,000% - - 0,000% - - 0,000% -
+Despesas Primárias geradas por PPP (V) - - 0,000% - - 0,000% - - 0,000% -
+Impacto do saldo das PPP (VI) = (IV-V) - - 0,000% - - 0,000% - - 0,000% -
+Notas Explicativas:
+a) Dados consolidados considerando RPPS.
+b) Metas acima considerando o seguinte CENÁRIO MACROECONÔMICO (conforme BC focus e PL LDO 2022 - ESTADO DE MT): Miguel Vaz Ribeiro
+Prefeito Municipal
+Metas
+Variáveis
+2022 2023 2024
+PIB REAL(crescimento % Anual) 2,10% 2,50% 2,50%
+PIB Mato Grosso (crescimento % anual) 3,00% 3,00% 3,00%
+Adercio Nogueira Neponoceno
+Câmbio (R$/US$ - final do ano) 6,02 5,15 5,15
+CRC MT 007113/O-9
+Inflação Média (% anual) - IPCA 6,22% 5,25% 5,18%
+Índice para Deflação 1 ,0622 1 ,1180 1 ,1759
+Receita Corrente Líquida - RCL - Município - R$ 1,00 4 15.838.893,6300 4 50.007.249,7600 4 94.990.304,5500
+Projeção do PIB do Estado – R$ milhões 198.023 210.675 224.209
+Welligton Willem Nogueira Souto
+c) A metolodologia de apuração do "Valor Constante" corresponde ao "Valor Corrente" divido pelo "Índice de Deflação" do respectivo,
+Secr. de Planejamento e Cidade
+sendo este índice baseado na projeção de Inflação - IPCA.
+d) Foram incluídas junto a meta da despesa projeção de gastos com recursos de Superávit Financeiro, tendo em vista o histórico de
+despesas primárias financiadas com Superávit.
+
+32
+MUNICÍPIO DE LUCAS DO RIO VERDE - MT
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR
+2022
+AMF – Demonstrativo 2 (LRF, art. 4o, § 2o, inciso I) (em R$)
+Metas Previstas Metas
+Variação
+em Realizadas em
+ESPECIFICAÇÃO % PIB % RCL % PIB % RCL
+2020 2020 Valor %
+(a) (b) (c) = (b-a) (c/a) x 100
+Receita Total 3 61.131.737 0,207% 131,07% 4 29.849.090 0,247% 156,01% 6 8.717.352 19%
+Receitas Primárias (I) 3 13.127.354 0,180% 113,65% 3 84.482.536 0,221% 139,55% 7 1.355.182 23%
+Despesa Total 3 77.076.412 0,216% 136,86% 3 85.702.686 0,221% 139,99% 8 .626.273 2%
+Despesa Primárias (II) 3 58.831.737 0,206% 130,24% 3 84.714.637 0,221% 139,63% 2 5.882.900 7%
+Resultado Primário (III) = (I–II) (45.704.383) -0,026% -16,59% (232.101) 0,000% -0,08% 4 5.472.282 -99%
+Resultado Nominal (40.039.764) -0,023% -14,53% 4 .583.048 0,003% 1,66% 4 4.622.812 -111%
+Dívida Pública Consolidada - 0,000% 0,00% 2 5.724.127 0,015% 9,34% 2 5.724.127 -
+Dívida Consolidada Líquida - 0,000% 0,00% (40.419.844) -0,023% -14,67% (40.419.844) -
+PIB MT 2020 174.362
+RCL 2020 275.519.193
+Notas explicativas:
+1) A variação do Resultado Primário se deve principalmente a variação positiva na execução da receita primária.
+Miguel Vaz Ribeiro
+Prefeito Municipal
+Adercio Nogueira Neponoceno
+CRC MT 007113/O-9
+Welligton Willem Nogueira Souto
+Secr. de Planejamento e Cidade
+
+33
+MUNICÍPIO DE LUCAS DO RIO VERDE - MT
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRÊS EXERCÍCIOS ANTERIORES
+2022
+AMF – Demonstrativo 3 (LRF, art.4o, § 2o, inciso II) (em R$ 1,00)
+VALORES A PREÇOS CORRENTES
+ESPECIFICAÇÃO
+2019 2020 % 2021 % 2022 % 2023 % 2024 %
+Receita Total 297.086.987 361.131.737 21,56% 382.000.000 5,78% 478.162.995 25,17% 512.762.808 7,24% 564.105.506 10,01%
+Receitas Primárias (I) 271.754.474 313.127.354 15,22% 352.563.795 12,59% 452.097.414 28,23% 484.118.533 7,08% 532.596.804 10,01%
+Despesa Total 310.342.719 377.076.412 21,50% 422.000.000 11,91% 522.162.995 23,74% 561.162.808 7,47% 617.345.507 10,01%
+Despesa Primárias (II) 297.086.987 358.831.737 20,78% 382.172.961 6,50% 478.958.398 25,33% 513.298.042 7,17% 565.623.130 10,19%
+Resultado Primário (III) = (I–II) (25.332.514) (45.704.383) 80,42% (29.609.166) -35,22% (26.860.984) -9,28% (29.179.509) 8,63% (33.026.326) 13,18%
+Resultado Nominal (17.578.338) (40.039.764) 127,78% (23.083.789) -42,35% (18.729.297) -18,86% (20.035.324) 6,97% (22.537.722) 12,49%
+Dívida Pública Consolidada - - 0,00% 24.774.824 0,00% 30.785.599 24,26% 27.316.471 -11,27% 23.847.344 -12,70%
+Dívida Consolidada Líquida - - 0,00% 24.774.824 0,00% 30.785.599 24,26% 27.316.471 -11,27% 23.847.344 -12,70%
+VALORES A PREÇOS CONSTANTES
+ESPECIFICAÇÃO
+2019 2020 % 2021 % 2022 % 2023 % 2024 %
+Receita Total 323.898.529 377.454.892 16,53% 382.000.000 1,20% 450.162.865 17,84% 458.657.094 1,89% 479.732.091 4,59%
+Receitas Primárias (I) 296.279.804 327.280.710 10,46% 352.563.795 7,73% 425.623.625 20,72% 433.035.306 1,74% 452.936.154 4,60%
+Despesa Total 338.350.565 394.120.266 16,48% 422.000.000 7,07% 491.586.326 16,49% 501.950.022 2,11% 525.008.970 4,59%
+Despesa Primárias (II) 323.898.529 375.050.932 15,79% 382.172.961 1,90% 450.911.691 17,99% 459.135.852 1,82% 481.022.723 4,77%
+Resultado Primário (III) = (I–II) (27.618.725) (47.770.221) 72,96% (29.609.166) -38,02% (25.288.066) -14,59% (26.100.545) 3,21% (28.086.569) 7,61%
+Resultado Nominal (19.164.750) (41.849.561) 118,37% (23.083.789) -44,84% (17.632.552) -23,62% (17.921.236) 1,64% (19.166.748) 6,95%
+Dívida Pública Consolidada - - 0,00% 24.774.824 0,00% 28.982.864 16,99% 24.434.091 -15,69% 20.280.490 -17,00%
+Dívida Consolidada Líquida - - 0,00% 24.774.824 0,00% 28.982.864 16,99% 24.434.091 -15,69% 20.280.490 -17,00%
+Notas Explicativas:
+a) Valores constantes apurados conforme medologia determinada pelo Manual de Demonstrativos Fiscais.
+b) Metodologia de Cálculo dos Valores Constantes:
+b.1) Apuração do Índice de Deflação:
+Executado Metas
+Variáveis
+2019 2020 2021 2022 2023 2024
+Inflação Média (% anual) - IPCA 4,31% 4,52% 7,13% 6,22% 5,25% 5,18%
+Índice para Deflação 1 ,0902 1 ,0452 1,00 1 ,0622 1,1180 1 ,1759
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+Prefeito Municipal CRC MT 007113/O-9 Secr. de Planejamento e Cidade
+
+34
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|                |     |     |     | Data.:   | 30/09/2021 |
+| -------------- | --- | --- | --- | -------- | ---------- |
+|                |     |     |     | Hora.:   | 09:35:55   |
+| Orçamento 2022 |     |     |     | Página.: | 1          |
+DEMONSTRATIVO IV
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO
+2022
+LRF, art 4º,§2º,inciso III R$ 1,00
+| PATRIMÔNIO LÍQUIDO | 2020 | % 2019 | %   | 2018 | %   |
+| ------------------ | ---- | ------ | --- | ---- | --- |
+Patrimônio/Capital                                                        8  4  9  . 3  4  8  . 0  9  1  , 9  5    0,00 823.079.133,05 0,00 712.785.812,51 0,00
+Reservas                                                                                         0  , 00 0,00 0,00 0,00 0,00 0,00
+Resultado Acumulado                                                                     0  , 0  0        0,00 0,00 0,00 0,00 0,00
+TOTAL 849.348.091,95 0,00 823.079.133,05 0,00 712.785.812,51 0,00
+REGIME PREVIDENCIÁRIO
+| PATRIMÔNIO LÍQUIDO | 2020 | % 2019 | %   | 2018 | %   |
+| ------------------ | ---- | ------ | --- | ---- | --- |
+Patrimônio/Capital                                                            4  . 7  9  7  . 3  9  4  , 2  4    0,00 101.133.682,87 0,00 20.267.639,08 0,00
+Reservas                                                                                        0  , 0 0 0,00 0,00 0,00 0,00 0,00
+Lucro ou Prejuizos Acumulados                                                     0  , 0  0              0,00 0,00 0,00 0,00 0,00
+TOTAL 4.797.394,24 0,00 101.133.682,87 0,00 20.267.639,08 0,00
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+| Prefeito Municipal |     | Contador | Secr. de Planejamento e Cidade |     |     |
+| ------------------ | --- | -------- | ------------------------------ | --- | --- |
+CRC MT 007113/O-9
+|     | www.duralexsistemas.com.br |     |     |     | 1   |
+| --- | -------------------------- | --- | --- | --- | --- |
+
+35
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|     |                              |     |     | Data.: 30/09/2021 |     |
+| --- | ---------------------------- | --- | --- | ----------------- | --- |
+|     |                              |     |     | Hora.: 09:36:40   |     |
+|     | Anexo de Metas Fiscais  2022 |     |     | Página.:          | 1   |
+DEMONSTRATIVO V
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM A ALIENAÇÃO DE ATIVOS
+2022
+LRF, art 4º,§2º,inciso III
+R$ 1,00
+RECEITAS
+|     |            | 2020 | 2019 | 2018 |     |
+| --- | ---------- | ---- | ---- | ---- | --- |
+|     | REALIZADAS | (a)  | (b)  | (c)  |     |
+RECEITAS DE CAPITAL                                                                                  10.258.476,40 5.304.993,55 8.228.239,61
+ALIENAÇÃO DE ATIVOS                                                                                  10.258.476,40 5.304.993,55 8.228.239,61
+Alienação de Bens Móveis                                                                             0,00 0,00 0,00
+Alienação de Bens Imóveis(com saldo anterior)                                              1  0  . 2  5  8.476,40 5.304.993,55 8.228.239,61
+| TOTAL |     | 10.258.476,40 | 5.304.993,55 | 8.228.239,61 |     |
+| ----- | --- | ------------- | ------------ | ------------ | --- |
+DESPESAS
+|     |            | 2020 | 2019 | 2018 |     |
+| --- | ---------- | ---- | ---- | ---- | --- |
+|     | EXECUTADAS | (d)  | (e)  | (f)  |     |
+Regime Próprio dos Servidores Públicos                                                               0,00 0,00 0,00
+Regime Geral de Previdência Social                                                                   0,00 0,00 0,00
+APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS                             1  0  . 7  0  2  . 2  8  8  , 1  0      6.337.305,11 6.231.311,59
+DESPESAS DE CAPITAL                                                                                  0,00 0,00 0,00
+Investimentos                                                                                        10.702.288,10 6.337.305,11 6.003.805,20
+Inversões Financeiras                                                                                0,00 0,00 0,00
+Amortização da Dívida                                                                                0,00 0,00 227.506,39
+DESPESAS CORRENTES DO REGIMES DE PROVID.                                                      0  , 0  0  0,00 0,00
+| TOTAL            |     | 10.702.288,10           | 6.337.305,11            | 6.231.311,59   |     |
+| ---------------- | --- | ----------------------- | ----------------------- | -------------- | --- |
+|                  |     | (g)=((Ia - IId) + IIIh) | (h)=((Ib - IIe) + IIIi) | (i)=(Ic - IIf) |     |
+| SALDO FINANCEIRO |     | 520.804,76              | 964.616,46              | 1.996.928,02   |     |
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+|     | Prefeito Municipal | Contador | Secr. de Planejamento e Cidade |     |     |
+| --- | ------------------ | -------- | ------------------------------ | --- | --- |
+CRC MT 007113/O-9
+|     | www.duralexsistemas.com.br |     |     |     | 1   |
+| --- | -------------------------- | --- | --- | --- | --- |
+
+36
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DE
+PREVIDÊNCIA DOS SERVIDORES
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+DEMONSTRATIVO VI 2022 AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO RPPS
+AMF - Demonstrativo 6 (LRF, art. 4º, § 2º, inciso IV, alínea "a") R$ 1,00
+RECEITAS E DESPESAS PREVIDENCIÁRIAS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES
+PLANO PREVIDENCIÁRIO
+RECEITAS PREVIDENCIÁRIAS - RPPS 2018 2019 2020
+RECEITAS CORRENTES (I) 28.615.739,49 3 9.285.174,35 29.136.566,30
+Receita de Contribuições dos Segurados 7.078.508,03 7.477.047,58 8.257.149,40
+Civil
+Ativo 7.034.614,19 7.417.092,87 8.184.121,29
+Inativo 42.579,21 58.435,21 71327,86
+Pensionista 1.314,63 1.519,50 1700,25
+Militar
+Ativo
+Inativo
+Pensionista
+Receita de Contribuições Patronais 12.182.465,09 13.656.220,02 15.094.188,60
+Civil
+Ativo 12.182.465,09 13.656.220,02 15.094.188,60
+Inativo
+Pensionista
+Militar
+Ativo
+Inativo
+Pensionista
+Receita Patrimonial 8.997.555,23 17.762.567,40 5.425.531,83
+Receitas Imobiliárias 12.862,80 13.753,25 26.325,25
+Receitas de Valores Mobiliários 8.984.692,43 17.748.814,15 5.399.206,58
+Outras Receitas Patrimoniais
+Receita de Serviços
+Outras Receitas Correntes 357.211,14 389.339,35 359.696,47
+Compensação Previdenciária do RGPS para o RPPS 300.671,67 348.266,89 334.580,19
+Aportes Periódicos para Amortização de Déficit Atuarial do RPPS (II)1
+Demais Receitas Correntes 56.539,47 41.072,46 25.116,28
+RECEITAS DE CAPITAL (III)
+Alienação de Bens, Direitos e Ativos
+Amortização de Empréstimos
+Outras Receitas de Capital
+TOTAL DAS RECEITAS PREVIDENCIÁRIAS RPPS - (IV) = (I + III - II) 28.615.739,49 39.326.246,81 29.136.566,30
+DESPESAS PREVIDENCIÁRIAS - RPPS 2018 2019 2020
+Benefícios - Civil 8.003.539,30 8 .477.675,48 7 .571.713,06
+Aposentadorias 4.869.986,99 5 .817.699,93 6 .843.227,99
+Pensões 537.374,64 541.736,81 7 28.485,07
+Outros Benefícios Previdenciários 2.596.177,67 2 .118.238,74 -
+Benefícios - Militar
+Reformas
+Pensões
+Outros Benefícios Previdenciários
+Outras Despesas Previdenciárias 2 4.996,58 49.968,05 1 04.681,79
+Compensação Previdenciária do RPPS para o RGPS 2 4.996,58 49.968,05 1 04.681,79
+Demais Despesas Previdenciárias
+TOTAL DAS DESPESAS PREVIDENCIÁRIAS RPPS (V) 8.028.536 8.527.643,53 7 .676.394,85
+RESULTADO PREVIDENCIÁRIO (VI) = (IV – V)2 20.587.204 30.798.603,28 21.460.171,45
+RECURSOS RPPS ARRECADADOS EM EXERCÍCIOS ANTERIORES 2018 2019 2020
+VALOR
+RESERVA ORÇAMENTÁRIA DO RPPS 2018 2019 2020
+VALOR 13.986.380,21 13.255.731,31 15.944.675,14
+APORTES DE RECURSOS PARA O PLANO PREVIDENCIÁRIO DO
+2018 2019 2020
+RPPS
+Plano de Amortização - Contribuição Patronal Suplementar 1.067.507,87 1.694.918,53 2.438.594,62
+Plano de Amortização - Aporte Periódico de Valores Predefinidos
+Outros Aportes para o RPPS
+Recursos para Cobertura de Déficit Financeiro
+BENS E DIREITOS DO RPPS 2018 2019 2020
+Caixa e Equivalentes de Caixa 93.730,33 129.473,21 113.152,07
+Investimentos e Aplicações 134.458.997,92 167.842.795,84 189.940.297,49
+Outro Bens e Direitos 3.107.484,47 3.261.134,39 3.727.914,11
+1
+
+37
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DE
+PREVIDÊNCIA DOS SERVIDORES
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+DEMONSTRATIVO VI 2022 AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO RPPS
+AMF - Demonstrativo 6 (LRF, art. 4º, § 2º, inciso IV, alínea "a") R$ 1,00
+RECEITAS E DESPESAS PREVIDENCIÁRIAS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES
+PLPALNAON POR FEIVNIADNECNECIIRÁORIO
+RECEITAS PREVIDENCIÁRIAS - RPPS 2018 2019 2020
+RECEITAS CORRENTES (VII)
+Receita de Contribuições dos Segurados
+Civil
+Ativo
+Inativo
+Pensionista
+Militar
+Ativo
+Inativo
+Pensionista
+Receita de Contribuições Patronais
+Civil
+Ativo
+Inativo
+Pensionista
+Militar
+Ativo
+Inativo
+Pensionista
+Receita Patrimonial
+Receitas Imobiliárias
+Receitas de Valores Mobiliários
+Outras Receitas Patrimoniais
+Receita de Serviços
+Outras Receitas Correntes
+Compensação Previdenciária do RGPS para o RPPS
+Demais Receitas Correntes
+RECEITAS DE CAPITAL (VIII)
+Alienação de Bens, Direitos e Ativos
+Amortização de Empréstimos
+Outras Receitas de Capital
+TOTAL DAS RECEITAS PREVIDENCIÁRIAS RPPS - (IX) = (VII + VIII)
+DESPESAS PREVIDENCIÁRIAS - RPPS 2018 2019 2020
+Benefícios - Civil
+Aposentadorias
+Pensões
+Outros Benefícios Previdenciários
+Benefícios - Militar
+Reformas
+Pensões
+Outros Benefícios Previdenciários
+Outras Despesas Previdenciárias
+Compensação Previdenciária do RPPS para o RGPS
+Demais Despesas Previdenciárias
+TOTAL DAS DESPESAS PREVIDENCIÁRIAS RPPS (X)
+RESULTADO PREVIDENCIÁRIO (XI) = (IX – X)2
+APORTES DE RECURSOS PARA O PLANO FINANCEIRO DO RRPS 2018 2019 2020
+Recursos para Cobertura de Insuficiências Financeiras
+Recursos para Formação de Reserva
+RECEITAS DA ADMINISTRAÇÃO - RPPS 2018 2019 2020
+RECEITAS CORRENTES 2.849.682,13 3.189.501,20 2.055.651,59
+TOTAL DAS RECEITAS DA ADMINISTRAÇÃO RPPS - (XII)
+DESPESAS DA ADMINISTRAÇÃO - RPPS 2018 2019 2020
+DESPESAS CORRENTES (XIII) 1.561.618,89 1 .759.675,09 1 .507.008,78
+DESPESAS DE CAPITAL (XIV) - 40.189,00 6.059,00
+TOTAL DAS DESPESAS DA ADMINISTRAÇÃO RPPS (XV) = (XIII + XIV) 1.561.618,89 1 .799.864,09 1 .513.067,78
+RESULTADO DA ADMINISTRAÇÃO RPPS (XVI) = (XII – XV)
+2
+
+38
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DE
+PREVIDÊNCIA DOS SERVIDORES
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE  METAS FISCAIS
+| DEMONSTRATIVO VI     2022 | AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO RPPS |     |     |     |     |
+| ------------------------- | --------------------------------------------------- | --- | --- | --- | --- |
+R$ 1,00
+AMF - Demonstrativo 6 (LRF, art. 4º, § 2º, inciso IV, alínea "a")
+RECEITAS E DESPESAS PREVIDENCIÁRIAS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES
+PROJEÇÃO ATUARIAL DO REPGLAIMNOE  PPRREÓVPIRDIEON DCEIÁ PRRIOEVIDÊNCIA DOS SERVIDORES
+PLANO PREVIDENCIÁRIO
+|           |                         |                    | Despesas                                             | Resultado                           | Saldo Financeiro                   |
+| --------- | ----------------------- | ------------------ | ---------------------------------------------------- | ----------------------------------- | ---------------------------------- |
+|           |                         | Receitas           | Previdenciárias                                      | Previdenciário                      | do Exercício                       |
+| EXERCÍCIO |                         | Previdenciárias    |                                                      |                                     |                                    |
+|           |                         |  (a)               | (b)                                                  | (c) = (a-b)                         | (d) = (d Exercício Anterior) + (c) |
+|           | 2018     14.439.303,90  |                    |     5.696.982,77                       8.742.321,13  |                                     | 1 23.130.774,62                    |
+|           | 2019                    |    16.576.720,35   |     6.646.612,31                       9.930.108,04  |                                     | 1 43.903.396,08                    |
+|           | 2020                    |     19.532.293,29  | 10196799,2                                           |                       9.335.494,09  | 176.625.094,70                     |
+PLANO FINANCEIRO
+|     |     |     | Despesas | Resultado | Saldo Financeiro  |
+| --- | --- | --- | -------- | --------- | ----------------- |
+Receitas
+| EXERCÍCIO |     |     | Previdenciárias | Previdenciário | do Exercício |
+| --------- | --- | --- | --------------- | -------------- | ------------ |
+Previdenciárias
+|     |     |  (a) | (b) | (c) = (a-b) | (d) = (d Exercício Anterior) + (c) |
+| --- | --- | ---- | --- | ----------- | ---------------------------------- |
+FONTE: Previlucas
+NOTA:
+1 Como a Portaria MPS 746/2011 determina que os recursos provenientes desses aportes devem permanecer aplicados, no mínimo, por 5 (cinco) anos, essa receita não deverá compor o
+total das receitas previdenciárias do período de apuração.
+2 O resultado previdenciário poderá ser apresentada por meio da diferença entre previsão da receita e a dotação da despesa e entre a receita realizada e a despesa liquidada (do 1º ao 5º
+bimestre) e a despesa empenhada (no 6º bimestre).
+                        ________________________________________ ___________________________                          ________________________________
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno           Welligton Willem Nogueira Souto
+Prefeito Municipal Contador                Secr. De Planejamento e Cidade
+CRC MT 007113/O-9
+3
+
+39
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LDO 2022-ANEXO DE METAS FISCAIS
+Demonstrativo Estimativa e Compensação da Renúncia de Receita
+(Art. 14, inciso I, da Lei Complementar no 101, de 04 de maio de 2000).
+º
+Seq. Tributo Modalida Programas ou Setor Legislação Exerc. 2022 Exerc. 2023 Exerc. 2024 Compensação
+de Beneficiado
+01 ISSQN Isenção Isenção a implantação de Lei Complementar Incremento repasse do
+CONSTRUÇÃO Novas Empresas (ESPAÇO 132/2014 R$ 364.615,20 R$ 400.856,72 R$ 440.942,39 ICMS
+CIVIL DO EMPREENDEDOR)
+02 ISSQN Isenção Isenção a implantação de Lei Complementar Incremento repasse do
+CONSTRUÇÃO Novas Empresas 183/2018, R$ 522.582,91 R$ 624.563,71 R$ 655.791,90 ICMS
+CIVIL (PRODEL) Regulamentada pelo
+Decreto nº 3992/2018
+03 Taxa – Alvará de Isenção Isenção a implantação de Lei Complementar Incremento arrecadação
+Construção Novas Empresas (ESPAÇO 132/2014 R$ 34.580,00 R$ 38.038,00 R$ 41.841,80 do ISSQN
+DO EMPREENDEDOR)
+04 Taxa – Alvará de Isenção Isenção a implantação de Lei Complementar Incremento arrecadação
+Funcionamento Novas Empresas (ESPAÇO 132/2014 R$ 285.289,00 R$ 313.817,90 R$ 345.199,69 do ISSQN
+DO EMPREENDEDOR)
+05 IPTU Isenção Isenção a implantação de Lei Complementar Incremento arrecadação
+Novas Empresas (ESPAÇO 132/2014 R$ 377.009,82 R$ 414.710,80 R$ 456.181,88 do ISSQN
+DO EMPREENDEDOR)
+06 Tributos em Isenção Isenção através de Lei Complementar a Recebimento de dívida
+Dívida Ativa Programa de Recuperação ser instituída no R$ 959.732,00 R$ 993.322,62 R$ ativa e movimentação
+Fiscal (REFIS) exercício respectivo 1.028.088,911 econômica da
+regularização
+TOTAL GERAL R$ 2.543.808,93 R$2.785.309,75 R$1.939.957,66 Utilização da Reserva de
+Contingência e Limitação
+da Empenho nos termos do
+Art. 9 da LRF.
+________________________________ __________________________________ _________________________________
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+Prefeito Municipal Contador Secr. de Planejamento e Cidade
+CRC MT 007113/O-9
+1 Observando tratar-se de ano eleitoral municipal, talvez não haja o programa de recuperação fiscal.
+
+40
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+Data.: 30/09/2021
+Hora.: 09:46:43
+Anexo de Metas Fiscais - 2022 Página.: 1
+DEMONSTRATIVO VIII
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+MARGEM DE EXPANSÃO DAS DESPESAS OBRIGATÓRIAS DE CARÁTER CONTINUADO - PREFEITURA
+2022
+LRF, art 4º,§2º,inciso V R$ 1,00
+EVENTOS VALOR PREVISTO
+Aumento Permanente da Receita 0,00
+(-) Transferências Constitucionais 0,00
+(-) Transferências ao FUNDEB 0,00
+Saldo Final do Aumento Permanente de Receita (I) 0,00
+Redução Permanente de Despesa (II) 0,00
+Margem Bruta (III) = (I+II) 0,00
+Saldo Utilizado da Margem Bruta (IV) 0,00
+Impacto de Novas DOCC 0,00
+Margem Líquida de Expansão de DOCC(III-IV) 0,00
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+Prefeito Municipal Contador Secr. de Planejamento e Cidade
+CRC MT 007113/O-9
+www.duralexsistemas.com.br 1
+
+41
+ESTADO DE MATO GROSSO -PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+METODOLOGIA E MEMÓRIA DE CÁLCULO DAS METAS ANUAIS
+II.a – DESPESAS
+EXERCÍCIO DE 2022
+| Art. 4º, § 2º, inciso II da LRF |     |     |     |                            |     | R$ 1,00 |
+| ------------------------------- | --- | --- | --- | -------------------------- | --- | ------- |
+| Pessoal e Encargos Sociais      |     |     |     | Juros e Encargos da Dívida |     |         |
+Metas anuais Valor nominal - R$  Variação % Metas anuais Valor nominal - R$  Variação %
+| 2019                      | 135.386.311,18 |        |     | 2019          | 240.116,70   |         |
+| ------------------------- | -------------- | ------ | --- | ------------- | ------------ | ------- |
+| 2020                      | 149.806.966,02 | 10,65% |     | 2020          | 1.006.999,78 | 319,38% |
+| 2021*                     | 143.149.189,93 | -4,44% |     | 2021*         | 3.462.928,57 | 243,89% |
+| 2022*                     | 157.949.250,62 | 10,34% |     | 2022*         | 2.273.048,92 | -34,36% |
+| 2023*                     | 174.096.146,66 | 10,22% |     | 2023*         | 2.300.000,00 | 1,19%   |
+| 2024*                     | 195.210.084,36 | 12,13% |     | 2024*         | 2.100.000,00 | -8,70%  |
+| Outras Despesas Correntes |                |        |     | Investimentos |              |         |
+Metas anuais Valor nominal - R$  Variação % Metas anuais Valor nominal - R$  Variação %
+| 2019  | 130.583.055,17 |         |     | 2019  | 44.345.488,50  |         |
+| ----- | -------------- | ------- | --- | ----- | -------------- | ------- |
+| 2020  | 149.575.105,73 | 14,54%  |     | 2020  | 102.947.262,75 | 132,15% |
+| 2021* | 134.415.296,10 | -10,14% |     | 2021* | 77.044.199,94  | -25,16% |
+| 2022* | 202.609.405,75 | 50,73%  |     | 2022* | 71.730.138,25  | -6,90%  |
+| 2023* | 217.405.377,50 | 7,30%   |     | 2023* | 68.050.521,72  | -5,13%  |
+| 2024* | 243.476.932,46 | 11,99%  |     | 2024* | 67.780.563,36  | -0,40%  |
+Amortização da Dívida(46) Reserva de Contingência + Reserva de RPPS
+Metas anuais Valor nominal - R$  Variação % Metas anuais Valor nominal - R$  Variação %
+| 2019  |              |         |     | 2019  |               |        |
+| ----- | ------------ | ------- | --- | ----- | ------------- | ------ |
+| 2020  |              |         |     | 2020  |               |        |
+| 2021* | 1.181.258,66 |         |     | 2021* | 22.747.126,80 |        |
+| 2022* | 3.116.432,86 | 163,82% |     | 2022* | 23.388.866,71 | 2,82%  |
+| 2023* | 3.469.000,00 | 11,31%  |     | 2023* | 25.727.552,01 | 10,00% |
+| 2024* | 3.469.000,00 | 0,00%   |     | 2024* | 28.300.307,18 | 10,00% |
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+| Prefeito Municipal |     |     | Contador |     | Secr. de Planejamento e Cidade |     |
+| ------------------ | --- | --- | -------- | --- | ------------------------------ | --- |
+CRC MT 007113/O-9
+
+42
+ESTADO DE  MATO GROSSO - PREFEITURA MUNICIPAL  DE LUCAS DO RIO VERDE
+METODOLOGIA DE CALCULO DAS METAS ANUAIS
+I.a – RECEITAS          LDO-EXERCICIO DE 2022
+| Art .4° , $,INCISO II da LRF |     |     |                             |     | R$1,00 |
+| ---------------------------- | --- | --- | --------------------------- | --- | ------ |
+| Receita Tributária(11)       |     |     | Receita de Contribuicão(12) |     |        |
+Metas Anuais Valor Nominal R$ variação - % Metas Anuais Valor Nominal - R$ Variação %
+| 2019                    | 74.521.523,30  |        | 2019                    | 11.911.753,62 |        |
+| ----------------------- | -------------- | ------ | ----------------------- | ------------- | ------ |
+| 2020                    | 87.219.046,54  | 17,04% | 2020                    | 13.120.660,39 | 10,15% |
+| 2021*                   | 83.885.944,61  | -3,82% | 2021*                   | 16.013.120,09 | 22,05% |
+| 2022*                   | 108.686.553,85 | 29,56% | 2022*                   | 18.368.179,00 | 14,71% |
+| 2023*                   | 119.555.209,28 | 10,00% | 2023*                   | 20.204.996,90 | 10,00% |
+| 2024*                   | 131.510.730,14 | 10,00% | 2024*                   | 22.225.495,59 | 10,00% |
+| Receita Patrimonial(13) |                |        | Receita de Serviços(16) |               |        |
+Metas Anuais Valor  nominal - R$  Variação % Metas Anuais  Valor Nominal - R$ Variação %
+| 2019                        | 23.367.970,73 |         | 2019                          | 19.106.355,72 |        |
+| --------------------------- | ------------- | ------- | ----------------------------- | ------------- | ------ |
+| 2020                        | 5.863.029,35  | -74,91% | 2020                          | 21.290.031,92 | 11,43% |
+| 2021*                       | 10.021.105,11 | 70,92%  | 2021*                         | 20.125.874,14 | -5,47% |
+| 2022*                       | 10.481.484,34 | 4,59%   | 2022*                         | 22.478.418,59 | 11,69% |
+| 2023*                       | 11.528.608,66 | 9,99%   | 2023*                         | 24.726.260,44 | 10,00% |
+| 2024*                       | 12.681.469,53 | 10,00%  | 2024*                         | 27.198.886,49 | 10,00% |
+| Tranferências Correntes(17) |               |         | Outras receitas Correntes(19) |               |        |
+Metas Anuais Valor Nominal R$ variação - % Metas Anuais Valor Nominal R$ variação - %
+| 2019                     | 177.799.862,44 |         | 2019                  | 12.537.102,18 |         |
+| ------------------------ | -------------- | ------- | --------------------- | ------------- | ------- |
+| 2020                     | 215.459.287,84 | 21,18%  | 2020                  | 13.250.011,45 | 5,69%   |
+| 2021*                    | 181.287.471,65 | -15,86% | 2021*                 | 1.613.794,46  | -87,82% |
+| 2022*                    | 275.125.842,48 | 51,76%  | 2022*                 | 2.466.594,37  | 52,84%  |
+| 2023*                    | 295.223.927,60 | 7,31%   | 2023*                 | 2.713.243,78  | 10,00%  |
+| 2024*                    | 324.728.661,19 | 9,99%   | 2024*                 | 2.984.558,20  | 10,00%  |
+| Operações de Crédito(21) |                |         | Alienação de Bens(22) |               |         |
+Metas Anuais Valor Nominal R$ variação - % Metas Anuais Valor Nominal R$ variação - %
+| 2019  | 1.446.836,86  |          | 2019  | 5.304.993,55  |        |
+| ----- | ------------- | -------- | ----- | ------------- | ------ |
+| 2020  | 24.277.289,88 | 1577,96% | 2020  | 10.258.476,40 | 93,37% |
+| 2021* | 5.035.000,00  | -79,26%  | 2021* | 16.371.447,94 | 59,59% |
+| 2022* | 24.500,00     | -99,51%  | 2022* | 15.473.033,28 | -5,49% |
+| 2023* | 110,00        | -99,55%  | 2023* | 17.020.336,61 | 10,00% |
+| 2024* | 121,00        | 10,00%   | 2024* | 18.722.370,27 | 10,00% |
+Tranferência de Capital(24) Contribuições  Intra-Orçamentàrias(72)
+Metas Anuais Valor Nominal R$ variação - % Metas Anuais Valor Nominal R$ variação - %
+| 2019  | 15.095.742,72 |         | 2019  | 13.656.220,02 |        |
+| ----- | ------------- | ------- | ----- | ------------- | ------ |
+| 2020  | 24.017.067,89 | 59,10%  | 2020  | 15.094.188,60 | 10,53% |
+| 2021* | 33.233.342,00 | 38,37%  | 2021* | 14.412.900,00 | -4,51% |
+| 2022* | 9.790.156,29  | -70,54% | 2022* | 15.268.233,00 | 5,93%  |
+| 2023* | 4.995.058,00  | -48,98% | 2023* | 16.795.056,30 | 10,00% |
+| 2024* | 5.578.651,80  | 11,68%  | 2024* | 18.474.561,93 | 10,00% |
+Nota: A expansão da receita decorre da expansão da economia (PIB, Inflação: fonte Banco Central) e da atualização
+do número de população que provoca um aumento considerável de receitas como FPM, ICMS, algumas
+transferências da saúde(que implica na quantidade de atendimentos), transferências da educação pelo número de
+alunos. Além desses motivos, pode-se ter a atualização da planta genérica e crescimento imobiliário que influencia
+no incremento de receita de IPTU e ITBI.
+
+43
+CENÁRIO FISCAL – RECEITA
+Complementando a metodologia para apuração da previsão da receita para o exercício
+de 2022 e demais, foram considerados como um dos fatores mais importantes a força do
+crescimento do município, principalmente no tocante ao agronegócio. Desta forma, foi
+realizado um trabalho intenso, desenvolvido pelas Secretarias de Finanças e Planejamento do
+Município para determinar a perspectiva de receita do município de Lucas do Rio Verde, nos
+próximos quatro anos.
+Página 1 de 5
+
+44
+Para a elaboração deste cenário de receita, foi considerado o seguinte histórico para as
+Receitas Próprias:
+Importante destacar que a evolução de 21,20% em 2021 se deu principalmente pelo
+IPTU, ISSQN e ITBI, sendo que boa parte da arrecadação do Imposto Predial e Territorial Urbano
+foi em maio, apresentando um crescimento de 14,91% neste 1º semestre em relação à 2020 no
+mesmo período. Quanto ao Imposto Sobre Serviços de Qualquer Natureza, houve um
+crescimento de 26,84% em relação ao exercício anterior, demonstrando o aumento na
+prestação de serviços realizado por empresas e profissionais autônomos. Para o ITBI, destaca-
+se a Meta Executada em 116,42%, sendo boa parte arrecadado nos meses de maio, junho e
+julho, influenciando diretamente na evolução da receita. Vale salientar que a receita de Taxas
+de Fiscalização, neste 1º semestre cresceu 27,42% em relação ao mesmo período do exercício
+anterior, demonstrando o esforço fiscal da gestão em manter regular o comércio local. Sendo
+que para o PPA, considerando o esforço fiscal planejado para o município, assim como a
+perspectiva econômica que envolve cada receita, foi utilizado uma média de crescimento de
+14,89%.
+Página 2 de 5
+
+45
+As Transferências Correntes, que é a maior origem de receita do município, o cenário
+utilizado para projeção foi o seguinte:
+Baseado nesse histórico e nas perspectivas econômicas para os próximos anos,
+chegamos a um crescimento médio para a previsão de Transferências Correntes em torno de
+19%. Para as demais receitas, observamos o histórico dos últimos 3 anos, bem como a
+peculiaridade de cada receita, assim como a expectativa econômica para cada uma, dando
+ênfase as receitas de ICMS e FUNDEB, que vem se destacando pelo volume arrecadado nos
+últimos meses. E se considerar o aumento da produtividade e ainda o valor agregado aos
+produtos, com isso as expectativas para o próximo exercício são muito positivas, apesar do
+momento em que o pais vive em virtude da pandemia.
+O Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde/MT
+- Previlucas, a entidade encontra-se em dia com os pagamentos de aposentados e pensionistas,
+Página 3 de 5
+
+46
+sendo que para a projeção de arrecadação, foi levado em consideração o histórico de
+arrecadação, e a evolução/projeção dos gastos com pessoal dos servidores municipais
+enquadrados no Regime Próprio da Previdência Social:
+No que tange ao Serviço Autônomo de Água e Esgoto – SAAE, foi levado em
+consideração, além do histórico de arrecadação, o quantitativo de cadastros ativos que utilizam
+os serviços prestados pela Autarquia, sendo o Abastecimento de Água Tratada, Manutenção de
+redes de distribuição de Água, Coleta e tratamento de esgoto, e, Coleta e destinação final dos
+resíduos sólidos:
+Página 4 de 5
+
+47
+Concluímos que os valores apurados nesta metodologia, estão dentro das possibilidades
+de arrecadação do Município de Lucas do Rio Verde, haja vista que a projeção ficou abaixo da
+média histórica realizada. Não houve superestimação de receita afim de que possa
+comprometer o desiquilíbrio das contas públicas. Desta forma, encerra-se a projeção de
+arrecadação para o exercício de 2022 em R$ 471.837.664,00 somando todas a projeção da
+Administração Direta e Indireta.
+___________________________
+Miguel Vaz Ribeiro
+Prefeito Municipal
+________________________________
+Welligton Willem Nogueira Souto
+Secr. de Planejamento e Cidade
+___________________________
+Adercio Nogueira Neponoceno
+Contador- CRC MT 007113/O-9
+Página 5 de 5
+
+48
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|     |                               |     |     |     |     |     |     | Data.: 30/09/2021 |     |
+| --- | ----------------------------- | --- | --- | --- | --- | --- | --- | ----------------- | --- |
+|     |                               |     |     |     |     |     |     | Hora.: 09:48:54   |     |
+|     | Anexo de Metas Fiscais - 2022 |     |     |     |     |     |     | Página.:          | 1   |
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+PROJEÇÃO ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES
+2022
+| LRF, art 53,§1º,inciso II, Anexo XIII |                  |           |                  |           |     |                |     | R$1,00     |     |
+| ------------------------------------- | ---------------- | --------- | ---------------- | --------- | --- | -------------- | --- | ---------- | --- |
+|                                       |                  | RECEITAS  |                  | DESPESAS  |     | RESULTADO      |     | SALDO      |     |
+|                                       |  PREVIDENCIÁRIAS |           |  PREVIDENCIÁRIAS |           |     | PREVIDENCIÁRIO |     | FINANCEIRO |     |
+EXERCÍCIO
+|      |                | Valor |     | Valor |      |             | Valor          | DO EXERCICIO   |     |
+| ---- | -------------- | ----- | --- | ----- | ---- | ----------- | -------------- | -------------- | --- |
+|      |                | (a)   |     | (b)   |      | (c) = (a-b) |                | (d)            |     |
+| 2020 | 188.931.365,70 |       |     |       | 0,00 |             | 188.931.365,70 | 188.931.365,70 |     |
+2021 23.752.486,38 11.140.416,30 12.612.070,08 201.543.435,78
+| 2022 | 21.446.281,13 |     |     | 9.751.392,95 |     |     | 11.694.888,18 | 213.238.323,96 |     |
+| ---- | ------------- | --- | --- | ------------ | --- | --- | ------------- | -------------- | --- |
+2023 21.119.957,92 10.354.880,34 10.765.077,58 224.003.401,54
+| 2024 | 20.742.831,44 |     |     | 11.014.595,36 |     |     | 9.728.236,08 | 233.731.637,62 |     |
+| ---- | ------------- | --- | --- | ------------- | --- | --- | ------------ | -------------- | --- |
+| 2025 | 20.395.589,92 |     |     | 11.359.688,86 |     |     | 9.035.901,06 | 242.767.538,68 |     |
+| 2026 | 19.821.343,40 |     |     | 12.262.588,77 |     |     | 7.558.754,63 | 250.326.293,31 |     |
+| 2027 | 19.232.347,77 |     |     | 13.233.204,12 |     |     | 5.999.143,65 | 256.325.436,96 |     |
+| 2028 | 18.554.441,11 |     |     | 14.058.630,70 |     |     | 4.495.810,41 | 260.821.247,37 |     |
+| 2029 | 17.916.673,60 |     |     | 14.603.363,77 |     |     | 3.313.309,83 | 264.134.557,20 |     |
+| 2030 | 17.023.395,35 |     |     | 15.595.239,83 |     |     | 1.428.155,52 | 265.562.712,72 |     |
+| 2031 | 16.359.657,52 |     |     | 15.954.490,95 |     |     | 405.166,57   | 265.967.879,29 |     |
+2032 15.445.941,89 16.748.271,60 -1.302.329,71 264.665.549,58
+2033 14.507.000,64 17.293.353,64 -2.786.353,00 261.879.196,58
+2034 13.668.199,69 17.474.722,94 -3.806.523,25 258.072.673,33
+2035 12.743.798,00 17.770.074,70 -5.026.276,70 253.046.396,63
+2036 11.645.423,56 18.217.233,95 -6.571.810,39 246.474.586,24
+2037 10.875.412,46 18.058.999,11 -7.183.586,65 239.290.999,59
+2038 10.082.254,34 17.836.950,85 -7.754.696,51 231.536.303,08
+| 2039 | 9.186.866,48 |     |     | 17.727.501,65 |     |     | -8.540.635,17 | 222.995.667,91 |     |
+| ---- | ------------ | --- | --- | ------------- | --- | --- | ------------- | -------------- | --- |
+| 2040 | 8.411.493,77 |     |     | 17.377.706,80 |     |     | -8.966.213,03 | 214.029.454,88 |     |
+| 2041 | 7.524.358,64 |     |     | 17.145.807,87 |     |     | -9.621.449,23 | 204.408.005,65 |     |
+| 2042 | 6.807.283,87 |     |     | 16.694.287,48 |     |     | -9.887.003,61 | 194.521.002,04 |     |
+| 2043 | 6.211.199,64 |     |     | 16.093.709,86 |     |     | -9.882.510,22 | 184.638.491,82 |     |
+2044 5.414.545,59 15.679.020,03 -10.264.474,44 174.374.017,38
+2045 4.753.194,51 15.144.411,68 -10.391.217,17 163.982.800,21
+2046 4.216.104,78 14.485.195,19 -10.269.090,41 153.713.709,80
+2047 3.531.968,21 13.960.061,01 -10.428.092,80 143.285.617,00
+| 2048 | 3.200.774,99 |     |     | 13.180.118,55              |     |     | -9.979.343,56 | 133.306.273,44 |     |
+| ---- | ------------ | --- | --- | -------------------------- | --- | --- | ------------- | -------------- | --- |
+| 2049 | 2.762.708,54 |     |     | 12.495.153,40              |     |     | -9.732.444,86 | 123.573.828,58 |     |
+| 2050 | 2.244.832,66 |     |     | 11.887.107,73              |     |     | -9.642.275,07 | 113.931.553,51 |     |
+| 2051 | 1.903.591,84 |     |     | 11.184.167,41              |     |     | -9.280.575,57 | 104.650.977,94 |     |
+| 2052 | 1.662.103,82 |     |     | 10.451.061,29              |     |     | -8.788.957,47 | 95.862.020,47  |     |
+| 2053 | 1.470.411,91 |     |     | 9.723.343,30               |     |     | -8.252.931,39 | 87.609.089,08  |     |
+| 2054 | 1.221.590,86 |     |     | 9.061.511,10               |     |     | -7.839.920,24 | 79.769.168,84  |     |
+| 2055 | 885.702,23   |     |     | 8.369.433,26               |     |     | -7.483.731,03 | 72.285.437,81  |     |
+| 2056 | 770.643,45   |     |     | 7.720.880,76               |     |     | -6.950.237,31 | 65.335.200,50  |     |
+| 2057 | 638.183,18   |     |     | 7.116.339,65               |     |     | -6.478.156,47 | 58.857.044,03  |     |
+| 2058 | 553.873,07   |     |     | 6.525.882,42               |     |     | -5.972.009,35 | 52.885.034,68  |     |
+| 2059 | 483.431,02   |     |     | 5.967.012,86               |     |     | -5.483.581,84 | 47.401.452,84  |     |
+| 2060 | 434.216,74   |     |     | 5.434.493,11               |     |     | -5.000.276,37 | 42.401.176,47  |     |
+| 2061 | 370.432,14   |     |     | 4.941.984,10               |     |     | -4.571.551,96 | 37.829.624,51  |     |
+| 2062 | 328.753,85   |     |     | 4.475.343,45               |     |     | -4.146.589,60 | 33.683.034,91  |     |
+| 2063 | 290.595,13   |     |     | 4.040.089,06               |     |     | -3.749.493,93 | 29.933.540,98  |     |
+| 2064 | 255.784,37   |     |     | 3.635.171,93               |     |     | -3.379.387,56 | 26.554.153,42  |     |
+|      |              |     |     | www.duralexsistemas.com.br |     |     |               |                | 1   |
+
+49
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|     |     |                               |     |     |     |     |     |     |     | Data.: 30/09/2021 |     |
+| --- | --- | ----------------------------- | --- | --- | --- | --- | --- | --- | --- | ----------------- | --- |
+|     |     |                               |     |     |     |     |     |     |     | Hora.: 09:49:12   |     |
+|     |     | Anexo de Metas Fiscais - 2022 |     |     |     |     |     |     |     | Página.:          | 2   |
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE METAS FISCAIS
+PROJEÇÃO ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES
+2022
+| LRF, art 53,§1º,inciso II, Anexo XIII |     |                  |           |                  |           |     |                |     |     | R$1,00     |     |
+| ------------------------------------- | --- | ---------------- | --------- | ---------------- | --------- | --- | -------------- | --- | --- | ---------- | --- |
+|                                       |     |                  | RECEITAS  |                  | DESPESAS  |     | RESULTADO      |     |     | SALDO      |     |
+|                                       |     |  PREVIDENCIÁRIAS |           |  PREVIDENCIÁRIAS |           |     | PREVIDENCIÁRIO |     |     | FINANCEIRO |     |
+EXERCÍCIO
+|      |     |            | Valor  |     | Valor |              |             | Valor         |             | DO EXERCICIO  |     |
+| ---- | --- | ---------- | ------ | --- | ----- | ------------ | ----------- | ------------- | ----------- | ------------- | --- |
+|      |     |            | (a)    |     | (b)   |              | (c) = (a-b) |               |             | (d)           |     |
+| 2065 |     | 224.150,00 |        |     |       | 3.259.452,74 |             | -3.035.302,74 |             | 23.518.850,68 |     |
+| 2066 |     | 195.515,07 |        |     |       | 2.911.741,66 |             | -2.716.226,59 |             | 20.802.624,09 |     |
+| 2067 |     | 169.702,93 |        |     |       | 2.590.905,93 |             | -2.421.203,00 |             | 18.381.421,09 |     |
+| 2068 |     | 146.537,99 |        |     |       | 2.295.796,47 |             | -2.149.258,48 |             | 16.232.162,61 |     |
+| 2069 |     | 125.846,19 |        |     |       | 2.025.313,74 |             | -1.899.467,55 |             | 14.332.695,06 |     |
+| 2070 |     | 107.453,41 |        |     |       | 1.778.351,54 |             | -1.670.898,13 |             | 12.661.796,93 |     |
+| 2071 |     | 91.189,76  |        |     |       | 1.553.783,23 |             | -1.462.593,47 |             | 11.199.203,46 |     |
+| 2072 |     | 76.889,25  |        |     |       | 1.350.438,80 |             | -1.273.549,55 |             | 9.925.653,91  |     |
+| 2073 |     | 64.390,10  |        |     |       | 1.167.111,42 |             | -1.102.721,32 |             | 8.822.932,59  |     |
+| 2074 |     | 53.537,22  |        |     |       | 1.002.642,85 |             |               | -949.105,63 | 7.873.826,96  |     |
+| 2075 |     | 44.178,50  |        |     |       | 855.907,14   |             |               | -811.728,64 | 7.062.098,32  |     |
+| 2076 |     | 36.164,23  |        |     |       | 725.743,35   |             |               | -689.579,12 | 6.372.519,20  |     |
+| 2077 |     | 29.350,73  |        |     |       | 610.972,77   |             |               | -581.622,04 | 5.790.897,16  |     |
+| 2078 |     | 23.603,50  |        |     |       | 510.440,29   |             |               | -486.836,79 | 5.304.060,37  |     |
+| 2079 |     | 18.797,28  |        |     |       | 423.034,10   |             |               | -404.236,82 | 4.899.823,55  |     |
+| 2080 |     | 14.815,15  |        |     |       | 347.670,75   |             |               | -332.855,60 | 4.566.967,95  |     |
+| 2081 |     | 11.548,15  |        |     |       | 283.256,09   |             |               | -271.707,94 | 4.295.260,01  |     |
+| 2082 |     | 8.896,09   |        |     |       | 228.677,32   |             |               | -219.781,23 | 4.075.478,78  |     |
+| 2083 |     | 6.767,98   |        |     |       | 182.847,86   |             |               | -176.079,88 | 3.899.398,90  |     |
+| 2084 |     | 5.082,12   |        |     |       | 144.725,56   |             |               | -139.643,44 | 3.759.755,46  |     |
+| 2085 |     | 3.764,94   |        |     |       | 113.320,07   |             |               | -109.555,13 | 3.650.200,33  |     |
+| 2086 |     | 2.750,12   |        |     |       | 87.700,14    |             |               | -84.950,02  | 3.565.250,31  |     |
+| 2087 |     | 1.978,86   |        |     |       | 67.010,56    |             |               | -65.031,70  | 3.500.218,61  |     |
+| 2088 |     | 1.400,60   |        |     |       | 50.487,32    |             |               | -49.086,72  | 3.451.131,89  |     |
+| 2089 |     |            | 972,95 |     |       | 37.472,60    |             |               | -36.499,65  | 3.414.632,24  |     |
+| 2090 |     |            | 661,37 |     |       | 27.377,14    |             |               | -26.715,77  | 3.387.916,47  |     |
+| 2091 |     |            | 438,22 |     |       | 19.664,97    |             |               | -19.226,75  | 3.368.689,72  |     |
+| 2092 |     |            | 281,71 |     |       | 13.871,49    |             |               | -13.589,78  | 3.355.099,94  |     |
+| 2093 |     |            | 174,84 |     |       | 9.597,89     |             |               | -9.423,05   | 3.345.676,89  |     |
+| 2094 |     |            | 104,35 |     |       | 6.504,09     |             |               | -6.399,74   | 3.339.277,15  |     |
+| 2095 |     |            | 59,60  |     |       | 4.311,85     |             |               | -4.252,25   | 3.335.024,90  |     |
+Nota: Projeção atuarial elaborada em 31/12/2020
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+|     | Prefeito Municipal |     |     |     |     | Contador |     |     | Secr. de Planejamento e Cidade |     |     |
+| --- | ------------------ | --- | --- | --- | --- | -------- | --- | --- | ------------------------------ | --- | --- |
+CRC MT 007113/O-9
+|     |     |     |     |     | www.duralexsistemas.com.br |     |     |     |     |     | 2   |
+| --- | --- | --- | --- | --- | -------------------------- | --- | --- | --- | --- | --- | --- |
+
+50
+2022
+ANEXO 3 –
+Demonstrativo de
+Riscos Fiscais e
+Providências
+
+51
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+MATO GROSSO
+|     |                                         |     |     | Data.: 30/09/2021 |          |
+| --- | --------------------------------------- | --- | --- | ----------------- | -------- |
+|     |                                         |     |     | Hora.:            | 08:10:30 |
+|     | Relatório Riscos Fiscais e Providências |     |     | Página.:          | 1        |
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE
+LEI DE DIRETRIZES ORÇAMENTÁRIAS
+ANEXO DE RISCOS FISCAIS
+DEMONSTRATIVO  DE RISCOS FISCAIS E PROVIDÊNCIAS
+2022
+| ARF (LRF, art 4º, § 3º) |                                |       |              |       | R$ 1,00 |
+| ----------------------- | ------------------------------ | ----- | ------------ | ----- | ------- |
+|                         | PASSIVOS CONTINGENTES          |       | PROVIDÊNCIAS |       |         |
+|                         | Descrição                      | Valor | Descrição    | Valor |         |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO                                                                                   0,00 0,00
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+TIPO NÃO INFORMADO
+|             |     | 0,00             |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+TIPO NÃO INFORMADO
+|             |     | 0,00             |     |     | 0,00 |
+| ----------- | --- | ---------------- | --- | --- | ---- |
+| NADA CONSTA |     | 0,00 NADA CONSTA |     |     | 0,00 |
+TIPO NÃO INFORMADO                                                                       2  . 6  6  9  . 6 03,80 2.669.603,80
+Ocorrência de epidemias, enchentes, abalos sísmicos e 2.669.603,80 Abertura de Crédito a Partir da Reserva de Contingência 2.669.603,80
+outras situações de calamidade
+SUBTOTAL SUBTOTAL
+|       |     | 2.669.603,80       |     | 2.669.603,80 |     |
+| ----- | --- | ------------------ | --- | ------------ | --- |
+| TOTAL |     | 2.669.603,80 TOTAL |     | 2.669.603,80 |     |
+Miguel Vaz Ribeiro Adercio Nogueira Neponoceno Welligton Willem Nogueira Souto
+|     | Prefeito Municipal | Contador | Secr. de Planejamento e Cidade |     |     |
+| --- | ------------------ | -------- | ------------------------------ | --- | --- |
+CRC MT 007113/O-9
+|     |     | www.duralexsistemas.com.br |     |     | 1   |
+| --- | --- | -------------------------- | --- | --- | --- |
+
+52
+2022
+ANEXO 4 –
+Relatório de
+Obras em
+Andamento
+
+53
+ESTADO DE MATO GROSSO 53
+PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE – MT
+RELATÓRIO DE OBRAS E PROJETOS EM ANDAMENTO NO EXERCÍCIO DE 2021 LDO 2022
+Previsão Legal: art.45, parágrafo ínico, L.C 101/00
+Prev. De
+SECRETARIA SITUAÇÃO Detalhamento da Obra Valor Total Valor Executado Valor a Executar % Executado
+Conclusão
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO ETE NORTE - ESTAÇÃO MODULAR R$ 7 .853.668,59 R$ 7 .788.265,59 R$ 6 5.403,00 99,17% 2/10/2021
+INFRAESTRUTURAS E OBRAS PARALISADA CONSTRUÇÃO DE RESERVATORIO METALICO NO BAIRRO PARQUE DOS BURITINS - PT 18 R$ 2.296.211,80 R$ 1.276.117,71 R$ 1.020.094,09 55,57% PARALISADA
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO CONSTRUÇÃO DO FÓRUM R$ 14.750.517,61 R$ 14.313.563,12 R$ 436.954,49 97,04% 26/7/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO FORNECIMENTO E INSTALAÇÃO DEPOSTO DE TRANSFORMAÇÃO DO BAIRRO TESSELE JUNIOR R$ 70.839,94 R$ 64.573,29 R$ 6.266,65 91,15% 1/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO CONSTRUÇÃO DO 13º BATALHÃO DA POLICIA MILITAR R$ 1.803.217,36 R$ 336.158,33 R$ 1.467.059,03 18,64% 19/10/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO EXECUÇÃO DE REDE DE ESGOTO NOS BAIRROS PARQUE DAS EMAS E BANDEIRANTES R$ 476.850,00 R$ 476.850,00 R$ - 100,00% 8/9/2021
+AÇÃO SOCIAL EM EXECUÇÃO CONSTRUÇÃO DO LAR DA TERCEIRA IDADE, LOCALIZADO NO BAIRRO VENEZA R$ 334.765,33 R$ 288.836,56 R$ 45.928,77 86,28% 13/7/2021
+EDUCAÇÃO EM EXECUÇÃO CRECHE TIPO 1 FNDE - BAIRRO JAIME SEITTI FUJJI R$ 2.627.003,67 R$ 64.213,37 R$ 2.562.790,30 2,44% 20/12/2021
+SEGURANÇA E TRÂNSITO PARALISADA CONSTRUÇÃO DE TERMINAL DE TERMINAL URBANO -AV AMAZONAS R$ 549.442,25 R$ 179.579,00 R$ 369.863,25 32,68% 10/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO CONSTRUÇÃO NOVA DO MINISTÉRIO PÚBLICO R$ 3.858.000,00 R$ 2.199.792,49 R$ 1.658.207,51 57,02% 7/12/2021
+EDUCAÇÃO PARALISADA CONSTRUÇÃO DE ESCOLA MUNICIPAL CORA CORALINA R$ 10.460.711,34 R$ 10.326.665,15 R$ 134.046,19 98,72% 21/7/2021
+EDUCAÇÃO EM EXECUÇÃO CONSTRUÇÃO DE ESCOLA ESTADUAL TARSILA DO AMARAL R$ 6.949.685,53 R$ 6.866.493,68 R$ 83.191,85 98,80% 8/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO SETORIZAÇÃO DE ABASTECIMENTO DE ÁGUA - PT 25 R$ 2.235.200,00 R$ 746.014,61 R$ 1.489.185,39 33,38% 27/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO SETORIZAÇÃO DE ABASTECIMENTO DE ÁGUA - PT 23 R$ 2.155.776,00 R$ 1.336.363,38 R$ 819.412,62 61,99% 27/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO MANUTENÇÃO DE DIVERSAS VIAS - BAIRRO FUJII E VIDA NOVA R$ 78.532,06 R$ - R$ 78.532,06 0,00% 18/8/2021
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO ESTUDO HIDROLÓGICO R$ 27.900,00 R$ - R$ 27.900,00 0,00% 19/10/2021
+INFRAESTRUTURAS E OBRAS PARALISADA PAVIMENTAÇÃO DA AVENIDA BRASIL R$ 2.836.597,17 R$ 2.582.930,83 R$ 253.666,34 91,06% PARALISADA
+INFRAESTRUTURAS E OBRAS EM EXECUÇÃO PROLONGAMENTO DA AVENIDA BRASIL R$ 4.355.818,90 R$ 960.233,34 R$ 3.395.585,56 22,04% 23/11/2021
+OBRA DIRETA 003/2020 INFRAESTRUTURAS E OBRAS NÃO INICIADA CERCAMENTO COM MURETA DO AEROPORTO R$ 216.379,29 R$ - R$ 216.379,29 0,00% NÃO INICIADA
+REDE COLETORA DE ESGOTAMENTO SANITÁRIO NOS BAIRROS PARQUE DAS EMAS, DALMASO, INDUSTRIAL E
+OBRA DIRETA 005/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO R$ 12.389.293,01 R$ 7.275.572,30 R$ 5.113.720,71 58,72% 11/7/2021
+BANDEIRANTES
+OBRA DIRETA 006/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO RECAPEAMENTO ASFÁLTICO COM USO DE CBUQ 3 CM R$ 4.094.526,72 R$ 2.789.108,20 R$ 1.305.418,52 68,12% 14/4/2021
+OBRA DIRETA 007/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO RECAPEAMENTO ASFÁLTICO NAS ROTATÓRIAS R$ 1.241.137,28 R$ 301.242,98 R$ 939.894,30 24,27% 6/3/2021
+OBRA DIRETA 008/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO DRENAGEM, ASFÁLTO, MEIO FIO, CALCADA BAIRRO BOM JESUS R$ 1.884.499,33 R$ 169.373,74 R$ 1.715.125,59 8,99% 21/5/2021
+OBRA DIRETA 012/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO EXECUÇÃO DE DRENAGEM E TERRAPLANAGEM RUA LB 6 R$ 133.358,66 R$ 29.958,69 R$ 103.399,97 22,46% 9/11/2021
+OBRA DIRETA 017/2020 INFRAESTRUTURAS E OBRAS NÃO INICIADA APLICAÇÃO DE CBUQ NAS CICLOVIAS AVENIDA DAS ACACIAS R$ 358.416,02 R$ - R$ 358.416,02 0,00% NÃO INICIADA
+OBRA DIRETA 019/2020 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO RECAPEAMENTO ASFALTICO TRAVESSAS MENINO DEUS R$ 2.190.444,08 R$ - R$ 2.190.444,08 0,00% 24/3/2021
+OBRA DIRETA 01/21 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO ROTATÓRIA DA AVENIDA DAS NAÇÕES COM AV DA MATA R$ 198.224,88 R$ - R$ 198.224,88 0,00% 4/9/2021
+OBRA DIRETA 02/21 INFRAESTRUTURAS E OBRAS EM EXECUÇÃO REFORMA DA PONTE DO MOROCÓ R$ 363.894,30 R$ - R$ 363.894,30 0,00% 30/7/2021
+OBRA DIRETA 03/21 INFRAESTRUTURAS E OBRAS NÃO INICIADA RECONSTRUÇÃO DE DIVERSAS VIAS DO BAIRRO MENINO DEUS R$ 1.262.002,44 R$ - R$ 1 .262.002,44 0,00% NÃO INICIADA
+TOTAL GERAL R$ 88.052.913,56 R$ 60.371.906,36 R$ 27.681.007,20
+Fonte: Setor Engenharia/Geo Obras
+MIGUEL VAZ RIBEIRO 23 de JULHO de 2021 WELLIGTON WILLEM NOGUEIRA SOUTO
+PREFEITO MUNICIPAL Lucas do Rio Verde-MT SECRETÁRIO MUNICIPAL DE PLANEJAMENTO E CIDADE

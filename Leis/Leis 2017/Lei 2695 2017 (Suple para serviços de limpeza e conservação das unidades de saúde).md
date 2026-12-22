@@ -1,0 +1,90 @@
+---
+titulo: "Lei 2695 2017 (Suple para serviços de limpeza e conservação das unidades de saúde)"
+tipo: "Lei Ordinária"
+numero: "2695"
+ano: 2017
+ementa: "Altera a Lei n. 2.159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.566/2016 e alterações (LDO exercício de 2017) e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências*."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2695/l"
+arquivo_original: "Leis/Leis 2017/Lei 2695 2017 (Suple para serviços de limpeza e conservação das unidades de saúde).doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Lei 2695 2017 (Suple para serviços de limpeza e conservação das unidades de saúde)
+
+# LEI N. 2.695, DE 06 DE OUTUBRO DE 2017.
+
+*Poder Executivo*
+
+*Altera a Lei n. 2.159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.566/2016 e alterações (LDO exercício de 2017) e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências*.
+
+**O Prefeito do Município de Lucas do Rio Verde**, Estado de Mato Grosso. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
+
+**Art. 1º** Fica autorizado a incluir na Lei n. 2.159/2013e alterações, que trata do Plano Plurianual para o período de 2014/2017, o crédito suplementar nas dotações, conforme discriminação no artigo 3º, contemplado no Anexo I.
+
+**Art. 2º** Fica autorizado a incluir na Lei n. 2.566/2016 - Lei de Diretrizes Orçamentárias para o exercício de 2017, o crédito suplementar nas dotações, conforme discriminação no artigo 3º, contemplado no Anexo II.
+
+**Art. 3º** Fica autorizado a incluir na Lei n. 2.599/2016, que trata da Lei Orçamentária Anual para o exercício de 2017, conforme contemplado no Anexo III, e a abrir um crédito suplementar no valor de R$ 181.780,00 (cento e oitenta e um mil, setecentos e oitenta reais), para atender a seguinte dotação orçamentária:
+
+**08-SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.20.10.301.0803.2198.0000.3.3.90.00.00 – 0102000000
+
+Despesas Correntes – Aplicações Diretas....................................................R$ 181.780,00
+
+**Total Geral..................................................................................................R$ 181.780,00**
+
+**Art. 4º** Para atender o crédito suplementar aberto no artigo 3º serão utilizados, conforme Inciso III, parágrafo 1º, artigo 43 da Lei Federal n. 4.320/64, os recursos provenientes de anulação parcial das dotações orçamentárias abaixo:
+
+**08-SECRETARIA MUNICIPAL DE SAÚDE**
+
+08.20.10.302.0804.2148.0000.3.3.90.00.00 – 0102000000
+
+Despesas Correntes – Aplicações Diretas....................................................R$ 181.780,00
+
+**Total Geral..................................................................................................R$ 181.780,00**
+
+**Art. 5º** Esta lei entra em vigor na data de sua publicação
+
+**Art. 6º** Revogam-se as disposições em contrário.
+
+Lucas do Verde-MT, 06 de outubro de 2017.
+
+**FLORI LUIZ BINOTTI**
+
+**Prefeito Municipal**
+
+**ANEXO I**
+
+**Emenda na Lei n. 2159/2013** (Plano Plurianual Exercício 2014/2017).
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **1-Projeto**  **2-Atividade**  **3-O. Esp.** | **AÇÕES**  **DO**  **PROGRAMA** | | **OBJETIVOS**  **DO PROGRAMA/AÇÕES** | **PRODUTO** | **Unid.**  **Medida** | **QUANTIDADE E VALORES** | | | | | | | | | | | |
+| **2014** | | **2015** | | | | **2016** | | | **2017** | | |
+| **Meta Física** | **Meta Financeira** | **Meta Física** | | **Meta Financeira** | | **Meta Física** | **Meta Financeira** | | **Meta Física** | **Meta Financeira** | |
+| 2 | 198 –MANUTENÇÃO DOS PSF’s | | REALIZAR A MANUTENÇÃO DOS PSF’s | MANUTENÇÃO DOS PSF’s REALIZADA | GRUPO |  |  |  | |  | |  |  | | 1 | R$ 181.780,00 | |
+| **NATUREZA DA DESPESA** | | | | | | | | | | | | | | | | | |
+| **Código** | | **Natureza da Despesa** | | | **Fonte 01** | **R$** | | | **Fonte 02** | | **R$** | | | **Fonte 03** | | | **R$** |
+| 33.90.00.00.00 | | Despesa Corrente – Aplicações Diretas | | | 0102000000 | R$181.780,00 | | |  | |  | | |  | | |  |
+| **Total** | | | | | | **R$ 181.780,00** | | |  | |  | | |  | | |  |
+| \*FONTE: 0102000000 – Recursos do Exercício Corrente – Recurso de Impostos e Transferências de Impostos - Saúde | | | | | | | | | | | | | | | | | |
+
+**ANEXO II**
+
+**Emenda da Lei n. 2.566/2016** (Lei de Diretrizes Orçamentárias Exercício de 2017)
+
+|  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | FUNÇÃO | SUB FUNÇÃO | PROGRAMA | AÇÃO | **PROJETO** | **ATIVIDADE** | * + 1. **INDICADORES**   **FÍSICO/FINANCEIRO** | | **CRITÉRIO DE AVALIAÇÃO** |
+| * + - 1. **META**       2. **FISICA** | * + - 1. **VALOR R$** |  |
+| 1 | 10-SAÚDE | 301-ATENÇÃO BÁSICA | 0803 – ATENÇÃO BÁSICA | 2198 –MANUTENÇÃO DOS PSF’s |  | 2198 –MANUTENÇÃO DOS PSF’s | 1 | R$ 181.780,00 |  |
+
+**ANEXO III**
+
+**Emenda na Lei n. 2599/2016** (Lei Orçamentária Anual 2017).
+
+|  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **ITEM** | **FUNÇÃO** | **SUBFUNÇÃO** | **PROGRAMA** | **AÇÕES** | **PROJETO/**  **ATIVIDADE** | **OBJETIVOS** | **METAS**  **2014**  **(R$)** | **METAS**  **2015**  **(R$)** | **METAS**  **2016**  **(R$)** | **METAS**  **2017**  **(R$)** |
+| 1 | 10-SAÚDE | 301-ATENÇÃO BÁSICA | 0803 – ATENÇÃO BÁSICA | 2198 –MANUTENÇÃO DOS PSF’s | 2198 –MANUTENÇÃO DOS PSF’s | REALIZAR A MANUTENÇÃO DOS PSF’s |  |  |  | R$ 181.780,00 |

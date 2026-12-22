@@ -105,6 +105,12 @@ def do_nome(rel: Path):
             ano = m.group(2)
             if len(ano) == 2: ano = ("19" if int(ano) > 30 else "20") + ano
             return m.group(1).lstrip("0") or "0", int(ano)
+    # nome curto ("Lei 010", "Decreto 123"): número do nome e ano da pasta mais próxima
+    m = re.match(r"\s*(?:lei|dec(?:reto)?|decr|derc)[\s.\-_]*(?:n[º°o.]*\s*)?(\d{1,5})(?!\d)", rel.stem, re.I)
+    if m:
+        for parte in reversed(rel.parts[:-1]):
+            y = re.search(r"\b((?:19|20)\d{2})\b", parte)
+            if y: return m.group(1).lstrip("0") or "0", int(y.group(1))
     return None, None
 
 def processar(md: Path):
@@ -114,8 +120,11 @@ def processar(md: Path):
     meta["tipo"] = tipo_por_pasta(rel, meta)
     n_nome, a_nome = do_nome(rel)
     t = do_texto(corpo) if not meta.get("anexo") else {}
+    ocr = meta.get("metodo_conversao") == "ocr"
+    if ocr and n_nome:                      # OCR lê mal números do cabeçalho: vale o nome do arquivo
+        t.pop("numero_texto", None)
     numero = t.get("numero_texto") or n_nome
-    ano = t.get("ano_texto") or a_nome
+    ano = (a_nome if ocr and a_nome else None) or t.get("ano_texto") or a_nome
     if t.get("numero_texto") and n_nome and t["numero_texto"] != n_nome:
         meta["numero_nome_arquivo"] = n_nome          # divergência: registra para conferência
     else:

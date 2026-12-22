@@ -28,11 +28,11 @@ LOG = Path("/home/claude/imagens_log.jsonl")
 def run(cmd, timeout=900):
     return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
 
+IGN = {".db", ".ini", ".dot", ".dotx", ".tmp", ".lnk", ".shs", ".doc#", ".rar", ".bak", ".wbk"}
 def md_para(arq: Path, rel: Path):
-    """Mesmo caminho de .md que o converter.py gera."""
+    """Mesmo caminho de .md que o converter.py / lote.py geram."""
     ext = arq.suffix.lower()
-    irmaos = [p for p in arq.parent.glob(re.sub(r"([\[\]*?])", r"[\1]", arq.stem) + ".*")
-              if p != arq and p.suffix.lower() not in {".db", ".ini", ".dot", ".dotx", ".tmp"}]
+    irmaos = [p for p in arq.parent.iterdir() if p != arq and p.stem == arq.stem and p.suffix.lower() not in IGN]
     nome = rel.stem + (f" ({ext.lstrip('.')})" if irmaos else "") + ".md"
     return REPO / rel.parent / nome
 
@@ -62,6 +62,8 @@ def pdf_visual(arq: Path, rel: Path):
         return None          # texto já extraído; imagem não acrescenta
     if not (eh_mapa or escaneado_anexo):
         return None
+    if not eh_mapa and n > 40:
+        return None          # anexo escaneado longo (ex.: PPA/LOA): fica só o texto do OCR
     return n, maior, eh_mapa
 
 def imagens_pdf(arq: Path, pasta: Path, n, maior, eh_mapa):
@@ -83,7 +85,10 @@ def imagens_pdf(arq: Path, pasta: Path, n, maior, eh_mapa):
 # ---------- Word ----------
 def midias_word(arq: Path, tmp: Path):
     alvo = arq
-    if arq.suffix.lower() != ".docx":
+    cache = Path("/home/claude/tmpconv") / arq.relative_to(SRC).parts[0] / (hashlib.md5(str(arq).encode()).hexdigest()[:16] + ".docx")
+    if arq.suffix.lower() != ".docx" and cache.exists():
+        alvo = cache
+    elif arq.suffix.lower() != ".docx":
         run(["soffice", f"-env:UserInstallation=file://{tmp}/lo", "--headless", "--convert-to", "docx",
              "--outdir", str(tmp), str(arq)], timeout=600)
         alvo = tmp / (arq.stem + ".docx")
@@ -164,41 +169,40 @@ def main():
         imgs = imagens_pdf(arq, pasta, *v)
         anexar_ao_md(md, imgs)
         log({"arquivo": str(rel), "tipo": "pdf", "imagens": len(imgs), "mapa": v[2]})
-    # 2) Word: extrai mídias, conta repetições (brasão/timbre)
-    cand = []
+    # 2) Word: 1ª passada só conta repetições (brasão/timbre); 2ª passada extrai as que valem
     contagem = collections.Counter()
+    docs = []
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         for arq, rel in itens:
             if arq.suffix.lower() not in WORD: continue
             md = md_para(arq, rel)
             if not md.exists(): continue
-            midias = midias_word(arq, tmp)
             hs = set()
-            for nome, dados in midias:
+            for nome, dados in midias_word(arq, tmp):
+                hs.add(hashlib.md5(dados).hexdigest())
+            if hs:
+                contagem.update(hs); docs.append((arq, rel, md))
+        for arq, rel, md in docs:
+            boas, vistos = [], set()
+            for nome, dados in midias_word(arq, tmp):
                 h = hashlib.md5(dados).hexdigest()
-                if h in hs: continue
-                hs.add(h)
-                cand.append((md, rel, nome, dados, h))
-            contagem.update(hs)
-        por_md = collections.defaultdict(list)
-        for md, rel, nome, dados, h in cand:
-            if contagem[h] >= 3: continue                      # timbre/brasão repetido
-            if len(dados) < 40_000 and not nome.lower().endswith((".wmf", ".emf")): continue
-            im = para_imagem(nome, dados, tmp)
-            if im is None: continue
-            if im.width * im.height < 250_000 or min(im.size) < 300: continue   # ícones, assinaturas
-            por_md[md].append((rel, im))
-        for md, lst in por_md.items():
+                if h in vistos or contagem[h] >= 3: continue
+                vistos.add(h)
+                if len(dados) < 40_000 and not nome.lower().endswith((".wmf", ".emf")): continue
+                im = para_imagem(nome, dados, tmp)
+                if im is None: continue
+                if im.width * im.height < 250_000 or min(im.size) < 300: continue
+                boas.append(im)
+            if not boas: continue
             pasta = pasta_de(md)
             if pasta.exists(): shutil.rmtree(pasta)
             imgs = []
-            for i, (rel, im) in enumerate(lst, 1):
+            for i, im in enumerate(boas, 1):
                 destino = pasta / f"imagem-{i:02d}.jpg"
-                salvar_jpeg(im, destino, LADO_MAPA, Q_MAPA)
-                imgs.append(destino)
+                salvar_jpeg(im, destino, LADO_MAPA, Q_MAPA); imgs.append(destino)
             anexar_ao_md(md, imgs)
-            log({"arquivo": str(lst[0][0]), "tipo": "word", "imagens": len(imgs)})
+            log({"arquivo": str(rel), "tipo": "word", "imagens": len(imgs)})
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,18 @@
+---
+titulo: "03Anexo_I_Rela02_CAPA-LDO_I_02"
+tipo: "Lei Ordinária"
+anexo: true
+arquivo_original: "Leis/Leis 2011/Lei 19902011-LDO2012/03Anexo_I_Rela02_CAPA-LDO_I_02.pdf"
+formato_original: "pdf"
+paginas: 1
+aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
+metodo_conversao: "ocr"
+data_conversao: "2026-12-22"
+---
+# 03Anexo_I_Rela02_CAPA-LDO_I_02
+
+LDO
+
+ANEXO I
+
+RELATÓRIO IH

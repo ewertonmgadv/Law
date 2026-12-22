@@ -1,0 +1,36 @@
+---
+titulo: "OBRAS EM ANDAMENTO 2009_Joci Piccini"
+tipo: "Lei Ordinária"
+numero: "15"
+ano: 2012
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2012/15/l"
+arquivo_original: "Leis/Leis 2009/LOA15-12-2009/OBRAS EM ANDAMENTO 2009_Joci Piccini.odt"
+formato_original: "odt"
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# OBRAS EM ANDAMENTO 2009_Joci Piccini
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE –MT** | | | |
+| **RELATORIO DE OBRAS E PROJETOS EM ANDAMENTO NO EXERCICIO DE 2009 DA PREFEITURA MUNICIPAL DE LUCAS DO RIO VERDE** | | | |
+| **ANEXO III LDO /2010** | | | |
+| **Previsão Legal: art. 45, Parágrafo Único, LC. 101/00.** | | | |
+| **OBRAS E PROJETOS EM ANDAMENTO** | **PROJETO/**  **ATIVIDADE** | **VALOR A EXECUTAR** | **VALOR EXECUTADO** |
+| CONSTRUÇAO DO TERMINAL NO AEROPORTO | 2 | 301.359,38 | 41.509,870 |
+| MEIO FIO NO LOTEAMENTO LUIZ CARLOS TESSELE JUNIOR II | 1 | 59.875,86 | 32.039,46 |
+| MEIO FIO NO INDUSTRIAL III | 1 | 8.654,88 | 34.464,22 |
+| TRATAMENTO SUPERFICIAL DUPLO NO INDUSTRIAL III (AV MARANHÃO) | 1 | 6.670,67 | 126.461,35 |
+| DRENAGEM DO LOTEAMENTO CERRADO | 1 | 49.530,02 | 78.872,28 |
+| FARMACIA CENTRAL COM ALMOXARIFADO E VIGILANCIA SANITARIA | 1 | 71.236,54 | 8.880,50 |
+| CASA NA ESCOLA SÃO CRISTOVÃO | 1 | 21.900,70 | 0,00 |
+| FABRICAÇÃO DE TUBOS DE CONCRETO – PARQUE DAS EMAS | 1 | 52.045,20 | 44.974,90 |
+| TRAVESSIA URBANA BR163 | 1 | 2.806.155,58 | 3.357.042,73 |
+| **TOTAL** |  | **3.377.428,83** | **3.724.245,31** |
+
+**Joci Piccini Adercio Nogueira Neponoceno**
+
+**Prefeito Municipal Em Exercício Contabilista**
+
+**CRC 0007113/O-9**
