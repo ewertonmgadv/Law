@@ -3,6 +3,9 @@ titulo: "Lei Com. 144 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 01.2015 (14.03) P
 tipo: "Lei Complementar"
 numero: "144"
 ano: 2015
+data: "2015-04-29"
+ementa: "Revoga o § 5º e altera o § 4º, ambos do artigo 1º da Lei Complementar n. 108/2011."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/144/l"
 arquivo_original: "Leis Complementares/Lei Com. 144 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 01.2015 (14.03) Proj. Com. 01 2015 (loteamento fechado).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

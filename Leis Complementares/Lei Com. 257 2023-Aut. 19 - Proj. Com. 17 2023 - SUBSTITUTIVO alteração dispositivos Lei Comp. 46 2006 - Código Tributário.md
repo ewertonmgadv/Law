@@ -3,6 +3,9 @@ titulo: "Lei Com. 257 2023-Aut. 19 - Proj. Com. 17 2023 - SUBSTITUTIVO alteraç�
 tipo: "Lei Complementar"
 numero: "257"
 ano: 2023
+data: "2023-10-11"
+ementa: "Altera dispositivos da Lei Complementar nº 46, de 2006, que “Dispõe Sobre o Sistema, Princípios e Normas Tributárias do Município de Lucas Do Rio Verde - MT, e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/257/l"
 arquivo_original: "Leis Complementares/Lei Com. 257 2023-Aut. 19 - Proj. Com. 17 2023 - SUBSTITUTIVO alteração dispositivos Lei Comp. 46 2006 - Código Tributário.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

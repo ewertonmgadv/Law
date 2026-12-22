@@ -3,6 +3,7 @@ titulo: "Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024"
 tipo: "Lei Complementar"
 numero: "274"
 ano: 2024
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/274/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 274 2024-ANEXO-Sistema Viário-Proj. Com. 14 2024.pdf"
 formato_original: "pdf"

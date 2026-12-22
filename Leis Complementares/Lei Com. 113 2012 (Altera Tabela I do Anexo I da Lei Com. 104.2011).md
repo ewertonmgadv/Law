@@ -3,6 +3,7 @@ titulo: "Lei Com. 113 2012 (Altera Tabela I do Anexo I da Lei Com. 104.2011)"
 tipo: "Lei Complementar"
 numero: "113"
 ano: 2012
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2012/113/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 113 2012 (Altera Tabela I do Anexo I da Lei Com. 104.2011).doc"
 formato_original: "doc"

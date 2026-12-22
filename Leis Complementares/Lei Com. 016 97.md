@@ -3,6 +3,9 @@ titulo: "Lei Com. 016 97"
 tipo: "Lei Complementar"
 numero: "16"
 ano: 1997
+data: "1997-04-03"
+ementa: "Revoga a Lei Complementar nº 008/94,"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1997/16/l"
 arquivo_original: "Leis Complementares/Lei Com. 016 97.pdf"
 formato_original: "pdf"
 paginas: 22

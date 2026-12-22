@@ -3,6 +3,9 @@ titulo: "Lei Com. 278 2024-Proj. Com. 19 2024-Altera lei 44.2006- conversão mul
 tipo: "Lei Complementar"
 numero: "278"
 ano: 2024
+data: "2024-12-18"
+ementa: "Altera a Lei Complementar nº 44, de 2006, que “*Dispõe sobre a Política de Proteção Ambiental do Município de Lucas do Rio Verde, e dá Outras Providências*”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/278/l"
 arquivo_original: "Leis Complementares/Lei Com. 278 2024-Proj. Com. 19 2024-Altera lei 44.2006- conversão multa.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 210 2020 - Altera Lei Comp. 56 2007 Parcelamento do Solo - Câ
 tipo: "Lei Complementar"
 numero: "210"
 ano: 2020
+data: "2020-10-19"
+ementa: "Dispõe sobre a alteração do Inciso VI do Art. 36 da Lei Complementar N. 56 de 11 de dezembro de 2007 que dispõe sobre o Parcelamento do Solo Urbano do Município de Lucas do Rio Verde – MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/210/l"
 arquivo_original: "Leis Complementares/Lei Com. 210 2020 - Altera Lei Comp. 56 2007 Parcelamento do Solo - Câmara.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

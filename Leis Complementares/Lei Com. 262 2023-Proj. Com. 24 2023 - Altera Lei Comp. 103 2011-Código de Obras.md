@@ -3,6 +3,9 @@ titulo: "Lei Com. 262 2023-Proj. Com. 24 2023 - Altera Lei Comp. 103 2011-Códig
 tipo: "Lei Complementar"
 numero: "262"
 ano: 2023
+data: "2023-12-12"
+ementa: "Altera e acrescenta dispositivos a Lei Complementar nº 103, de 30 de setembro de 2011, que “Dispõe sobre a reformulação do código de obras e edificações do município de Lucas Do Rio Verdee dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/262/l"
 arquivo_original: "Leis Complementares/Lei Com. 262 2023-Proj. Com. 24 2023 - Altera Lei Comp. 103 2011-Código de Obras.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

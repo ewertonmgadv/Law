@@ -1,7 +1,9 @@
 ---
 titulo: "Anexo I - Anexo I da LC 224 - Lotacionograma dos Cargos Efetivos com emenda"
 tipo: "Lei Complementar"
+numero: "304"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/304/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 304 2026 - ANEXOS - PL Com. 12 2026 - Alt. LC 224 2022 - PCCS - Alterações Saúde - Copia/Anexo I - Anexo I da LC 224 - Lotacionograma dos Cargos Efetivos com emenda.pdf"
 formato_original: "pdf"

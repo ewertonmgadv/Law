@@ -3,6 +3,9 @@ titulo: "Lei Com. 127 2013 - Altera LC n. 109.2012 do PCCS da Câmara Municipal 
 tipo: "Lei Complementar"
 numero: "127"
 ano: 2013
+data: "2013-11-19"
+ementa: "Altera os anexos I, II e IV da Lei Complementar n. 109/2012 que dispõe sobre o Plano de Cargos, Carreiras, Vagas e Vencimentos dos Servidores Públicos da Câmara Municipal de Lucas do Rio Verde – MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/127/l"
 arquivo_original: "Leis Complementares/Lei Com. 127 2013 - Altera LC n. 109.2012 do PCCS da Câmara Municipal de LRV - MT para Sessão n. 36, dia 04.11.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

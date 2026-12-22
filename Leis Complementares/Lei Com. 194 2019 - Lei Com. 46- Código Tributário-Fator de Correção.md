@@ -3,6 +3,9 @@ titulo: "Lei Com. 194 2019 - Lei Com. 46- Código Tributário-Fator de Correçã
 tipo: "Lei Complementar"
 numero: "194"
 ano: 2019
+data: "2019-10-10"
+ementa: "Altera dispositivos da Lei Complementar 046/2006, Código Tributário de Lucas do Rio Verde - MT e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/194/l"
 arquivo_original: "Leis Complementares/Lei Com. 194 2019 - Lei Com. 46- Código Tributário-Fator de Correção.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

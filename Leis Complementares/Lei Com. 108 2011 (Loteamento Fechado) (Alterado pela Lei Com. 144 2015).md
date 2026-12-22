@@ -3,6 +3,9 @@ titulo: "Lei Com. 108 2011 (Loteamento Fechado) (Alterado pela Lei Com. 144 2015
 tipo: "Lei Complementar"
 numero: "108"
 ano: 2011
+data: "2011-12-29"
+ementa: "Dispõe sobre implantação no Município de Lucas do Rio Verde de loteamento fechado para fins residenciais e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/108/l"
 arquivo_original: "Leis Complementares/Lei Com. 108 2011 (Loteamento Fechado) (Alterado pela Lei Com. 144 2015).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

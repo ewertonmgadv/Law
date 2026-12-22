@@ -3,6 +3,9 @@ titulo: "Lei Com. 285 2025-Proj. Comp 04 2025 - Altera Lei 201 2019-Condomínio 
 tipo: "Lei Complementar"
 numero: "285"
 ano: 2025
+data: "2025-06-11"
+ementa: "Altera dispositivo da Lei Complementar nº 201, de 2019 que *“Autoriza o Município de Lucas do Rio Verde a aprovar projetos de Condomínio de Lotes e regularizar Condomínios”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/285/l"
 arquivo_original: "Leis Complementares/Lei Com. 285 2025-Proj. Comp 04 2025 - Altera Lei 201 2019-Condomínio de lotes.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

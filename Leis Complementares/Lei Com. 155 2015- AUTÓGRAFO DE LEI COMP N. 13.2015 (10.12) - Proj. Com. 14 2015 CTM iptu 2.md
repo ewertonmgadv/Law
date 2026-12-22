@@ -3,6 +3,9 @@ titulo: "Lei Com. 155 2015- AUTÓGRAFO DE LEI COMP N. 13.2015 (10.12) - Proj. Co
 tipo: "Lei Complementar"
 numero: "155"
 ano: 2015
+data: "2015-12-15"
+ementa: "Acrescenta o artigo 205-A na Lei Complementar n. 46/2006 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/155/l"
 arquivo_original: "Leis Complementares/Lei Com. 155 2015- AUTÓGRAFO DE LEI COMP N. 13.2015 (10.12) - Proj. Com. 14 2015 CTM iptu 2.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 156 2015- AUTÓGRAFO DE LEI COMP N. 11.2015 (10.12) - N. 02.20
 tipo: "Lei Complementar"
 numero: "156"
 ano: 2015
+data: "2015-12-22"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, nível e referência, da Administração Pública do Poder Legislativo do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/156/l"
 arquivo_original: "Leis Complementares/Lei Com. 156 2015- AUTÓGRAFO DE LEI COMP N. 11.2015 (10.12) - N. 02.2015 (21.09) substitutivo (08.12) MESA DIRETORA -.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

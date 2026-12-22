@@ -3,6 +3,7 @@ titulo: "Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento"
 tipo: "Lei Complementar"
 numero: "275"
 ano: 2024
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/275/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 275 2024-ANEXO-Proj. 5 2024- Mapa zoneamento.pdf"
 formato_original: "pdf"

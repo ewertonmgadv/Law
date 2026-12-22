@@ -3,6 +3,9 @@ titulo: "Lei Com. 195 2019 - Autógrafo de  Lei Complementar N. 06.2019 - Proj. 
 tipo: "Lei Complementar"
 numero: "195"
 ano: 2019
+data: "2019-10-15"
+ementa: "Acrescenta o Art. 65-A, § 1º, § 2º e § 3º na Lei nº 103, de 30 de setembro de 2011 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/195/l"
 arquivo_original: "Leis Complementares/Lei Com. 195 2019 - Autógrafo de  Lei Complementar N. 06.2019 - Proj. Comp. 03 2019 altera código de obras.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

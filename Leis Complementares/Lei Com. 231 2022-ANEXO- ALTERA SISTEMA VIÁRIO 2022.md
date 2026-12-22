@@ -3,6 +3,7 @@ titulo: "Lei Com. 231 2022-ANEXO- ALTERA SISTEMA VIÁRIO 2022"
 tipo: "Lei Complementar"
 numero: "231"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/231/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 231 2022-ANEXO- ALTERA SISTEMA VIÁRIO 2022.pdf"
 formato_original: "pdf"

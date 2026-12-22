@@ -3,6 +3,9 @@ titulo: "Lei Com. 181 2018-Proj 01 leg- altera dispositivos Código de Posturas-
 tipo: "Lei Complementar"
 numero: "181"
 ano: 2018
+data: "2018-04-18"
+ementa: "Altera dispositivos da Lei Complementar N. 60, de 22 de abril de 2008, que dispõe sobre a Reformulação do Código de Posturas do município de Lucas do Rio Verde – MT, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2018/181/l"
 arquivo_original: "Leis Complementares/Lei Com. 181 2018-Proj 01 leg- altera dispositivos Código de Posturas-Horário comércio.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

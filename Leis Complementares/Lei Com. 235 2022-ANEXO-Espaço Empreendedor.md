@@ -3,6 +3,7 @@ titulo: "Lei Com. 235 2022-ANEXO-Espaço Empreendedor"
 tipo: "Lei Complementar"
 numero: "235"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/235/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 235 2022-ANEXO-Espaço Empreendedor.doc"
 formato_original: "doc"

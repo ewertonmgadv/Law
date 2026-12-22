@@ -3,6 +3,8 @@ titulo: "Lei Com. 283 2025-Proj. Comp 03 2025 - Altera Código Tributário-Lei 4
 tipo: "Lei Complementar"
 numero: "283"
 ano: 2025
+data: "2025-04-29"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/283/l"
 arquivo_original: "Leis Complementares/Lei Com. 283 2025-Proj. Comp 03 2025 - Altera Código Tributário-Lei 46 2006.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

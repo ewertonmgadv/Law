@@ -1,7 +1,9 @@
 ---
 titulo: "TERMO_CONCORDÂNCIA_OUC_CTO_DALMASO_RV03"
 tipo: "Lei Complementar"
+numero: "244"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/244/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 244 2023-Anexos/TERMO_CONCORDÂNCIA_OUC_CTO_DALMASO_RV03.doc"
 formato_original: "doc"

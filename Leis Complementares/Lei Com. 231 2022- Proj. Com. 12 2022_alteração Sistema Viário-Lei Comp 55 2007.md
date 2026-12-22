@@ -3,6 +3,9 @@ titulo: "Lei Com. 231 2022- Proj. Com. 12 2022_alteração Sistema Viário-Lei C
 tipo: "Lei Complementar"
 numero: "231"
 ano: 2022
+data: "2022-08-24"
+ementa: "Altera o Anexo I da Lei Complementar nº 55/2007, que dispõe sobre o Sistema Viário Básico do município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/231/l"
 arquivo_original: "Leis Complementares/Lei Com. 231 2022- Proj. Com. 12 2022_alteração Sistema Viário-Lei Comp 55 2007.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

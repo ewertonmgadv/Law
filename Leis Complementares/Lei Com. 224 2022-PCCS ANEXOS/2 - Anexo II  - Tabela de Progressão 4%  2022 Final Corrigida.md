@@ -1,7 +1,9 @@
 ---
 titulo: "2 - Anexo II  - Tabela de Progressão 4%  2022 Final Corrigida"
 tipo: "Lei Complementar"
+numero: "224"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/224/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 224 2022-PCCS ANEXOS/2 - Anexo II  - Tabela de Progressão 4%  2022 Final Corrigida.xls"
 formato_original: "xls"

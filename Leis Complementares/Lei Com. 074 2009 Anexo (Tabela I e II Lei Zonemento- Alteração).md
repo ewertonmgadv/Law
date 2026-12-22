@@ -3,6 +3,7 @@ titulo: "Lei Com. 074 2009 Anexo (Tabela I e II Lei Zonemento- Alteração)"
 tipo: "Lei Complementar"
 numero: "74"
 ano: 2009
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2009/74/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 074 2009 Anexo (Tabela I e II Lei Zonemento- Alteração).xls"
 formato_original: "xls"

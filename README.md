@@ -10,8 +10,9 @@ Acervo de atos normativos do Município de Lucas do Rio Verde convertidos para M
 Leis Complementares/   (mesma estrutura de pastas do acervo original)
 Leis/                  (em preparação)
 Decretos/              (em preparação)
-INDICE.md              índice navegável por tipo, número e ano
-indice.json            o mesmo índice em formato de dados
+INDICE.md              resumo, com links para os índices por tipo
+indices/               índice descritivo por tipo (número, data, ementa, link do portal, arquivo)
+indice.json            todos os metadados em formato de dados
 ```
 
 Cada arquivo `.md` começa com um cabeçalho de metadados:
@@ -22,6 +23,9 @@ titulo: "Lei Com. 028 2002 (Código de Obras)"
 tipo: "Lei Complementar"
 numero: "28"
 ano: 2002
+data: "2002-07-04"
+ementa: "Dispõe sobre o Código de Obras do Município de Lucas do Rio Verde ..."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2002/28/l"
 arquivo_original: "Leis Complementares/Lei Com. 028 2002 (Código de Obras).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"   # ou "ocr"
@@ -35,6 +39,16 @@ Campos opcionais:
 - `situacao_indicada`: o nome do arquivo ou da pasta indica que o ato foi revogado ou não está vigente.
 - `aviso`: aparece quando o texto foi obtido por OCR de um documento escaneado e pode conter erros de leitura.
 - `paginas`: número de páginas do PDF original.
+
+## Link do portal oficial
+
+Toda resposta baseada em lei municipal deve trazer o link do ato no portal leis.org, que está no campo `link`. O formato é:
+
+- Lei Ordinária: `https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/<ano>/<número>/l`
+- Lei Complementar: `https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/<ano>/<número>/l`
+- Decreto: `https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/<ano>/<número>/d`
+
+O número vai sem zeros à esquerda. Os anexos levam o link do ato a que pertencem. Quando o número lido no texto diverge do nome do arquivo, o campo `numero_nome_arquivo` registra a divergência.
 
 ## Orientações para uso com IA
 

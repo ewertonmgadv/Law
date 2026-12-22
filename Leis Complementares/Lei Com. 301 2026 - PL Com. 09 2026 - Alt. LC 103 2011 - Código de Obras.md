@@ -3,6 +3,9 @@ titulo: "Lei Com. 301 2026 - PL Com. 09 2026 - Alt. LC 103 2011 - Código de Obr
 tipo: "Lei Complementar"
 numero: "301"
 ano: 2026
+data: "2026-10-09"
+ementa: "Altera a Lei Complementar nº 103, de 30 de setembro de 2011, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/301/l"
 arquivo_original: "Leis Complementares/Lei Com. 301 2026 - PL Com. 09 2026 - Alt. LC 103 2011 - Código de Obras.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

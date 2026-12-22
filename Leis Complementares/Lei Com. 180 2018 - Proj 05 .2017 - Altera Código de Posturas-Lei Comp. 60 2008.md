@@ -3,6 +3,9 @@ titulo: "Lei Com. 180 2018 - Proj 05 .2017 - Altera Código de Posturas-Lei Comp
 tipo: "Lei Complementar"
 numero: "180"
 ano: 2018
+data: "2018-04-11"
+ementa: "Altera dispositivos da Lei Complementar 60/2008 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2018/180/l"
 arquivo_original: "Leis Complementares/Lei Com. 180 2018 - Proj 05 .2017 - Altera Código de Posturas-Lei Comp. 60 2008.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

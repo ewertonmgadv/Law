@@ -1,6 +1,9 @@
 ---
 titulo: "Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO"
 tipo: "Lei Complementar"
+numero: "197"
+ano: 2019
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/197/l"
 arquivo_original: "Leis Complementares/Lei Com. 197 2019_MAPA-APÓS ALTERAÇÃO.pdf"
 formato_original: "pdf"
 paginas: 1

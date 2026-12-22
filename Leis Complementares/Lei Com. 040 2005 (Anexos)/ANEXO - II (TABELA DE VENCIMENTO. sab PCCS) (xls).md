@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO - II (TABELA DE VENCIMENTO. sab PCCS)"
 tipo: "Lei Complementar"
+numero: "40"
 ano: 2005
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/40/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 040 2005 (Anexos)/ANEXO - II (TABELA DE VENCIMENTO. sab PCCS).xls"
 formato_original: "xls"

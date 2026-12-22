@@ -3,6 +3,7 @@ titulo: "Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024- Mapa A"
 tipo: "Lei Complementar"
 numero: "271"
 ano: 2024
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/271/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 271 2024-ANEXO I -Proj. Com 09 2024- Mapa A.docx"
 formato_original: "docx"

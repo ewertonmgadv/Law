@@ -3,6 +3,9 @@ titulo: "Lei Com. 105 2011 (Altera L. C. N.60.2008 Horário Func. Farmácias e D
 tipo: "Lei Complementar"
 numero: "105"
 ano: 2011
+data: "2011-12-01"
+ementa: "Altera dispositivos da Lei Complementar N. 60/2008 que Dispõe sobre a Reformulação do Código de Posturas do Município de Lucas do Rio Verde-MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/105/l"
 arquivo_original: "Leis Complementares/Lei Com. 105 2011 (Altera L. C. N.60.2008 Horário Func. Farmácias e Drogarias, 24h).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

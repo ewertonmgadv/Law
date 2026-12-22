@@ -3,6 +3,9 @@ titulo: "Lei Com. 299 2026 - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urb
 tipo: "Lei Complementar"
 numero: "299"
 ano: 2026
+data: "2026-10-09"
+ementa: "Dispõe sobre o Perímetro e Expansão Urbana do Município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/299/l"
 arquivo_original: "Leis Complementares/Lei Com. 299 2026 - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

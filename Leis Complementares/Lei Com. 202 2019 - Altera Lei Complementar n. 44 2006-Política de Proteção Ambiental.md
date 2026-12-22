@@ -3,6 +3,9 @@ titulo: "Lei Com. 202 2019 - Altera Lei Complementar n. 44 2006-Política de Pro
 tipo: "Lei Complementar"
 numero: "202"
 ano: 2019
+data: "2019-12-20"
+ementa: "Altera dispositivos da Lei Complementar nº 44/2006 que dispõe sobre a Política de Proteção Ambiental do Município de Lucas do Rio Verde e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/202/l"
 arquivo_original: "Leis Complementares/Lei Com. 202 2019 - Altera Lei Complementar n. 44 2006-Política de Proteção Ambiental.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

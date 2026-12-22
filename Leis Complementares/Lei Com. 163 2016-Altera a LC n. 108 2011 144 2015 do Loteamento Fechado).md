@@ -3,6 +3,9 @@ titulo: "Lei Com. 163 2016-Altera a LC n. 108 2011 144 2015 do Loteamento Fechad
 tipo: "Lei Complementar"
 numero: "163"
 ano: 2016
+data: "2016-10-03"
+ementa: "Acrescenta o inciso I ao § 3º e altera o § 6º, do artigo 1º da Lei Complementar n. 108/2011."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/163/l"
 arquivo_original: "Leis Complementares/Lei Com. 163 2016-Altera a LC n. 108 2011 144 2015 do Loteamento Fechado).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

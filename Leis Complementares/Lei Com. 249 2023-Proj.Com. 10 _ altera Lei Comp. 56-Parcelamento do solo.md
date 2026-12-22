@@ -3,6 +3,9 @@ titulo: "Lei Com. 249 2023-Proj.Com. 10 _ altera Lei Comp. 56-Parcelamento do so
 tipo: "Lei Complementar"
 numero: "249"
 ano: 2023
+data: "2023-06-19"
+ementa: "Altera e acrescenta dispositivos a Lei Complementar nº 56, de 11 de dezembro de 2007, que dispõe sobre o Parcelamento do Solo Urbano de Lucas do Rio Verde,e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/249/l"
 arquivo_original: "Leis Complementares/Lei Com. 249 2023-Proj.Com. 10 _ altera Lei Comp. 56-Parcelamento do solo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 216 2021 - Proj. Com. 06 2021_alteração da Lei Comp. 183 201
 tipo: "Lei Complementar"
 numero: "216"
 ano: 2021
+data: "2021-07-02"
+ementa: "Altera dispositivo da Lei Complementar nº 183, de 25 de junho de 2018, que institucionaliza o Programa de Desenvolvimento Econômico de Lucas do Rio Verde-PRODEL, com a finalidade de atração de empreendimentos pela concessão de benefício fiscal e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2021/216/l"
 arquivo_original: "Leis Complementares/Lei Com. 216 2021 - Proj. Com. 06 2021_alteração da Lei Comp. 183 2018.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

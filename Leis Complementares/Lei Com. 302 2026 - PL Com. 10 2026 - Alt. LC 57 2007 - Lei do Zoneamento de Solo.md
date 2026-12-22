@@ -3,6 +3,9 @@ titulo: "Lei Com. 302 2026 - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamen
 tipo: "Lei Complementar"
 numero: "302"
 ano: 2026
+data: "2026-10-09"
+ementa: "Altera a Lei Complementar nº 57, de 11 de dezembro de 2007, que “Dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano no Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/302/l"
 arquivo_original: "Leis Complementares/Lei Com. 302 2026 - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

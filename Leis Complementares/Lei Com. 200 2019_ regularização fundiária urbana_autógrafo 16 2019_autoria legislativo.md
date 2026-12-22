@@ -1,6 +1,11 @@
 ---
 titulo: "Lei Com. 200 2019_ regularização fundiária urbana_autógrafo 16 2019_autoria legislativo"
 tipo: "Lei Complementar"
+numero: "200"
+ano: 2019
+data: "2019-12-19"
+ementa: "Autoriza o Município de Lucas do Rio Verde a realizar regularização fundiária urbana no município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/200/l"
 arquivo_original: "Leis Complementares/Lei Com. 200 2019_ regularização fundiária urbana_autógrafo 16 2019_autoria legislativo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,7 @@ titulo: "Lei Comp 232 Proj. Comp. 10 2022-ANEXO II"
 tipo: "Lei Complementar"
 numero: "10"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/10/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 232 2022Perímetro Urbano Lei 54 2007-ANEXOS/Lei Comp 232 Proj. Comp. 10 2022-ANEXO II.pdf"
 formato_original: "pdf"

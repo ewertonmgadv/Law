@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO VII (descrição de cargos PCCS  efetivos completa)"
 tipo: "Lei Complementar"
+numero: "40"
 ano: 2005
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/40/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 040 2005 (Anexos)/ANEXO VII (descrição de cargos PCCS  efetivos completa).doc"
 formato_original: "doc"

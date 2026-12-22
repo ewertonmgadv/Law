@@ -1,7 +1,9 @@
 ---
 titulo: "Anexo V - Anexo VI da LC 224 - Adicional de Responsabilidade  com emenda"
 tipo: "Lei Complementar"
+numero: "304"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/304/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 304 2026 - ANEXOS - PL Com. 12 2026 - Alt. LC 224 2022 - PCCS - Alterações Saúde/Anexo V - Anexo VI da LC 224 - Adicional de Responsabilidade  com emenda.xlsx"
 formato_original: "xlsx"

@@ -3,6 +3,7 @@ titulo: "Lei Com. 059 2007 anexo I (Tabela III CNAE)"
 tipo: "Lei Complementar"
 numero: "59"
 ano: 2007
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2007/59/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 059 2007 anexo I (Tabela III CNAE).doc"
 formato_original: "doc"

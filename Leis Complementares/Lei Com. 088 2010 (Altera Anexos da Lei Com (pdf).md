@@ -3,6 +3,7 @@ titulo: "Lei Com. 088 2010 (Altera Anexos da Lei Com"
 tipo: "Lei Complementar"
 numero: "88"
 ano: 2010
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2010/88/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 088 2010 (Altera Anexos da Lei Com.pdf"
 formato_original: "pdf"

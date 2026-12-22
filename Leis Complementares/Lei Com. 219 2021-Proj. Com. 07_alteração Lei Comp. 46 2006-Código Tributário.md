@@ -3,6 +3,9 @@ titulo: "Lei Com. 219 2021-Proj. Com. 07_alteração Lei Comp. 46 2006-Código T
 tipo: "Lei Complementar"
 numero: "219"
 ano: 2021
+data: "2021-12-16"
+ementa: "Altera dispositivos da Lei Complementar nº 46, de 28 de dezembro de 2006, que “Dispõe sobre o sistema, princípios e normas tributárias do Município de Lucas do Rio Verde-MT” e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2021/219/l"
 arquivo_original: "Leis Complementares/Lei Com. 219 2021-Proj. Com. 07_alteração Lei Comp. 46 2006-Código Tributário.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

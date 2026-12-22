@@ -3,6 +3,9 @@ titulo: "Lei Com. 151 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 07.2015 (16.11) -
 tipo: "Lei Complementar"
 numero: "151"
 ano: 2015
+data: "2015-11-24"
+ementa: "Altera os artigos 19 e 20 e o Anexo IV da Lei Complementar n. 40/2005, que trata do Plano de Cargos Carreira e Salários - PCCS dos Servidores Municipais e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/151/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 151 2015/Lei Com. 151 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 07.2015 (16.11) - Proj. Com. 07 2015(PCCS) 1º OUT 15 - Substitutivo.doc"
 formato_original: "doc"

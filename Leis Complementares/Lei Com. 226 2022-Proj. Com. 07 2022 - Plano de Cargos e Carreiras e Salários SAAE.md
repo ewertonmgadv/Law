@@ -3,6 +3,9 @@ titulo: "Lei Com. 226 2022-Proj. Com. 07 2022 - Plano de Cargos e Carreiras e Sa
 tipo: "Lei Complementar"
 numero: "226"
 ano: 2022
+data: "2022-05-16"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível do SAAE – Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/226/l"
 arquivo_original: "Leis Complementares/Lei Com. 226 2022-Proj. Com. 07 2022 - Plano de Cargos e Carreiras e Salários SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

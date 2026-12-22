@@ -1,7 +1,9 @@
 ---
 titulo: "III_Anexo_IV_Quadro_dos_Cargos_em_Extincao"
 tipo: "Lei Complementar"
+numero: "296"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/296/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 296 2026 - ANEXOS - Altera_dispositivo_Lei_Comp_224_2022_PCCS/III_Anexo_IV_Quadro_dos_Cargos_em_Extincao.doc"
 formato_original: "doc"

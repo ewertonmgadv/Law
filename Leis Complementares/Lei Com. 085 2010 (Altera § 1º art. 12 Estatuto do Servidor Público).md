@@ -3,6 +3,9 @@ titulo: "Lei Com. 085 2010 (Altera § 1º art. 12 Estatuto do Servidor Público)
 tipo: "Lei Complementar"
 numero: "85"
 ano: 2010
+data: "2010-05-18"
+ementa: "Altera dispositivos do artigo 12 da Lei nº 42/2006."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2010/85/l"
 arquivo_original: "Leis Complementares/Lei Com. 085 2010 (Altera § 1º art. 12 Estatuto do Servidor Público).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

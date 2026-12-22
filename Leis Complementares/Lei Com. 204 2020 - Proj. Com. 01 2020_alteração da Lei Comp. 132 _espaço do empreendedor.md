@@ -3,6 +3,9 @@ titulo: "Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _es
 tipo: "Lei Complementar"
 numero: "204"
 ano: 2020
+data: "2020-03-06"
+ementa: "Altera e acrescenta dispositivos a Lei Complementar nº 132, de 27 de março de 2014, que dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde,e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/204/l"
 arquivo_original: "Leis Complementares/Lei Com. 204 2020 - Proj. Com. 01 2020_alteração da Lei Comp. 132 _espaço do empreendedor.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

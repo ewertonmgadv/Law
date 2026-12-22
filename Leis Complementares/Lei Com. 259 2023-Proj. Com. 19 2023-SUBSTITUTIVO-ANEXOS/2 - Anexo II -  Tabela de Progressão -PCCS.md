@@ -1,7 +1,9 @@
 ---
 titulo: "2 - Anexo II -  Tabela de Progressão -PCCS"
 tipo: "Lei Complementar"
+numero: "259"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/259/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 259 2023-Proj. Com. 19 2023-SUBSTITUTIVO-ANEXOS/2 - Anexo II -  Tabela de Progressão -PCCS.xls"
 formato_original: "xls"

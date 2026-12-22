@@ -3,6 +3,8 @@ titulo: "Lei Com. 075 2009 (Alteração Lei Com 60 2008 Art. 20-22-22A)"
 tipo: "Lei Complementar"
 numero: "75"
 ano: 2009
+data: "2009-07-09"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2009/75/l"
 arquivo_original: "Leis Complementares/Lei Com. 075 2009 (Alteração Lei Com 60 2008 Art. 20-22-22A).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

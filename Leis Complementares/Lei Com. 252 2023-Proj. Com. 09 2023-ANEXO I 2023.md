@@ -3,6 +3,7 @@ titulo: "Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023"
 tipo: "Lei Complementar"
 numero: "252"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/252/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023.pdf"
 formato_original: "pdf"

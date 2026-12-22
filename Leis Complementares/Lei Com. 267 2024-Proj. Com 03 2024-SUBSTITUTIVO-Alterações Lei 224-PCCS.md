@@ -3,6 +3,9 @@ titulo: "Lei Com. 267 2024-Proj. Com 03 2024-SUBSTITUTIVO-Alterações Lei 224-P
 tipo: "Lei Complementar"
 numero: "267"
 ano: 2024
+data: "2024-04-03"
+ementa: "Altera dispositivos da Lei Complementar nº 224 de 2022 que “Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e da outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/267/l"
 arquivo_original: "Leis Complementares/Lei Com. 267 2024-Proj. Com 03 2024-SUBSTITUTIVO-Alterações Lei 224-PCCS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

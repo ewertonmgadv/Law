@@ -3,6 +3,9 @@ titulo: "Lei Com. 138 2014 (estabelece o regime de plantões no funcionamento da
 tipo: "Lei Complementar"
 numero: "138"
 ano: 2014
+data: "2014-07-01"
+ementa: "Acrescenta parágrafos ao artigo 116 da Lei Complementar n. 60/2008 que Dispõe sobre a reformulação do Código de Posturas do Município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/138/l"
 arquivo_original: "Leis Complementares/Lei Com. 138 2014 (estabelece o regime de plantões no funcionamento das funerárias em nosso Município).docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

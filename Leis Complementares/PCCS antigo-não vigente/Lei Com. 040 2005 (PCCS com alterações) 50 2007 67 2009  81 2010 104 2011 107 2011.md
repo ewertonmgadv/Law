@@ -3,6 +3,9 @@ titulo: "Lei Com. 040 2005 (PCCS com alterações) 50 2007 67 2009  81 2010 104 
 tipo: "Lei Complementar"
 numero: "40"
 ano: 2005
+data: "2005-12-14"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, nível e referência, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/40/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS antigo-não vigente/Lei Com. 040 2005 (PCCS com alterações) 50 2007 67 2009  81 2010 104 2011 107 2011.doc"
 formato_original: "doc"

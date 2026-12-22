@@ -1,7 +1,9 @@
 ---
 titulo: "III - Anexo VI- Adicional de Responsabilidade _xlsx"
 tipo: "Lei Complementar"
+numero: "293"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/293/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 293 2026-Proj. Com 01 2026-Anexos/III - Anexo VI- Adicional de Responsabilidade _xlsx.xlsx"
 formato_original: "xlsx"

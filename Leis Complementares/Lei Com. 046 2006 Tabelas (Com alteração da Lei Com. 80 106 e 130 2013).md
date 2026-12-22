@@ -3,6 +3,7 @@ titulo: "Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 201
 tipo: "Lei Complementar"
 numero: "46"
 ano: 2006
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/46/l"
 arquivo_original: "Leis Complementares/Lei Com. 046 2006 Tabelas (Com alteração da Lei Com. 80 106 e 130 2013).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

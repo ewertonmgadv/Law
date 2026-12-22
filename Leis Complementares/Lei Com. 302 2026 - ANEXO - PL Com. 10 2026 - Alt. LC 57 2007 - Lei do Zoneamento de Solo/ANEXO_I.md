@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO_I"
 tipo: "Lei Complementar"
+numero: "302"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/302/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/Lei Com. 302 2026 - ANEXO - PL Com. 10 2026 - Alt. LC 57 2007 - Lei do Zoneamento de Solo/ANEXO_I.pdf"
 formato_original: "pdf"

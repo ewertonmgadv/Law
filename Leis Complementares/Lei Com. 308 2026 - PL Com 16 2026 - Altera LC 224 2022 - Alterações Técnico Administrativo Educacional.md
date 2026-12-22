@@ -3,6 +3,9 @@ titulo: "Lei Com. 308 2026 - PL Com 16 2026 - Altera LC 224 2022 - Alterações 
 tipo: "Lei Complementar"
 numero: "308"
 ano: 2026
+data: "2026-12-08"
+ementa: "Altera a Lei Complementar nº 224, de 7 de abril de 2022, que “Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/308/l"
 arquivo_original: "Leis Complementares/Lei Com. 308 2026 - PL Com 16 2026 - Altera LC 224 2022 - Alterações Técnico Administrativo Educacional.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 004 1990 (Regime Jurídico Único - alterada pelas Leis Com. 0
 tipo: "Lei Complementar"
 numero: "4"
 ano: 1990
+data: "1990-12-03"
+ementa: "Dispõe sobre o Regime Jurídico único dos Servidores Públicos do Município, das Autarquias e das Fundações Municipais."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1990/4/l"
 arquivo_original: "Leis Complementares/Lei Com. 004 1990 (Regime Jurídico Único - alterada pelas Leis Com. 010 e 012 1995).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,7 @@ titulo: "Lei Com. 250 2023-Proj. Com. 11-Anexo I-Perímetro e Expansão Urbana 2
 tipo: "Lei Complementar"
 numero: "250"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/250/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 250 2023-Proj. Com. 11-Anexo I-Perímetro e Expansão Urbana 2023.pdf"
 formato_original: "pdf"

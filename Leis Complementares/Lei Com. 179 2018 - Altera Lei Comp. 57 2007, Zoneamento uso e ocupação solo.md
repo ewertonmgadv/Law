@@ -3,6 +3,9 @@ titulo: "Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupaç�
 tipo: "Lei Complementar"
 numero: "179"
 ano: 2018
+data: "2018-03-20"
+ementa: "Altera o Anexo I e a Tabela II do Anexo III da Lei Complementar n. 57/2007, que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo do município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2018/179/l"
 arquivo_original: "Leis Complementares/Lei Com. 179 2018 - Altera Lei Comp. 57 2007, Zoneamento uso e ocupação solo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

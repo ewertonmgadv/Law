@@ -3,6 +3,9 @@ titulo: "Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Comp
 tipo: "Lei Complementar"
 numero: "130"
 ano: 2013
+data: "2013-12-17"
+ementa: "Altera os artigos 234 e 283, acrescenta a Tabela IV-A e altera as Tabelas IV, XIII e XIV da Lei Complementar n. 46, de 28 de dezembro de 2006 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/130/l"
 arquivo_original: "Leis Complementares/Lei Com. 130 2013 (Altera Tabela IV-A e as Tabelas IV e XIV da Lei Complementar n. 46.2006) 01.11 SUBSTITUTIVO 04.12.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 152 2015- AUTÓGRAFO DE LEI COM N. 09.2015 (16.11) - Proj. Com
 tipo: "Lei Complementar"
 numero: "152"
 ano: 2015
+data: "2015-11-24"
+ementa: "Revoga os artigos 19 e 20, altera o Anexo IV da Lei Complementar n. 43/2006, que trata do Plano de Cargos Carreira e Salários - PCCS dos Servidores Municipais e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/152/l"
 arquivo_original: "Leis Complementares/Lei Com. 152 2015- AUTÓGRAFO DE LEI COM N. 09.2015 (16.11) - Proj. Com. 11 2015(PCCS) SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

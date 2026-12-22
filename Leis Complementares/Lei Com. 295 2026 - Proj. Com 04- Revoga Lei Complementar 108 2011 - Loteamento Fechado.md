@@ -3,6 +3,9 @@ titulo: "Lei Com. 295 2026 - Proj. Com 04- Revoga Lei Complementar 108 2011 - Lo
 tipo: "Lei Complementar"
 numero: "295"
 ano: 2026
+data: "2026-06-02"
+ementa: "Revoga a Lei Complementar nº 108, de 29 de dezembro de 2011, que “Dispõe sobre implantação no Município de Lucas do Rio Verde de loteamento fechado para fins residenciais e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/295/l"
 arquivo_original: "Leis Complementares/Lei Com. 295 2026 - Proj. Com 04- Revoga Lei Complementar 108 2011 - Loteamento Fechado.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

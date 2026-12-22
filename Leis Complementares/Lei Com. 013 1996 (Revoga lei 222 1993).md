@@ -3,6 +3,8 @@ titulo: "Lei Com. 013 1996 (Revoga lei 222 1993)"
 tipo: "Lei Complementar"
 numero: "13"
 ano: 1996
+ementa: "CRIA NOVA ESTRUTURA ADMINISTRA-"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1996/13/l"
 arquivo_original: "Leis Complementares/Lei Com. 013 1996 (Revoga lei 222 1993).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

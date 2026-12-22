@@ -3,6 +3,9 @@ titulo: "Lei Com. 146 2015 AUTÓGRAFO DE LEI COMPLEMENTAR N. 03.2015 (11.05) Pro
 tipo: "Lei Complementar"
 numero: "146"
 ano: 2015
+data: "2015-05-11"
+ementa: "Autoriza o Poder Executivo Municipal a instituir o Programa de Recuperação Fiscal no Município de Lucas do Rio Verde, através de Mutirões em parceria com o Tribunal de Justiça do Estado de Mato Grosso e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/146/l"
 arquivo_original: "Leis Complementares/Lei Com. 146 2015 AUTÓGRAFO DE LEI COMPLEMENTAR N. 03.2015 (11.05) Proj. Com. 04 2015 (Refis e refiscom).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

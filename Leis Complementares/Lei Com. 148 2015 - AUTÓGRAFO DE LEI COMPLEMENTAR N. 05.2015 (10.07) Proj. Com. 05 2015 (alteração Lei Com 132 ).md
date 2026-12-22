@@ -3,6 +3,9 @@ titulo: "Lei Com. 148 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 05.2015 (10.07) P
 tipo: "Lei Complementar"
 numero: "148"
 ano: 2015
+data: "2015-07-13"
+ementa: "Acrescenta o § 3º, no artigo 13 da Lei Complementar n. 132, de 27 de março de 2014e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/148/l"
 arquivo_original: "Leis Complementares/Lei Com. 148 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 05.2015 (10.07) Proj. Com. 05 2015 (alteração Lei Com 132 ).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

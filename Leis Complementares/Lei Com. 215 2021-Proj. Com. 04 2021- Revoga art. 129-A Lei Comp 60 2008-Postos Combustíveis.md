@@ -3,6 +3,9 @@ titulo: "Lei Com. 215 2021-Proj. Com. 04 2021- Revoga art. 129-A Lei Comp 60 200
 tipo: "Lei Complementar"
 numero: "215"
 ano: 2021
+data: "2021-03-30"
+ementa: "Revoga dispositivo da Lei Complementar n. 60/2008 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2021/215/l"
 arquivo_original: "Leis Complementares/Lei Com. 215 2021-Proj. Com. 04 2021- Revoga art. 129-A Lei Comp 60 2008-Postos Combustíveis.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

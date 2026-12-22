@@ -3,6 +3,9 @@ titulo: "Lei Com. 298 2026 - Proj. Com 11 2026 - Alt. LC 46 2006 - Código Tribu
 tipo: "Lei Complementar"
 numero: "298"
 ano: 2026
+data: "2026-09-11"
+ementa: "Altera dispositivos da Lei Complementar nº 46, de 28 de dezembro de 2006, que “Dispõe sobre o sistema, princípios e normas tributárias do Município de Lucas do Rio Verde - MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/298/l"
 arquivo_original: "Leis Complementares/Lei Com. 298 2026 - Proj. Com 11 2026 - Alt. LC 46 2006 - Código Tributário.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

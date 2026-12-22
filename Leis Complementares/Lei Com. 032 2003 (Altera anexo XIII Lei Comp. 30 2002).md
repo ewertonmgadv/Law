@@ -3,6 +3,7 @@ titulo: "Lei Com. 032 2003 (Altera anexo XIII Lei Comp. 30 2002)"
 tipo: "Lei Complementar"
 numero: "32"
 ano: 2003
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2003/32/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 032 2003 (Altera anexo XIII Lei Comp. 30 2002).doc"
 formato_original: "doc"

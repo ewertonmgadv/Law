@@ -1,8 +1,11 @@
 ---
 titulo: "Lei Com. 242 2023LEGIS-autógrafo Comp.  n 04.2023 -proj. comp. 02.2023 - estatuto camara (1)"
 tipo: "Lei Complementar"
-numero: "4"
+numero: "242"
 ano: 2023
+data: "2023-03-06"
+ementa: "Altera a Lei Complementar Nº 193, de 01 de outubro de 2019 que dispões sobre o Estatuto dos Servidores Públicos da Câmara Municipal de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/242/l"
 arquivo_original: "Leis Complementares/Lei Com. 242 2023LEGIS-autógrafo Comp.  n 04.2023 -proj. comp. 02.2023 - estatuto camara (1).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

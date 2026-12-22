@@ -3,6 +3,9 @@ titulo: "Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Co
 tipo: "Lei Complementar"
 numero: "153"
 ano: 2015
+data: "2015-12-02"
+ementa: "Altera o parágrafo único do art. 232, o art. 234 e as Tabelas III e IV da Lei Complementar n. 46, de 28 de dezembro de 2006 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/153/l"
 arquivo_original: "Leis Complementares/Lei Com. 153 2015- AUTÓGRAFO DE LEI COMP N. 10.2015 (02.12) - Proj. Com. 12 2015 (Altera Tabela III e  IV -revo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

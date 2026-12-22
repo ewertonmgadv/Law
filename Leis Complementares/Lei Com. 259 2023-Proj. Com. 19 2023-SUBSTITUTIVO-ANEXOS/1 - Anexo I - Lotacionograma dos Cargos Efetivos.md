@@ -1,7 +1,9 @@
 ---
 titulo: "1 - Anexo I - Lotacionograma dos Cargos Efetivos"
 tipo: "Lei Complementar"
+numero: "259"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/259/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 259 2023-Proj. Com. 19 2023-SUBSTITUTIVO-ANEXOS/1 - Anexo I - Lotacionograma dos Cargos Efetivos.xls"
 formato_original: "xls"

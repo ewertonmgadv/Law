@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO_II_OUC"
 tipo: "Lei Complementar"
+numero: "244"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/244/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_II_OUC.doc"
 formato_original: "doc"

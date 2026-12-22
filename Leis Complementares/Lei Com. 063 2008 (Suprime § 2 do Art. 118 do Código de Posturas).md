@@ -3,6 +3,8 @@ titulo: "Lei Com. 063 2008 (Suprime § 2 do Art. 118 do Código de Posturas)"
 tipo: "Lei Complementar"
 numero: "63"
 ano: 2008
+data: "2008-06-17"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2008/63/l"
 arquivo_original: "Leis Complementares/Lei Com. 063 2008 (Suprime § 2 do Art. 118 do Código de Posturas).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

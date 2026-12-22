@@ -3,6 +3,9 @@ titulo: "Lei Com. 229 2022-Proj. Com. 13 2022 - Recuperação de Crédito SAAE 2
 tipo: "Lei Complementar"
 numero: "229"
 ano: 2022
+data: "2022-08-24"
+ementa: "Institui o Programa Especial de Recuperação de Crédito do Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde – MT e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/229/l"
 arquivo_original: "Leis Complementares/Lei Com. 229 2022-Proj. Com. 13 2022 - Recuperação de Crédito SAAE 2022-REFIS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

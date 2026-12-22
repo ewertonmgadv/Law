@@ -3,6 +3,9 @@ titulo: "Lei Com. 234 2022-Proj. Com. 16-alteração Lei Comp. 222 2022- Estatut
 tipo: "Lei Complementar"
 numero: "234"
 ano: 2022
+data: "2022-12-14"
+ementa: "Inclui dispositivo à Lei Complementar nº 222/2022, que “Cria a Guarda Civil Municipal, dispõe sobre a Organização, Estatuto e Plano de Carreira e regulamenta sua atuação no Município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/234/l"
 arquivo_original: "Leis Complementares/Lei Com. 234 2022-Proj. Com. 16-alteração Lei Comp. 222 2022- Estatuto Guarda Municipal.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

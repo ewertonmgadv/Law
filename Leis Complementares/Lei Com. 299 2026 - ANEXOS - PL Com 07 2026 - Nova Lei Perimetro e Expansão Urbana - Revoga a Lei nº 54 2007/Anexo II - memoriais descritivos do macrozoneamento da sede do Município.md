@@ -1,7 +1,9 @@
 ---
 titulo: "Anexo II - memoriais descritivos do macrozoneamento da sede do Município"
 tipo: "Lei Complementar"
+numero: "299"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/299/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Lei Com. 299 2026 - ANEXOS - PL Com 07 2026 - Nova Lei Perimetro e Expansão Urbana - Revoga a Lei nº 54 2007/Anexo II - memoriais descritivos do macrozoneamento da sede do Município.pdf"
 formato_original: "pdf"

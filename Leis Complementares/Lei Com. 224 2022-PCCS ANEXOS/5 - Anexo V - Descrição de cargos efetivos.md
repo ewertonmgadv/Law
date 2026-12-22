@@ -1,7 +1,9 @@
 ---
 titulo: "5 - Anexo V - Descrição de cargos efetivos"
 tipo: "Lei Complementar"
+numero: "224"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/224/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 224 2022-PCCS ANEXOS/5 - Anexo V - Descrição de cargos efetivos.doc"
 formato_original: "doc"

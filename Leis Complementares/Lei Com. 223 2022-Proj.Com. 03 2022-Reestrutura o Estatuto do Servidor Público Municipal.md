@@ -3,6 +3,9 @@ titulo: "Lei Com. 223 2022-Proj.Com. 03 2022-Reestrutura o Estatuto do Servidor 
 tipo: "Lei Complementar"
 numero: "223"
 ano: 2022
+data: "2022-04-07"
+ementa: "Dispõe, na forma da constituição federal, sobre o estatuto dos servidores públicos do município de Lucas do Rio Verde, da sua administração direta, e indireta, e dá providências correlatas."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/223/l"
 arquivo_original: "Leis Complementares/Lei Com. 223 2022-Proj.Com. 03 2022-Reestrutura o Estatuto do Servidor Público Municipal.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

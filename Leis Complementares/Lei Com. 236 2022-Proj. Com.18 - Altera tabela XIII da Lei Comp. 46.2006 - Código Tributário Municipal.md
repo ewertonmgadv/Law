@@ -3,6 +3,9 @@ titulo: "Lei Com. 236 2022-Proj. Com.18 - Altera tabela XIII da Lei Comp. 46.200
 tipo: "Lei Complementar"
 numero: "236"
 ano: 2022
+data: "2022-12-14"
+ementa: "Altera tabela XIII da Lei Complementar nº 46/2006 – Código Tributário Municipal e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/236/l"
 arquivo_original: "Leis Complementares/Lei Com. 236 2022-Proj. Com.18 - Altera tabela XIII da Lei Comp. 46.2006 - Código Tributário Municipal.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

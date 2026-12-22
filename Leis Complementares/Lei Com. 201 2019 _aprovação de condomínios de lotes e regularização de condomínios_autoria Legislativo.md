@@ -3,6 +3,9 @@ titulo: "Lei Com. 201 2019 _aprovação de condomínios de lotes e regularizaç�
 tipo: "Lei Complementar"
 numero: "201"
 ano: 2019
+data: "2019-12-20"
+ementa: "Autoriza o Município de Lucas do Rio Verde a aprovar projetos de Condomínio de Lotes e regularizar Condomínios."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/201/l"
 arquivo_original: "Leis Complementares/Lei Com. 201 2019 _aprovação de condomínios de lotes e regularização de condomínios_autoria Legislativo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

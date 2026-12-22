@@ -3,6 +3,9 @@ titulo: "Lei Com. 038 2005.doc (Altera art. 352, § 1° e 2° da Lei Com. 07 199
 tipo: "Lei Complementar"
 numero: "38"
 ano: 2005
+data: "2005-10-10"
+ementa: "Altera dispositivos da Lei Complementar no 007/93, de 15 de dezembro de 1993 - Código Tributário do Município de Lucas do Rio Verde.."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/38/l"
 arquivo_original: "Leis Complementares/Lei Com. 038 2005.doc (Altera art. 352, § 1° e 2° da Lei Com. 07 1993).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

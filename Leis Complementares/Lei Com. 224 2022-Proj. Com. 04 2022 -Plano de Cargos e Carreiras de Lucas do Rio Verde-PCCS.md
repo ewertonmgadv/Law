@@ -3,6 +3,9 @@ titulo: "Lei Com. 224 2022-Proj. Com. 04 2022 -Plano de Cargos e Carreiras de Lu
 tipo: "Lei Complementar"
 numero: "224"
 ano: 2022
+data: "2022-04-07"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/224/l"
 arquivo_original: "Leis Complementares/Lei Com. 224 2022-Proj. Com. 04 2022 -Plano de Cargos e Carreiras de Lucas do Rio Verde-PCCS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

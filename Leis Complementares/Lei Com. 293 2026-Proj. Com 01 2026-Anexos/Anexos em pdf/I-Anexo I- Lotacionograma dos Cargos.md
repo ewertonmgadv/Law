@@ -1,7 +1,9 @@
 ---
 titulo: "I-Anexo I- Lotacionograma dos Cargos"
 tipo: "Lei Complementar"
+numero: "293"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/293/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 293 2026-Proj. Com 01 2026-Anexos/Anexos em pdf/I-Anexo I- Lotacionograma dos Cargos.pdf"
 formato_original: "pdf"

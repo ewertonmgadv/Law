@@ -3,6 +3,7 @@ titulo: "Lei Com. 258 2023 - Proj. Com. 20 - Altera anexo I Lei 226 2022-PCCS-SA
 tipo: "Lei Complementar"
 numero: "258"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/258/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 258 2023 - Proj. Com. 20 - Altera anexo I Lei 226 2022-PCCS-SAAE.doc"
 formato_original: "doc"

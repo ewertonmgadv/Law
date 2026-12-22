@@ -3,6 +3,9 @@ titulo: "Lei Com. 253 2023-Proj. Com. 14 2023 - Recuperação de Crédito SAAE -
 tipo: "Lei Complementar"
 numero: "253"
 ano: 2023
+data: "2023-07-11"
+ementa: "Institui o Programa Especial de Recuperação de Crédito do Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde - MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/253/l"
 arquivo_original: "Leis Complementares/Lei Com. 253 2023-Proj. Com. 14 2023 - Recuperação de Crédito SAAE -REFIS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

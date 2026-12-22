@@ -3,6 +3,9 @@ titulo: "Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com.
 tipo: "Lei Complementar"
 numero: "55"
 ano: 2007
+data: "2007-12-11"
+ementa: "Dispõe sobre o* *Sistema viário básico do Município de Lucas do Rio Verde* *e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2007/55/l"
 arquivo_original: "Leis Complementares/Lei Com. 055 2007 (Lei do Sistema Viário - Com Alteração da Lei Com. 102 2011 ).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

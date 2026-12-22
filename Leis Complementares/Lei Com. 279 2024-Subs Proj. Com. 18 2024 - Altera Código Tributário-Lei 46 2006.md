@@ -3,6 +3,9 @@ titulo: "Lei Com. 279 2024-Subs Proj. Com. 18 2024 - Altera Código Tributário-
 tipo: "Lei Complementar"
 numero: "279"
 ano: 2024
+data: "2024-12-18"
+ementa: "Revoga e Altera dispositivos da Lei Complementar nº 46, de 2006 que *“Dispõe sobre o Sistema, Princípios e Normas Tributárias do Município de Lucas do Rio Verde-MT”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/279/l"
 arquivo_original: "Leis Complementares/Lei Com. 279 2024-Subs Proj. Com. 18 2024 - Altera Código Tributário-Lei 46 2006.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

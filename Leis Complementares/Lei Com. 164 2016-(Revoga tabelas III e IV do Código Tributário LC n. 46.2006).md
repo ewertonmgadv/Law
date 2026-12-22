@@ -3,6 +3,9 @@ titulo: "Lei Com. 164 2016-(Revoga tabelas III e IV do Código Tributário LC n.
 tipo: "Lei Complementar"
 numero: "164"
 ano: 2016
+data: "2016-10-13"
+ementa: "Altera o art. 225, o parágrafo único do art. 232 e o art. 234, e revoga as Tabelas III e IV da Lei Complementar n. 46/2006 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/164/l"
 arquivo_original: "Leis Complementares/Lei Com. 164 2016-(Revoga tabelas III e IV do Código Tributário LC n. 46.2006).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

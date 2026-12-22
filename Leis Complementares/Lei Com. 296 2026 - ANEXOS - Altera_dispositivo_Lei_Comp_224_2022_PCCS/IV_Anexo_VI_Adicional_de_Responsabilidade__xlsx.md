@@ -1,7 +1,9 @@
 ---
 titulo: "IV_Anexo_VI_Adicional_de_Responsabilidade__xlsx"
 tipo: "Lei Complementar"
+numero: "296"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/296/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 296 2026 - ANEXOS - Altera_dispositivo_Lei_Comp_224_2022_PCCS/IV_Anexo_VI_Adicional_de_Responsabilidade__xlsx.xlsx"
 formato_original: "xlsx"

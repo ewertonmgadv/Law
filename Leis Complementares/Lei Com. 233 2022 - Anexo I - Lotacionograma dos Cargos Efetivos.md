@@ -3,6 +3,7 @@ titulo: "Lei Com. 233 2022 - Anexo I - Lotacionograma dos Cargos Efetivos"
 tipo: "Lei Complementar"
 numero: "233"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/233/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 233 2022 - Anexo I - Lotacionograma dos Cargos Efetivos.xls"
 formato_original: "xls"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 46 2006 (com alterações  59, 66, 80, 82, 83, 98, 106 e 128 e
 tipo: "Lei Complementar"
 numero: "46"
 ano: 2006
+data: "2006-12-28"
+ementa: "Dispõe sobre o sistema, princípios e normas tributárias do Município de Lucas do Rio Verde – MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/46/l"
 arquivo_original: "Leis Complementares/Lei Com. 46 2006 (com alterações  59, 66, 80, 82, 83, 98, 106 e 128 e 142.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,8 @@ titulo: "Lei Com. 012 1995 (Altera Lei  Comp. 004 1990)"
 tipo: "Lei Complementar"
 numero: "12"
 ano: 1995
+data: "1995-12-28"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1995/12/l"
 arquivo_original: "Leis Complementares/Lei Com. 012 1995 (Altera Lei  Comp. 004 1990).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

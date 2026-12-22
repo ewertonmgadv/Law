@@ -3,6 +3,7 @@ titulo: "Lei Com. 284 2025-Proj. Com 07 2024 -Anexo II - Descrição de cargos e
 tipo: "Lei Complementar"
 numero: "284"
 ano: 2025
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/284/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 284 2025-Proj. Com 07 2024 -Anexo II - Descrição de cargos efetivos Alterado.docm"
 formato_original: "docm"

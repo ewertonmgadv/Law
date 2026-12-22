@@ -3,6 +3,7 @@ titulo: "Lei Com. 247 2023-Proj. Com. 07_altera anexo V e VI  Lei Comp.189 2022-
 tipo: "Lei Complementar"
 numero: "247"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/247/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 247 2023-Proj. Com. 07_altera anexo V e VI  Lei Comp.189 2022- PCCV-Educação.doc"
 formato_original: "doc"

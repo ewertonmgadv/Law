@@ -3,6 +3,9 @@ titulo: "Lei Com. 199 2019 - vagas e gratificações_altera Lei Comp. 40 2005_Pr
 tipo: "Lei Complementar"
 numero: "199"
 ano: 2019
+data: "2019-12-18"
+ementa: "Altera dispositivo e anexos da Lei Complementar nº de 40, de 14 de dezembro de 2005 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/199/l"
 arquivo_original: "Leis Complementares/Lei Com. 199 2019 - vagas e gratificações_altera Lei Comp. 40 2005_Proj. Com. 12 2019.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

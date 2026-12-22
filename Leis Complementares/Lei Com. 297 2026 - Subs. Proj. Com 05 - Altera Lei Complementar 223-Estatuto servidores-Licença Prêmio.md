@@ -3,6 +3,9 @@ titulo: "Lei Com. 297 2026 - Subs. Proj. Com 05 - Altera Lei Complementar 223-Es
 tipo: "Lei Complementar"
 numero: "297"
 ano: 2026
+data: "2026-06-30"
+ementa: "Revoga, altera e acrescenta dispositivos da Lei Complementar nº 223, de 07 de abril de 2022, que “Dispõe sobre o Estatuto dos Servidores Públicos do Município de Lucas do Rio Verde, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/297/l"
 arquivo_original: "Leis Complementares/Lei Com. 297 2026 - Subs. Proj. Com 05 - Altera Lei Complementar 223-Estatuto servidores-Licença Prêmio.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

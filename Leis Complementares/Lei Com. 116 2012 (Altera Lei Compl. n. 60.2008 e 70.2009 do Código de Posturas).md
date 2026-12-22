@@ -3,6 +3,9 @@ titulo: "Lei Com. 116 2012 (Altera Lei Compl. n. 60.2008 e 70.2009 do Código de
 tipo: "Lei Complementar"
 numero: "116"
 ano: 2012
+data: "2012-12-13"
+ementa: "Altera redação dos incisos I, IV e V do artigo 114 da Lei Complementar n. 60/2008 que dispõe sobre o Código de Posturas do Município de Lucas do Rio Verde – MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2012/116/l"
 arquivo_original: "Leis Complementares/Lei Com. 116 2012 (Altera Lei Compl. n. 60.2008 e 70.2009 do Código de Posturas).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

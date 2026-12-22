@@ -3,6 +3,9 @@ titulo: "Lei Com. 106 2011 (Alteração aliquota do IPTU e 3 anos loteamento CTM
 tipo: "Lei Complementar"
 numero: "106"
 ano: 2011
+data: "2011-12-15"
+ementa: "Altera dispositivos da Lei Complementar nº 46 de 28 de dezembro de 2006, e da outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/106/l"
 arquivo_original: "Leis Complementares/Lei Com. 106 2011 (Alteração aliquota do IPTU e 3 anos loteamento CTM).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

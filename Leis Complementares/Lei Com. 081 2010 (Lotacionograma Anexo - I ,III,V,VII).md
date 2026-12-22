@@ -3,6 +3,7 @@ titulo: "Lei Com. 081 2010 (Lotacionograma Anexo - I ,III,V,VII)"
 tipo: "Lei Complementar"
 numero: "81"
 ano: 2010
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2010/81/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 081 2010 (Lotacionograma Anexo - I ,III,V,VII).doc"
 formato_original: "doc"

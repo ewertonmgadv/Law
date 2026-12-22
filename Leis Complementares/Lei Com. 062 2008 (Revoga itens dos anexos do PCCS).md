@@ -3,6 +3,7 @@ titulo: "Lei Com. 062 2008 (Revoga itens dos anexos do PCCS)"
 tipo: "Lei Complementar"
 numero: "62"
 ano: 2008
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2008/62/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 062 2008 (Revoga itens dos anexos do PCCS).doc"
 formato_original: "doc"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 043 2006 (PCCS SAAE)"
 tipo: "Lei Complementar"
 numero: "43"
 ano: 2006
+data: "2006-10-30"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/43/l"
 arquivo_original: "Leis Complementares/Lei Com. 043 2006 (PCCS SAAE)/Lei Com. 043 2006 (PCCS SAAE).pdf"
 formato_original: "pdf"
 paginas: 13

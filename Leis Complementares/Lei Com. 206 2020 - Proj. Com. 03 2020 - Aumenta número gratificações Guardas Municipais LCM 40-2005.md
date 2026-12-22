@@ -3,6 +3,9 @@ titulo: "Lei Com. 206 2020 - Proj. Com. 03 2020 - Aumenta número gratificaçõe
 tipo: "Lei Complementar"
 numero: "206"
 ano: 2020
+data: "2020-05-06"
+ementa: "Altera a tabela I do Anexo IX da Lei Complementar nº de 40, de 14 de dezembro de 2005 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/206/l"
 arquivo_original: "Leis Complementares/Lei Com. 206 2020 - Proj. Com. 03 2020 - Aumenta número gratificações Guardas Municipais LCM 40-2005.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

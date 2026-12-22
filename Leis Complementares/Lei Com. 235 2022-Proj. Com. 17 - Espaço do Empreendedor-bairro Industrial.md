@@ -3,6 +3,9 @@ titulo: "Lei Com. 235 2022-Proj. Com. 17 - Espaço do Empreendedor-bairro Indust
 tipo: "Lei Complementar"
 numero: "235"
 ano: 2022
+data: "2022-12-14"
+ementa: "Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/235/l"
 arquivo_original: "Leis Complementares/Lei Com. 235 2022-Proj. Com. 17 - Espaço do Empreendedor-bairro Industrial.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

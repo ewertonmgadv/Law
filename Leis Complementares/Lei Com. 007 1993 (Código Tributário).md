@@ -2,7 +2,10 @@
 titulo: "Lei Com. 007 1993 (Código Tributário)"
 tipo: "Lei Complementar"
 numero: "7"
-ano: 1993
+ano: 2001
+data: "2001-12-28"
+ementa: "Altera dispositivos do Código Tributário Municipal, Lei Complementar n.º 07/93, Lei Complementar n.º 09/94, Lei Complementar n.º 15/97, Lei complementar 020/98, revoga Lei Complementar 019/97 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2001/7/l"
 arquivo_original: "Leis Complementares/Lei Com. 007 1993 (Código Tributário).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

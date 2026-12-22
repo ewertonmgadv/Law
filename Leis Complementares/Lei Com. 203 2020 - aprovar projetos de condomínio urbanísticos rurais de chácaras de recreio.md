@@ -3,6 +3,9 @@ titulo: "Lei Com. 203 2020 - aprovar projetos de condomínio urbanísticos rurai
 tipo: "Lei Complementar"
 numero: "203"
 ano: 2020
+data: "2020-02-11"
+ementa: "Autoriza o Município a aprovar projetos de condomínio urbanísticos rurais de chácaras de recreio e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/203/l"
 arquivo_original: "Leis Complementares/Lei Com. 203 2020 - aprovar projetos de condomínio urbanísticos rurais de chácaras de recreio.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

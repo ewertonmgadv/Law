@@ -3,6 +3,9 @@ titulo: "Lei Com. 197 2019 - Autógrafo de  Lei Complementar N. 07.2019 - Proj. 
 tipo: "Lei Complementar"
 numero: "197"
 ano: 2019
+data: "2019-12-02"
+ementa: "Dispõe sobre a alteração de Anexo da Lei Complementar N. 57 de 11 de dezembro de 2007 que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano do Município de Lucas do Rio Verde – MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/197/l"
 arquivo_original: "Leis Complementares/Lei Com. 197 2019 - Autógrafo de  Lei Complementar N. 07.2019 - Proj. Comp.04.2019 - altera zoneamento.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

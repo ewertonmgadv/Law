@@ -3,6 +3,9 @@ titulo: "Lei Com. 252 2023-Proj. Com. 09 2023_altera o zoneamento do solo-Lei Co
 tipo: "Lei Complementar"
 numero: "252"
 ano: 2023
+data: "2023-06-19"
+ementa: "Acrescenta e Altera dispositivos da Lei Complementar nº 57/2007, que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano do município de Lucas do Rio Verde-MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/252/l"
 arquivo_original: "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023_altera o zoneamento do solo-Lei Comp. 57.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

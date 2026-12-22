@@ -1,6 +1,11 @@
 ---
 titulo: "ALTERAÇÃO PCCS"
 tipo: "Lei Complementar"
+numero: "0"
+ano: 2023
+data: "2023-01-12"
+ementa: "Altera dispositivo da Lei Complementar 223/2022 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/0/l"
 arquivo_original: "Leis Complementares/ALTERAÇÃO PCCS.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

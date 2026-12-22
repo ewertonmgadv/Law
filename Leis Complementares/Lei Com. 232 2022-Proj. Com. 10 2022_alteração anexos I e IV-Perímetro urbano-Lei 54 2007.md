@@ -3,6 +3,7 @@ titulo: "Lei Com. 232 2022-Proj. Com. 10 2022_alteração anexos I e IV-Perímet
 tipo: "Lei Complementar"
 numero: "232"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/232/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 232 2022-Proj. Com. 10 2022_alteração anexos I e IV-Perímetro urbano-Lei 54 2007.doc"
 formato_original: "doc"

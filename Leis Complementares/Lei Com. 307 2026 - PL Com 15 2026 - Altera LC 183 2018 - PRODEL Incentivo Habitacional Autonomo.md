@@ -3,6 +3,9 @@ titulo: "Lei Com. 307 2026 - PL Com 15 2026 - Altera LC 183 2018 - PRODEL Incent
 tipo: "Lei Complementar"
 numero: "307"
 ano: 2026
+data: "2026-12-08"
+ementa: "Altera a Lei Complementar nº 183, de 25 de junho de 2018, que institucionaliza o Programa de Desenvolvimento Econômico de Lucas do Rio Verde – PRODEL, para instituir modalidade autônoma de incentivo aos investimentos empresariais destinados à implantação de moradias para trabalhadores, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/307/l"
 arquivo_original: "Leis Complementares/Lei Com. 307 2026 - PL Com 15 2026 - Altera LC 183 2018 - PRODEL Incentivo Habitacional Autonomo.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

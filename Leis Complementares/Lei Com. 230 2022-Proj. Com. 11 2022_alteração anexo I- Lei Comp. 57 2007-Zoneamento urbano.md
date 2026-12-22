@@ -3,6 +3,7 @@ titulo: "Lei Com. 230 2022-Proj. Com. 11 2022_alteração anexo I- Lei Comp. 57 
 tipo: "Lei Complementar"
 numero: "230"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/230/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 230 2022-Proj. Com. 11 2022_alteração anexo I- Lei Comp. 57 2007-Zoneamento urbano.doc"
 formato_original: "doc"

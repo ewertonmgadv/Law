@@ -3,6 +3,9 @@ titulo: "Lei Com. 205 2020 - Proj. Com. 01 2020_Legis-Altera PCCS-Sevidores-câm
 tipo: "Lei Complementar"
 numero: "205"
 ano: 2020
+data: "2020-03-31"
+ementa: "Altera a Lei Complementar nº 198 de 02 dezembro de 2019, que dispõe sobre a reestruturação do Plano de Cargos Carreiras e Vencimentos dos Servidores da Câmara Municipal de Lucas do Rio Verde- MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/205/l"
 arquivo_original: "Leis Complementares/Lei Com. 205 2020 - Proj. Com. 01 2020_Legis-Altera PCCS-Sevidores-câmara.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

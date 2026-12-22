@@ -3,6 +3,7 @@ titulo: "Lei Com. 141.2014 (Alteração PCCS - vagas motoristas ambulância) COM
 tipo: "Lei Complementar"
 numero: "141"
 ano: 2014
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/141/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 141.2014 (Alteração PCCS - vagas motoristas ambulância) COMPLETO COM ANEXO.doc"
 formato_original: "doc"

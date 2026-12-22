@@ -3,6 +3,7 @@ titulo: "Lei Com. 175 2017-Altera anexos da Lei 40 2005-PCCS-Gratificação de f
 tipo: "Lei Complementar"
 numero: "175"
 ano: 2017
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2017/175/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 175 2017-Altera anexos da Lei 40 2005-PCCS-Gratificação de função.doc"
 formato_original: "doc"

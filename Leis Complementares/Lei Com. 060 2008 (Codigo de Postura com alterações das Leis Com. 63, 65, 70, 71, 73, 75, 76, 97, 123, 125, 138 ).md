@@ -3,6 +3,9 @@ titulo: "Lei Com. 060 2008 (Codigo de Postura com alterações das Leis Com. 63,
 tipo: "Lei Complementar"
 numero: "60"
 ano: 2008
+data: "2008-04-22"
+ementa: "Dispõe sobre a reformulação do* *Código de Posturas* *do Município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2008/60/l"
 arquivo_original: "Leis Complementares/Lei Com. 060 2008 (Codigo de Postura com alterações das Leis Com. 63, 65, 70, 71, 73, 75, 76, 97, 123, 125, 138 ).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

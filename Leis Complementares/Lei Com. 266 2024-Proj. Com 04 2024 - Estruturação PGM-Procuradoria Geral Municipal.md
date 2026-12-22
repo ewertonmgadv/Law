@@ -3,6 +3,8 @@ titulo: "Lei Com. 266 2024-Proj. Com 04 2024 - Estruturação PGM-Procuradoria G
 tipo: "Lei Complementar"
 numero: "266"
 ano: 2024
+data: "2024-04-01"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/266/l"
 arquivo_original: "Leis Complementares/Lei Com. 266 2024-Proj. Com 04 2024 - Estruturação PGM-Procuradoria Geral Municipal.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

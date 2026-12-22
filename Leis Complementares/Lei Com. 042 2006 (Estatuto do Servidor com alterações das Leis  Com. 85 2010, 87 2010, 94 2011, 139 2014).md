@@ -3,6 +3,9 @@ titulo: "Lei Com. 042 2006 (Estatuto do Servidor com alterações das Leis  Com.
 tipo: "Lei Complementar"
 numero: "42"
 ano: 2006
+data: "2006-06-20"
+ementa: "Dispõe, na forma da Constituição Federal, sobre o Estatuto dos Servidores Públicos do Município de Lucas do Rio Verde, da sua administração direta, autárquica e fundacional pública, e dá providências correlatas."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/42/l"
 arquivo_original: "Leis Complementares/Lei Com. 042 2006 (Estatuto do Servidor com alterações das Leis  Com. 85 2010, 87 2010, 94 2011, 139 2014).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

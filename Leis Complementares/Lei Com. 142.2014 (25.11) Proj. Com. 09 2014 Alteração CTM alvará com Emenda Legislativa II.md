@@ -3,6 +3,9 @@ titulo: "Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará co
 tipo: "Lei Complementar"
 numero: "142"
 ano: 2014
+data: "2014-11-26"
+ementa: "Altera redação dos §§ 1º e 2º do art. 234 e a Tabela IV do Código Tributário, constantes da Lei Complementar n. 130/2013 que alterou a Lei Complementar n. 46/2006 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/142/l"
 arquivo_original: "Leis Complementares/Lei Com. 142.2014 (25.11) Proj. Com. 09 2014 Alteração CTM alvará com Emenda Legislativa II.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

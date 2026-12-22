@@ -1,7 +1,9 @@
 ---
 titulo: "3 - Anexo III - Atribuições"
 tipo: "Lei Complementar"
+numero: "222"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/222/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Comp. 222 2022-ANEXOS-Guarda Municipal/3 - Anexo III - Atribuições.docx"
 formato_original: "docx"

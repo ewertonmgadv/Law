@@ -3,6 +3,9 @@ titulo: "Lei Com. 045 2006 (altera e acrescenta dispositivos no Código de Postu
 tipo: "Lei Complementar"
 numero: "45"
 ano: 2006
+data: "2006-12-14"
+ementa: "Altera e acrescenta dispositivos da Lei Complementar nº. 029/2002 que dispõe sobre o Código de Postura do Município de Lucas do Rio Verde – MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/45/l"
 arquivo_original: "Leis Complementares/Lei Com. 045 2006 (altera e acrescenta dispositivos no Código de Posturas).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

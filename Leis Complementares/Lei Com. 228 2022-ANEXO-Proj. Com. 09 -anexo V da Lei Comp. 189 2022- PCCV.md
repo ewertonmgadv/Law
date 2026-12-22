@@ -3,6 +3,7 @@ titulo: "Lei Com. 228 2022-ANEXO-Proj. Com. 09 -anexo V da Lei Comp. 189 2022- P
 tipo: "Lei Complementar"
 numero: "228"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/228/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 228 2022-ANEXO-Proj. Com. 09 -anexo V da Lei Comp. 189 2022- PCCV.xls"
 formato_original: "xls"

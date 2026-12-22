@@ -3,6 +3,9 @@ titulo: "Lei Com. 233 2022-Proj. Com. 15 2022-alteração dispositivo Lei Comp. 
 tipo: "Lei Complementar"
 numero: "233"
 ano: 2022
+data: "2022-09-01"
+ementa: "Altera dispositivos da Lei Complementar nº 224/2022, que “Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/233/l"
 arquivo_original: "Leis Complementares/Lei Com. 233 2022-Proj. Com. 15 2022-alteração dispositivo Lei Comp. 224 2022- PCCS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 211 2020 - Proj. Com. 07 2020 - Condomínio Edilício - com em
 tipo: "Lei Complementar"
 numero: "211"
 ano: 2020
+data: "2020-10-23"
+ementa: "Dispõe sobre normas para instituição de Condomínios Edilícios no município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2020/211/l"
 arquivo_original: "Leis Complementares/Lei Com. 211 2020 - Proj. Com. 07 2020 - Condomínio Edilício - com emenda.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

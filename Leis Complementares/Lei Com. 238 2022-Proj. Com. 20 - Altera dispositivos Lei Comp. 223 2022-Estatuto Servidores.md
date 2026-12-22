@@ -3,6 +3,9 @@ titulo: "Lei Com. 238 2022-Proj. Com. 20 - Altera dispositivos Lei Comp. 223 202
 tipo: "Lei Complementar"
 numero: "238"
 ano: 2022
+data: "2022-12-15"
+ementa: "Altera dispositivo da Lei Complementar 223/2022 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/238/l"
 arquivo_original: "Leis Complementares/Lei Com. 238 2022-Proj. Com. 20 - Altera dispositivos Lei Comp. 223 2022-Estatuto Servidores.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

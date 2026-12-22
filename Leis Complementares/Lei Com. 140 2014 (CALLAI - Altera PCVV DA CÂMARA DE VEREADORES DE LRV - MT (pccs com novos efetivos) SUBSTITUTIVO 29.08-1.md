@@ -3,6 +3,9 @@ titulo: "Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV
 tipo: "Lei Complementar"
 numero: "140"
 ano: 2014
+data: "2014-09-03"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, nível e referência, da Administração Pública do Poder Legislativo do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/140/l"
 arquivo_original: "Leis Complementares/Lei Com. 140 2014 (CALLAI - Altera PCVV DA CÂMARA DE VEREADORES DE LRV - MT (pccs com novos efetivos) SUBSTITUTIVO 29.08-1.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

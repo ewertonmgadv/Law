@@ -3,6 +3,9 @@ titulo: "Lei Com. 241 2023-LEGIS-aut Comp. n 01.2023 -proj. Comp. 01.2023 - alte
 tipo: "Lei Complementar"
 numero: "241"
 ano: 2023
+data: "2023-02-22"
+ementa: "Altera a Lei Complementar Nº 198, de 02 de dezembro de 2019 que dispõe sobre a o PCCV da Câmara Municipal e a Lei Complementar Nº 193, de 01 de outubro de 2019 que dispõe sobre o Estatuto dos Servidores Públicos da Câmara Municipal."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/241/l"
 arquivo_original: "Leis Complementares/Lei Com. 241 2023-LEGIS-aut Comp. n 01.2023 -proj. Comp. 01.2023 - altera pccs e estatuto.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 274 2024-Proj. Com. 14 2024-Sistema viário - alteração outu
 tipo: "Lei Complementar"
 numero: "274"
 ano: 2024
+data: "2024-11-27"
+ementa: "Altera dispositivos da Lei Complementar nº 55/2007, que “Dispõe sobre o Sistema Viário Básico do município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/274/l"
 arquivo_original: "Leis Complementares/Lei Com. 274 2024-Proj. Com. 14 2024-Sistema viário - alteração outubro.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 306 2026 - Proj. Com 13 2026 - Alt. LC 289 2025 - Código de P
 tipo: "Lei Complementar"
 numero: "306"
 ano: 2026
+data: "2026-11-16"
+ementa: "Altera a Lei Complementar nº 289, de 25 de novembro de 2025, que “Dispõe sobre a reformulação do Código de Posturas do Município de Lucas do Rio Verde” e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/306/l"
 arquivo_original: "Leis Complementares/Lei Com. 306 2026 - Proj. Com 13 2026 - Alt. LC 289 2025 - Código de Posturas - Outdoors e Painéis Luminosos.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

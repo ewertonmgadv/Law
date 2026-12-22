@@ -1,8 +1,9 @@
 ---
 titulo: "Lei Com. 286 2025Proj. Comp 06 2025- Anexo I - Lotacionograma dos Cargos Efetivos"
 tipo: "Lei Complementar"
-numero: "6"
+numero: "286"
 ano: 2025
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/286/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 286 2025Proj. Comp 06 2025- Anexo I - Lotacionograma dos Cargos Efetivos.xls"
 formato_original: "xls"

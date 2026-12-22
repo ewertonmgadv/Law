@@ -3,6 +3,7 @@ titulo: "Lei Com. 153 2015- AUT. DE LEI COMP. N. 10.2015 - Proj. Com. 12 2015 (C
 tipo: "Lei Complementar"
 numero: "153"
 ano: 2015
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/153/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 153 2015- AUT. DE LEI COMP. N. 10.2015 - Proj. Com. 12 2015 (CTM Altera Tabela III e  IV - ANEXO-TABELAS.pdf"
 formato_original: "pdf"

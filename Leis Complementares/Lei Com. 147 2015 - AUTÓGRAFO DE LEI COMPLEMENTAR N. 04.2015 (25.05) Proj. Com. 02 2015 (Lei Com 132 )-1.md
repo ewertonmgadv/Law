@@ -3,6 +3,9 @@ titulo: "Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) P
 tipo: "Lei Complementar"
 numero: "147"
 ano: 2015
+data: "2015-05-25"
+ementa: "Altera dispositivos da Lei Complementar n. 132, de 27 de março de 2014e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/147/l"
 arquivo_original: "Leis Complementares/Lei Com. 147 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 04.2015 (25.05) Proj. Com. 02 2015 (Lei Com 132 )-1.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

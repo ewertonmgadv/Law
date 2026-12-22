@@ -3,6 +3,9 @@ titulo: "Lei Com. 243 2023-Proj. Com. 01 2023- Altera Lei Comp. 46.2006 - Códig
 tipo: "Lei Complementar"
 numero: "243"
 ano: 2023
+data: "2023-03-14"
+ementa: "Altera dispositivos da Lei Complementar nº 46, de 28 de dezembro de 2006 – Código Tributário Municipal e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/243/l"
 arquivo_original: "Leis Complementares/Lei Com. 243 2023-Proj. Com. 01 2023- Altera Lei Comp. 46.2006 - Código Tributário.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

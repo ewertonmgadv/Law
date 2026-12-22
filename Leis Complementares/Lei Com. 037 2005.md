@@ -3,6 +3,8 @@ titulo: "Lei Com. 037 2005"
 tipo: "Lei Complementar"
 numero: "37"
 ano: 2005
+data: "2005-05-19"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/37/l"
 arquivo_original: "Leis Complementares/Lei Com. 037 2005.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

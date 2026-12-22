@@ -3,6 +3,9 @@ titulo: "Lei Com. 218 2021 - Autógrafo de Lei Complementar N. 05.2021-proj. 01 
 tipo: "Lei Complementar"
 numero: "218"
 ano: 2021
+data: "2021-07-02"
+ementa: "Altera Dispositivo da Lei Complementar nº 60/2008, que dispõe sobre a reformulação do Código de Posturas do município de Lucas do Rio Verde-MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2021/218/l"
 arquivo_original: "Leis Complementares/Lei Com. 218 2021 - Autógrafo de Lei Complementar N. 05.2021-proj. 01 legislativo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

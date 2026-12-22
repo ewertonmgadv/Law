@@ -3,6 +3,7 @@ titulo: "Lei Com. 030 2002 Reforma Administrativa organograma"
 tipo: "Lei Complementar"
 numero: "30"
 ano: 2002
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2002/30/l"
 arquivo_original: "Leis Complementares/Lei Com. 030 2002 Reforma Administrativa organograma.ppt"
 formato_original: "ppt"
 metodo_conversao: "extracao_texto"

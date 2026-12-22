@@ -3,6 +3,9 @@ titulo: "Lei Com. 276 2024-Proj. Com.13 2024-Altera Lei Complementar 56-Parcelam
 tipo: "Lei Complementar"
 numero: "276"
 ano: 2024
+data: "2024-11-27"
+ementa: "Altera e acrescenta dispositivos a Lei Complementar nº 56, de 11 de dezembro de 2007, que “Dispõe sobre o Parcelamento do Solo Urbano de Lucas do Rio Verde,e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/276/l"
 arquivo_original: "Leis Complementares/Lei Com. 276 2024-Proj. Com.13 2024-Altera Lei Complementar 56-Parcelamento doc.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

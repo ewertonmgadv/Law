@@ -3,6 +3,9 @@ titulo: "Lei Com. 196 2019 - Autógrafo de  Lei Complementar N. 11.2019 - Proj. 
 tipo: "Lei Complementar"
 numero: "196"
 ano: 2019
+data: "2019-10-23"
+ementa: "Dispõe sobre a Reestruturação do Plano de Cargos, Carreiras e Vencimentos dos Servidores da Câmara Municipal De Lucas Do Rio Verde-MT E dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/196/l"
 arquivo_original: "Leis Complementares/Lei Com. 196 2019 - Autógrafo de  Lei Complementar N. 11.2019 - Proj. Com. 05 2019 - legislativo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

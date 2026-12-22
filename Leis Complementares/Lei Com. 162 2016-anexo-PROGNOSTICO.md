@@ -3,6 +3,7 @@ titulo: "Lei Com. 162 2016-anexo-PROGNOSTICO"
 tipo: "Lei Complementar"
 numero: "162"
 ano: 2016
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/162/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 162 2016-anexo-PROGNOSTICO.pdf"
 formato_original: "pdf"

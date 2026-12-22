@@ -3,6 +3,9 @@ titulo: "Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 
 tipo: "Lei Complementar"
 numero: "132"
 ano: 2014
+data: "2014-03-27"
+ementa: "Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verdee dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/132/l"
 arquivo_original: "Leis Complementares/Lei Com. 132 2014 (Espaço Empreendedor) (Com Alteração Lei Com. 137 2014  147 2015 148 2015 150 2015 172 2017).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

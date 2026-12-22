@@ -3,6 +3,9 @@ titulo: "Lei Com. 255 2023-Proj. Com. 16 - alteração Lei Comp. 44 2006 - Códi
 tipo: "Lei Complementar"
 numero: "255"
 ano: 2023
+data: "2023-09-06"
+ementa: "Altera dispositivos da Lei Complementar nº [44](https://leismunicipais.com.br/a1/mt/l/lucas-do-rio-verde/lei-complementar/2006/4/44/lei-complementar-n-44-2006-dispoe-sobre-a-politica-de-protecao-ambiental-do-municipio-de-lucas-do-rio-verde-e-da-outras-providencias), de 2006 que “dispõe sobre a política de proteção ambiental do município de Lucas do Rio Verde, e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/255/l"
 arquivo_original: "Leis Complementares/Lei Com. 255 2023-Proj. Com. 16 - alteração Lei Comp. 44 2006 - Código Ambiental.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

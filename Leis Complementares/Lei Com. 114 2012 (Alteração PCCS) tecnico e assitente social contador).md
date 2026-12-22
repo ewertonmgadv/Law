@@ -3,6 +3,9 @@ titulo: "Lei Com. 114 2012 (Alteração PCCS) tecnico e assitente social contado
 tipo: "Lei Complementar"
 numero: "114"
 ano: 2012
+data: "2012-11-14"
+ementa: "Altera a Tabela I do Anexo I da Lei Complementar 113 de 08 de agosto de 2012 e atualiza os anexos I, II, III, IV, V e VI da Lei Complementar nº 104 de 1º de novembro de 2011, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2012/114/l"
 arquivo_original: "Leis Complementares/Lei Com. 114 2012 (Alteração PCCS) tecnico e assitente social contador).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

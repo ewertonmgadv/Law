@@ -3,6 +3,7 @@ titulo: "Lei Com. 128 2013 (Altera Tabela II do Anexo III da Lei Complementar n.
 tipo: "Lei Complementar"
 numero: "128"
 ano: 2013
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/128/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 128 2013 (Altera Tabela II do Anexo III da Lei Complementar n. 74.2009) 16.08 zoneamento.doc"
 formato_original: "doc"

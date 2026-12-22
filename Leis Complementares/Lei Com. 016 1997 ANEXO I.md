@@ -3,6 +3,7 @@ titulo: "Lei Com. 016 1997 ANEXO I"
 tipo: "Lei Complementar"
 numero: "16"
 ano: 1997
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1997/16/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 016 1997 ANEXO I.docx"
 formato_original: "docx"

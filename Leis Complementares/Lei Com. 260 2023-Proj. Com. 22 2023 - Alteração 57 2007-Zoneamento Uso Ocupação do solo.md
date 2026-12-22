@@ -3,6 +3,9 @@ titulo: "Lei Com. 260 2023-Proj. Com. 22 2023 - Alteração 57 2007-Zoneamento U
 tipo: "Lei Complementar"
 numero: "260"
 ano: 2023
+data: "2023-12-12"
+ementa: "Altera o Anexo I e a Tabela II do Anexo III da Lei Complementar nº 57/2007, que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano do município de Lucas do Rio Verde-MT."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/260/l"
 arquivo_original: "Leis Complementares/Lei Com. 260 2023-Proj. Com. 22 2023 - Alteração 57 2007-Zoneamento Uso Ocupação do solo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

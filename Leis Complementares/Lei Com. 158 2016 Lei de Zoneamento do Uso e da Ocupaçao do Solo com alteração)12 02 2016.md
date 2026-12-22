@@ -3,6 +3,9 @@ titulo: "Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com a
 tipo: "Lei Complementar"
 numero: "158"
 ano: 2016
+data: "2016-03-30"
+ementa: "Altera o Anexo I da Lei Complementar n. 57/2007 (Zoneamento do Uso e da Ocupação do Solo Urbano) e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/158/l"
 arquivo_original: "Leis Complementares/Lei Com. 158 2016 Lei de Zoneamento do Uso e da Ocupaçao do Solo com alteração)12 02 2016.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

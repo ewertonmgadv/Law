@@ -3,6 +3,9 @@ titulo: "Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - c
 tipo: "Lei Complementar"
 numero: "115"
 ano: 2012
+data: "2012-12-13"
+ementa: "Altera o Anexo I da Lei Complementar n. 100/2011 e altera dispositivos da Lei Complementar n. 57/2007 (Zoneamento do Uso e da Ocupação do Solo Urbano) e dá outras providências*."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2012/115/l"
 arquivo_original: "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 115 2012  (Lei de Zoneamento do Uso e da Ocupaçao do Solo - com alteração) e MAPA).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

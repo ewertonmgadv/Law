@@ -3,6 +3,7 @@ titulo: "I - Anexo I - Lotacionograma dos Cargos Efetivos 23 02"
 tipo: "Lei Complementar"
 numero: "23"
 ano: 2002
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2002/23/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 293 2026-Proj. Com 01 2026-Anexos/I - Anexo I - Lotacionograma dos Cargos Efetivos 23 02.xls"
 formato_original: "xls"

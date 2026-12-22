@@ -3,6 +3,9 @@ titulo: "Lei Com. 270 2024-Proj. Com 08 2024 - Altera dispositivo Espaço do Emp
 tipo: "Lei Complementar"
 numero: "270"
 ano: 2024
+data: "2024-08-20"
+ementa: "Altera os Anexos I e V da Lei Complementar nº 235, de 14 de dezembro de 2022, que “Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/270/l"
 arquivo_original: "Leis Complementares/Lei Com. 270 2024-Proj. Com 08 2024 - Altera dispositivo Espaço do Empreendedor-Lei 235 2022.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

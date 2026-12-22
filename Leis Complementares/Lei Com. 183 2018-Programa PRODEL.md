@@ -3,6 +3,8 @@ titulo: "Lei Com. 183 2018-Programa PRODEL"
 tipo: "Lei Complementar"
 numero: "183"
 ano: 2018
+data: "2018-06-25"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2018/183/l"
 arquivo_original: "Leis Complementares/Lei Com. 183 2018-Programa PRODEL.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

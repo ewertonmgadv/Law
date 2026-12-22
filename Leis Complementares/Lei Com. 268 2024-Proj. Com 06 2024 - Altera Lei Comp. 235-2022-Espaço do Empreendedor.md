@@ -3,6 +3,9 @@ titulo: "Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço
 tipo: "Lei Complementar"
 numero: "268"
 ano: 2024
+data: "2024-05-22"
+ementa: "Altera dispositivos da Lei Complementar nº 235, de 14 de dezembro de 2022, que “Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/268/l"
 arquivo_original: "Leis Complementares/Lei Com. 268 2024-Proj. Com 06 2024 - Altera Lei Comp. 235-2022-Espaço do Empreendedor.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

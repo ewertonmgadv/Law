@@ -3,6 +3,9 @@ titulo: "Lei Com. 273 2024-Proj-12 2024-Altera Lei Complementar 103-Código Obra
 tipo: "Lei Complementar"
 numero: "273"
 ano: 2024
+data: "2024-11-27"
+ementa: "Acrescenta e Altera dispositivos da Lei Complementar nº 103/2011 que “dispõe sobre a reformulação do Código de Obras e Edificações do município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/273/l"
 arquivo_original: "Leis Complementares/Lei Com. 273 2024-Proj-12 2024-Altera Lei Complementar 103-Código Obras.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

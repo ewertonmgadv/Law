@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO VII - DESCRIÇÃO DE CARGOS EFETIVOS"
 tipo: "Lei Complementar"
+numero: "67"
 ano: 2009
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2009/67/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 67 2009 (Anexos)/ANEXO VII - DESCRIÇÃO DE CARGOS EFETIVOS.doc"
 formato_original: "doc"

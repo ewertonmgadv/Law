@@ -3,6 +3,8 @@ titulo: "Lei Com. 167 2016-Proj. Lei 10- Sistema Viário"
 tipo: "Lei Complementar"
 numero: "167"
 ano: 2016
+data: "2016-12-13"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/167/l"
 arquivo_original: "Leis Complementares/Lei Com. 167 2016-Proj. Lei 10- Sistema Viário.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

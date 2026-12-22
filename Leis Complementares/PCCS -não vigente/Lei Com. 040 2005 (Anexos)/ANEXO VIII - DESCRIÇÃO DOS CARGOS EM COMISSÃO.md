@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO VIII - DESCRIÇÃO DOS CARGOS EM COMISSÃO"
 tipo: "Lei Complementar"
+numero: "40"
 ano: 2005
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2005/40/l"
 anexo: true
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS -não vigente/Lei Com. 040 2005 (Anexos)/ANEXO VIII - DESCRIÇÃO DOS CARGOS EM COMISSÃO.doc"

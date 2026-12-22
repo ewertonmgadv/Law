@@ -3,6 +3,9 @@ titulo: "Lei Com. 296 2026 - 3º SUBS PLC 03 2026 - Altera_dispositivo_Lei_Comp_
 tipo: "Lei Complementar"
 numero: "296"
 ano: 2026
+data: "2026-06-30"
+ementa: "Altera dispositivos e anexos da Lei Complementar nº 224 de 07 de abril de 2022 que “Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/296/l"
 arquivo_original: "Leis Complementares/Lei Com. 296 2026 - 3º SUBS PLC 03 2026 - Altera_dispositivo_Lei_Comp_224_2022_PCCS.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

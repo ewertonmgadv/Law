@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO II-GRUPO A"
 tipo: "Lei Complementar"
+numero: "267"
 ano: 2024
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/267/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 267 2024-ANEXOS-Subs. Proj. Com 03 2024-Alterações Lei 224-PCCS/Anexos PDF-Lei Com. 267 2024-Subs-Proj Comp 03/ANEXO II-GRUPO A.pdf"
 formato_original: "pdf"

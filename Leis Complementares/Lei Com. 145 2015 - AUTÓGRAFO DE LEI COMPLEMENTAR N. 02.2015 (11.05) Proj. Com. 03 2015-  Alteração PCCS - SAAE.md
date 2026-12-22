@@ -3,6 +3,9 @@ titulo: "Lei Com. 145 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 02.2015 (11.05) P
 tipo: "Lei Complementar"
 numero: "145"
 ano: 2015
+data: "2015-05-11"
+ementa: "Altera e atualiza os Anexos I, II, III, IV, V e VI da Lei Complementar n. 122/2013, que trata do Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, nível e referência, do SAAE – Serviço Autônomo de Água e Esgoto do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/145/l"
 arquivo_original: "Leis Complementares/Lei Com. 145 2015 - AUTÓGRAFO DE LEI COMPLEMENTAR N. 02.2015 (11.05) Proj. Com. 03 2015-  Alteração PCCS - SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

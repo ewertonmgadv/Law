@@ -3,6 +3,9 @@ titulo: "Lei Com. 245 2023-Proj. Com. 03 2023 - Novo Código Sanitário Municipa
 tipo: "Lei Complementar"
 numero: "245"
 ano: 2023
+data: "2023-04-11"
+ementa: "Dispõe sobre a reestruturação do Código de Vigilância Sanitária do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/245/l"
 arquivo_original: "Leis Complementares/Lei Com. 245 2023-Proj. Com. 03 2023 - Novo Código Sanitário Municipal.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -1,7 +1,9 @@
 ---
 titulo: "2-  Anexo V- Lotacionograma dos Cargos Efetivos"
 tipo: "Lei Complementar"
+numero: "225"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/225/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 225 2022-ANEXOS-Alteração 189-PCCV/2-  Anexo V- Lotacionograma dos Cargos Efetivos.xls"
 formato_original: "xls"

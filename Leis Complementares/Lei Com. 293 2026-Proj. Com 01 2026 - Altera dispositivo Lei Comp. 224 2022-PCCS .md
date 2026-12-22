@@ -3,6 +3,9 @@ titulo: "Lei Com. 293 2026-Proj. Com 01 2026 - Altera dispositivo Lei Comp. 224 
 tipo: "Lei Complementar"
 numero: "293"
 ano: 2026
+data: "2026-03-11"
+ementa: "Altera anexos da Lei Complementar nº 224 de 07 de abril de 2022 que “Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/293/l"
 arquivo_original: "Leis Complementares/Lei Com. 293 2026-Proj. Com 01 2026 - Altera dispositivo Lei Comp. 224 2022-PCCS .doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

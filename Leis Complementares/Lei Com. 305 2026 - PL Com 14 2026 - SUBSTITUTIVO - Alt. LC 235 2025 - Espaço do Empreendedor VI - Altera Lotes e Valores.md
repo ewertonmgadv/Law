@@ -3,6 +3,9 @@ titulo: "Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - 
 tipo: "Lei Complementar"
 numero: "305"
 ano: 2026
+data: "2026-11-05"
+ementa: "Altera anexos da Lei Complementar nº 235, de 14 de dezembro de 2022, que “Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/305/l"
 arquivo_original: "Leis Complementares/Lei Com. 305 2026 - PL Com 14 2026 - SUBSTITUTIVO - Alt. LC 235 2025 - Espaço do Empreendedor VI - Altera Lotes e Valores.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

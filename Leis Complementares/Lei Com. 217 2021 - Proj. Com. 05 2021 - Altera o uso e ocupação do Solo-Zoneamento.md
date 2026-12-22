@@ -3,6 +3,9 @@ titulo: "Lei Com. 217 2021 - Proj. Com. 05 2021 - Altera o uso e ocupação do S
 tipo: "Lei Complementar"
 numero: "217"
 ano: 2021
+data: "2021-07-02"
+ementa: "Altera o Anexo III Tabela II da Lei Complementar nº 57/2007, que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano do município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2021/217/l"
 arquivo_original: "Leis Complementares/Lei Com. 217 2021 - Proj. Com. 05 2021 - Altera o uso e ocupação do Solo-Zoneamento.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

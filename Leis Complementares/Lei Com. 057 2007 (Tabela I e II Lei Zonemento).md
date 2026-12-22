@@ -3,6 +3,7 @@ titulo: "Lei Com. 057 2007 (Tabela I e II Lei Zonemento)"
 tipo: "Lei Complementar"
 numero: "57"
 ano: 2007
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2007/57/l"
 arquivo_original: "Leis Complementares/Lei Com. 057 2007 (Tabela I e II Lei Zonemento).xls"
 formato_original: "xls"
 metodo_conversao: "extracao_texto"

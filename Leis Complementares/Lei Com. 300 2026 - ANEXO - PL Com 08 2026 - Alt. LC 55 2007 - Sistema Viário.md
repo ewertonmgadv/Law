@@ -3,6 +3,7 @@ titulo: "Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema 
 tipo: "Lei Complementar"
 numero: "300"
 ano: 2026
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/300/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 300 2026 - ANEXO - PL Com 08 2026 - Alt. LC 55 2007 - Sistema Viário.pdf"
 formato_original: "pdf"

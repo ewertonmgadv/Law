@@ -3,6 +3,9 @@ titulo: "Lei Com. 118 2012 (Altera Art. 29 da Lei Compl. n. 60.2008 do Código d
 tipo: "Lei Complementar"
 numero: "118"
 ano: 2012
+data: "2012-12-13"
+ementa: "Altera e acrescenta dispositivos no artigo 29 da Lei Complementar n. 60/2008 que dispõe sobre o Código de Postura do Município de Lucas do Rio Verde – MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2012/118/l"
 arquivo_original: "Leis Complementares/Lei Com. 118 2012 (Altera Art. 29 da Lei Compl. n. 60.2008 do Código de Posturas).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

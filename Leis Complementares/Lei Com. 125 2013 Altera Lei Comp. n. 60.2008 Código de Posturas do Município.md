@@ -3,6 +3,9 @@ titulo: "Lei Com. 125 2013 Altera Lei Comp. n. 60.2008 Código de Posturas do Mu
 tipo: "Lei Complementar"
 numero: "125"
 ano: 2013
+data: "2013-07-10"
+ementa: "Altera dispositivos da Lei Complementar n. 60/2008 que Dispõe sobre a reformulação do Código de Posturas do Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/125/l"
 arquivo_original: "Leis Complementares/Lei Com. 125 2013 Altera Lei Comp. n. 60.2008 Código de Posturas do Município.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

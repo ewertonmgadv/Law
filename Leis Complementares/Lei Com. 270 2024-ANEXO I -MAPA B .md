@@ -3,6 +3,7 @@ titulo: "Lei Com. 270 2024-ANEXO I -MAPA B "
 tipo: "Lei Complementar"
 numero: "270"
 ano: 2024
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/270/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 270 2024-ANEXO I -MAPA B .pdf"
 formato_original: "pdf"

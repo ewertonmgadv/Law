@@ -3,6 +3,7 @@ titulo: "Anexo IX - Descrição das Funções de Confiança - Lei Com. 104 2011"
 tipo: "Lei Complementar"
 numero: "104"
 ano: 2011
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/104/l"
 anexo: true
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS antigo-não vigente/Anexo IX - Descrição das Funções de Confiança - Lei Com. 104 2011.doc"

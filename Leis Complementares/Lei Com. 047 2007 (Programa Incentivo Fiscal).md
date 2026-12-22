@@ -3,6 +3,8 @@ titulo: "Lei Com. 047 2007 (Programa Incentivo Fiscal)"
 tipo: "Lei Complementar"
 numero: "47"
 ano: 2007
+ementa: "Autoriza o Poder Executivo Municipal a Instituir o Programa de Recuperação Fiscal no Município de Lucas do Rio Verde, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2007/47/l"
 arquivo_original: "Leis Complementares/Lei Com. 047 2007 (Programa Incentivo Fiscal).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj.
 tipo: "Lei Complementar"
 numero: "149"
 ano: 2015
+data: "2015-10-23"
+ementa: "Altera dispositivos da Lei Complementar n. 132/2014, do Espaço do Empreendedor de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2015/149/l"
 arquivo_original: "Leis Complementares/Lei Com. 149 2015 - AUTÓGRAFO DE COMPLEMENTAR N. 06.2015 (19.10) Proj. Com. 09 2015 (Espaço Empreendedor) (inclusão de áre.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

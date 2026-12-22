@@ -3,6 +3,9 @@ titulo: "Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Co
 tipo: "Lei Complementar"
 numero: "57"
 ano: 2007
+data: "2007-12-11"
+ementa: "Dispõe sobre o* *Zoneamento do Uso e da Ocupação do Solo Urbano* *no Município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2007/57/l"
 arquivo_original: "Leis Complementares/Plano Diretor Legislação/Zoneamento Urbano/Lei Com. 057 2007 (Lei de Zoneamento do Uso e da Ocupaçao do Solo - Com alterações Leis Com. 74 2009 e  100 2011).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

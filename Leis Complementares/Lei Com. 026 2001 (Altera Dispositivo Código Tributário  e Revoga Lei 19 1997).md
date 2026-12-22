@@ -3,6 +3,9 @@ titulo: "Lei Com. 026 2001 (Altera Dispositivo Código Tributário  e Revoga Lei
 tipo: "Lei Complementar"
 numero: "26"
 ano: 2001
+data: "2001-12-28"
+ementa: "Altera dispositivos do Código Tributário Municipal, Lei Complementar n.º 07/93, Lei Complementar n.º 09/94, Lei Complementar n.º 15/97, Lei complementar 020/98, revoga Lei Complementar 019/97 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2001/26/l"
 arquivo_original: "Leis Complementares/Lei Com. 026 2001 (Altera Dispositivo Código Tributário  e Revoga Lei 19 1997).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

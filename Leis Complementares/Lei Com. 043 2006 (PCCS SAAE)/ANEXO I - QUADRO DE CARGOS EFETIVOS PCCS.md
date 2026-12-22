@@ -1,7 +1,9 @@
 ---
 titulo: "ANEXO I - QUADRO DE CARGOS EFETIVOS PCCS"
 tipo: "Lei Complementar"
+numero: "43"
 ano: 2006
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/43/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 043 2006 (PCCS SAAE)/ANEXO I - QUADRO DE CARGOS EFETIVOS PCCS.doc"
 formato_original: "doc"

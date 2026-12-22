@@ -3,6 +3,7 @@ titulo: "Lei Com. 230 2022-ANEXO-Proj. Com. 11 2022"
 tipo: "Lei Complementar"
 numero: "230"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/230/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 230 2022-ANEXO-Proj. Com. 11 2022.pdf"
 formato_original: "pdf"

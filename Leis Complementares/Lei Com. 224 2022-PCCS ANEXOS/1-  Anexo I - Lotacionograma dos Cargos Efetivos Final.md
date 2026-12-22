@@ -1,7 +1,9 @@
 ---
 titulo: "1-  Anexo I - Lotacionograma dos Cargos Efetivos Final"
 tipo: "Lei Complementar"
+numero: "224"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/224/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 224 2022-PCCS ANEXOS/1-  Anexo I - Lotacionograma dos Cargos Efetivos Final.xls"
 formato_original: "xls"

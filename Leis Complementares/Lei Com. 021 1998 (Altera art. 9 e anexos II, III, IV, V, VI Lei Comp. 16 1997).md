@@ -3,6 +3,7 @@ titulo: "Lei Com. 021 1998 (Altera art. 9 e anexos II, III, IV, V, VI Lei Comp. 
 tipo: "Lei Complementar"
 numero: "21"
 ano: 1998
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1998/21/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 021 1998 (Altera art. 9 e anexos II, III, IV, V, VI Lei Comp. 16 1997).doc"
 formato_original: "doc"

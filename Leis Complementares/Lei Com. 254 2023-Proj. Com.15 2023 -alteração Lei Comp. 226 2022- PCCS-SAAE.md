@@ -3,6 +3,9 @@ titulo: "Lei Com. 254 2023-Proj. Com.15 2023 -alteração Lei Comp. 226 2022- PC
 tipo: "Lei Complementar"
 numero: "254"
 ano: 2023
+data: "2023-07-11"
+ementa: "Altera dispositivos e anexos da Lei Complementar nº 226/2022 - Plano de Cargos, Carreiras e Salários do SAAE e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/254/l"
 arquivo_original: "Leis Complementares/Lei Com. 254 2023-Proj. Com.15 2023 -alteração Lei Comp. 226 2022- PCCS-SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

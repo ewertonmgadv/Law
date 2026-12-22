@@ -3,6 +3,7 @@ titulo: "Lei Com. 192 2019 - Altera redação de dispositivos e anexos da Lei Co
 tipo: "Lei Complementar"
 numero: "192"
 ano: 2019
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/192/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 192 2019 - Altera redação de dispositivos e anexos da Lei Complementar 189-2019.doc"
 formato_original: "doc"

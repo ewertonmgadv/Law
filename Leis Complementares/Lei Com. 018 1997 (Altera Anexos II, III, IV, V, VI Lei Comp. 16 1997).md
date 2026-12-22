@@ -3,6 +3,7 @@ titulo: "Lei Com. 018 1997 (Altera Anexos II, III, IV, V, VI Lei Comp. 16 1997)"
 tipo: "Lei Complementar"
 numero: "18"
 ano: 1997
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1997/18/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 018 1997 (Altera Anexos II, III, IV, V, VI Lei Comp. 16 1997).doc"
 formato_original: "doc"

@@ -1,7 +1,9 @@
 ---
 titulo: "3-Anexo VI - Adicional de Responsabilidade Atribuída.odt"
 tipo: "Lei Complementar"
+numero: "225"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/225/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 225 2022-ANEXOS-Alteração 189-PCCV/3-Anexo VI - Adicional de Responsabilidade Atribuída.odt.docx"
 formato_original: "docx"

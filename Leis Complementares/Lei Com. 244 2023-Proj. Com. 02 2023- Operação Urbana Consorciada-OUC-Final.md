@@ -3,6 +3,9 @@ titulo: "Lei Com. 244 2023-Proj. Com. 02 2023- Operação Urbana Consorciada-OUC
 tipo: "Lei Complementar"
 numero: "244"
 ano: 2023
+data: "2023-03-14"
+ementa: "Estabelece diretrizes para a realização da Operação Urbana Consorciada – OUC – Complexo Turístico Oeste, na área que indica, prevendo mecanismos para sua implantação, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/244/l"
 arquivo_original: "Leis Complementares/Lei Com. 244 2023-Proj. Com. 02 2023- Operação Urbana Consorciada-OUC-Final.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

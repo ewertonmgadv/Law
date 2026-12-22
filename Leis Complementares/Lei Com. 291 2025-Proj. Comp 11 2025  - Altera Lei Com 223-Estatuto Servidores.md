@@ -3,6 +3,9 @@ titulo: "Lei Com. 291 2025-Proj. Comp 11 2025  - Altera Lei Com 223-Estatuto Ser
 tipo: "Lei Complementar"
 numero: "291"
 ano: 2025
+data: "2025-12-15"
+ementa: "Altera, acrescenta e revoga dispositivos à Lei Complementar nº 223 de 07 de abril de 2022 que “*Dispõe, na forma da constituição federal, sobre o estatuto dos servidores públicos do município de Lucas do Rio Verde, da sua administração direta, e indireta e dá outras providências*”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/291/l"
 arquivo_original: "Leis Complementares/Lei Com. 291 2025-Proj. Comp 11 2025  - Altera Lei Com 223-Estatuto Servidores.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

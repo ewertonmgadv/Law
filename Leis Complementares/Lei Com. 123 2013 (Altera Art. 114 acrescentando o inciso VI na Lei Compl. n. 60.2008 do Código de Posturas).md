@@ -3,6 +3,9 @@ titulo: "Lei Com. 123 2013 (Altera Art. 114 acrescentando o inciso VI na Lei Com
 tipo: "Lei Complementar"
 numero: "123"
 ano: 2013
+data: "2013-04-30"
+ementa: "Acrescenta o inciso VI no Art. 114 da Lei Complementar n. 60/2008, que Dispõe sobre a reformulação do Código de Posturas do Município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/123/l"
 arquivo_original: "Leis Complementares/Lei Com. 123 2013 (Altera Art. 114 acrescentando o inciso VI na Lei Compl. n. 60.2008 do Código de Posturas).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

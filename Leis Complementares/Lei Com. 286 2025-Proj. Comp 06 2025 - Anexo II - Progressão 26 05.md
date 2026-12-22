@@ -3,6 +3,7 @@ titulo: "Lei Com. 286 2025-Proj. Comp 06 2025 - Anexo II - Progressão 26 05"
 tipo: "Lei Complementar"
 numero: "286"
 ano: 2025
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/286/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 286 2025-Proj. Comp 06 2025 - Anexo II - Progressão 26 05.xls"
 formato_original: "xls"

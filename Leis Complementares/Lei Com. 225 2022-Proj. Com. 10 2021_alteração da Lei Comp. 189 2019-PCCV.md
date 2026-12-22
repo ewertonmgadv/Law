@@ -3,6 +3,9 @@ titulo: "Lei Com. 225 2022-Proj. Com. 10 2021_alteração da Lei Comp. 189 2019-
 tipo: "Lei Complementar"
 numero: "225"
 ano: 2022
+data: "2022-04-19"
+ementa: "Altera dispositivos da Lei Complementar nº 189, de 19 de julho de 2019, que “Dispõe sobre o plano de cargos, carreira e vencimentos dos profissionais não docentes da rede municipal da educação pública básica de Lucas do Rio Verde – MT” e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/225/l"
 arquivo_original: "Leis Complementares/Lei Com. 225 2022-Proj. Com. 10 2021_alteração da Lei Comp. 189 2019-PCCV.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

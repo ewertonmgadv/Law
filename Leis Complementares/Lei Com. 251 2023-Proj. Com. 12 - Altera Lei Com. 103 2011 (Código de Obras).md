@@ -3,6 +3,9 @@ titulo: "Lei Com. 251 2023-Proj. Com. 12 - Altera Lei Com. 103 2011 (Código de 
 tipo: "Lei Complementar"
 numero: "251"
 ano: 2023
+data: "2023-06-19"
+ementa: "Acrescenta e Altera dispositivos da Lei Complementar nº 103/2011, e dá outras Providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/251/l"
 arquivo_original: "Leis Complementares/Lei Com. 251 2023-Proj. Com. 12 - Altera Lei Com. 103 2011 (Código de Obras).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

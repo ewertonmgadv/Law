@@ -3,6 +3,7 @@ titulo: "Lei Com. 161 2016 -LC 143.2014 REVOGANDO Anexos III e VII"
 tipo: "Lei Complementar"
 numero: "161"
 ano: 2016
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/161/l"
 anexo: true
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 161 2016/Lei Com. 161 2016 -LC 143.2014 REVOGANDO Anexos III e VII.doc"

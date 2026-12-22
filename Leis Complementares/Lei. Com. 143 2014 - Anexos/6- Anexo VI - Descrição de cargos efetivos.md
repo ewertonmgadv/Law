@@ -1,7 +1,9 @@
 ---
 titulo: "6- Anexo VI - Descrição de cargos efetivos"
 tipo: "Lei Complementar"
+numero: "143"
 ano: 2014
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/143/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei. Com. 143 2014 - Anexos/6- Anexo VI - Descrição de cargos efetivos.doc"
 formato_original: "doc"

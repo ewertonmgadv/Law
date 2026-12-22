@@ -3,6 +3,9 @@ titulo: "Lei Com. 286 2025-Proj. 06 2025  - Altera dispositivo Lei Comp. 224 202
 tipo: "Lei Complementar"
 numero: "286"
 ano: 2025
+data: "2025-06-23"
+ementa: "Altera anexos da Lei Complementar nº 224 de 07 de abril de 2022 que “*Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, classe e nível, da Administração Pública do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências*”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2025/286/l"
 arquivo_original: "Leis Complementares/Lei Com. 286 2025-Proj. 06 2025  - Altera dispositivo Lei Comp. 224 2022-PCCS.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

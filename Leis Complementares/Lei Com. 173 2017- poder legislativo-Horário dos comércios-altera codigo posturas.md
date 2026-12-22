@@ -3,6 +3,9 @@ titulo: "Lei Com. 173 2017- poder legislativo-Horário dos comércios-altera cod
 tipo: "Lei Complementar"
 numero: "173"
 ano: 2017
+data: "2017-04-11"
+ementa: "Altera dispositivos da Lei Complementar N. 60/2008 que dispõe sobre a Reformulação do Código de Posturas do município de Lucas do Rio Verde e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2017/173/l"
 arquivo_original: "Leis Complementares/Lei Com. 173 2017- poder legislativo-Horário dos comércios-altera codigo posturas.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

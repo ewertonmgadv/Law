@@ -3,6 +3,7 @@ titulo: "Lei Com. 008 1994"
 tipo: "Lei Complementar"
 numero: "8"
 ano: 1994
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1994/8/l"
 arquivo_original: "Leis Complementares/Lei Com. 008 1994.pdf"
 formato_original: "pdf"
 paginas: 13

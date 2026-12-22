@@ -3,6 +3,7 @@ titulo: "Anexo VII - Descrição de cargos efetivos - Lei Com. 104 2011"
 tipo: "Lei Complementar"
 numero: "104"
 ano: 2011
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/104/l"
 anexo: true
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS antigo-não vigente/Anexo VII - Descrição de cargos efetivos - Lei Com. 104 2011.doc"

@@ -1,7 +1,9 @@
 ---
 titulo: "1 - Anexo I  - Lotacionograma dos Cargos Efetivos e Comissionados"
 tipo: "Lei Complementar"
+numero: "222"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/222/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Comp. 222 2022-ANEXOS-Guarda Municipal/1 - Anexo I  - Lotacionograma dos Cargos Efetivos e Comissionados.pdf"
 formato_original: "pdf"

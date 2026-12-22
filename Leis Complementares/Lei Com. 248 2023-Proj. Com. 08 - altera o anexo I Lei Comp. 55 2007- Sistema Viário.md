@@ -3,6 +3,7 @@ titulo: "Lei Com. 248 2023-Proj. Com. 08 - altera o anexo I Lei Comp. 55 2007- S
 tipo: "Lei Complementar"
 numero: "248"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/248/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 248 2023-Proj. Com. 08 - altera o anexo I Lei Comp. 55 2007- Sistema Viário.doc"
 formato_original: "doc"

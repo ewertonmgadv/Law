@@ -3,6 +3,7 @@ titulo: "Lei Com. 160 2016 TABELA IV ALTERADA-ANEXO"
 tipo: "Lei Complementar"
 numero: "160"
 ano: 2016
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2016/160/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 160 2016 TABELA IV ALTERADA-ANEXO.xlsx"
 formato_original: "xlsx"

@@ -3,6 +3,7 @@ titulo: "Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009)"
 tipo: "Lei Complementar"
 numero: "86"
 ano: 2010
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2010/86/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 086 2010 (Altera Anexos das Lei 49 2007 e  69 2009).doc"
 formato_original: "doc"

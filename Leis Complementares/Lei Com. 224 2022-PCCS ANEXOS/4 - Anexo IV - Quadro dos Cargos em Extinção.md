@@ -1,7 +1,9 @@
 ---
 titulo: "4 - Anexo IV - Quadro dos Cargos em Extinção"
 tipo: "Lei Complementar"
+numero: "224"
 ano: 2022
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/224/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 224 2022-PCCS ANEXOS/4 - Anexo IV - Quadro dos Cargos em Extinção.doc"
 formato_original: "doc"

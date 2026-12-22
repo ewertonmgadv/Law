@@ -3,6 +3,9 @@ titulo: "Lei Com. 198 2019 - Autógrafo de lei n. 13.2019 - Proj. Com. 07 2019 -
 tipo: "Lei Complementar"
 numero: "198"
 ano: 2019
+data: "2019-12-02"
+ementa: "Dispõe sobre a Reestruturação do Plano de Cargos, Carreiras e Vencimentos dos Servidores da Câmara Municipal De Lucas Do Rio Verde-MT E dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2019/198/l"
 arquivo_original: "Leis Complementares/Lei Com. 198 2019 - Autógrafo de lei n. 13.2019 - Proj. Com. 07 2019 - PCCS VIGORAR EM 01.01.2020_legislativo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

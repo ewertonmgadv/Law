@@ -3,6 +3,7 @@ titulo: "Lei Com. 74 2009-ANEXO I - LEI. 74-2009"
 tipo: "Lei Complementar"
 numero: "74"
 ano: 2009
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2009/74/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 74 2009-ANEXO I - LEI. 74-2009.pdf"
 formato_original: "pdf"

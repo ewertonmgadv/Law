@@ -1,7 +1,9 @@
 ---
 titulo: "4- Anexo IV - Tabela Gratificação Função de Confiança"
 tipo: "Lei Complementar"
+numero: "143"
 ano: 2014
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/143/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei. Com. 143 2014 - Anexos/4- Anexo IV - Tabela Gratificação Função de Confiança.doc"
 formato_original: "doc"

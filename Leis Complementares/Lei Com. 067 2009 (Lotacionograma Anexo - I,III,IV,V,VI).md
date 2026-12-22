@@ -3,6 +3,7 @@ titulo: "Lei Com. 067 2009 (Lotacionograma Anexo - I,III,IV,V,VI)"
 tipo: "Lei Complementar"
 numero: "67"
 ano: 2009
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2009/67/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 067 2009 (Lotacionograma Anexo - I,III,IV,V,VI).doc"
 formato_original: "doc"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 134 2014 (Alteração PCCS) (Com alteração da Lei Com. 141 2
 tipo: "Lei Complementar"
 numero: "134"
 ano: 2014
+data: "2014-05-27"
+ementa: "Altera dispositivos e a Tabela I do Anexo I e atualiza os Anexos I, II, III, IV, V, VI, VII e VIII da Lei Complementar 121 de 1º de abril de 2013 que trata do Plano de Cargos Carreira e Salários PCCS dos Servidores Municipais, e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2014/134/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 134 2014/Lei Com. 134 2014 (Alteração PCCS) (Com alteração da Lei Com. 141 2014).doc"
 formato_original: "doc"

@@ -3,6 +3,9 @@ titulo: "Lei Com. 104 2011 (Alterações PCCS 40  67 81 90 95) (com alteração 
 tipo: "Lei Complementar"
 numero: "104"
 ano: 2011
+data: "2011-11-01"
+ementa: "Altera dispositivos da Lei Complementar n. 40, de 14 de dezembro de 2005, o Anexo I da Lei Complementar n. 95/2011, os Anexos II, III e V da Lei Complementar n. 90/2010, os Anexos IV e VI da Lei Complementar n. 67/2009, o Anexo VII alterado pelas Leis Complementares n. 67/2009, n. 81/2010 e n. 90/2010 e os Anexos VIII e IX da Lei Complementar n. 40/2005 (Plano de Cargos, Carreiras e Salários da Ad"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2011/104/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 104 2011/Lei Com. 104 2011 (Alterações PCCS 40  67 81 90 95) (com alteração dada pela lei Complementar 110 2012  e 113 2012.doc"
 formato_original: "doc"

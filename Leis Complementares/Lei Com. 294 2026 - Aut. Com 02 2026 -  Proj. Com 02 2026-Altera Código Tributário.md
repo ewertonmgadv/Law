@@ -3,6 +3,9 @@ titulo: "Lei Com. 294 2026 - Aut. Com 02 2026 -  Proj. Com 02 2026-Altera Códig
 tipo: "Lei Complementar"
 numero: "294"
 ano: 2026
+data: "2026-05-12"
+ementa: "Altera dispositivos da Lei Complementar nº 46, de 2006 que “Dispõe sobre o Sistema, Princípios e Normas Tributárias do Município de Lucas do Rio Verde-MT”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2026/294/l"
 arquivo_original: "Leis Complementares/Lei Com. 294 2026 - Aut. Com 02 2026 -  Proj. Com 02 2026-Altera Código Tributário.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

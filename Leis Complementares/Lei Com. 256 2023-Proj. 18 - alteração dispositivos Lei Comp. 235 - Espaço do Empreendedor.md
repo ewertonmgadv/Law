@@ -3,6 +3,9 @@ titulo: "Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - E
 tipo: "Lei Complementar"
 numero: "256"
 ano: 2023
+data: "2023-09-12"
+ementa: "Altera dispositivos da Lei Complementar nº 235, de 14 de dezembro de 2022, que “Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/256/l"
 arquivo_original: "Leis Complementares/Lei Com. 256 2023-Proj. 18 - alteração dispositivos Lei Comp. 235 - Espaço do Empreendedor.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

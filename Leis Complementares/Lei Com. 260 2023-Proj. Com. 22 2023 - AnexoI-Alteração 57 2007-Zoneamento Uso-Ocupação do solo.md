@@ -3,6 +3,7 @@ titulo: "Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zonea
 tipo: "Lei Complementar"
 numero: "260"
 ano: 2023
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2023/260/l"
 anexo: true
 arquivo_original: "Leis Complementares/Lei Com. 260 2023-Proj. Com. 22 2023 - AnexoI-Alteração 57 2007-Zoneamento Uso-Ocupação do solo.pdf"
 formato_original: "pdf"

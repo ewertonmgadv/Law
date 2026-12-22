@@ -3,6 +3,9 @@ titulo: "Lei Com. 263 2024-Proj. Com. 21 2023 - Condomínios de Lotes de Chácar
 tipo: "Lei Complementar"
 numero: "263"
 ano: 2024
+data: "2024-01-22"
+ementa: "Dispõe sobre a aprovação e instituição de Condomínios de Lotes de Chácaras de Recreio no município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2024/263/l"
 arquivo_original: "Leis Complementares/Lei Com. 263 2024-Proj. Com. 21 2023 - Condomínios de Lotes de Chácaras de Recreio.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

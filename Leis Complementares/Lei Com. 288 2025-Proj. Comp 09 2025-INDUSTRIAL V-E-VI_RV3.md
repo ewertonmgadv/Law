@@ -2,7 +2,10 @@
 titulo: "Lei Com. 288 2025-Proj. Comp 09 2025-INDUSTRIAL V-E-VI_RV3"
 tipo: "Lei Complementar"
 numero: "288"
-ano: 2025
+ano: 2022
+data: "2022-12-14"
+ementa: "Altera os valores dos lotes constantes no Anexo V - tabela A e B – Industrial V e VI da Lei Complementar nº 235, de 14 de dezembro de 2022, que “Dispõe sobre o Espaço do Empreendedor de Lucas do Rio Verde e dá outras providências”."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2022/288/l"
 arquivo_original: "Leis Complementares/Lei Com. 288 2025-Proj. Comp 09 2025-INDUSTRIAL V-E-VI_RV3.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
