@@ -1,0 +1,44 @@
+# Legislação Municipal de Lucas do Rio Verde (MT) em Markdown
+
+Acervo de atos normativos do Município de Lucas do Rio Verde convertidos para Markdown, para consulta e para alimentar ferramentas de IA no trabalho diário.
+
+> **Atenção:** estes arquivos são uma conversão automática dos documentos de trabalho. Não substituem a publicação oficial. Antes de citar um dispositivo, confira no original publicado.
+
+## Organização
+
+```
+Leis Complementares/   (mesma estrutura de pastas do acervo original)
+Leis/                  (em preparação)
+Decretos/              (em preparação)
+INDICE.md              índice navegável por tipo, número e ano
+indice.json            o mesmo índice em formato de dados
+```
+
+Cada arquivo `.md` começa com um cabeçalho de metadados:
+
+```yaml
+---
+titulo: "Lei Com. 028 2002 (Código de Obras)"
+tipo: "Lei Complementar"
+numero: "28"
+ano: 2002
+arquivo_original: "Leis Complementares/Lei Com. 028 2002 (Código de Obras).doc"
+formato_original: "doc"
+metodo_conversao: "extracao_texto"   # ou "ocr"
+data_conversao: "2026-12-22"
+---
+```
+
+Campos opcionais:
+
+- `anexo: true`: o arquivo é um anexo (tabela, quadro, mapa) de outro ato.
+- `situacao_indicada`: o nome do arquivo ou da pasta indica que o ato foi revogado ou não está vigente.
+- `aviso`: aparece quando o texto foi obtido por OCR de um documento escaneado e pode conter erros de leitura.
+- `paginas`: número de páginas do PDF original.
+
+## Orientações para uso com IA
+
+- **Versões compiladas.** Há vários arquivos para a mesma lei: o texto original e versões "com alteração da Lei X". O texto compilado mais recente costuma ter "com alterações" no título.
+- **Metadados vêm do nome do arquivo.** Número e ano foram extraídos do nome do arquivo. Em caso de dúvida, vale o texto do próprio ato.
+- **Textos de OCR.** Arquivos com `metodo_conversao: "ocr"` podem ter palavras trocadas. Use-os para localizar o ato e confira o original.
+- **Mapas e plantas.** Mapas e plantas não têm texto útil. Os respectivos `.md` trazem apenas o pouco texto que existe nas imagens.

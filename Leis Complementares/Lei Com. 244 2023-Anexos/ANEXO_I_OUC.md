@@ -1,0 +1,22 @@
+---
+titulo: "ANEXO_I_OUC"
+tipo: "Lei Complementar"
+ano: 2023
+anexo: true
+arquivo_original: "Leis Complementares/Lei Com. 244 2023-Anexos/ANEXO_I_OUC.pdf"
+formato_original: "pdf"
+paginas: 1
+metodo_conversao: "ocr"
+aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
+data_conversao: "2026-12-22"
+---
+# ANEXO_I_OUC
+
+Área do Projeto OUC
+
+RESPONSÁVEL TÉCNICO
+
+DANILO MESSIAS ÁREA TOTAL:
+
+ARQUITETO E URBANISTA
+Q CAU: A160822-3 1.116.480,14 m?

@@ -1,0 +1,6325 @@
+---
+titulo: "Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023"
+tipo: "Lei Complementar"
+numero: "252"
+ano: 2023
+anexo: true
+arquivo_original: "Leis Complementares/Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023.pdf"
+formato_original: "pdf"
+paginas: 1
+metodo_conversao: "extracao_texto"
+data_conversao: "2026-12-22"
+---
+# Lei Com. 252 2023-Proj. Com. 09 2023-ANEXO I 2023
+
+RIO VERDE
+
+R
+<
+I
+-
+O
+-
+R
+V
+I
+E
+O
+R
+V
+D
+E
+E
+R
+D
+E
+
+ MUNICÍPIO DE LUCAS DO RIO VERDE
+LOTE-01-A  -  SETOR-01
+CNPJ: 24.772.246/0001-40
+REMANESCENTE-02
+LOTE-01
+DE LUCAS DO RIO VERDE
+SETOR-01
+ MUNICÍPIO
+CCIR: 901.407.103.802-9
+VALDIR CASONATTO
+LOTE-01B
+
+Rua
+Maceió
+
+04
+
+UATÁ -->
+O Q
+REG
+R
+Ó
+C
+
+FIAGRIL
+
+AMAGGI
+
+SETOR 41
+
+nteiro
+
+a
+C
+
+Canteiro
+
+A
+V
+E
+NID
+A IN
+D
+U
+S
+T
+
+RIAL I
+
+14
+
+O II
+L
+U
+nteiro
+A
+O P
+a
+C
+Ã
+O
+A J
+NID
+E
+V
+A
+
+15
+
+R
+U
+A 0
+1
+
+16
+
+R
+U
+A 02
+
+S
+RIA
+T
+S
+U
+D
+S IN
+A
+D
+
+V.
+A
+
+01
+
+157
+
+02
+
+05
+
+R
+U
+A 0
+2
+
+03
+
+04
+
+AVENIDA 01
+08
+
+01
+
+9
+5
+,
+0
+0
+
+02
+
+01
+
+08
+
+02
+153
+
+03
+
+07
+
+07
+
+95,00
+
+152
+
+95,00
+
+03
+
+06
+
+R
+U
+A 0
+2
+
+04
+
+95,00
+
+05
+
+01
+02
+
+03
+
+06
+
+01
+
+12
+
+11
+
+10
+
+R
+U
+A 0
+4
+
+04
+05
+06
+
+02
+
+03
+156
+09
+08
+
+R
+U
+A 0
+3
+
+04
+
+05
+
+07
+
+06
+
+155
+07-A.I.
+
+09
+
+10
+
+01
+
+02
+
+12
+
+11
+
+06
+
+05
+
+04
+
+0
+8-Á
+R
+E
+A V
+E
+R
+D
+E
+
+11
+
+R
+U
+A 0
+4
+
+12
+
+13
+
+10
+
+R
+U
+A 0
+3
+
+03
+154
+04
+09
+
+05
+
+08
+
+07
+
+14
+
+01
+
+R
+U
+A P
+E
+
+RIM
+
+E
+T
+R
+A
+L
+
+08
+
+02
+
+07
+
+151
+
+03
+
+06
+
+R
+U
+A 0
+1
+
+05
+
+04
+
+06
+
+27.784,44m²
+
+25
+
+R
+U
+A 12
+
+R
+U
+A 1
+0
+
+RUA 15
+
+23
+
+Canteiro
+
+AVENIDA JOÃO PAULO II
+
+04
+A=45.009,22m²
+RUA 13
+
+Canteiro
+
+R
+U
+A 0
+3
+
+17
+
+18
+
+AVENIDA INDUSTRIAL IV
+
+A
+V
+E
+NID
+A IN
+D
+U
+S
+T
+
+RIAL I
+
+05
+
+R
+U
+A 01
+
+06
+
+AVENIDA INDUSTRIAL IV
+
+R
+
+UA 02
+
+07
+
+R
+U
+A 03
+
+08
+
+Canteiro
+
+A
+V
+E
+NID
+A IN
+D
+U
+S
+T
+
+RIAL II
+
+nteiro
+
+a
+C
+
+R
+U
+A 06
+
+11
+
+R
+U
+A 0
+5
+
+12
+
+R
+U
+
+A 04
+
+09
+
+AVENIDA INDUSTRIAL III
+
+01
+A=54.061,10m²
+
+Lote 07-C - Setor 02
+
+R
+U
+A 0
+8
+
+19
+A=7.923,84m²
+
+22
+
+R
+U
+
+A 06
+
+20
+
+24
+
+21
+
+13
+
+10
+
+Canteiro
+
+Canteiro
+
+RUA 13
+
+R
+U
+A 0
+7
+
+RUA 14
+
+R
+U
+A 09
+
+O II
+L
+U
+A
+O P
+Ã
+O
+A J
+NID
+E
+V
+A
+
+AVENIDA INDUSTRIAL III
+
+CÓDIGO NO INCRA Nº 901.407.102.792-2
+LOTE 07
+ALMERI DALMASO
+EVALDO ÂNGELO DALMASO
+CÓDIGO NO INCRA: 902.110.104.043-7
+CÓDIGO NO INCRA: 902.110.104.043-7
+AEROPORTO MUNICIPAL
+CÓDIGO NO INCRA: 901.407.102.571-7
+CÓDIGO NO INCRA: 901.407.102.571-7
+LOTE 06
+BELMIRO PASTRO
+BELMIRO PASTRO
+
+1
+A 1
+U
+R
+
+Canteiro
+
+03
+
+02
+
+TA
+P
+U
+R
+A
+H
+
+CÓRREGO XIXI
+
+O
+RIS
+R
+O
+ S
+
+LOTE 45-B
+
+LOTE 45-A
+
+CÓRREGO LUCAS
+
+LOTE 45
+
+77
+
+78-E
+
+79
+
+80A
+
+81
+
+78
+
+82
+
+ÁREA VERDE
+RESERVA TÉCNICA
+
+09A
+
+13
+
+03
+
+06B
+
+09
+
+RUA ÔNIX
+
+13A
+
+18
+
+23
+
+17
+
+22
+
+28
+
+RUA ÁGUA MARINHA
+
+AVENIDA CRISTAL
+
+34
+
+38C
+
+12
+
+RUA RUBI
+
+RUA JASPE
+
+16
+
+RUA TOPÁZIO
+
+21
+
+RUA TURQUESA
+
+27
+
+RUA DIAMANTE
+
+33
+
+AV. LUIZ CARLOS TESSELE JÚNIOR
+
+38B
+
+RUA AMAZONITA
+
+37
+
+RUA QUARTZO
+
+44
+
+47
+
+24
+
+30
+
+29
+
+RUA DIAMANTE
+
+35
+
+RUA BERILO
+
+42
+
+50
+
+53
+
+36
+
+AV. LUIZ CARLOS TESSELE JÚNIOR
+
+43
+
+RUA AMAZONITA
+
+46
+
+RUA TURMALINA
+
+49
+
+RUA SAFIRA
+
+45
+
+48
+
+RUA BERILO
+
+52
+
+RUA ÁGATA
+
+55
+
+RUA AMETISTA
+
+58
+
+51
+
+54
+
+AVENIDA CRISTAL
+
+40
+
+57
+
+RUA  BRILHANTE
+
+61
+
+64
+
+RUA MALAQUITA
+
+31E
+
+63
+
+RUA BERILO
+31D
+
+62
+
+RUA GRANITO
+31C
+
+41
+
+60
+
+RUA BRONZE
+31B
+
+AVENIDA  MARANHÃO
+
+RUA ÂMBAR
+31A
+
+26
+
+32
+
+38A
+
+39
+
+ALGODOEIRA
+
+02G
+
+ALGODOEIRA
+
+02F
+
+30
+
+24
+
+71
+
+RUA  ESMERALDA
+
+70
+
+56
+
+59
+
+67
+
+RUA PRATA
+31H
+
+66
+
+RUA QUARTZO
+31G
+
+65
+
+RUA MÁRMORE
+31F
+
+34
+34
+
+69
+
+32
+
+RUA PLATINA
+31J
+
+68
+
+RUA OURO
+
+31I
+
+73
+
+AVENIDA RIO BRANCO
+
+35
+35
+
+AVENIDA MACAPÁ
+
+02
+
+06
+
+RUA CITRINO
+
+05
+
+07
+
+10
+
+S
+
+STRIA
+
+U
+D
+S IN
+A
+D
+
+05
+
+V.
+A
+
+06A
+
+RUA JADE
+
+08
+
+11
+
+15
+
+RUA OPALA
+
+19
+
+14
+
+25
+
+31
+
+20
+
+38
+
+Avenida dos Desbravadores
+
+Avenida Independência
+Rua Alisson Gemelli
+
+04
+
+15
+
+AIA
+N
+A
+C
+L
+A
+N V
+O
+S
+R
+E
+M
+A E
+NID
+E
+V
+A
+
+A 01
+H
+LIN
+
+20
+
+12
+
+13
+
+Rua Junior Lampugnani
+Rua Leandro Alberti
+Rua Anderson Augusto Kirst
+Rua Gabriel Roque Kirst
+
+14
+
+11
+
+16
+
+Rua Alisson Gemelli
+
+18
+
+Avenida Cerrado
+Rua Rafael Renato Piccini
+
+19
+
+Rua Vereador Leo Pasqualli
+
+03
+
+10
+
+Rua Rafael Renato Piccini
+
+07
+
+09
+
+08
+
+Rua Ectore Antonio Vanier
+Rua Luiz Fernando Destri
+Rua dos Papiros
+Rua das Margaridas
+
+17
+
+999
+
+ALGODOEIRA
+
+02E
+
+ALGODOEIRA
+
+02D
+
+O XIXI
+CÓRREG
+
+02
+
+06
+
+Rua Assis Simon
+Avenida Independência
+
+01
+
+Avenida dos Desbravadores
+
+Uso
+
+Institucional
+
+RES
+O
+D
+A
+V
+A
+R
+
+01
+LOTE 03-A4 DO SETOR 02
+Institucional
+Uso
+CIA
+IVO JOSÉ DOTTO
+DÊN
+DEPEN
+
+Área Verde
+
+06
+
+OS DESB
+
+A D
+VENID
+
+A
+
+116
+
+A      IN
+
+VENID
+
+A
+
+116
+
+109
+Área Verde
+
+RUA DOS PAPIRUS
+RUA  DOS  AMARÍLIS
+
+131
+
+ AVENIDA CERRADO
+
+132
+
+130
+
+129
+
+128
+
+RUA   DAS   ESTRELÍTZIAS
+
+126
+
+IVO JOSÉ DOTTO
+
+125
+
+127
+
+RUA DOS CACTOS
+RUA DOS FICUS
+RUA   DOS   AMARÍLIS
+
+LOTE 03 - A8
+
+RUA DAS IXORIAS
+
+123
+
+RUA DAS LAVANDAS
+
+117
+
+109
+
+ Avenida Vitória Régia
+Rua dos Papirus
+
+Avenida Independência
+
+110
+
+105
+
+105
+
+101
+
+101
+
+97
+
+106
+
+97
+
+93
+
+Rua dos Jasmins
+
+102
+
+Rua dos Cactos
+
+98
+
+Rua dos Ficus
+
+94
+
+121
+
+RUA DAS AVENCAS
+
+77A
+77A
+
+ RUA DAS CELÓSIAS
+
+70A
+
+AV.DAS HORTÊNCIAS
+
+63A
+
+RUA DAS ZÍNIAS
+
+89
+
+84
+
+93
+
+ Avenida Vitória Régia
+Rua das Ixorias
+
+90
+
+Rua das Lavandas
+
+85
+
+89
+
+Rua das Avencas
+
+78
+
+78
+
+84
+
+77
+
+77
+
+77
+
+70
+
+70
+
+63
+
+Rua dos Jasmins
+
+HIBISCOS
+RUA DOS
+
+71
+
+58
+
+63
+
+RUA DOS AMARÍLIS
+
+58
+
+51
+
+27
+
+28
+
+22
+
+RUA FORTALEZA
+
+23
+
+18
+
+LOTE 17A DA QUADRA 999
+SIPAL INDÚSTRIA E COMÉRCIO LTDA
+
+N
+AIA
+O
+S
+R
+N
+E
+A
+M
+C
+A E
+L
+A
+V
+U
+R
+
+02
+
+R
+U
+A D
+O
+S N
+A
+R
+CIS
+O
+S
+
+ABC-INDÚSTRIA E
+AVENIDA PROJETADA 01
+COMÉRCIO S/A
+AVENIDA PROJETADA 02
+ABC INCO
+ADM DO BRASIL LTDA
+
+R
+U
+A P
+R
+OJETA
+
+D
+A
+
+124
+
+122
+
+77B
+
+77B
+
+01
+
+70B
+
+CEVAL
+
+AIA
+N
+A
+ALC
+N V
+O
+S
+R
+E
+M
+A E
+NID
+E
+V
+A
+
+RUA TULIPAS
+
+15
+
+01
+
+S
+O
+CIS
+R
+A
+S N
+O
+A D
+U
+R
+
+OLVEPAR
+
+63B
+
+58B
+
+RUA DAS ESTRELÍTZIAS
+
+RUA DAS MARGARIDAS
+
+40
+
+51B
+
+41
+
+39
+
+27
+
+40
+
+28
+
+58A
+
+RUA BELA MANHÃ
+
+51A
+
+RUA AMOR-PERFEITO
+
+42
+
+RUA DAS BROMÉLIAS
+
+30
+
+AVENIDA DAS ACÁCIAS
+
+18
+
+43
+
+31
+
+16
+
+RUA DAS MARGARIDAS
+
+02
+
+R. DAS PETÚNEAS
+RUA DAS ROSAS
+
+04
+
+29
+
+17
+
+05
+
+RUA DAS VIOLETAS
+
+RUA DAS PRIMAVERAS
+
+RUA DAS BEGÔNIAS
+
+03
+
+33
+33
+
+11
+
+19
+
+RUA CUIABÁ
+
+14
+
+12
+
+RUA MANAUS
+
+08
+
+AV. CAMPO GRANDE
+
+AVENIDA SÃO LUIZ
+
+07
+
+04
+
+RUA BELO HORIZONTE
+
+RUA RECIFE
+
+25
+
+AVENIDA  MARANHÃO
+
+20
+
+RUA PORTO VELHO
+
+15
+
+RUA BELÉM
+
+RUA CURITIBA
+
+13
+
+09
+
+26
+
+17
+
+21
+
+RUA PORTO ALEGRE
+
+16
+
+10
+
+RUA MANAUS
+
+03
+
+AVENIDA MACAPÁ
+
+01
+
+RUA MACEIÓ
+RUA FLORIANÓPOLIS
+
+01
+
+02
+
+02
+
+RUA BELO HORIZONTE
+
+05
+
+RUA ITAPEJARA DO OESTE
+
+1-3
+
+RUA BURITI
+
+COAGRIL
+
+06
+
+POSTO DE
+COMBUST.
+
+03
+
+AV. AMAZONAS
+
+11
+
+05
+
+RUA PORTO ALEGRE
+
+12
+
+BASA
+
+LOTE 2A
+
+COOPERLUCAS
+
+31
+
+RUA SÃO MIGUEL DO OESTE
+
+33
+
+RUA GUARANI DAS MISSÕES
+
+35
+
+AVENIDA RIO GRANDE DO SUL
+
+12
+
+37
+
+RUA PASSO FUNDO
+
+RUA GUARAPUAVA
+
+41
+
+AVENIDA TOCANTINS
+
+43
+
+RUA ITAPIRANGA
+
+   ESCOLA
+COOENSINO
+      2000
+
+39
+
+RUA AMAMBAÍ
+
+42
+
+AVENIDA PARANÁ
+
+36
+
+38
+
+40
+
+BR163
+
+POSTO DE COMBUST.
+        TIBIRISSA
+
+13
+
+ESCOLA ESTADUAL
+JOSE DE ALENCAR
+
+RUA GETULIO VARGAS
+
+45
+
+INSTITUTO PADRE
+      JOÃO PETER
+
+47
+
+RUA RONDINHA
+
+44
+
+RUA LAGOA VERMELHA
+
+46
+
+S
+
+STRIA
+
+U
+D
+S IN
+A
+D
+
+V.
+A
+
+14
+
+AVENIDA VITÓRIA RÉGIA
+
+59
+
+52
+
+45
+
+64
+
+RUA DOS HIBISCOS
+
+53
+
+51
+
+33
+
+44
+
+32
+
+R. DAS CAMÉLIAS
+
+06
+
+19
+
+RUA DOS LÍRIOS
+
+20
+
+AVENIDA VITÓRIA RÉGIA
+
+07
+
+46
+
+21
+
+08
+
+RUA DAS ORQUÍDEAS
+
+GIMARÃES
+AGRÍCOLA
+
+AMAZONIA
+
+14
+
+BANCO
+DO BRASIL
+
+49
+
+RUA TAPERA
+
+51
+PRAÇA DOS
+MIGRANTES
+
+RUA CHAPECÓ
+
+53
+
+AVENIDA MATO GROSSO
+
+55
+
+N. SENHORA
+ HOSPITAL
+APARECIDA
+
+52
+
+BRADESCO
+
+SIDREDI
+
+54
+
+52A
+
+CLUBE
+DOS 20
+
+SAAE
+
+56
+
+58
+
+15
+
+RUA SANTA FÉ
+
+57
+
+RUA JULIO DE CASTILHO
+
+57A
+
+16
+
+E
+D
+
+POSTO
+COMBUST.
+TIBIRISSA
+
+48
+
+50
+
+ESCOLA
+PIAGET
+
+LAGO ERNANI
+JOSÉ MACHADO
+
+34
+
+RUA DOS HIBISCOS
+
+22
+
+RUA DAS AZALÉIAS
+
+11
+
+35
+
+23
+
+RUA DOS CRAVOS
+
+RUA DAS PRIMAVERAS
+
+12
+
+ARMELINDO MUNARETTO
+
+DOMINGOS MUNARETTO
+
+36
+
+AVENIDA DAS ACÁCIAS
+RUA DAS SAMAMBAIAS
+
+24
+
+PLATAM
+
+21
+
+25
+
+13
+
+POSTO DE
+COMBUST.
+
+CARGIL
+
+999
+
+FIAGRIL
+
+CASE
+
+AVENIDA AMAZONAS
+
+22
+
+AV RIO GRANDE DO SUL
+
+23
+
+87
+
+RUA PATO BRANCO
+
+89
+
+RUA TUPANCIRETÃ
+
+10
+
+RUA DAS PAPOULAS
+
+09
+
+GUERINO FERRARIN
+
+163
+
+19
+
+AV RIO GRANDE DO SUL
+RUA RONDA ALTA
+
+73
+
+71
+
+RUA TRÊS DE MAIO
+
+20
+
+75
+
+RUA SANTA ROSA
+
+AV PARANÁ
+
+AVENIDA AMAZONAS
+
+17
+
+AV RIO GRANDE DO SUL
+
+RUA GUAPORÉ
+
+63
+
+RUA REALEZA
+
+18
+
+65
+
+RUA CONCORDIA
+
+67
+
+AVENIDA GOIÁS
+
+69
+
+RUA TATUÍ
+
+RUA NONOAI
+
+59
+
+RUA ESPUMOSO
+
+61
+
+AV PARANÁ
+
+64
+
+66
+
+68
+
+70
+
+72
+
+74
+
+AABB
+
+70A
+
+60
+
+62
+
+CLUBE DO IDOSO
+
+PARQUE DO CÓRREGO LUCAS
+
+77
+
+RUA FOZ DO IGUAÇÚ
+
+76
+
+78
+
+80
+
+79
+
+RUA FRANCISCO BELTRÃO
+
+81
+
+RUA POUSO ALEGRE
+
+83
+
+RUA UMUARAMA
+
+85
+
+RUA PALOTINA
+
+84
+
+86
+
+82
+
+1E
+
+ Módulo
+Esportivo
+
+RUA DO LAZER
+
+5E
+
+IGREJA
+
+88
+
+MENINO DEUS
+
+PSF
+
+90
+
+6E
+
+7E
+
+RUA DAS INDUSTRIAS
+
+Pista
+
+RUA DO COMÉRCIO
+
+E
+1
+1
+
+10E
+
+Galeria
+
+AVENIDA DO PORCÃO
+RUA PATO BRANCO
+
+12E
+
+2E
+
+AVENIDA DO ALGODÃO
+
+8E
+
+3E
+
+4E
+
+AVENIDA DAS MÁQUINAS
+
+9E
+
+88-A
+
+L01
+
+RUA DOS CEREAIS
+
+RUA DA RESERVA
+
+76A
+
+Tênis
+
+Bicicros
+
+Campo
+
+1108.0000
+
+E
+
+14
+
+146
+A
+
+19C
+
+ESCOLA
+EDUCAR
+
+19B
+
+19D
+
+18B
+
+17
+
+15
+
+16
+
+01
+
+28
+
+02
+
+RUA HERMINDO DALASTRA
+
+03
+
+20A
+
+AVENIDA SÃO PAULO
+
+16C
+
+18A
+
+17A
+
+16E
+
+16D
+
+Av. SÃO PAULO
+
+15B
+
+15C
+
+26
+
+27
+
+43
+
+RUA DOURADOS
+
+44
+
+AVENIDA GOIÁS
+
+AVENIDA MATO GROSSO DO SUL
+
+AVENIDA MATO GROSSO
+
+139
+
+AVENIDA PARÁ
+
+04
+
+139A
+
+05
+
+06
+
+07
+
+20
+
+AVENIDA SANTA CATARINA
+AVENIDA SÃO PAULO
+
+21
+
+140
+
+08
+
+09
+
+22
+
+22A
+
+RUA SARANDI
+
+34
+
+RUA CATUÍPE
+
+142
+
+10
+
+143
+
+144
+
+AVENIDA PARÁ
+
+145
+
+13
+
+14
+
+35
+
+RUA GIRUÁ
+
+36
+
+AVENIDA MATO GROSSO
+
+53
+
+54
+
+11
+
+23
+
+12
+
+24
+
+37
+
+RUA PARANAPANEMA
+
+38
+
+RUA CORBÉLIA
+
+39
+
+RUA CASCAVEL
+
+41
+
+40
+
+RUA PALMEIRA DAS MISSÕES
+AVENIDA MATO GROSSO DO SUL
+
+55
+
+56
+
+AVENIDA SANTA CATARINA
+
+25
+
+AVENIDA SÃO PAULO
+
+RUA GOIÂNIA
+
+42
+
+RUA PAPANDUVA
+
+10A
+
+AV. RIO GRANDE DO SUL
+
+10
+
+RUA MACHADINHO
+RUA MARECHAL CÂNDIDO RONDON
+
+29
+
+08
+
+RUA SANTO ÂNGELO
+
+28
+
+30
+
+32
+
+34
+
+02A
+
+RESERVA
+TÉCNICA
+
+87
+
+03
+
+01
+
+RUA CUNHATAÍ
+
+RUA CAIÇARA
+
+RUA NOVA PALMA
+
+04
+
+02
+
+RUA FORMOSA DO SUL
+
+03
+
+02B
+
+02
+
+04
+
+RUA CAMPO ERÊ
+
+06
+
+RUA MUNDO NOVO
+
+RUA HORIZONTINA
+
+07
+
+09
+
+05
+
+2A
+
+2B
+
+ARVORE TOMBADA
+
+72
+
+71
+
+70
+
+65
+
+64
+
+69
+
+68B
+
+63B
+
+63A
+
+62
+
+RUA CENTRAL
+
+01
+
+67
+
+03
+
+61
+
+60
+
+RUA CHIAPETA
+
+02
+
+RUA VINICIUS DE MORAES
+
+01
+
+05
+
+73
+
+75B
+
+58
+
+02B
+
+57
+
+01
+
+02
+
+17
+
+RUA TUPÃ
+
+18
+
+19
+
+31
+
+RUA GUAÍRA
+
+33
+
+32
+
+RUA LIBERATO SALZANO
+AVENIDA MATO GROSSO DO SUL
+
+49
+
+50
+
+51
+
+52
+
+04
+
+RUA CONSTANTINA
+
+74
+
+75A
+
+76
+
+29
+
+AV. TOCANTINS
+
+30
+
+46
+
+47
+
+45
+
+63A
+
+63B
+
+61
+
+62
+
+48
+
+AVENIDA BRASIL
+
+66
+
+64A
+RUA PÉROLA
+
+64B
+RUA MARIPÁ
+
+64C
+
+AVENIDA RIO DE JANEIRO
+
+65
+
+ILVO DAGA
+
+02
+
+09
+
+RUA BÉLGICA
+
+RUA HUNGRIA
+
+08
+
+RUA BULGÁRIA
+
+10
+
+11
+
+07
+
+RUA DINAMARCA
+
+06
+
+AVENIDA DOS DESBRAVADORES
+
+05
+
+RUA POLÔNIA
+AVENIDA INDEPENDÊNCIA
+
+19
+
+RUA FRANÇA
+
+21
+
+03
+
+04
+
+18
+
+17
+
+16
+
+15
+
+RUA SUÉCIA
+
+24
+
+14
+
+RUA ESPANHA
+
+RUA JORDÂNIA
+
+26
+
+13
+
+RUA PORTUGAL
+
+S
+E
+R
+R
+O
+S  T
+A  D
+
+A
+
+U
+R
+
+23
+
+25
+
+RUA   EGITO
+
+12
+
+RUA MÔNACO
+
+RUA ALEMANHA
+RUA GRÉCIA
+
+22
+
+RUA SUÍÇA
+
+RUA ÁUSTRIA
+
+20
+
+AVENIDA UNIVERSITÁRIA
+
+O
+Ã
+Ç
+A
+D
+N
+U
+F
+
+E
+D
+R
+E
+V
+O
+R
+
+I
+
+03
+
+RUA MUTUM
+
+01
+
+02
+
+AV. UNIVERSITÁRIA
+
+RUA DOS PIRIQUITOS
+
+28
+
+RUA DOS ROXINÓIS
+
+32
+
+RUA DAS ARAUCÁRIAS
+
+30
+
+RUA DOS POMBOS
+
+29
+
+34
+
+AVENIDA CERRADO
+RUA DOS PÁSSAROS
+
+33
+
+31
+
+27
+
+25
+
+RUA DAS CALOPSITAS
+
+24
+
+RUA DAS ITAÚBAS
+
+21
+
+26
+
+23
+
+22
+
+19
+
+LOTE 01
+(REMANESCENTE 03)
+
+SEBASTIÃO
+MENDES
+
+L01H SETOR 27
+
+118
+
+112
+
+Rua das Magnólias
+
+113
+
+111
+Rua das Fênix
+
+107
+
+119
+
+Avenida dos Desbravadores
+Avenida das Samambaias
+
+Avenida Independência
+
+L01F
+120
+SETOR 27
+
+114
+
+Uso Institucional 02
+
+31.767,96m²
+
+PARQUE DAS EMAS
+EMPREENDIMENTOS
+IMOBILIÁRIOS LTDA
+
+L.04B - Q.999
+
+1
+al 0
+n
+115
+Uso Institucio
+
+7.445,53m²
+
+Rua dos Papirus
+
+11
+
+16
+
+RUA DOS GIRASSÓIS
+
+11
+
+RUA DOS PARDAIS
+
+99
+
+95
+
+91
+
+Rua das Dálias
+
+103
+
+108
+
+ Avenida Cerrado
+
+104
+
+Rua dos Cactos
+
+100
+
+96
+
+Rua dos Fícus
+
+Rua das Ixórias
+
+ Avenida das Samambaias
+
+92
+
+Rua das Lavandas
+
+16
+
+Área Verde 03
+
+10
+
+AVENIDA CERRADO
+
+12
+
+13
+
+RUA DOS TUIUIUS
+
+08
+
+RUA DAS UIRAPURUS
+
+09
+
+04
+
+RUA DOS PÁSSAROS
+
+05
+
+RUA DAS ARAUCÁRIAS
+
+06
+
+RUA DOS POMBOS
+
+07
+
+RUA DOS PIRIQUITOS
+
+Rua das Avencas
+
+81
+
+33
+
+Rua dos Piriquitos
+
+88
+
+Área Verde 05
+
+14
+
+17
+
+15
+
+RUA DOS GIRASSÓIS
+
+19
+
+82
+
+82
+
+75
+
+83
+
+6
+B-0
+A L
+U
+R
+
+19
+
+RUA MOGNO
+
+18
+
+RUA DAS CELOSIAS
+
+20
+
+83
+
+76
+
+68
+
+62
+
+86
+
+79
+
+79
+
+Rua das Dálias
+
+AZALÉIAS
+RUA DAS
+
+72
+
+80
+
+80
+
+87
+
+CRAVOS
+RUA DOS
+
+81
+
+RUA LB-05  - RUA DAS CELÓSIAS
+
+74
+
+AV.DAS HORTÊNCIAS
+
+60
+
+47
+
+65
+
+RUA DAS AZALÉIAS
+
+02B
+
+RUA DAS AZALÉIAS
+
+73
+
+AV.DAS HORTÊNCIAS
+RUA DOS CRAVOS
+
+66
+
+04 pavimentos
+
+RUA DAS ZÍNIAS
+
+02A
+
+54
+ESCOLA ESTADUAL
+ANGELO NADIN
+
+RUA DOS CRAVOS
+
+67
+
+RUA DAS ZÍNIAS
+
+61
+
+RUA BELA MANHÃ
+
+AVENIDA DAS SAMAMBAIAS
+
+55
+
+RUA AMOR-PERFEITO
+
+48
+
+RUA DAS BROMÉLIAS
+
+RUA DOS GIRASSÓIS
+
+57
+
+56
+
+49
+
+50
+
+38
+
+37
+
+RUA DOS GIRASSÓIS
+RUA DAS PRIMAVERAS
+
+14
+
+26
+
+FIAGRIL
+
+LOTE 02-104
+DOMINGOS
+MUNARETTO
+
+3
+
+69
+
+6
+
+RUA DOS TUIUIUS
+
+15C
+
+2
+
+VIELA
+
+5
+
+1
+
+AVENIDA DAS EMAS
+
+4
+
+RUA DAS GARÇAS
+
+7
+
+RUA DAS ARARAS
+
+8
+
+RUA DOS FLAMINGOS
+
+10
+
+12
+
+15E
+
+15G
+
+14
+
+9
+
+RUA DOS CANÁRIOS
+
+11
+
+RUA DAS BROMÉLIAS
+
+20
+
+RUA DAS HORTENCIAS
+
+17
+
+AV. UNIVERSITÁRIA
+
+RUA DOS YPÊS
+
+16
+
+RUA DOS SABIÁS
+
+13
+
+RUA DAS SIRIEMAS
+
+12
+
+RUA DOS CANÁRIOS
+
+09
+
+AVENIDA DAS ACÁCIAS
+
+08
+
+RUA DOS TANGARÁS
+
+AV. RIO VERDE
+
+18
+
+15
+
+14
+
+11
+
+10
+
+13
+
+03
+
+LOTE 20 - QUADRA 999
+TERRAS HOTEL
+
+999
+
+05
+
+RUA DO VALE
+
+04
+
+RUA DOS CURIÓS
+
+03
+
+RUA DAS CATURRITAS
+
+02
+
+RUA DOS GUARÁS
+
+01
+
+07
+
+06
+
+CENTRO NORTE INSUMOS
+AGRICOLAS LTDA
+
+ARMAZÉNS GERAIS
+BINOTTI
+
+24
+
+91
+
+RUA TRÊS PASSOS
+
+93
+
+RUA LONDRINA
+
+92
+
+25
+
+95
+
+RUA TOLEDO
+
+97
+
+RUA CARAZINHO
+
+94
+
+Leilão
+
+96
+
+Baias
+
+Palco
+
+26
+
+99
+
+AVENIDA DAS NAÇÕES
+
+101
+
+RUA PALMAS
+
+98
+
+100
+
+102
+
+96-A
+C.T.G.
+
+27
+
+CUIABÁ
+
+103
+
+RUA SANTO AUGUSTO
+
+105
+
+RUA IRAÍ
+
+106
+
+Á
+N
+A
+R
+A
+V. P
+
+A
+
+104
+
+Clube Seriema
+
+100D
+
+Reserva
+
+06
+
+05
+
+03
+
+02
+
+04B
+
+E
+
+13
+
+12
+
+11
+
+10
+
+09
+
+08
+
+07
+
+28A
+
+27A
+
+02
+
+27B
+
+09
+
+26
+
+AVENIDA SÃO PAULO
+
+01
+
+RUA COLOMBIA
+
+17
+
+RUA AFRICA DO SUL
+
+16A
+
+16
+
+20
+
+21
+
+22
+
+08
+
+AV. MATO GROSSO DO SUL
+
+AVENIDA CHILE
+
+26
+
+RUA AFRICA
+
+15
+
+30A
+
+14
+
+40B
+
+28B
+
+29
+
+28C
+
+AVENIDA BRASIL
+
+01
+
+RUA ITANHANGÁ
+
+02
+
+RUA SÃO VALENTIN
+
+03
+
+RUA RENAN PELICIOLI
+
+RUA LAURINDO DA SILVA
+
+13
+
+01
+
+R.BÉRGAMO
+
+AVENIDA BRASIL
+
+02
+
+03
+
+AVENIDA MILÃO
+RUA SANTO AMARO
+
+05
+
+AVENIDA RIO DE JANEIRO
+
+07
+
+RUA ALESSANDRIA
+AVENIDA NAPOLI
+
+PÚBLICA
+ÁREA
+
+04
+
+04
+
+09
+
+ AV. ESPIRITO SANTO
+
+12
+
+07
+
+43C
+
+82
+
+RUA SARANDI
+
+83
+
+FUND. HOSPITALAR
+      RIO VERDE
+
+67
+
+PRAÇA ROSA
+   MÍSTICA
+
+70
+
+IGREJA ROSA
+    MÍSTICA
+
+70A
+
+IGREJA ROSA
+    MÍSTICA
+
+RUA CATUÍPE
+
+84
+
+CAMPO DE FUTEBOL
+
+TRE
+
+B
+A
+O
+
+PROMOTORIA
+
+71A
+FORUM
+
+72
+
+  ESCOLA MUNICIPAL
+   OLAVO  BILAC
+
+87
+
+CENTRO
+ALIMENT.
+
+100
+
+101
+ESCOLA ESTADUAL
+   DE 1. E 2. GRAU
+     DOM BOSCO
+
+57
+
+58
+
+AVENIDA BRASIL
+
+73
+
+59
+
+60
+
+74
+
+AVENIDA RIO DE JANEIRO
+
+75
+
+88
+
+89
+
+76
+
+90
+
+77
+
+91
+
+RUA PAPANDUVA
+
+92
+
+105
+
+AVENIDA ESPIRITO SANTO
+AVENIDA BAHIA
+
+106
+
+04
+
+AV. GOIÁS
+
+93
+
+06
+
+108B
+CAMINHO PARA O FUTURO
+  ESCOLA MUNICIPAL
+
+108A
+
+RUA GOIÂNIA
+
+123
+
+RUA PAPANDUVA
+
+ESC. ANJO
+GABRIEL
+
+ QUADRAS
+COBERTAS
+
+118
+
+RUA PARANAPANEMA
+
+119
+
+RUA CORBÉLIA
+
+SECRETARIA
+MUNICIPAL DE
+EDUCAÇÃO
+
+104
+CENTRO DE
+ MÚLTIPLO
+      USO
+
+120
+
+RUA CASCAVEL
+
+135A
+
+136B
+
+122
+
+121
+
+136A
+
+RUA PALMEIRA DAS MISSÕES
+AVENIDA PERNAMBUCO
+137A
+RUA MEDIANEIRA
+137B
+RUA MARINGÁ
+
+138A
+
+138B
+
+138C
+
+137C
+
+AVENIDA SERGIPE
+
+161
+
+83
+
+84
+
+85
+
+86B
+
+149
+
+164
+
+86A
+
+CHÁCARA 86-A
+
+2
+2
+5
+5
+
+Rua Sombreiro
+
+1
+5
+
+Rua Sete Folhas
+
+9
+4
+
+7
+4
+
+Rua Sapucaia
+
+Rua Macaúba
+
+8
+4
+
+Rua Jeniparaná
+
+6
+4
+
+Rua Dracena
+
+2
+4
+
+150
+
+165
+
+5
+4
+
+1
+4
+
+63C
+
+80A
+
+81A
+RUA BRAGANEY
+81B
+
+79
+
+80B
+
+80C
+
+81C
+
+RUA CAMPINA DA LAGOA
+AVENIDA ESPIRITO SANTO
+AVENIDA BAHIA
+
+Sec. de
+Esportes
+
+98A
+
+PSF I e II
+
+Esportivo
+Ginásio
+
+99
+
+CAMPO DE FUTEBOL
+
+94
+
+RUA TUPÃ
+
+95
+
+96
+
+112
+
+RUA GUAÍRA
+
+110
+
+AV. TOCANTINS
+
+111
+
+125
+
+126
+
+127C
+
+114
+
+113
+
+RUA LIBERATO SALZANO
+AVENIDA PERNAMBUCO
+
+RUA SARANDI
+
+115
+
+127A
+
+127B
+
+128A
+
+RUA CATUÍPE
+
+116A
+RUA STª TEREZA
+116B
+RUA STª MARIA
+RUA GIRUÁ
+
+116C
+
+117
+
+AVENIDA MATO GROSSO
+
+130A
+
+131A
+
+131B
+
+130B
+
+131C
+
+132
+
+128B
+
+129A
+RUA STª IZABEL
+129B
+RUA STª LUCIA
+129C
+
+130C
+
+154
+
+155
+
+170
+
+151
+
+166
+
+128C
+
+152
+
+153
+
+167
+
+AVENIDA SERGIPE
+RUA SÃO CARLOS
+AV. ÂNGELO ANTÔNIO DALL'ALBA
+
+168
+
+169
+
+8
+3
+
+35
+
+133
+
+156
+
+28
+
+171
+
+04
+
+06
+
+08
+
+134C
+
+157
+
+31
+
+28A
+
+ê
+
+a Ip
+u
+R
+
+10
+
+134A
+
+134B
+
+135B
+
+3
+3
+5
+5
+
+Rua Sucupira
+Rua Sucupira
+
+0
+0
+5
+5
+
+Rua Murta
+
+4
+4
+4
+4
+
+Rua Chourão
+
+34
+
+l
+i
+s
+a
+r
+B
+u
+a
+P
+a
+u
+R
+
+30A
+
+Rua Chuva de Ouro
+
+9
+3
+
+Rua Carvoeiro
+
+6
+3
+
+3
+4
+
+0
+4
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+eira
+
+u
+g
+n
+a
+
+a M
+u
+R
+
+Rua Carvalho
+
+32
+
+29
+
+12
+
+14
+
+16
+
+20
+
+18
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+AVENIDA MATO GROSSO
+
+UI
+Q
+E
+A P
+U
+R
+
+15
+
+O
+EIR
+AJU
+A C
+U
+R
+
+17
+
+7
+3
+
+33
+
+4
+2
+
+eira
+a Aro
+
+u
+R
+
+24
+
+30
+
+22
+
+26
+
+27
+
+19
+
+O
+EIR
+H
+A PIN
+
+U
+R
+
+21
+
+A
+EIR
+O
+R
+A A
+U
+R
+
+23
+
+Á
+G
+A IN
+U
+R
+
+25
+
+135C
+
+158
+
+136C
+
+159
+
+9,
+9
+7
+
+Lote 44F,
+uadra 9
+etor 0
+
+Q
+
+S
+
+7
+2
+
+8
+1
+
+160
+
+Avenida Ângelo Antônio Dall´Alba
+
+2
+0
+
+O
+Ç
+A
+G
+L
+E
+E M
+O D
+Ã
+R
+A
+A B
+U
+R
+
+3
+0
+
+124
+
+CEMITÉRIO MUNICIPAL
+
+15
+
+PSF VI
+
+109
+
+08
+
+10
+
+11
+
+13
+
+RUA RENASCENÇA
+
+01
+
+14
+
+AVENIDA GÊNOVA
+
+02
+
+RUA BÉRGAMO
+
+16
+
+AVENIDA ITÁLIA
+
+18
+
+124A
+
+124B
+
+162
+
+RUA PAPANDUVA
+
+163
+RUA COLIDER
+
+17
+
+124C
+
+163A
+RUA DIAMANTINO
+
+163B
+
+19
+
+172
+
+RUA BERGAMO
+
+173
+RUA VERA
+
+03
+
+AVENIDA ROMA
+
+20
+
+04
+
+04
+
+174
+
+05
+
+AVENIDA SERGIPE
+RUA FELIZ NATAL
+RUA SANTA CARMEN
+
+175
+
+5
+0
+
+O
+R
+D
+E
+A C
+U
+R
+
+6
+0
+
+A
+N
+A
+R
+A
+N
+A
+A C
+U
+R
+
+RUA PAPANDUVA
+04
+RUA COLIDER
+
+05
+
+RUA DIAMANTINO
+
+06
+
+01
+
+04
+
+03
+
+02
+
+01
+
+RUA  ANGELIM
+
+E
+D
+R
+E
+O V
+P
+M
+A
+A C
+U
+R
+
+AVENIDA GOIÁS
+
+07
+
+05
+
+10
+
+177
+
+178
+
+176
+
+RUA ROMENIA
+
+RUA PRIMAVERA DO NORTE
+RUA ITANHANGÁ
+RUA IPIRANGA DO NORTE
+AV. ÂNGELO ANTÔNIO DALL'ALBA
+
+RUA NOVA UBIRATĂ
+
+179
+
+11
+
+P.P.
+
+Área  Institucional (
+Equip. Comunitário)
+01
+8.881,61m²
+RUA MANGABEIRA
+
+P.P.
+
+P.P.
+
+P.P.
+
+RUA PEROBA
+
+02
+
+04
+
+RUA MANACÁ
+
+06
+
+RUA PAINEIRA
+
+08
+
+RUA COPAÍBA
+
+12
+
+RUA PITOMBA
+
+RUA CAMPO VERDE
+
+09
+
+08
+
+RUA BERGAMO
+
+03
+
+P.P.
+
+Área  Verde
+
+P.P.
+
+07
+
+RUA PEQUIZEIRO
+
+05
+
+14
+
+RUA ITANHANGÁ (RUA H)
+RUA FAVEIRO
+
+17
+
+19
+
+RUA CAVIÚNAS
+
+02
+
+03
+
+O
+R
+D
+E
+A C
+U
+R
+
+05
+
+A
+B
+Ú
+A
+A IT
+U
+R
+
+07
+
+Ê
+
+A IP
+U
+R
+
+01
+
+09
+
+Á
+B
+O
+T
+A
+A J
+U
+R
+
+11
+
+A
+EIR
+U
+G
+N
+A
+A M
+U
+R
+
+13
+
+1
+3
+
+Rua das Amoras
+
+8
+2
+
+Rua dos Angicos
+
+9
+1
+
+Avenida dos Eucaliptos
+
+Rua Araçá
+
+0
+2
+
+7
+0
+
+A
+S
+E
+R
+F
+N
+O
+A C
+U
+R
+
+8
+0
+
+0
+1
+
+O
+É
+R
+O
+X
+O
+A P
+U
+R
+
+1
+1
+
+CIA
+N
+Ê
+R
+E
+U
+A Q
+U
+R
+
+RUA PAPANDUVA
+
+09
+
+13
+
+12
+
+L
+U
+O S
+A D
+V
+A
+P
+A
+Ç
+A
+A C
+U
+R
+
+14
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+16
+
+AVENIDA GOIÁS
+
+17
+
+A
+R
+R
+E
+A S
+Á D
+R
+A
+G
+N
+A
+T
+
+L
+U
+O S
+S D
+A
+R
+V
+A
+A L
+U
+R
+
+09C
+
+09B
+
+13
+
+2
+3
+
+29
+
+2
+1
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+15
+
+14
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+3
+3
+
+0
+3
+
+1
+2
+
+6
+1
+
+s
+a
+b
+ú
+a
+arn
+a C
+u
+R
+
+17
+
+á
+g
+
+a In
+u
+R
+
+5
+1
+
+A
+H
+
+EIRIN
+
+O
+H
+C
+A
+C
+A
+U
+R
+
+16
+
+A
+H
+
+EIRIN
+
+O
+H
+C
+A
+A C
+U
+R
+
+18
+
+S
+A
+O
+N
+A
+A C
+U
+R
+
+20
+
+32
+
+36
+
+15
+
+RUA ANGELIM
+
+39
+
+42
+
+45
+
+22
+
+25
+
+RUA EMBAÚBA
+AVENIDA CHAPADA
+
+13
+
+15
+
+18
+
+20
+
+23
+
+10
+
+AVENIDA JACARANDÁ
+
+Institucional(Equip.
+P.P.
+Área
+Urbano)
+
+16
+
+Área
+Verde
+
+26
+
+Preservação
+A.P.P.
+Área de
+Permanente
+
+21
+
+24
+
+Área Institucional
+(Equip. Urbano)
+
+CIO
+Ú
+P
+S
+E
+O V
+RIC
+É
+M
+A A
+U
+R
+
+35
+
+34
+
+A
+O
+S
+S
+E
+O P
+D
+N
+A
+N
+R
+E
+A F
+U
+R
+
+37
+
+33
+
+DI
+L
+A
+RIB
+A
+A G
+NIT
+A A
+U
+R
+
+40
+
+L
+U
+O S
+S D
+A
+R
+V
+A
+A L
+U
+R
+
+43
+
+L
+U
+O S
+A D
+V
+A
+P
+A
+Ç
+A
+A C
+U
+R
+
+46
+
+A
+T
+L
+Z A
+U
+R
+A C
+U
+R
+
+49
+
+48
+
+51
+
+RUA MANGABEIRA
+
+A
+H
+
+EIRIN
+
+O
+H
+C
+A
+A C
+U
+R
+
+52
+
+S
+A
+O
+N
+A
+A C
+U
+R
+
+55
+
+A
+T
+HIE
+C
+N
+E A
+É D
+S
+A JO
+
+U
+R
+
+58
+
+19
+
+21
+
+54
+
+57
+
+A
+
+FINI
+LIO M
+U
+A J
+NID
+E
+V
+A
+
+61
+
+O
+EIR
+U
+G
+L
+A
+A S
+U
+R
+
+RUA ANGELIM
+
+60
+
+3
+6
+
+65
+
+7
+6
+
+RUA JERIVÁ
+
+RUA MANGABEIRA
+
+68
+
+RUA QUARESMEIRA
+
+69
+
+4
+6
+
+Ã
+M
+U
+R
+A
+A T
+U
+R
+
+6
+6
+
+UI
+Q
+A
+A C
+U
+R
+
+70
+
+M
+U
+C
+U
+R
+A U
+U
+R
+
+71
+
+72
+
+O
+EIR
+L
+A
+D
+E
+A D
+U
+R
+
+62
+
+RUA ITANHANGÁ
+
+A
+
+D
+
+A
+
+P
+
+A
+
+H
+
+  C
+
+A V E N I D A
+
+3
+7
+
+34
+
+LOTE 44-C-1
+LOTE 44-C-1
+
+36
+
+Rua Macadâmia
+
+2
+2
+
+5
+3
+
+7
+3
+
+b
+
+eira
+utica
+a Ja
+u
+R
+
+b
+
+22
+
+S
+A
+EIR
+B
+A
+TIC
+U
+B
+A
+A J
+U
+R
+
+RUA 01
+
+38
+
+23
+
+S
+A
+EIR
+J
+N
+A
+R
+A
+S L
+A
+A D
+U
+R
+
+23
+
+s
+
+njeira
+ara
+s L
+a
+a d
+u
+R
+
+Rua Oliveira
+
+5
+2
+
+39
+
+S
+A
+EIR
+U
+G
+O
+S N
+A
+A D
+U
+R
+
+24
+
+24
+
+RUA MONTE ALEGRE
+
+40
+
+S
+O
+EIR
+T
+A
+C
+A
+B
+S A
+O
+A D
+U
+R
+
+41
+
+S OITIS
+O
+A D
+U
+R
+
+42
+
+05
+
+06
+
+12
+
+AVENIDA NAPOLI
+
+11
+
+AVENIDA ESPÍRITO SANTO
+
+RUA RENASCENÇA
+
+16
+
+47/48B
+
+RUA MADRID
+
+17
+
+RUA PARIS
+
+18
+
+47/48A
+
+08
+
+09
+
+RUA RENASCENÇA
+
+11
+
+RUA MADRID
+
+08
+
+RUA SÃO VALENTIN
+
+12
+
+RUA PARIS
+
+10
+
+11
+
+06
+
+RUA SANTO AMARO
+
+RUA ITANHANGÁ
+RUA ITANHANGÁ
+RUA ITANHANGÁ
+
+07
+
+09
+
+14
+
+13
+
+51A
+
+RUA VARSÓVIA
+
+12
+
+51B
+
+13
+
+RUA NOVA MUTUM
+
+RUA VARSÓVIA
+
+19
+
+RUA VIENA
+
+20
+
+14
+
+51E
+
+51D
+
+15
+
+180
+
+RUA SANTA RITA DO TRIVELATO
+RUA NOVA MUTUM
+
+181
+
+182
+RUA TAPURAH
+
+183
+
+Área Verde
+27
+
+RUA ARATICUM
+
+63
+
+72
+
+67
+
+71
+
+38
+
+41
+
+30
+
+31
+
+44
+
+47
+
+AVENIDA CHAPADA
+
+50
+
+53
+
+56
+
+59
+
+Rua Peru
+
+66
+
+Rua Uruguai
+
+70
+
+Avenida  Ângelo Antônio Dall`Alba
+
+Rua Uruguai
+Rua Uruguai
+
+SADIA S/A (Central de Encubação)
+Matrícula nº 6.409 - CRI de Lucas do Rio Verde-MT
+
+LAGO HARRY
+MULLER
+
+RUA RESERVA
+DA MATA
+
+RUAS DOS IPÊS
+
+01
+
+á
+r
+a
+P
+a
+d
+i
+n
+e
+v
+A
+
+A
+T
+A
+M
+A
+D
+A
+V
+R
+E
+S
+E
+R
+A
+U
+R
+
+RUA JATOBÁ
+
+05
+
+RUA SIBIPIRUNA
+
+03
+
+RUA JACARANDÁ
+
+04
+
+Avenida Mato Grosso do Sul
+
+06
+
+Rua Castanheira
+
+07
+
+ará
+a P
+nid
+Ave
+
+Avenida Mato Grosso do Sul
+
+Avenida  Copacabana
+Avenida  Copacabana
+Avenida  Copacabana
+Avenida  Copacabana
+Rua Montevidéu
+
+37E
+
+39
+
+AV. BRASIL
+
+17A
+
+36G
+
+36C
+
+35
+
+Travessa Costa Rica
+
+37
+
+Avenida Rio de Janeiro
+
+44
+
+rte
+o
+N
+o
+d
+
+36
+
+l
+
+u
+S
+o
+d
+
+Rua Guiana Francesa
+a
+c
+i
+r
+é
+m
+A
+.
+v
+A
+
+a
+c
+i
+r
+é
+m
+A
+.
+v
+A
+
+40
+
+48
+
+Avenida  Canadá
+
+43
+
+47
+
+37D
+
+38
+
+36D
+
+37F
+
+36F
+
+52
+
+Avenida  Chile
+
+56
+
+51
+
+60
+
+55
+
+64
+
+59
+
+68
+
+01
+
+Avenida Pará
+
+02
+
+Rua Argentina
+
+06
+
+Rua Bolívia
+
+10
+
+Avenida  Estados Unidos
+Av. São Paulo
+
+14
+
+ômbia
+18
+
+Rua Col
+
+15
+
+19
+
+22
+
+21
+
+A
+v
+.
+A
+m
+é
+r
+i
+c
+a
+
+A
+v
+.
+A
+m
+é
+r
+i
+c
+a
+Rua Ilhas das Flores
+d
+o
+S
+u
+
+l
+
+29
+
+AVENIDA DAS NAÇÕES
+
+AVENIDA BRASIL
+
+28
+
+31
+
+CENTRO
+CÍVICO
+
+35
+
+17
+
+Avenida Mato Grosso do Sul
+Avenida  Venezuela
+
+24
+
+d
+o
+N
+o
+rte
+
+Travessa Porto Rico
+
+23
+
+27
+
+Avenida BRASIL
+
+Avenida Rio de Janeiro
+Rua Bogotá
+
+a
+a
+b
+b
+u
+u
+a C
+a C
+u
+u
+R
+R
+
+Av. América
+
+34
+
+32
+
+Av. América
+33
+
+Avenida Rio de Janeiro
+
+41
+
+s do Sul
+
+i
+
+l
+
+a
+n
+v
+a
+M
+s
+a
+h
+l
+I
+a
+u
+R
+
+39
+
+do Norte
+42
+
+Rua Cuba
+
+46
+
+Avenida  Estados Unidos
+Rua Equador
+
+Avenida DAS NAÇÕES
+
+50
+
+Rua México
+
+54
+
+Rua Equador
+Rua Equador
+
+Rua México
+Rua México
+Avenida  Venezuela
+Avenida  Venezuela
+
+Rua Panamá
+Rua Panamá
+
+Rua Panamá
+
+58
+
+Rua Paraguai
+
+62
+
+s
+s
+
+s Aire
+s Aire
+
+o
+o
+n
+n
+e
+e
+u
+u
+a B
+a B
+u
+u
+R
+R
+
+Rua Santiago do Chile
+Rua Santiago do Chile
+
+Rua Têmis
+Rua Têmis
+
+Rua Atenas
+Rua Atenas
+
+Rua Madrid
+Rua Madrid
+
+Rua Paraguai
+Rua Paraguai
+
+Rua Peru
+Rua Peru
+
+s
+s
+zio
+zio
+ú
+ú
+a B
+a B
+u
+u
+R
+R
+
+AI - 04
+AI - 04
+
+Rua Bariloche
+Rua Bariloche
+
+alápag os
+alápag os
+
+ G
+ G
+ua
+ua
+R
+R
+
+Avenida  Copacabana
+Avenida  Copacabana
+
+AV - 02
+
+Avenida  Copacabana
+
+AI - 03
+
+AV - 03
+
+Rua Montevidéu
+Rua Montevidéu
+
+IMPLANTAÇÃO NOVO FÒRUM
+Avenida Rio de Janeiro
+LOTE 05 DA QUADRA 999
+Rua Têmis
+Rua Têmis
+DO SETOR 36
+JUSTIÇA
+DO TRABALHO
+Travessa   Gramado
+LOTE 01S DA QUADRA 999
+DO SETOR 36
+LOTE 01T DA QUADRA 999
+DO SETOR 36
+LOTES 42 e 43
+
+Rua Mônaco
+Rua Mônaco
+
+AI - 02
+AI - 02
+
+AI - 01
+AI - 01
+
+Travessa Mendoza
+
+Rua Lima
+Rua Lima
+
+AV - 01
+
+RIO VERDE
+
+RIO VERDE
+
+5
+5
+5
+5
+
+o
+i
+r
+á
+V
+
+i
+
+l
+
+e
+n
+A
+
+4
+4
+5
+5
+
+o
+i
+r
+á
+V
+
+i
+
+l
+
+e
+n
+A
+o
+a
+
+l
+
+a
+r
+t
+e
+m
+
+i
+r
+e
+P
+a
+u
+R
+
+CÓRREGO VERDE
+
+55
+
+56
+
+RUA GRACILIANO RAMOS
+57B
+
+61
+
+42
+
+39
+
+RUA JOÃO GOULART
+
+RUA JOSÉ DE ALENCAR
+RUA AUGUSTO DOS ANJOS
+RUA MACHADO DE ASSIS
+RUA CÂNDIDO PORTINARI
+RUA VENTURINI
+
+37
+
+29
+
+40
+
+33
+
+43
+
+RUA GONÇALVES DIAS
+
+44
+
+RUA GUIMARÃES ROSA
+RUA RUI BARBOSA
+
+45
+
+46
+
+60
+
+RUA LIMA BARRETO
+RUA MONTEIRO LOBATO
+
+59
+
+58
+
+57A
+
+RUA ÉRICO VERÍSSIMO
+
+53
+
+RUA LEONEL BRIZOLA
+RUA JORGE AMADO
+
+51
+
+47
+
+49
+
+RUA MOACYR SCLIAR
+RUA ALUÍSIO DE AZEVEDO
+RUA JOSÉ DE ALENCAR
+
+41
+
+38
+
+30
+
+25
+
+RUA LEONEL BRIZOLA
+RUA CLARICE LISPECTOR
+
+22
+
+RUA MÁRIO QUINTANA
+
+34
+
+35
+
+RUA NELSON RIGO
+
+31
+
+26
+
+23
+
+20
+
+12
+
+RIO VERDE
+
+AV - 04
+
+JOÃO CARLOS VENTURINI
+JOÃO CARLOS VENTURINI
+
+86
+
+Rua Vida 05
+
+Rua Vida 04
+
+87
+
+Avenida Olímpica
+
+79
+
+80
+
+Rua Vida 02
+
+78
+
+Avenida Angelo Antonio Dall´Alba
+Avenida Angelo Antonio Dall´Alba
+
+P-10
+P-10
+
+97
+
+Rua Vida 08
+Rua Nova 01
+
+98
+
+96
+Rua Vida 09
+Avenida da Mata
+
+85
+
+Rua Vida 06
+
+Avenida Olímpica
+
+99
+
+Rua Vida 07
+
+Rua Nova 02
+
+100
+
+Rua Nova 03
+
+101
+
+Rua Nova 04
+
+88
+
+89
+
+90
+
+Rua Vida 03
+
+91
+
+92
+
+93
+
+109
+
+P-09
+
+L
+O
+T
+E 3
+9I - Q
+
+U
+A
+D
+R
+A 9
+9
+9
+
+a
+t
+a
+
+a M
+a d
+nid
+e
+v
+A
+
+102
+
+Rua Nova 05
+
+Rua Vida 06
+
+103
+
+Rua Nova 06
+
+104
+
+Rua Nova 07
+
+105
+
+Rua Nova 08
+
+110
+
+Rua Vida 10
+
+106
+
+Rua Nova 09
+
+108
+
+107
+
+Lote 39F
+
+111
+
+82°29'19"
+
+ÉDIO SCHWARTZ
+
+FLORI LUIZ BINOTTI
+
+46
+
+47
+
+36
+
+32
+
+28
+
+13
+
+24
+
+05
+
+21
+
+14
+
+04
+
+03
+
+RUA VINICIUS DE MORAES
+RUA OLAVO BILAC
+AVENIDA TIRADENTES
+RUA EUCLIDES DA CUNHA
+R. CARLOS DRUMMOND DE ANDRADE
+RUA JOÃO GOULART
+Avenida DAS NAÇÕES
+AVENIDA DAS NAÇÕES
+RUA CECÍLIA MEIRELES
+RUA LUÍS CARLOS PRESTES
+RUA LEONEL BRIZOLA
+
+RUA CECÍLIA MEIRELES
+
+06
+
+07
+
+RUA JOÃO GOULART
+AVENIDA DO VATICANO
+
+13
+
+06
+
+07
+
+08
+
+09
+
+15
+
+16
+
+RUA CASTRO ALVES
+RUA TANCREDO NEVES
+RUA MANUEL BANDEIRA
+
+17
+
+18
+
+AVENIDA TIRADENTES
+
+08
+
+19
+
+RUA LUÍS CARLOS PRESTES
+RUA LEONEL BRIZOLA
+RUA RAQUEL DE QUEIROZ
+Avenida DAS NAÇÕES
+RUA NELSON RIGO
+RUA RAQUEL DE QUEIROZ
+
+10
+
+09
+
+10
+
+11
+
+13
+
+RUA LUCY KRIEGER GIROTTO
+
+21
+
+01
+
+Av. das Nações
+
+01
+
+R. MILLÔR FERNANDES
+
+02
+
+AVENIDA ENIO ROSPIERSKI
+
+a
+c
+i
+t
+é
+l
+t
+A
+a
+d
+i
+n
+e
+v
+A
+
+75
+Avenida Olímpica
+
+Rua Vida 01
+
+76
+
+81
+
+82
+
+83
+
+84
+
+LOTE 39F
+
+Rua Fujii 10
+
+Avenida do Vaticano
+Avenida Enio Rospierski
+
+Rua Fujii 06
+
+77
+
+16
+16
+
+RUA LEOCLIDES DENARDIN
+
+17
+
+RUA CELESTINO LORENZI
+
+18
+
+Avenida do Vaticano
+
+12
+12
+
+RUA LUCY KRIEGER GIROTTO
+
+19
+
+RUA LUIZ ALBERTO SCHANTZ
+RUA JOÃO GOULART
+RUA LUCIR PEDRASSANI
+
+20
+
+20
+
+21
+
+94
+
+95
+
+Avenida Enio Rospierski
+
+30
+30
+
+Rua Fujii 14
+40
+40
+
+31
+
+RUA CELESTINO LORENZI
+
+32
+
+RUA ADELINO COSMA
+
+33
+
+42
+
+41
+
+40
+
+36
+
+31
+
+32
+
+33
+
+38
+
+RUA DARCI CITTADELLA
+
+RUA LEOCLIDES DENARDIN
+
+RUA JOÃO GOULART
+RUA GELINDO LIRA
+RUA NELSON JOSÉ SCHERER
+
+RUA PIETRO LUCCINI
+RUA CELESTINO LORENZI
+RUA LUIZ ALBERTO SCHANTZ
+RUA PIETRO LUCCINI
+RUA JOÃO GOULART
+RUA FRANCISCO ALVES PEIXOTO
+RUA MOACIR ANDRE DAROLD
+RUA  PIETRO             LUCCINI
+RUA ANTÔNIO LUIZ DOS SANTOS
+RUA MOACIR ANDRE DAROLD
+LOTEAMENTO JAIME SEITI FUJII VI
+RUA  LEONEL BRIZOLA
+Área Verde
+RUA NOVA 11
+RUA VIDA 10B
+RUA JOÃO GOULART
+MAURÍCIO BINOTTI
+          SETOR 42
+148
+RUA VIDA 10B
+RUA MOACIR ANDRE DAROLD
+RUA NOVA 15
+
+RUA FRANCISCO ALVES PEIXOTO
+RUA NOVA 15
+
+149
+LOTE 38-B
+162
+
+RUA  02
+
+147
+
+153
+
+152
+
+151
+
+146
+
+149
+
+150
+
+163
+
+164
+
+165
+
+RUA 01
+
+RUA 01
+
+39
+
+44
+
+43
+
+39
+
+44
+
+43
+
+48
+
+45
+
+Área Verde
+01
+
+34
+
+RUA LEONEL BRIZOLA
+RUA GELINDO LIRA
+
+37
+
+RUA ADELINO COSMA
+
+35
+
+LOTE 38-B, SETOR 13
+
+37
+Área Verde
+
+RUA DARCI CITTADELLA
+
+154
+
+156
+
+RUA NOVA 13
+
+RUA FUJI 12
+
+155
+
+35
+
+RUA GELINDO      LIRA
+RUA NELSON RIGO
+
+157
+
+RUA FUJI 12
+
+169
+
+168
+
+166
+
+RUA NELSON RIGO
+
+RUA 04
+
+167
+
+RUA  03
+
+RUA VIDA 10A
+
+Área Verde
+
+RUA NOVA 10
+
+14
+
+RUA LUCY KRIEGER GIROTTO
+
+23
+
+RUA ENZO NAKIRI
+
+22
+
+RUA LEONEL BRIZOLA
+RUA EDILBERTO PELISSARI
+
+27
+
+29
+
+RUA EDSON COLLA
+RUA IVANOR ARTUR TESSARO
+
+25
+
+15
+
+24
+
+RUA NELSON RIGO
+
+26
+
+28
+
+28
+
+Área Institucional
+
+RUA ADELINO COSMA
+
+158
+
+RUA L2
+
+RUA IVANOR ARTUR TESSARO
+
+160
+
+RUA FUJI 8A
+
+24
+
+A K
+U
+R
+
+161
+
+159
+
+RUA K
+
+Uso Institucional
+01
+
+RUA L2
+
+170
+
+Área Verde
+02
+
+RUA  05
+
+171
+
+4,8
+1
+
+Área Verde
+
+131
+
+RUA NOVA 12
+
+135
+
+RUA VIDA 19
+RUA NOVA 13A
+
+136
+
+RUA VIDA 20
+132
+
+133
+
+RUA NOVA 12A
+
+RUA VIDA 21
+134
+
+126
+Área Verde
+
+RUA NOVA 14
+
+RUA VIDA 17A
+
+138
+
+RUA VIDA 16
+
+139
+
+120
+
+RUA NOVA 07
+Área Institucional
+
+RUA VIDA 13
+
+140
+
+RUA NOVA 08A
+
+141
+
+RUA VIDA 11
+
+AVENIDA ENIO ROSPIERSKI
+
+143
+
+RUA NOVA 09
+
+142
+
+46
+
+RUA FRANCISCO MIRANDA DE FRANÇA
+RUA  LEOCLIDES     DENARDIN
+
+144
+
+47
+
+RUA CELESTINO LORENZI
+
+145
+
+137
+
+Linha 33
+
+ÉDIO SCHWARTZ
+
+SINDICATO
+
+2
+4-B
+E 4
+T
+O
+L
+
+6
+2
+
+l
+i
+s
+a
+r
+B
+u
+a
+P
+a
+u
+R
+
+LOTE 44-A-11
+
+o
+i
+r
+á
+i
+V
+l
+e
+n
+A
+o
+d
+l
+a
+r
+t
+e
+m
+i
+r
+e
+P
+a
+u
+R
+
+RIO VERDE
+
+NOVA UBIRATAN
+
+E
+D
+R
+E
+
+RIO V
+
+<<-- CÓRREGO CABO LIMA
+
+<----- Linha 05
+
+AVENIDA DOS DESBRAVADORES
+
+01
+
+AVENIDA INDEPENDÊNCIA
+
+Legenda:
+
+ZONA RESIDENCIAL 01 - ZR 01
+
+ZONA RESIDENCIAL 02 - ZR 02
+
+ZONA RESIDENCIAL 03 - ZR 03
+
+ZONA DE COMÉRCIO E SERVIÇO - ZCS 01
+
+ZONA DE COMÉRCIO E SERVIÇO - ZCS 02
+
+ZONA DE OCUPAÇÃO ESPECIAL - ZOE
+
+ZONA DE CONTROLE ESPECIAL -ZCE
+
+ZONA DE TRATAMENTO PAISAGÍSTICO - ZTP
+
+Á
+B
+UIA
+C
+
+ZONA INDUSTRIAL 01 - ZI 01
+
+ZONA INDUSTRIAL 02 - ZI 02
+
+ZONA INDUSTRIAL 03 - ZI 03
+
+PARQUE MUNICIPAL DO CÓRREGO LUCAS - PMCL
+
+ÁREA DE PROTEÇÃO AMBIENTAL - APA
+
+ZONA DE EXPANSÃO URBANA
+
+ANEXO I
+MAPA DO ZONEAMENTO DO USO E DA OCUPAÇÃO DO SOLO URBANO
+
+ Município de Lucas do Rio Verde
+Estado de Mato Grosso
+
+Data:
+                    Maio/ 2023
+
+           Escala:
+                                            1 : 50.000
+
+T
+i
+m
+ó
+t
+e
+o
+
+A
+n
+d
+r
+e
+a
+s
+
+S
+c
+h
+w
+e
+b
+e
+l

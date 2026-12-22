@@ -1,0 +1,47 @@
+---
+titulo: "Lei Com. 74 2009-ANEXO I - LEI. 74-2009"
+tipo: "Lei Complementar"
+numero: "74"
+ano: 2009
+anexo: true
+arquivo_original: "Leis Complementares/Lei Com. 74 2009-ANEXO I - LEI. 74-2009.pdf"
+formato_original: "pdf"
+paginas: 1
+metodo_conversao: "ocr"
+aviso: "Texto obtido por OCR de documento escaneado; pode conter erros de leitura. Confira no original."
+data_conversao: "2026-12-22"
+---
+# Lei Com. 74 2009-ANEXO I - LEI. 74-2009
+
+A
+
+Legenda:
+
+ZONA RESIDENCIAL 01 - ZR 01
+ZONA RESIDENCIAL 02 - ZR 02
+
+ZONA RESIDENCIAL 03 - ZR 03
+ZONA DE COMÉRCIO E SERVIÇO - ZCcs 01
+
+ZONA DE COMÉRCIO E SERVIÇO - ZCs 02
+ZONA DE OCUPAÇÃO ESPECIAL - ZOE
+ZONA DE CONTROLE ESPECIAL -ZCE
+ZONA DE TRATAMENTO PAISAGÍSTI a
+ZONA INDUSTRIAL 01 - ZI 01
+ZONA INDUSTRIAL 02 - ZI 02
+
+ZONA INDUSTRIAL 03 - Zi 03
+
+O 009090090
+
+Coordenação Técnica:
+JANAINE BORTOLINI
+
+Coordenação Geral:
+ENIO LUIZ PERIN
+
+Data:
+Junho / 2009
+
+Escala:
+1 : 40.000
