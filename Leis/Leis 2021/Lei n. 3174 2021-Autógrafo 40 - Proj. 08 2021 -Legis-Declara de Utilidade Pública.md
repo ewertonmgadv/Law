@@ -3,6 +3,7 @@ titulo: "Lei n. 3174 2021-Autógrafo 40 - Proj. 08 2021 -Legis-Declara de Utilid
 tipo: "Lei Ordinária"
 numero: "3174"
 ano: 2021
+data: "2021-05-19"
 ementa: "Declara de utilidade pública a Comunidade Evangélica em Lucas de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3174/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3174 2021-Autógrafo 40 - Proj. 08 2021 -Legis-Declara de Utilidade Pública.doc"

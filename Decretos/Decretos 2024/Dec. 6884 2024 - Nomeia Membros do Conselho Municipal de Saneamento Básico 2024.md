@@ -3,6 +3,7 @@ titulo: "Dec. 6884 2024 - Nomeia Membros do Conselho Municipal de Saneamento Bá
 tipo: "Decreto"
 numero: "6884"
 ano: 2024
+data: "2024-06-24"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Saneamento Básico, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6884/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6884 2024 - Nomeia Membros do Conselho Municipal de Saneamento Básico 2024.doc"

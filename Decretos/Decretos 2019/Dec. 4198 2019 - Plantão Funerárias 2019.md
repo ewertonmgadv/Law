@@ -3,6 +3,7 @@ titulo: "Dec. 4198 2019 - Plantão Funerárias 2019"
 tipo: "Decreto"
 numero: "4198"
 ano: 2019
+data: "2019-01-07"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 03 de janeiro de 2019 a 03 de janeiro de 2020, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4198/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4198 2019 - Plantão Funerárias 2019.doc"

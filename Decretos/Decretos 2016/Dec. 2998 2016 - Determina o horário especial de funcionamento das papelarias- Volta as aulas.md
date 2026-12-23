@@ -3,6 +3,7 @@ titulo: "Dec. 2998 2016 - Determina o horário especial de funcionamento das pap
 tipo: "Decreto"
 numero: "2998"
 ano: 2016
+data: "2016-01-26"
 ementa: "Determina o horário especial de funcionamento para Papelarias nos dias 31 de janeiro e 06 de fevereiro de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/2998/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 2998 2016 - Determina o horário especial de funcionamento das papelarias- Volta as aulas.doc"

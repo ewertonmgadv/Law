@@ -3,6 +3,7 @@ titulo: "Dec. 3835 2018 - Reajuste Tarifa Transporte Coletivo -Viação Lucas"
 tipo: "Decreto"
 numero: "3835"
 ano: 2018
+data: "2018-03-13"
 ementa: "Reajusta a Tarifa de Transporte Coletivo Público de Passageiros e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3835/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3835 2018 - Reajuste Tarifa Transporte Coletivo -Viação Lucas.doc"

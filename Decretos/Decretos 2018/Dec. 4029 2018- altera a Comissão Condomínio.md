@@ -3,6 +3,7 @@ titulo: "Dec. 4029 2018- altera a Comissão Condomínio"
 tipo: "Decreto"
 numero: "4029"
 ano: 2018
+data: "2018-08-15"
 ementa: "Altera a composição da Comissão de análise e aprovação de empreendimentos de unidades multifamiliares acima de 05 unidades e para empreendimentos condominiais edilícios."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4029/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4029 2018- altera a Comissão Condomínio.doc"

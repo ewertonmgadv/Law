@@ -3,6 +3,7 @@ titulo: "Dec. 2749 2014 -  Comissão Municipal de Emprego"
 tipo: "Decreto"
 numero: "2749"
 ano: 2014
+data: "2014-09-24"
 ementa: "Institui a* *Comissão Municipal de Emprego* *e dá outras procidências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2749/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2749 2014 -  Comissão Municipal de Emprego.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2738 2014 - Nova Composição do Conselho Municipal de Assistênci
 tipo: "Decreto"
 numero: "2738"
 ano: 2014
+data: "2014-09-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2738/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2738 2014 - Nova Composição do Conselho Municipal de Assistência Social.doc"
 formato_original: "doc"

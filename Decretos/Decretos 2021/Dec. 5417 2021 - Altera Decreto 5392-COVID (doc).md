@@ -3,6 +3,7 @@ titulo: "Dec. 5417 2021 - Altera Decreto 5392-COVID"
 tipo: "Decreto"
 numero: "5417"
 ano: 2021
+data: "2021-05-05"
 ementa: "Altera dispositivos do Decreto n° 5.392/2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5417/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5417 2021 - Altera Decreto 5392-COVID.doc"

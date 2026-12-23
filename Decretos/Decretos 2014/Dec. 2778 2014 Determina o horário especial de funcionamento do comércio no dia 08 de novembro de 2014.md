@@ -3,6 +3,7 @@ titulo: "Dec. 2778 2014 Determina o horário especial de funcionamento do comér
 tipo: "Decreto"
 numero: "2778"
 ano: 2014
+data: "2014-11-03"
 ementa: "Determina o horário especial de funcionamento do comércio no dia 08 de novembro de 2014."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2778/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2778 2014 Determina o horário especial de funcionamento do comércio no dia 08 de novembro de 2014.doc"

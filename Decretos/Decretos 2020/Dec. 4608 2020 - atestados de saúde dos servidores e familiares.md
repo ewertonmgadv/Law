@@ -3,6 +3,7 @@ titulo: "Dec. 4608 2020 - atestados de saúde dos servidores e familiares"
 tipo: "Decreto"
 numero: "4608"
 ano: 2020
+data: "2020-01-06"
 ementa: "Regulamenta a entrega de documentos referente a concessão de licença para tratamento de saúde do servidor e licença para o tratamento de saúde de pessoa da família do servidor e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4608/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4608 2020 - atestados de saúde dos servidores e familiares.doc"

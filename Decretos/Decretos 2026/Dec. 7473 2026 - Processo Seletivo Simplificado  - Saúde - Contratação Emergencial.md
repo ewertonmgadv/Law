@@ -3,6 +3,7 @@ titulo: "Dec. 7473 2026 - Processo Seletivo Simplificado  - Saúde - Contrataç�
 tipo: "Decreto"
 numero: "7473"
 ano: 2026
+data: "2026-03-11"
 ementa: "Regulamenta a contratação para atender necessidade temporária de excepcional interesse público, em caráter urgente e emergencial, no âmbito da Secretaria Municipal de Saúde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7473/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7473 2026 - Processo Seletivo Simplificado  - Saúde - Contratação Emergencial.docx"

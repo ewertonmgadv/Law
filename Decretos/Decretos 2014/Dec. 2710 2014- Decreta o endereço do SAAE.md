@@ -3,6 +3,7 @@ titulo: "Dec. 2710 2014- Decreta o endereço do SAAE"
 tipo: "Decreto"
 numero: "2710"
 ano: 2014
+data: "2014-08-01"
 ementa: "Altera o endereço da Autarquia Municipal do Serviço de Água e Esgoto – SAAE - de Lucas do Rio Verde, Estado de Mato Grosso."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2710/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2710 2014- Decreta o endereço do SAAE.doc"

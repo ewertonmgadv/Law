@@ -3,6 +3,7 @@ titulo: "Dec. 2314 2012 - Repasse do FMDCA ao Instituto"
 tipo: "Decreto"
 numero: "2314"
 ano: 2012
+data: "2012-02-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2314/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2314 2012 - Repasse do FMDCA ao Instituto.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4171 2018 - Horário comércio-Natal-fim de ano"
 tipo: "Decreto"
 numero: "4171"
 ano: 2018
+data: "2018-12-11"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT em vésperas de feriados e datas comemorativas no mês de dezembro no ano de 2018, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4171/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4171 2018 - Horário comércio-Natal-fim de ano.doc"

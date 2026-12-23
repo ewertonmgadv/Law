@@ -3,6 +3,7 @@ titulo: "Dec. 6578 2023 - Abre crédito suplementar 1.317.207,37"
 tipo: "Decreto"
 numero: "6578"
 ano: 2023
+data: "2023-11-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6578/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6578 2023 - Abre crédito suplementar 1.317.207,37.doc"

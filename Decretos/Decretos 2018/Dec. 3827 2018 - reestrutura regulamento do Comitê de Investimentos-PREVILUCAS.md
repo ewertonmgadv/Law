@@ -3,6 +3,7 @@ titulo: "Dec. 3827 2018 - reestrutura regulamento do Comitê de Investimentos-PR
 tipo: "Decreto"
 numero: "3827"
 ano: 2018
+data: "2018-03-06"
 ementa: "Dispõe sobre a reestruturação do regulamento do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3827/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3827 2018 - reestrutura regulamento do Comitê de Investimentos-PREVILUCAS.doc"

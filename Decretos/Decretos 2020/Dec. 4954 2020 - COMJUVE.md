@@ -3,6 +3,7 @@ titulo: "Dec. 4954 2020 - COMJUVE"
 tipo: "Decreto"
 numero: "4954"
 ano: 2020
+data: "2020-08-10"
 ementa: "Nomeia membros para compor Conselho Municipal de Políticas Públicas Para Juventude – COMJUVE de Lucas do Rio Verde - MT, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4954/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4954 2020 - COMJUVE.doc"

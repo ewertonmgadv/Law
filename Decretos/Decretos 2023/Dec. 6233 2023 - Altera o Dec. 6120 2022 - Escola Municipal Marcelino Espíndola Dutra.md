@@ -3,6 +3,7 @@ titulo: "Dec. 6233 2023 - Altera o Dec. 6120 2022 - Escola Municipal Marcelino E
 tipo: "Decreto"
 numero: "6233"
 ano: 2023
+data: "2023-01-30"
 ementa: "Altera a redação do Decreto nº 6.120, de 26 de outubro de 2022 que “Cria a Escola Municipal de Ensino Fundamental \"Professor Marcelino Espíndola Dutra\" e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6233/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6233 2023 - Altera o Dec. 6120 2022 - Escola Municipal Marcelino Espíndola Dutra.doc"

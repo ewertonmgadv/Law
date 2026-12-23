@@ -3,6 +3,7 @@ titulo: "Dec. 7481 2026 - Regulamenta a Lei nº 3918 2025 - Campanha IPTU 2026"
 tipo: "Decreto"
 numero: "7481"
 ano: 2026
+data: "2026-03-25"
 ementa: "Regulamenta a Lei nº 3.918, de 16 de dezembro de 2025, que dispõe sobre a Campanha de Arrecadação do Imposto Predial e Territorial Urbano – IPTU, referente ao exercício de 2026, no Município de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7481/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7481 2026 - Regulamenta a Lei nº 3918 2025 - Campanha IPTU 2026.docx"

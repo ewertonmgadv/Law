@@ -3,6 +3,7 @@ titulo: "Dec. 4377 2019 - Aprova o Plano Anual de Compras"
 tipo: "Decreto"
 numero: "4377"
 ano: 2019
+data: "2019-07-01"
 ementa: "Aprova o Plano Anual de Compras da Prefeitura Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4377/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4377 2019 - Aprova o Plano Anual de Compras.doc"

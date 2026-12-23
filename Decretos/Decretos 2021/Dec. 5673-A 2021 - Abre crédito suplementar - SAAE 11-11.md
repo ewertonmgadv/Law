@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 5673-A 2021 - Abre crédito suplementar - SAAE 11-11"
 tipo: "Decreto"
-numero: "11"
-ano: 2011
+numero: "5673"
+ano: 2021
+data: "2021-11-11"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/11/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5673/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5673-A 2021 - Abre crédito suplementar - SAAE 11-11.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "11"
 ---
 # Dec. 5673-A 2021 - Abre crédito suplementar - SAAE 11-11
 

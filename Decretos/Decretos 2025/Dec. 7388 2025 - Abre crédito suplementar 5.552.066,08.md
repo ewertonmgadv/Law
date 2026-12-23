@@ -3,6 +3,7 @@ titulo: "Dec. 7388 2025 - Abre crédito suplementar 5.552.066,08"
 tipo: "Decreto"
 numero: "7388"
 ano: 2025
+data: "2025-12-08"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7388/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7388 2025 - Abre crédito suplementar 5.552.066,08.doc"

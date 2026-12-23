@@ -3,6 +3,7 @@ titulo: "Dec. 7115 2025 - Abre crédito suplementar 6.000,00"
 tipo: "Decreto"
 numero: "7115"
 ano: 2025
+data: "2025-01-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7115/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7115 2025 - Abre crédito suplementar 6.000,00.doc"

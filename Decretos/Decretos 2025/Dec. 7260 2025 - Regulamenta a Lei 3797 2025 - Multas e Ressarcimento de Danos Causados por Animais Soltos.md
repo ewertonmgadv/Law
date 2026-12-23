@@ -3,6 +3,7 @@ titulo: "Dec. 7260 2025 - Regulamenta a Lei 3797 2025 - Multas e Ressarcimento d
 tipo: "Decreto"
 numero: "7260"
 ano: 2025
+data: "2025-07-15"
 ementa: "Regulamenta a Lei nº 3.797, de 01 de abril de 2025, que “Dispõe sobre a aplicação de multas e o ressarcimento por danos causados por animais soltos nas vias públicas do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7260/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7260 2025 - Regulamenta a Lei 3797 2025 - Multas e Ressarcimento de Danos Causados por Animais Soltos.doc"

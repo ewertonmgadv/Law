@@ -3,6 +3,7 @@ titulo: "Dec. 7124 2025 - Altera o Dec. 2562 2013 - Alterações Ouvidoria"
 tipo: "Decreto"
 numero: "7124"
 ano: 2025
+data: "2025-01-20"
 ementa: "Altera dispositivos do Decreto nº 2.562, de 02 de outubro de 2013, que “Regulamenta o Regimento Interno da Ouvidoria do município de Lucas do Rio Verde”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7124/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7124 2025 - Altera o Dec. 2562 2013 - Alterações Ouvidoria.doc"

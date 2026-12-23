@@ -3,6 +3,7 @@ titulo: "Dec. 4072 2018 - não publicado"
 tipo: "Decreto"
 numero: "4072"
 ano: 2018
+data: "2018-09-24"
 ementa: "Autoriza o cancelamento de destinação exclusiva para área verde em imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4072/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4072 2018 - não publicado.doc"

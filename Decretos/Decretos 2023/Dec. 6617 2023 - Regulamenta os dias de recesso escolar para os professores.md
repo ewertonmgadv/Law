@@ -3,6 +3,7 @@ titulo: "Dec. 6617 2023 - Regulamenta os dias de recesso escolar para os profess
 tipo: "Decreto"
 numero: "6617"
 ano: 2023
+data: "2023-12-05"
 ementa: "Regulamenta os dias de recesso escolar para os professores da Secretaria Municipal de Educação conforme calendário das Instituições de Ensino da Rede Municipal para o ano letivo de 2024."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6617/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6617 2023 - Regulamenta os dias de recesso escolar para os professores.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6888 2024 - Regulamenta Férias Professores 45 dias"
 tipo: "Decreto"
 numero: "6888"
 ano: 2024
+data: "2024-06-25"
 ementa: "Dispõe sobre o gozo de quinze dias de férias para professores efetivos e contratados que integram o quadro de pessoal da Secretaria Municipal de Educação do Município de Lucas do Rio Verde-MT, exercício 2024."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6888/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6888 2024 - Regulamenta Férias Professores 45 dias.doc"

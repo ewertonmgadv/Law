@@ -3,6 +3,7 @@ titulo: "Dec. 4315 2019 - Abre crédito suplementar - 34.400,00"
 tipo: "Decreto"
 numero: "4315"
 ano: 2019
+data: "2019-04-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4315/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4315 2019 - Abre crédito suplementar - 34.400,00.doc"

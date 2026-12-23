@@ -3,6 +3,7 @@ titulo: "Dec. 2739 2014 - Plantão Funerária"
 tipo: "Decreto"
 numero: "2739"
 ano: 2014
+data: "2014-09-10"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 15 de setembro de 2014 a 31 de dezembro de 2014, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2739/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2739 2014 - Plantão Funerária.odt"

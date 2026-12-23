@@ -3,6 +3,7 @@ titulo: "Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédit
 tipo: "Lei Ordinária"
 numero: "2984"
 ano: 2019
+data: "2019-10-10"
 ementa: "Altera a Lei n. 2.725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 2.829/2018 e alterações (LDO exercício de 2019) e abre Crédito Suplementar na Lei n. 2.888/2018 (Lei Orçamentária Anual para 2019) e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2984/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2984 2019 - Proj. 88 2019 (Suplementação Operação de Crédito para Universalização do Esgoto e Aquisição de usina, máquinas e equipamentos).doc"

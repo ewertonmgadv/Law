@@ -3,6 +3,7 @@ titulo: "Dec. 7419 2026 - REFIS 2026 - 09-01 a 30-04-2026"
 tipo: "Decreto"
 numero: "7419"
 ano: 2026
+data: "2026-01-08"
 ementa: "Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7419/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7419 2026 - REFIS 2026 - 09-01 a 30-04-2026.docx"

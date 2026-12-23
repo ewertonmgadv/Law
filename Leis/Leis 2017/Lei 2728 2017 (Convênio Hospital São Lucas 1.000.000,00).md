@@ -3,6 +3,7 @@ titulo: "Lei 2728 2017 (Convênio Hospital São Lucas 1.000.000,00)"
 tipo: "Lei Ordinária"
 numero: "2728"
 ano: 2017
+data: "2017-12-18"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Convênio com com a Fundação Luverdense de Saúde Hospital São Lucas e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2728/l"
 arquivo_original: "Leis/Leis 2017/Lei 2728 2017 (Convênio Hospital São Lucas 1.000.000,00).doc"

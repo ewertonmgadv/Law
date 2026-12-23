@@ -3,6 +3,7 @@ titulo: "Dec. 3504 2017-Conselho Municipal de Segurança Alimentar e Nutricional
 tipo: "Decreto"
 numero: "3504"
 ano: 2017
+data: "2017-06-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3504/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3504 2017-Conselho Municipal de Segurança Alimentar e Nutricional.doc"
 formato_original: "doc"

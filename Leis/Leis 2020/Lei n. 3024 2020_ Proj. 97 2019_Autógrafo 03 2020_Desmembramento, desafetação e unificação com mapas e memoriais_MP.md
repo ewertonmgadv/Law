@@ -3,6 +3,7 @@ titulo: "Lei n. 3024 2020_ Proj. 97 2019_Autógrafo 03 2020_Desmembramento, desa
 tipo: "Lei Ordinária"
 numero: "3024"
 ano: 2020
+data: "2020-01-22"
 ementa: "Autoriza o Poder Executivo Municipal a desmembrar, desafetar, unificar os imóveis que menciona, bem como a permutar imóvel de propriedade do Município de Lucas do Rio Verde/MT com a Procuradoria-Geral de Justiça de Mato Grosso – PGJ, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3024/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3024 2020_ Proj. 97 2019_Autógrafo 03 2020_Desmembramento, desafetação e unificação com mapas e memoriais_MP.doc"

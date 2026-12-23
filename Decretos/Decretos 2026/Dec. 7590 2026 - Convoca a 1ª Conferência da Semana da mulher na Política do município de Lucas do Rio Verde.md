@@ -3,6 +3,7 @@ titulo: "Dec. 7590 2026 - Convoca a 1ª Conferência da Semana da mulher na Pol�
 tipo: "Decreto"
 numero: "7590"
 ano: 2026
+data: "2026-07-24"
 ementa: "Convoca a 1ª Conferência da Semana da Mulher na Política do Município de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7590/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7590 2026 - Convoca a 1ª Conferência da Semana da mulher na Política do município de Lucas do Rio Verde.docx"

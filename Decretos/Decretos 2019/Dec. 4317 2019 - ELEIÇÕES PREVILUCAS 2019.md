@@ -3,6 +3,7 @@ titulo: "Dec. 4317 2019 - ELEIÇÕES PREVILUCAS 2019"
 tipo: "Decreto"
 numero: "4317"
 ano: 2019
+data: "2019-04-30"
 ementa: "Regulamenta as eleições para membros dos Conselhos Curador e Fiscal do Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4317/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4317 2019 - ELEIÇÕES PREVILUCAS 2019.doc"

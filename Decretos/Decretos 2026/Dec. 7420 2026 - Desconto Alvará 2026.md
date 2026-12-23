@@ -3,6 +3,7 @@ titulo: "Dec. 7420 2026 - Desconto Alvará 2026"
 tipo: "Decreto"
 numero: "7420"
 ano: 2026
+data: "2026-01-08"
 ementa: "Dispõe sobre a concessão de desconto para pagamento antecipado da taxa de licença para localização e funcionamento de estabelecimentos de produção, comércio, indústria e prestação de serviço e da taxa de verificação de funcionamento regular - Alvará e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7420/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7420 2026 - Desconto Alvará 2026.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 4819 2020 - Altera membros do Conselho Mun. dos Direitos da Crian�
 tipo: "Decreto"
 numero: "4819"
 ano: 2020
+data: "2020-06-02"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4819/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4819 2020 - Altera membros do Conselho Mun. dos Direitos da Criança e do Adolescente-CMDCA.doc"

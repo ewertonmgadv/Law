@@ -3,6 +3,7 @@ titulo: "LEI N. 2468 2015 - AUTÓGRAFO DE LEI N. 89.2015 (14.09) Proj. 75 2015 A
 tipo: "Lei Ordinária"
 numero: "2468"
 ano: 2015
+data: "2015-09-15"
 ementa: "Autoriza o Poder Executivo Municipal a firmar convênio com a Associação dos Beneficiários da Agroestrada Setor B-2 de Lucas do Rio Verde - MT, no valor de R$ 1.680.000,00 (hum milhão seiscentos e oitenta mil de reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2468/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2468 2015 - AUTÓGRAFO DE LEI N. 89.2015 (14.09) Proj. 75 2015 Associação dos Beneficiários da Agroestrada do setor B2.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5604 2021- Abre crédito suplementar - 8.500.000,00 SUPLEM LEI ESP
 tipo: "Decreto"
 numero: "5604"
 ano: 2021
+data: "2021-09-30"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5604/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5604 2021- Abre crédito suplementar - 8.500.000,00 SUPLEM LEI ESPEC.doc"

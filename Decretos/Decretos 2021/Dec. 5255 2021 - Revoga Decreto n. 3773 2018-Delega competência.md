@@ -3,6 +3,7 @@ titulo: "Dec. 5255 2021 - Revoga Decreto n. 3773 2018-Delega competência"
 tipo: "Decreto"
 numero: "5255"
 ano: 2021
+data: "2021-01-08"
 ementa: "Revoga o Decreto n. 3.773/2018 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5255/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5255 2021 - Revoga Decreto n. 3773 2018-Delega competência.doc"

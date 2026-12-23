@@ -3,6 +3,7 @@ titulo: "Lei 3615 2023-LEGIS-Aut n.153-Proj. 45-Informativos carteira de vacina�
 tipo: "Lei Ordinária"
 numero: "3615"
 ano: 2023
+data: "2023-12-11"
 ementa: "Dispõe sobre a conscientização e inclusão de informativos nas carteiras de vacinação referentes as possíveis características do Transtorno do Espectro Autista – TEA nos primeiros meses de vida ou de forma tardia, e além disso, de ser realizadas ações com o intuito de propagar essas informações e torná-las conhecidas de forma mais acessível."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3615/l"
 arquivo_original: "Leis/Leis 2023/Lei 3615 2023-LEGIS-Aut n.153-Proj. 45-Informativos carteira de vacinação-autistas.doc"

@@ -62,10 +62,10 @@ def do_texto(corpo):
     res = {}
     for i, l in enumerate(linhas[:40]):
         m = CAB_RE.match(l)          # só título no início da linha (não citação no meio do texto)
-        if m and len(l) <= 110 and "." not in m.group(3) and m.group(3).isdigit() \
+        if m and len(l) <= 110 and re.fullmatch(r"\d{1,2}\.\d{3}|\d{1,5}", m.group(3)) \
                 and not re.search(r"aut[óo]grafo|projeto", l, re.I):
             if i <= 8:
-                res["numero_texto"] = m.group(3).lstrip("0") or "0"
+                res["numero_texto"] = m.group(3).replace(".", "").lstrip("0") or "0"
             resto = " ".join(linhas[i:i + 3])
             d = re.search(r"(\d{1,2})[º°o]?\s+DE\s+([A-Za-zçÇ]+)\s+DE\s+(\d\.?\d{3})", resto, re.I)
             if d and sem_acento(d.group(2)).lower() in MESES:
@@ -94,9 +94,13 @@ def do_texto(corpo):
                 res["data"] = f"{ano:04d}-{MESES[sem_acento(d.group(2)).lower()]:02d}-{int(d.group(1)):02d}"
                 break
     if "ementa" not in res:
-        for l in linhas[:30]:
+        for j, l in enumerate(linhas[:30]):
             l2 = re.sub(r"^(S[ÚU]MULA|EMENTA)\s*:?\s*", "", l, flags=re.I).strip(" *\"“”")
             if re.match(VERBOS + r"\s", l2) and len(l2) > 25:
+                for l3 in linhas[j + 1:j + 5]:
+                    if l2.rstrip().endswith(".") or re.match(r"(O\s+PREFEITO|A\s+PREFEIT|DECRETA|CONSIDERANDO|Art\.?|A\s+C[ÂA]MARA|[A-ZÁÉÍÓÚÃÕ ]{12,},)", l3):
+                        break
+                    l2 += " " + l3.strip(" *\"“”")
                 res["ementa"] = re.sub(r"\s+", " ", l2)[:400]; break
     return res
 

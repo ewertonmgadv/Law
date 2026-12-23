@@ -3,6 +3,7 @@ titulo: "LEI N. 2464 2015 -  AUTÓGRAFO DE LEI N. 85.2015 (31.08) Proj. 74 2015 
 tipo: "Lei Ordinária"
 numero: "2464"
 ano: 2015
+data: "2015-09-03"
 ementa: "Autoriza o Poder Executivo a executar serviços com retroescavadeira nas chácaras dos agricultores familiares da Associação Luverdense de Trabalhadores na Agricultura Familiar da Comunidade Cedro e da Associação dos chacareiros do Projeto Trinta de Novembro."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2464/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2464 2015 -  AUTÓGRAFO DE LEI N. 85.2015 (31.08) Proj. 74 2015 (Comunidades Cedro e 30 de novembro).doc"

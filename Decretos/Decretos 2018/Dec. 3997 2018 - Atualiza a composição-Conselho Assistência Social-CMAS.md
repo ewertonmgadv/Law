@@ -3,6 +3,7 @@ titulo: "Dec. 3997 2018 - Atualiza a composição-Conselho Assistência Social-C
 tipo: "Decreto"
 numero: "3997"
 ano: 2018
+data: "2018-07-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3997/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3997 2018 - Atualiza a composição-Conselho Assistência Social-CMAS.doc"
 formato_original: "doc"

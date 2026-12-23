@@ -3,6 +3,7 @@ titulo: "Dec. 5958 2022- Reajuste Tarifa Transporte Coletivo -Viação Lucas"
 tipo: "Decreto"
 numero: "5958"
 ano: 2022
+data: "2022-06-22"
 ementa: "Reajusta a Tarifa de Transporte Coletivo Público de Passageiros e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5958/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5958 2022- Reajuste Tarifa Transporte Coletivo -Viação Lucas.doc"

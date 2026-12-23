@@ -3,6 +3,7 @@ titulo: "Dec. 3601 2017-Procedimentos de Licenciamento ambiental"
 tipo: "Decreto"
 numero: "3601"
 ano: 2017
+data: "2017-09-01"
 ementa: "Estabelece termos de referência e procedimentos administrativos de licenciamento ambiental de atividades de pequeno e médio potencial poluidor, degradadoras do meio ambiente localizadas no município de Lucas do Rio Verde"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3601/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3601 2017-Procedimentos de Licenciamento ambiental.doc"

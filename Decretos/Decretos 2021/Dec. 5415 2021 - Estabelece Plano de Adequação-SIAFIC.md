@@ -3,6 +3,7 @@ titulo: "Dec. 5415 2021 - Estabelece Plano de Adequação-SIAFIC"
 tipo: "Decreto"
 numero: "5415"
 ano: 2021
+data: "2021-05-03"
 ementa: "Estabelece o Plano de Adequação do Município de Lucas do Rio Verde/MT, para atender o padrão mínimo de qualidade do Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle – SIAFIC, nos termos do parágrafo único, do art. 18., do Decreto Federal nº 10.540, de 5 de novembro de 2020."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5415/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5415 2021 - Estabelece Plano de Adequação-SIAFIC.doc"

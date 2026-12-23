@@ -3,6 +3,7 @@ titulo: "Dec. 4980 2020 - Acrescenta dispositivos ao Decreto n. 4.674 2020 avali
 tipo: "Decreto"
 numero: "4980"
 ano: 2020
+data: "2020-08-21"
 ementa: "Acrescenta dispositivos ao Decreto n° 4.674/2020 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4980/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4980 2020 - Acrescenta dispositivos ao Decreto n. 4.674 2020 avaliação imóveis - Refeito.doc"

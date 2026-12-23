@@ -3,6 +3,7 @@ titulo: "Dec. 7467 2026 - Altera o Dec. 6.097-2022-Sanções administrativas lic
 tipo: "Decreto"
 numero: "7467"
 ano: 2026
+data: "2026-03-04"
 ementa: "Altera dispositivo do Decreto nº 6.097, de 13 de outubro de 2022, que “Regulamenta a aplicação de sanções administrativas previstas pela Lei nº 14.133 de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7467/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7467 2026 - Altera o Dec. 6.097-2022-Sanções administrativas licitação.docx"

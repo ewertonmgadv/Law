@@ -3,6 +3,7 @@ titulo: "Dec. 6367 2023 - Decreto Criação dos PSF'S"
 tipo: "Decreto"
 numero: "6367"
 ano: 2023
+data: "2023-06-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6367/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6367 2023 - Decreto Criação dos PSF'S.doc"
 formato_original: "doc"

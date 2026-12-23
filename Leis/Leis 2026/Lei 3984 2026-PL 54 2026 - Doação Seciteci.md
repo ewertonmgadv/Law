@@ -3,6 +3,7 @@ titulo: "Lei 3984 2026-PL 54 2026 - Doação Seciteci"
 tipo: "Lei Ordinária"
 numero: "3984"
 ano: 2026
+data: "2026-08-31"
 ementa: "Autoriza o poder executivo municipal a abrir matrícula do imóvel denominado “Avenida Atlética”, desafetar da classe dos bens de uso comum do povo os imóveis que menciona e doar imóvel ao Estado de Mato Grosso, pessoa jurídica de direito público interno, inscrita no CNPJ sob nº 03.507.415/0001-44 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3984/l"
 arquivo_original: "Leis/Leis 2026/Lei 3984 2026-PL 54 2026 - Doação Seciteci.docx"

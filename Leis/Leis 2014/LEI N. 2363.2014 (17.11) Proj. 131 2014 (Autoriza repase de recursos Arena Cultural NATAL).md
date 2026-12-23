@@ -3,6 +3,7 @@ titulo: "LEI N. 2363.2014 (17.11) Proj. 131 2014 (Autoriza repase de recursos Ar
 tipo: "Lei Ordinária"
 numero: "2363"
 ano: 2014
+data: "2014-11-17"
 ementa: "Autoriza o Poder Executivo Municipal a celebrar convênio de repasse de recursos financeiros com Associação Pró-Arena Cultural Luverdense e Altera a Lei n. 2159/2013 alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 alterações (LDO exercício de 2014) e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2363/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2363.2014 (17.11) Proj. 131 2014 (Autoriza repase de recursos Arena Cultural NATAL).doc"

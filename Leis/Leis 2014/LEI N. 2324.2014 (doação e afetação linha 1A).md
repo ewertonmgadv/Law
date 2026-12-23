@@ -3,6 +3,7 @@ titulo: "LEI N. 2324.2014 (doação e afetação linha 1A)"
 tipo: "Lei Ordinária"
 numero: "2324"
 ano: 2014
+data: "2014-09-15"
 ementa: "Autoriza o Poder Executivo Municipal a receber em doação a título gratuito e a desafetar da classe dos bens dominiais e afetar para a classe dos bens de uso comum do povo os imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2324/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2324.2014 (doação e afetação linha 1A).doc"

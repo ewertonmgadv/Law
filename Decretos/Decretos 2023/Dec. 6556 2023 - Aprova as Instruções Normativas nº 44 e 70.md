@@ -3,6 +3,7 @@ titulo: "Dec. 6556 2023 - Aprova as Instruções Normativas nº 44 e 70"
 tipo: "Decreto"
 numero: "6556"
 ano: 2023
+data: "2023-10-26"
 ementa: "Dispõe sobre a aprovação e atualização das Instruções Normativas da Secretaria Municipal Infraestrutura e Obras e Secretaria Municipal de Administração e Governo."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6556/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6556 2023 - Aprova as Instruções Normativas nº 44 e 70.doc"

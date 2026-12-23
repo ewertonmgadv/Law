@@ -3,6 +3,7 @@ titulo: "Dec. 5802-2022 - Aprova loteamento Industrial VII"
 tipo: "Decreto"
 numero: "5802"
 ano: 2022
+data: "2022-02-09"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Industrial VII”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5802/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5802-2022 - Aprova loteamento Industrial VII.doc"

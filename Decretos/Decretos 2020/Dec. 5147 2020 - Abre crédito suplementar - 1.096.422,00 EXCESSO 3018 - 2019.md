@@ -3,6 +3,7 @@ titulo: "Dec. 5147 2020 - Abre crédito suplementar - 1.096.422,00 EXCESSO 3018 
 tipo: "Decreto"
 numero: "5147"
 ano: 2020
+data: "2020-11-24"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5147/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5147 2020 - Abre crédito suplementar - 1.096.422,00 EXCESSO 3018 - 2019.doc"

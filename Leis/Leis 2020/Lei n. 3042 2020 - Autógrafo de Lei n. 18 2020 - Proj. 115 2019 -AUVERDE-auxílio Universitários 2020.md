@@ -3,6 +3,7 @@ titulo: "Lei n. 3042 2020 - Autógrafo de Lei n. 18 2020 - Proj. 115 2019 -AUVER
 tipo: "Lei Ordinária"
 numero: "3042"
 ano: 2020
+data: "2020-03-16"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Fomento com Associação dos Universitários de Lucas do Rio Verde (AUVERDE) para concessão de auxílio financeiro no valor de R$40.000,00 (quarenta mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3042/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3042 2020 - Autógrafo de Lei n. 18 2020 - Proj. 115 2019 -AUVERDE-auxílio Universitários 2020.doc"

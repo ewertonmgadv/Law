@@ -3,6 +3,7 @@ titulo: "Dec. 6620 2023 - Recesso de Atendimento ao Público-fim de ano"
 tipo: "Decreto"
 numero: "6620"
 ano: 2023
+data: "2023-12-07"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6620/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6620 2023 - Recesso de Atendimento ao Público-fim de ano.doc"

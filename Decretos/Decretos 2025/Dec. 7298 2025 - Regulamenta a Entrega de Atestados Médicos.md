@@ -3,6 +3,7 @@ titulo: "Dec. 7298 2025 - Regulamenta a Entrega de Atestados Médicos"
 tipo: "Decreto"
 numero: "7298"
 ano: 2025
+data: "2025-09-04"
 ementa: "Regulamenta os procedimentos referentes à entrega de documentos para concessão de Licença para Tratamento de Saúde do Servidor, Licença para Tratar da Saúde de Pessoa da Família, Flexibilização de Jornada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7298/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7298 2025 - Regulamenta a Entrega de Atestados Médicos.doc"

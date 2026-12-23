@@ -3,6 +3,7 @@ titulo: "Dec. 5222 2020 - Abre crédito suplementar - 1.000,00 LEI ESPECÍFICA 3
 tipo: "Decreto"
 numero: "5222"
 ano: 2020
+data: "2020-12-18"
 ementa: "Abre Crédito Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5222/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5222 2020 - Abre crédito suplementar - 1.000,00 LEI ESPECÍFICA 3060 - 2020.doc"

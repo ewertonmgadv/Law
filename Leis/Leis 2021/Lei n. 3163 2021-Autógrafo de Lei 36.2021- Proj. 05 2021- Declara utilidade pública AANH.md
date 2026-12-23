@@ -3,6 +3,7 @@ titulo: "Lei n. 3163 2021-Autógrafo de Lei 36.2021- Proj. 05 2021- Declara util
 tipo: "Lei Ordinária"
 numero: "3163"
 ano: 2021
+data: "2021-04-20"
 ementa: "Declara de utilidade pública a Associação Atlética Novo Horizonte-AANH, desse município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3163/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3163 2021-Autógrafo de Lei 36.2021- Proj. 05 2021- Declara utilidade pública AANH.doc"

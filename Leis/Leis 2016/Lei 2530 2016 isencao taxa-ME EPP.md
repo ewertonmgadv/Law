@@ -3,6 +3,7 @@ titulo: "Lei 2530 2016 isencao taxa-ME EPP"
 tipo: "Lei Ordinária"
 numero: "2530"
 ano: 2016
+data: "2016-03-30"
 ementa: "Altera dispositivos da Lei n. 2.487/2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2530/l"
 arquivo_original: "Leis/Leis 2016/Lei 2530 2016 isencao taxa-ME EPP.doc"

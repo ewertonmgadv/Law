@@ -3,6 +3,8 @@ titulo: "Lei 3976 2026-LEGIS-Aut. 50 2026-Denomina Arena TJ como Robson Ferreira
 tipo: "Lei Ordinária"
 numero: "3976"
 ano: 2026
+data: "2026-07-14"
+ementa: "Denomina-se a Arena TJ, localizado no bairro Luiz Carlos Tessele Júnior, com o nome de: “Robson Ferreira de Almeida, o Robinho”, no município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3976/l"
 arquivo_original: "Leis/Leis 2026/Lei 3976 2026-LEGIS-Aut. 50 2026-Denomina Arena TJ como Robson Ferreira de Almeida.docx"
 formato_original: "docx"

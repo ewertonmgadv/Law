@@ -3,6 +3,7 @@ titulo: "Dec 1745 2008 - Loteamento Quadra 148"
 tipo: "Decreto"
 numero: "1745"
 ano: 2008
+data: "2008-01-22"
 ementa: "Aprova a regularização do loteamento urbano denominado “Loteamento Urbano da Quadra* 148*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1745/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1745 2008 - Loteamento Quadra 148.doc"

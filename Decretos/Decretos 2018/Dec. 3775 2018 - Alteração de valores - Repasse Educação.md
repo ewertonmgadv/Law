@@ -3,6 +3,7 @@ titulo: "Dec. 3775 2018 - Alteração de valores - Repasse Educação"
 tipo: "Decreto"
 numero: "3775"
 ano: 2018
+data: "2018-01-22"
 ementa: "Dispõe sobre a atualização dos valores destinados aos Conselhos Deliberativos das Unidades Escolares da Rede Municipal de Ensino de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3775/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3775 2018 - Alteração de valores - Repasse Educação.doc"

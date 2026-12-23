@@ -3,6 +3,7 @@ titulo: "Dec. 6769 2024 - Nomeia Membros do Conselho Municipal da Criança e do 
 tipo: "Decreto"
 numero: "6769"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6769/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6769 2024 - Nomeia Membros do Conselho Municipal da Criança e do Adolescente.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3038 2020 - Autógrafo de Lei  13 2020 - Proj. 32 2019 - Consorc
 tipo: "Lei Ordinária"
 numero: "3038"
 ano: 2020
+data: "2020-03-13"
 ementa: "Ratifica Protocolo de Intenções com a finalidade de integrar o Município de Lucas do Rio Verde ao Consórcio Público Intermunicipal de Saneamento Básico – ARIS MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3038/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3038 2020 - Autógrafo de Lei  13 2020 - Proj. 32 2019 - Consorciamento SAAE-ARIS.doc"

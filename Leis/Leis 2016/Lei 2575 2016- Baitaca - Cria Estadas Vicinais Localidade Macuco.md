@@ -3,6 +3,7 @@ titulo: "Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco"
 tipo: "Lei Ordinária"
 numero: "2575"
 ano: 2016
+data: "2016-08-03"
 ementa: "Dispõe sobre a criação de Estradas Municipais e autoriza o Poder Executivo Municipal a proceder suas manutenções e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2575/l"
 arquivo_original: "Leis/Leis 2016/Lei 2575 2016- Baitaca - Cria Estadas Vicinais Localidade Macuco.doc"

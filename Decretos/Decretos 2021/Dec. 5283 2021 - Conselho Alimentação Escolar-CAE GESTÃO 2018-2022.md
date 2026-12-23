@@ -3,6 +3,7 @@ titulo: "Dec. 5283 2021 - Conselho Alimentação Escolar-CAE GESTÃO 2018-2022"
 tipo: "Decreto"
 numero: "5283"
 ano: 2021
+data: "2021-01-28"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5283/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5283 2021 - Conselho Alimentação Escolar-CAE GESTÃO 2018-2022.doc"
 formato_original: "doc"

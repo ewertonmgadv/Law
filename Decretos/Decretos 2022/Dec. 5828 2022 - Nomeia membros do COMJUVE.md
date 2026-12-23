@@ -3,6 +3,7 @@ titulo: "Dec. 5828 2022 - Nomeia membros do COMJUVE"
 tipo: "Decreto"
 numero: "5828"
 ano: 2022
+data: "2022-03-09"
 ementa: "Nomeia novos membros para compor Conselho Municipal de Políticas Públicas Para Juventude - COMJUVE de Lucas do Rio Verde – MT para Gestão 2021/2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5828/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5828 2022 - Nomeia membros do COMJUVE.doc"

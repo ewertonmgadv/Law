@@ -3,6 +3,7 @@ titulo: "Lei 3971 2026-PL 46 2026-Altera Lei 3873 2025 - Casas FETHAB - Sebasti�
 tipo: "Lei Ordinária"
 numero: "3971"
 ano: 2026
+data: "2026-07-14"
 ementa: "Acrescenta dispositivo à Lei nº 3.873, de 24 de setembro de 2025, que “Autoriza o Poder Executivo a alienar imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3971/l"
 arquivo_original: "Leis/Leis 2026/Lei 3971 2026-PL 46 2026-Altera Lei 3873 2025 - Casas FETHAB - Sebastião Barbosa.docx"

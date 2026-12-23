@@ -3,6 +3,7 @@ titulo: "Dec. 4755 2020 - Acrescenta dispositivos ao Decreto 4678 2020"
 tipo: "Decreto"
 numero: "4755"
 ano: 2020
+data: "2020-04-23"
 ementa: "Acrescenta dispositivos ao Decreto nº 4.678/2020 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4755/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4755 2020 - Acrescenta dispositivos ao Decreto 4678 2020.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5479 2021 - Altera dispositivos do Decreto 5392 2021-COVID-retorno
 tipo: "Decreto"
 numero: "5479"
 ano: 2021
+data: "2021-06-30"
 ementa: "Altera dispositivos do Decreto n. 5.392/2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5479/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5479 2021 - Altera dispositivos do Decreto 5392 2021-COVID-retorno creche.doc"

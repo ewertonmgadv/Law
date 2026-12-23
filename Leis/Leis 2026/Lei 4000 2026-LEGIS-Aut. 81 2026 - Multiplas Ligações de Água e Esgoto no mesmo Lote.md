@@ -3,6 +3,7 @@ titulo: "Lei 4000 2026-LEGIS-Aut. 81 2026 - Multiplas Ligações de Água e Esgo
 tipo: "Lei Ordinária"
 numero: "4000"
 ano: 2026
+data: "2026-09-30"
 ementa: "Dispõe sobre a autorização para instalação de ligações definitivas de Água e Esgoto em unidades autônomas edificadas em um mesmo lote urbano regular, estabelece procedimentos de comunicação ao órgão municipal de fiscalização e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4000/l"
 arquivo_original: "Leis/Leis 2026/Lei 4000 2026-LEGIS-Aut. 81 2026 - Multiplas Ligações de Água e Esgoto no mesmo Lote.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 2400 2012 - Nomeação novos membros Comissão Trabalho Infantil"
 tipo: "Decreto"
 numero: "2400"
 ano: 2012
+data: "2012-09-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2400/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2400 2012 - Nomeação novos membros Comissão Trabalho Infantil.doc"
 formato_original: "doc"

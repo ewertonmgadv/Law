@@ -3,6 +3,7 @@ titulo: "Dec. 5849 2022 - Altera Composição Conselho FUNDEB"
 tipo: "Decreto"
 numero: "5849"
 ano: 2022
+data: "2022-03-23"
 ementa: "Altera a composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS - FUNDEB, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5849/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5849 2022 - Altera Composição Conselho FUNDEB.doc"

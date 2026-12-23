@@ -3,6 +3,7 @@ titulo: "Dec. 7712 2026 - Altera o Dec. 7652 -2025 - Recesso de Atendimento 2026
 tipo: "Decreto"
 numero: "7712"
 ano: 2026
+data: "2026-12-10"
 ementa: "Altera a redação do Decreto nº 7.652, de 07 de outubro de 2026, que “Dispõe sobre o expediente nos órgãos e entidades da Administração Pública Municipal, direta e autárquica, no período de 21 de dezembro de 2026 a 08 de janeiro de 2027, e dá outras providências.”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7712/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7712 2026 - Altera o Dec. 7652 -2025 - Recesso de Atendimento 2026.docx"

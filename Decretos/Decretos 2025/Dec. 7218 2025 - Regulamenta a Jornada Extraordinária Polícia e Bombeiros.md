@@ -3,6 +3,7 @@ titulo: "Dec. 7218 2025 - Regulamenta a Jornada Extraordinária Polícia e Bombe
 tipo: "Decreto"
 numero: "7218"
 ano: 2025
+data: "2025-05-19"
 ementa: "Regulamenta a Lei nº [3.164](https://leismunicipais.com.br/a1/mt/l/lucas-do-rio-verde/lei-ordinaria/2021/316/3164/lei-ordinaria-n-3164-2021-cria-retribuicao-pecuniaria-por-servico-em-jornada-extraordinaria-nos-termos-que-especifica-a-ser-paga-aos-policiais-e-bombeiros-militares-e-policiais-civis-lotados-na-sesp-mt-por-forca-de-convenio-ou-instrumento-congenere-a-ser-celebrado-com-o-municipio-de-lu"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7218/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7218 2025 - Regulamenta a Jornada Extraordinária Polícia e Bombeiros.doc"

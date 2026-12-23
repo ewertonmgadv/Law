@@ -3,6 +3,7 @@ titulo: "Dec. 7136 2025 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "7136"
 ano: 2025
+data: "2025-02-03"
 ementa: "Nomeia membros para compor o Conselho Gestor da Mobilidade Urbana e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7136/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7136 2025 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

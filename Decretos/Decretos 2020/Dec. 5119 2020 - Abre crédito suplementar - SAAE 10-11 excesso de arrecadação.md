@@ -3,6 +3,7 @@ titulo: "Dec. 5119 2020 - Abre crédito suplementar - SAAE 10-11 excesso de arre
 tipo: "Decreto"
 numero: "5119"
 ano: 2020
+data: "2020-11-10"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5119/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5119 2020 - Abre crédito suplementar - SAAE 10-11 excesso de arrecadação.doc"

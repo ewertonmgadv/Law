@@ -3,6 +3,7 @@ titulo: "Dec. 5667 2021 - Nomeia membros do Gabinete de Gestão Integrada Munici
 tipo: "Decreto"
 numero: "5667"
 ano: 2021
+data: "2021-11-10"
 ementa: "Nomeia os membros do Gabinete de Gestão Integrada Municipal - GGI-M e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5667/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5667 2021 - Nomeia membros do Gabinete de Gestão Integrada Municipal - GGI-M.doc"

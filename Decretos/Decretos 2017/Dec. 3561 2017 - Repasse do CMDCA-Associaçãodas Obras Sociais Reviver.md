@@ -3,6 +3,7 @@ titulo: "Dec. 3561 2017 - Repasse do CMDCA-Associaçãodas Obras Sociais Reviver
 tipo: "Decreto"
 numero: "3561"
 ano: 2017
+data: "2017-08-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3561/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3561 2017 - Repasse do CMDCA-Associaçãodas Obras Sociais Reviver.doc"
 formato_original: "doc"

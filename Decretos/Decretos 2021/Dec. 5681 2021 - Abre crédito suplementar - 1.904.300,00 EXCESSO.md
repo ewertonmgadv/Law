@@ -3,6 +3,7 @@ titulo: "Dec. 5681 2021 - Abre crédito suplementar - 1.904.300,00 EXCESSO"
 tipo: "Decreto"
 numero: "5681"
 ano: 2021
+data: "2021-11-17"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5681/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5681 2021 - Abre crédito suplementar - 1.904.300,00 EXCESSO.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7389 2025 - Regulamenta Código de Posturas"
 tipo: "Decreto"
 numero: "7389"
 ano: 2025
+data: "2025-12-08"
 ementa: "Estabelece os limites de horário de funcionamento e de emissão sonora para bares, lanchonetes, casas noturnas e congêneres, conforme a Lei Federal nº 13.874/2019 e a Lei Complementar nº 289/2025, e regulamenta o procedimento de fiscalização e aplicação de sanções administrativas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7389/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7389 2025 - Regulamenta Código de Posturas.doc"

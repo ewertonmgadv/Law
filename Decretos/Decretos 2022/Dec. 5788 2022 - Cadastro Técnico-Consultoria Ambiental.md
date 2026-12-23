@@ -3,6 +3,7 @@ titulo: "Dec. 5788 2022 - Cadastro Técnico-Consultoria Ambiental"
 tipo: "Decreto"
 numero: "5788"
 ano: 2022
+data: "2022-01-28"
 ementa: "Dispõe sobre o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5788/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5788 2022 - Cadastro Técnico-Consultoria Ambiental.doc"

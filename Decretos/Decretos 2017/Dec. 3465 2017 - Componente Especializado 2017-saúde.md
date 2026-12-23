@@ -3,6 +3,7 @@ titulo: "Dec. 3465 2017 - Componente Especializado 2017-saúde"
 tipo: "Decreto"
 numero: "3465"
 ano: 2017
+data: "2017-05-16"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica e aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3465/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3465 2017 - Componente Especializado 2017-saúde.odt"

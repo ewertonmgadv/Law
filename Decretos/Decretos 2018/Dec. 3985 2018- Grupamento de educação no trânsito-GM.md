@@ -3,6 +3,7 @@ titulo: "Dec. 3985 2018- Grupamento de educação no trânsito-GM"
 tipo: "Decreto"
 numero: "3985"
 ano: 2018
+data: "2018-07-09"
 ementa: "Institui o Grupamento de Educação para o Trânsito da Guarda Municipal de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3985/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3985 2018- Grupamento de educação no trânsito-GM.doc"

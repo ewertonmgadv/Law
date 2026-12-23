@@ -3,6 +3,7 @@ titulo: "Dec. 5505 2021 - Regulamenta Hora Delegada"
 tipo: "Decreto"
 numero: "5505"
 ano: 2021
+data: "2021-07-19"
 ementa: "Regulamenta a Lei n. 3.164 de 2021 que “Cria retribuição pecuniária por serviço em jornada extraordinária nos termos que especifica, a ser paga aos Policiais e Bombeiros Militares e Policiais Civis, lotados na SESP/MT, por força de Convênio ou instrumento congênere a ser celebrado com o Município de Lucas do Rio Verde e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5505/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5505 2021 - Regulamenta Hora Delegada.doc"

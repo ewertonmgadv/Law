@@ -3,6 +3,7 @@ titulo: "LEI N. 2506 2015 - AUTÓGRAFO DE LEI N. 127.2015 (10.12) - N. 28.2015 (
 tipo: "Lei Ordinária"
 numero: "2506"
 ano: 2015
+data: "2015-12-15"
 ementa: "Declara de utilidade pública a Associação Luverdense de Artes Marciais – ALAM."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2506/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2506 2015 - AUTÓGRAFO DE LEI N. 127.2015 (10.12) - N. 28.2015 (08.12) Pedro Gois - Declara de Utilidade Pública a%.doc"

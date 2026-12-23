@@ -3,6 +3,7 @@ titulo: "Dec. 2818 2015 Conselho Municipal de Educação"
 tipo: "Decreto"
 numero: "2818"
 ano: 2015
+data: "2015-01-06"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2818/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2818 2015 Conselho Municipal de Educação.doc"
 formato_original: "doc"

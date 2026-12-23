@@ -3,6 +3,7 @@ titulo: "LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33"
 tipo: "Lei Ordinária"
 numero: "2514"
 ano: 2016
+data: "2016-02-05"
 ementa: "Altera a Lei n. 2.159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.449/2015 e alterações (LDO exercício de 2016) e abre crédito especial na Lei n. 2.503/2015 (Lei Orçamentária Anual de 2016) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2514/l"
 arquivo_original: "Leis/Leis 2016/LEI 2514 2016 (Superavit Saúde PSF) R$ 376.378,33.doc"

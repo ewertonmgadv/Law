@@ -3,6 +3,7 @@ titulo: "Dec. 5995 2022 - Notificação para Execução de Calçada"
 tipo: "Decreto"
 numero: "5995"
 ano: 2022
+data: "2022-07-21"
 ementa: "Dispõe sobre a notificação emergencial para execução de calçada dos imóveis localizados no bairro Jardim das Palmeiras no Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5995/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5995 2022 - Notificação para Execução de Calçada.doc"

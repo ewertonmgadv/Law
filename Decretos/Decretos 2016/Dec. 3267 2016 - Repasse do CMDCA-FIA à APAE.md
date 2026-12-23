@@ -3,6 +3,7 @@ titulo: "Dec. 3267 2016 - Repasse do CMDCA-FIA à APAE"
 tipo: "Decreto"
 numero: "3267"
 ano: 2016
+data: "2016-10-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3267/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3267 2016 - Repasse do CMDCA-FIA à APAE.doc"
 formato_original: "doc"

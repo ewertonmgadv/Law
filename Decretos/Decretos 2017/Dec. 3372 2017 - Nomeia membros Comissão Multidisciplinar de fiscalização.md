@@ -3,6 +3,7 @@ titulo: "Dec. 3372 2017 - Nomeia membros Comissão Multidisciplinar de fiscaliza
 tipo: "Decreto"
 numero: "3372"
 ano: 2017
+data: "2017-01-10"
 ementa: "Nomeia os membros da Comissão Multidisciplinar de Fiscalização e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3372/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3372 2017 - Nomeia membros Comissão Multidisciplinar de fiscalização.doc"

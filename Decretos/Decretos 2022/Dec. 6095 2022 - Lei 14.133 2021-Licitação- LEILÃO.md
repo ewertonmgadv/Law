@@ -3,6 +3,7 @@ titulo: "Dec. 6095 2022 - Lei 14.133 2021-Licitação- LEILÃO"
 tipo: "Decreto"
 numero: "6095"
 ano: 2022
+data: "2022-10-13"
 ementa: "Regulamenta os procedimentos operacionais para o uso da modalidade leilão, prevista pela Lei Nacional nº 14.133/2021, no âmbito da Administração Direta e Indireta do Município de Lucas do Rio Verde/MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6095/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6095 2022 - Lei 14.133 2021-Licitação- LEILÃO.doc"

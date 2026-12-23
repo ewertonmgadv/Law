@@ -3,6 +3,7 @@ titulo: "Dec. 6803 2024 - Regulamenta a Readaptação de Função - Final"
 tipo: "Decreto"
 numero: "6803"
 ano: 2024
+data: "2024-04-25"
 ementa: "Regulamenta o Sistema de Readaptação de Função previsto no art. 24, da Lei Complementar nº 223, de 07 de abril de 2022, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6803/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6803 2024 - Regulamenta a Readaptação de Função - Final.doc"

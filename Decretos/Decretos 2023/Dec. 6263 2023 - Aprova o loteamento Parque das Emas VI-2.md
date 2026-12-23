@@ -3,6 +3,7 @@ titulo: "Dec. 6263 2023 - Aprova o loteamento Parque das Emas VI-2"
 tipo: "Decreto"
 numero: "6263"
 ano: 2023
+data: "2023-02-27"
 ementa: "Aprova o loteamento urbano denominado “Parque das Emas VI”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6263/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6263 2023 - Aprova o loteamento Parque das Emas VI-2.doc"

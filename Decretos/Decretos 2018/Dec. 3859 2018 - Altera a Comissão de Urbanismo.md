@@ -3,6 +3,7 @@ titulo: "Dec. 3859 2018 - Altera a Comissão de Urbanismo"
 tipo: "Decreto"
 numero: "3859"
 ano: 2018
+data: "2018-04-03"
 ementa: "Altera a Composição da Comissão Municipal de Urbanismo, instituída pela Lei Complementar n. 52, de 11 de dezembro de 2007, edá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3859/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3859 2018 - Altera a Comissão de Urbanismo.doc"

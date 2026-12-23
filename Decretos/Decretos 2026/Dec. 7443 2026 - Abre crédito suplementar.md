@@ -3,6 +3,7 @@ titulo: "Dec. 7443 2026 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "7443"
 ano: 2026
+data: "2026-02-03"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7443/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7443 2026 - Abre crédito suplementar.docx"

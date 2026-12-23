@@ -3,6 +3,7 @@ titulo: "Dec 1986 2009 - Loteamento Venturini"
 tipo: "Decreto"
 numero: "1986"
 ano: 2009
+data: "2009-10-16"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Venturini”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1986/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1986 2009 - Loteamento Venturini.doc"

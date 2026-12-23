@@ -3,6 +3,7 @@ titulo: "Dec. 6066 2022 - Elevação de Níveis Guarda Municipal - Aline"
 tipo: "Decreto"
 numero: "6066"
 ano: 2022
+data: "2022-09-27"
 ementa: "Regulamenta a Progressão Horizontal na carreira dos Guardas Civis do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6066/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6066 2022 - Elevação de Níveis Guarda Municipal - Aline.doc"

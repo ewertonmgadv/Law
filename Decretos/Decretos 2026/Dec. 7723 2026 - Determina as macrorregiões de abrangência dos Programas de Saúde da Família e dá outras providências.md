@@ -3,6 +3,7 @@ titulo: "Dec. 7723 2026 - Determina as macrorregiões de abrangência dos Progra
 tipo: "Decreto"
 numero: "7723"
 ano: 2026
+data: "2026-12-18"
 ementa: "Determina as macrorregiões de abrangência dos Programas de Saúde da Família e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7723/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7723 2026 - Determina as macrorregiões de abrangência dos Programas de Saúde da Família e dá outras providências.docx"

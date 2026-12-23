@@ -3,6 +3,7 @@ titulo: "Lei n. 3049 2020 - Proj. 20 2020 (Projeto de Lei VinculadosV02)"
 tipo: "Lei Ordinária"
 numero: "3049"
 ano: 2020
+data: "2020-03-25"
 ementa: "Altera a Lei n.2725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n. 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3049/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3049 2020 - Proj. 20 2020 (Projeto de Lei VinculadosV02).doc"

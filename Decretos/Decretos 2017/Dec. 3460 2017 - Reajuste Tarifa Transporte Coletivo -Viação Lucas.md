@@ -3,6 +3,7 @@ titulo: "Dec. 3460 2017 - Reajuste Tarifa Transporte Coletivo -Viação Lucas"
 tipo: "Decreto"
 numero: "3460"
 ano: 2017
+data: "2017-05-15"
 ementa: "Reajusta a Tarifa de Transporte Coletivo Público de Passageiros e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3460/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3460 2017 - Reajuste Tarifa Transporte Coletivo -Viação Lucas.doc"

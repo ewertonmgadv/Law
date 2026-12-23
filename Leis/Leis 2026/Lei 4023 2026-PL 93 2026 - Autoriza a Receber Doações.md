@@ -3,6 +3,7 @@ titulo: "Lei 4023 2026-PL 93 2026 - Autoriza a Receber Doações"
 tipo: "Lei Ordinária"
 numero: "4023"
 ano: 2026
+data: "2026-11-07"
 ementa: "Autoriza o Poder Executivo Municipal a receber doações de bens móveis, materiais, equipamentos, serviços, obras, reformas e outras melhorias de natureza não financeira e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4023/l"
 arquivo_original: "Leis/Leis 2026/Lei 4023 2026-PL 93 2026 - Autoriza a Receber Doações.docx"

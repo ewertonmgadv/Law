@@ -3,6 +3,7 @@ titulo: "Dec. 3189 2016 - Aprova o loteamento Alvorada III.doc 1º 8 16"
 tipo: "Decreto"
 numero: "3189"
 ano: 2016
+data: "2016-08-02"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Alvorada III."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3189/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3189 2016 - Aprova o loteamento Alvorada III.doc 1º 8 16.doc"

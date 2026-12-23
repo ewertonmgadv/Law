@@ -3,6 +3,7 @@ titulo: "Dec. 5061 2020 -  Abre crédito suplementar - 50.000,00 LEI ESPECÍFICA
 tipo: "Decreto"
 numero: "5061"
 ano: 2020
+data: "2020-10-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5061/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5061 2020 -  Abre crédito suplementar - 50.000,00 LEI ESPECÍFICA 3051-2020.doc"

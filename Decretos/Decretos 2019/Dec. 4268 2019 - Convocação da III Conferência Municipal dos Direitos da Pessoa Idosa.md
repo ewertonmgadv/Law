@@ -3,6 +3,8 @@ titulo: "Dec. 4268 2019 - Convocação da III Conferência Municipal dos Direito
 tipo: "Decreto"
 numero: "4268"
 ano: 2019
+data: "2019-03-14"
+ementa: "Dispõe sobre a Convocação da III Conferência Municipal dos Direitos da Pessoa Idosa."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4268/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4268 2019 - Convocação da III Conferência Municipal dos Direitos da Pessoa Idosa.doc"
 formato_original: "doc"

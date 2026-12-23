@@ -3,6 +3,7 @@ titulo: "Lei 3497 2023-LEGIS-Aut 38 - Proj. 13 - Wlad- botão do pânico escolas
 tipo: "Lei Ordinária"
 numero: "3497"
 ano: 2023
+data: "2023-04-18"
 ementa: "Autoriza o Poder Executivo a disponibilizar Botão do Pânico em todas as unidades escolares municipais aos professores da rede como forma de prevenção e defesa a atos de violência e fixa outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3497/l"
 arquivo_original: "Leis/Leis 2023/Lei 3497 2023-LEGIS-Aut 38 - Proj. 13 - Wlad- botão do pânico escolas.doc"

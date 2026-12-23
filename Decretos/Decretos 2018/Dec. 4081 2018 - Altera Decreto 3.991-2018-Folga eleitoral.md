@@ -3,6 +3,7 @@ titulo: "Dec. 4081 2018 - Altera Decreto 3.991-2018-Folga eleitoral"
 tipo: "Decreto"
 numero: "4081"
 ano: 2018
+data: "2018-10-01"
 ementa: "Altera dispositivos do Decreto n. 3.991, de 12 de julho de 2018 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4081/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4081 2018 - Altera Decreto 3.991-2018-Folga eleitoral.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5347 2021 - Comite gestor muncipal-Programa Criança Feliz"
 tipo: "Decreto"
 numero: "5347"
 ano: 2021
+data: "2021-03-18"
 ementa: "Nomeia o Comitê Gestor Municipal de Políticas Públicas para a Primeira Infância/Programa Criança Feliz, vinculado à Secretaria Municipal de Assistência Social, do Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5347/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5347 2021 - Comite gestor muncipal-Programa Criança Feliz.doc"

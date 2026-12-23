@@ -3,6 +3,7 @@ titulo: "Dec. 4882 2020 - Abre crédito suplementar - 224.833,00"
 tipo: "Decreto"
 numero: "4882"
 ano: 2020
+data: "2020-07-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4882/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4882 2020 - Abre crédito suplementar - 224.833,00.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5258 2021 - Estabelece ações profiláticas para atendimento dura
 tipo: "Decreto"
 numero: "5258"
 ano: 2021
+data: "2021-01-08"
 ementa: "Estabelece ações profiláticas no atendimento de atividades que especifica a partir de 11 de janeiro de 2021 durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5258/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5258 2021 - Estabelece ações profiláticas para atendimento durante COVID-19-2.doc"

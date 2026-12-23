@@ -3,6 +3,7 @@ titulo: "Dec. 4423 2019 - Abre crédito suplementar - 473.048,77"
 tipo: "Decreto"
 numero: "4423"
 ano: 2019
+data: "2019-08-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4423/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4423 2019 - Abre crédito suplementar - 473.048,77.doc"

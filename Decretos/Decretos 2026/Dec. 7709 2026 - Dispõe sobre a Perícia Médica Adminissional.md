@@ -3,6 +3,7 @@ titulo: "Dec. 7709 2026 - Dispõe sobre a Perícia Médica Adminissional"
 tipo: "Decreto"
 numero: "7709"
 ano: 2026
+data: "2026-12-09"
 ementa: "Dispõe sobre a perícia médica admissional para ingresso em cargo público no Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7709/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7709 2026 - Dispõe sobre a Perícia Médica Adminissional.docx"

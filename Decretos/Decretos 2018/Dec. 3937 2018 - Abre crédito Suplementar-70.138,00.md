@@ -3,6 +3,7 @@ titulo: "Dec. 3937 2018 - Abre crédito Suplementar-70.138,00"
 tipo: "Decreto"
 numero: "3937"
 ano: 2018
+data: "2018-06-05"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3937/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3937 2018 - Abre crédito Suplementar-70.138,00.doc"

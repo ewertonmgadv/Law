@@ -3,6 +3,7 @@ titulo: "Dec. 7648 2026 - Luto - Maria Bernardina Angeli"
 tipo: "Decreto"
 numero: "7648"
 ano: 2026
+data: "2026-10-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7648/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7648 2026 - Luto - Maria Bernardina Angeli.docx"
 formato_original: "docx"

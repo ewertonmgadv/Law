@@ -3,6 +3,7 @@ titulo: "Dec. 7434 2026 - Regulamenta o Banco de Horas"
 tipo: "Decreto"
 numero: "7434"
 ano: 2026
+data: "2026-01-26"
 ementa: "Dispõe sobre a regulamentação do regime de Banco de Horas previsto no art. 60 da Lei Complementar nº 223, de 07 de abril de 2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7434/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7434 2026 - Regulamenta o Banco de Horas.docx"

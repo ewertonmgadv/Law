@@ -3,6 +3,7 @@ titulo: "Dec. 5146 2020 - abre crédito suplementar-SAAE"
 tipo: "Decreto"
 numero: "5146"
 ano: 2020
+data: "2020-11-24"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5146/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5146 2020 - abre crédito suplementar-SAAE.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3155 2021-Autógrafo de Lei 24 - Proj. 03 2021 (igrejas serviço
 tipo: "Lei Ordinária"
 numero: "3155"
 ano: 2021
+data: "2021-03-31"
 ementa: "Estabelece as igrejas e os templos de qualquer culto como atividade essencial no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3155/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3155 2021-Autógrafo de Lei 24 - Proj. 03 2021 (igrejas serviços essenciais).doc"

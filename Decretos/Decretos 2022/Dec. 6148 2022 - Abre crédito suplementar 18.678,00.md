@@ -3,6 +3,7 @@ titulo: "Dec. 6148 2022 - Abre crédito suplementar 18.678,00"
 tipo: "Decreto"
 numero: "6148"
 ano: 2022
+data: "2022-11-11"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6148/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6148 2022 - Abre crédito suplementar 18.678,00.doc"

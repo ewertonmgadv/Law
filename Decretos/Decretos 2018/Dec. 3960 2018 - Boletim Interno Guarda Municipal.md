@@ -3,6 +3,7 @@ titulo: "Dec. 3960 2018 - Boletim Interno Guarda Municipal"
 tipo: "Decreto"
 numero: "3960"
 ano: 2018
+data: "2018-06-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3960/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3960 2018 - Boletim Interno Guarda Municipal.doc"
 formato_original: "doc"

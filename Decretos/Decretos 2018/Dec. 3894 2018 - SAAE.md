@@ -3,6 +3,7 @@ titulo: "Dec. 3894 2018 - SAAE"
 tipo: "Decreto"
 numero: "3894"
 ano: 2018
+data: "2018-04-27"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3894/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3894 2018 - SAAE.doc"

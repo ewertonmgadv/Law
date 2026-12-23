@@ -3,6 +3,7 @@ titulo: "Lei 4028 2026-PL 98 2026 - Institui o Programa Nós Podemos Nadar"
 tipo: "Lei Ordinária"
 numero: "4028"
 ano: 2026
+data: "2026-12-08"
 ementa: "Institui o Programa Municipal “Nós Podemos Nadar”, dispõe sobre a execução das atividades de natação, segurança aquática, formação e desenvolvimento esportivo, a utilização das estruturas públicas municipais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4028/l"
 arquivo_original: "Leis/Leis 2026/Lei 4028 2026-PL 98 2026 - Institui o Programa Nós Podemos Nadar.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 4587 2019 - Altera Composição Conselho FUNDEB"
 tipo: "Decreto"
 numero: "4587"
 ano: 2019
+data: "2019-12-13"
 ementa: "Altera composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, reestruturado pela Lei Municipal N. 2.485/2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4587/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4587 2019 - Altera Composição Conselho FUNDEB.doc"

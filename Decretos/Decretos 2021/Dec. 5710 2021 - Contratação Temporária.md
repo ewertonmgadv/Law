@@ -3,6 +3,7 @@ titulo: "Dec. 5710 2021 - Contratação Temporária"
 tipo: "Decreto"
 numero: "5710"
 ano: 2021
+data: "2021-12-02"
 ementa: "Regulamenta a Lei Municipal nº 3.278 de 25 de novembro de 2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5710/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5710 2021 - Contratação Temporária.doc"

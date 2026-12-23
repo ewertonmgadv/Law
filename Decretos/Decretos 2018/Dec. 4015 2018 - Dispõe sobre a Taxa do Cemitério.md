@@ -3,6 +3,7 @@ titulo: "Dec. 4015 2018 - Dispõe sobre a Taxa do Cemitério"
 tipo: "Decreto"
 numero: "4015"
 ano: 2018
+data: "2018-08-02"
 ementa: "Regulamenta a forma de recolhimento da taxa de manutenção dos cemitérios municipais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4015/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4015 2018 - Dispõe sobre a Taxa do Cemitério.doc"

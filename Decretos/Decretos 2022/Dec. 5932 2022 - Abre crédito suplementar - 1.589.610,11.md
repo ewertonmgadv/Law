@@ -3,6 +3,7 @@ titulo: "Dec. 5932 2022 - Abre crédito suplementar - 1.589.610,11"
 tipo: "Decreto"
 numero: "5932"
 ano: 2022
+data: "2022-05-30"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5932/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5932 2022 - Abre crédito suplementar - 1.589.610,11.doc"

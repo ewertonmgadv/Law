@@ -3,6 +3,7 @@ titulo: "Dec. 7130 2025 - Plantão Funerárias 2025"
 tipo: "Decreto"
 numero: "7130"
 ano: 2025
+data: "2025-01-24"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 04 de janeiro de 2025 a 31 de janeiro de 2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7130/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7130 2025 - Plantão Funerárias 2025.doc"

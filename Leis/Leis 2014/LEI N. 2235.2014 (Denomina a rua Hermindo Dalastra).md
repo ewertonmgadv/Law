@@ -3,6 +3,7 @@ titulo: "LEI N. 2235.2014 (Denomina a rua Hermindo Dalastra)"
 tipo: "Lei Ordinária"
 numero: "2235"
 ano: 2014
+data: "2014-03-13"
 ementa: "Altera a denominação das vias públicas urbanas localizada no Loteamento Dalastra, no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2235/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2235.2014 (Denomina a rua Hermindo Dalastra).docx"

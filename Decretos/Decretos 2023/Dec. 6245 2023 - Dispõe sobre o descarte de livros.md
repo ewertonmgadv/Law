@@ -3,6 +3,7 @@ titulo: "Dec. 6245 2023 - Dispõe sobre o descarte de livros"
 tipo: "Decreto"
 numero: "6245"
 ano: 2023
+data: "2023-02-09"
 ementa: "Dispõe sobre os critérios e procedimentos para o Descarte de Livros Didáticos da Educação da Rede Pública Municipal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6245/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6245 2023 - Dispõe sobre o descarte de livros.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4538 2019 - Aprova Instruções Normativas - Previlucas"
 tipo: "Decreto"
 numero: "4538"
 ano: 2019
+data: "2019-11-11"
 ementa: "Dispõe sobre a aprovação da atualização e reestruturação das Instruções Normativas de todos Sistemas de Controle Interno –SCI do Poder Executivo Municipal, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4538/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4538 2019 - Aprova Instruções Normativas - Previlucas.doc"

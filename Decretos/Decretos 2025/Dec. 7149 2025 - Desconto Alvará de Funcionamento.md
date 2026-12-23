@@ -3,6 +3,7 @@ titulo: "Dec. 7149 2025 - Desconto Alvará de Funcionamento"
 tipo: "Decreto"
 numero: "7149"
 ano: 2025
+data: "2025-02-19"
 ementa: "Dispõe sobre a concessão de desconto para pagamento antecipado da taxa de licença para localização e funcionamento de estabelecimentos de produção, comércio, indústria e prestação de serviço e da taxa de verificação de funcionamento regular - Alvará e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7149/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7149 2025 - Desconto Alvará de Funcionamento.doc"

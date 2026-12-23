@@ -3,6 +3,7 @@ titulo: "Dec 1984 2009 - diretrizes saneametno"
 tipo: "Decreto"
 numero: "1984"
 ano: 2009
+data: "2009-10-01"
 ementa: "Estabelece as diretrizes para o Sistema de Saneamento Básico do Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1984/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1984 2009 - diretrizes saneametno.doc"

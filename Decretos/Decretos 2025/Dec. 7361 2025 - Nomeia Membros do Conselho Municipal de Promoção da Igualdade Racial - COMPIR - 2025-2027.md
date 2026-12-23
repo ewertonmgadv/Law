@@ -3,6 +3,7 @@ titulo: "Dec. 7361 2025 - Nomeia Membros do Conselho Municipal de Promoção da 
 tipo: "Decreto"
 numero: "7361"
 ano: 2025
+data: "2025-11-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7361/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7361 2025 - Nomeia Membros do Conselho Municipal de Promoção da Igualdade Racial - COMPIR - 2025-2027.doc"
 formato_original: "doc"

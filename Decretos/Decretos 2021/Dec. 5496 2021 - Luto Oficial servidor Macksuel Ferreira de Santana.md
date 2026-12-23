@@ -3,6 +3,7 @@ titulo: "Dec. 5496 2021 - Luto Oficial servidor Macksuel Ferreira de Santana"
 tipo: "Decreto"
 numero: "5496"
 ano: 2021
+data: "2021-07-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5496/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5496 2021 - Luto Oficial servidor Macksuel Ferreira de Santana.doc"
 formato_original: "doc"

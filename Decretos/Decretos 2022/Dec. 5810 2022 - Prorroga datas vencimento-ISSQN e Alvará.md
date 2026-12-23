@@ -3,6 +3,7 @@ titulo: "Dec. 5810 2022 - Prorroga datas vencimento-ISSQN e Alvará"
 tipo: "Decreto"
 numero: "5810"
 ano: 2022
+data: "2022-02-15"
 ementa: "Dispõe sobre a prorrogação das datas de vencimento do ISSQN e da Taxa de licença para localização e funcionamento regular - ALVARÁ e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5810/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5810 2022 - Prorroga datas vencimento-ISSQN e Alvará.doc"

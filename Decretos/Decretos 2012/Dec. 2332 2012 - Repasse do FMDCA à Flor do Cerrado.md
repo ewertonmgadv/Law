@@ -3,6 +3,7 @@ titulo: "Dec. 2332 2012 - Repasse do FMDCA à Flor do Cerrado"
 tipo: "Decreto"
 numero: "2332"
 ano: 2012
+data: "2012-03-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2332/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2332 2012 - Repasse do FMDCA à Flor do Cerrado.doc"
 formato_original: "doc"

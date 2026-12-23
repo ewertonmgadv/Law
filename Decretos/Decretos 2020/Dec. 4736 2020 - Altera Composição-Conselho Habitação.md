@@ -3,6 +3,7 @@ titulo: "Dec. 4736 2020 - Altera Composição-Conselho Habitação"
 tipo: "Decreto"
 numero: "4736"
 ano: 2020
+data: "2020-04-13"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4736/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4736 2020 - Altera Composição-Conselho Habitação.doc"

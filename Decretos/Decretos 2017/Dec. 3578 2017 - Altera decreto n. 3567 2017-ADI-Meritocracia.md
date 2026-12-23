@@ -3,6 +3,7 @@ titulo: "Dec. 3578 2017 - Altera decreto n. 3567 2017-ADI-Meritocracia"
 tipo: "Decreto"
 numero: "3578"
 ano: 2017
+data: "2017-08-17"
 ementa: "Altera os incisos XIX e XX e acrescenta dispositivo ao art. 4° do Decreto nº 3.567, de 08 de agosto de 2017, que regulamenta a Lei Municipal n. 2.669, de 18 de julho de 2017 e dispõe sobre a Avaliação de Desempenho Individual-ADI e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3578/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3578 2017 - Altera decreto n. 3567 2017-ADI-Meritocracia.doc"

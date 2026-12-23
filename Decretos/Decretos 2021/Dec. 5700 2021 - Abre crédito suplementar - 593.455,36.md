@@ -3,6 +3,7 @@ titulo: "Dec. 5700 2021 - Abre crédito suplementar - 593.455,36"
 tipo: "Decreto"
 numero: "5700"
 ano: 2021
+data: "2021-11-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5700/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5700 2021 - Abre crédito suplementar - 593.455,36.doc"

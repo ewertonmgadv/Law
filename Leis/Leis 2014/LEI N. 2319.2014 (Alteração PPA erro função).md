@@ -3,6 +3,7 @@ titulo: "LEI N. 2319.2014 (Alteração PPA erro função)"
 tipo: "Lei Ordinária"
 numero: "2319"
 ano: 2014
+data: "2014-08-26"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 e alterações (LDO exercício de 2014) e abre Crédito Adicional Especial na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2319/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2319.2014 (Alteração PPA erro função).doc"

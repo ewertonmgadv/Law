@@ -3,6 +3,7 @@ titulo: "Lei 3958 2026 - LEGIS - Aut. 24 2026 - Programa de Entrega Domiciliar d
 tipo: "Lei Ordinária"
 numero: "3958"
 ano: 2026
+data: "2026-06-25"
 ementa: "Estabelece as diretrizes para a criação do programa de entrega domiciliar gratuita de medicamentos de uso contínuo, destinado a idosos, pessoas com deficiência e com doenças crônicas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3958/l"
 arquivo_original: "Leis/Leis 2026/Lei 3958 2026 - LEGIS - Aut. 24 2026 - Programa de Entrega Domiciliar de Medicamentos.docx"

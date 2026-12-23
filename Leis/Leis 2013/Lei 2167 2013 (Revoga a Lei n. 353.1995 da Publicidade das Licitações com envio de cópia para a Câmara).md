@@ -3,6 +3,7 @@ titulo: "Lei 2167 2013 (Revoga a Lei n. 353.1995 da Publicidade das Licitações
 tipo: "Lei Ordinária"
 numero: "2167"
 ano: 2013
+data: "2013-10-08"
 ementa: "Dispõe sobre a publicidade das licitações do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2167/l"
 arquivo_original: "Leis/Leis 2013/Lei 2167 2013 (Revoga a Lei n. 353.1995 da Publicidade das Licitações com envio de cópia para a Câmara).doc"

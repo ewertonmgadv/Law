@@ -3,6 +3,7 @@ titulo: "Dec. 7364 2025 - Abre crédito suplementar 600.779,59"
 tipo: "Decreto"
 numero: "7364"
 ano: 2025
+data: "2025-11-10"
 ementa: "Abre Crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7364/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7364 2025 - Abre crédito suplementar 600.779,59.doc"

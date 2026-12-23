@@ -3,6 +3,7 @@ titulo: "Dec. 6506 2023 - Nomeia Conselho Deliberativo e Fiscal - 2022 2026"
 tipo: "Decreto"
 numero: "6506"
 ano: 2023
+data: "2023-09-21"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Deliberativo e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6506/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6506 2023 - Nomeia Conselho Deliberativo e Fiscal - 2022 2026.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6901 2024- Nomeia Composição do Conselho de Inovação, Ciência
 tipo: "Decreto"
 numero: "6901"
 ano: 2024
+data: "2024-07-03"
 ementa: "Nomeia membros para compor o Conselho Municipal de Inovação, Ciência e Tecnologia de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6901/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6901 2024- Nomeia Composição do Conselho de Inovação, Ciência e Tecnologia.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6952 2024 -Nomeia Membros da Comissão Multidisciplinar de Fiscali
 tipo: "Decreto"
 numero: "6952"
 ano: 2024
+data: "2024-08-08"
 ementa: "Nomeia os membros da Comissão Multidisciplinar de Fiscalização e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6952/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6952 2024 -Nomeia Membros da Comissão Multidisciplinar de Fiscalização.doc"

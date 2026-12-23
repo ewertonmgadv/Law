@@ -3,6 +3,7 @@ titulo: "Dec. 6979 2024 - Estabelece Termos de Referência - Procedimento Ambien
 tipo: "Decreto"
 numero: "6979"
 ano: 2024
+data: "2024-09-10"
 ementa: "Estabelece termos de referência e procedimentos administrativos de licenciamento ambiental de atividades degradadoras do meio ambiente regularizadas junto ao município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6979/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6979 2024 - Estabelece Termos de Referência - Procedimento Ambiental.doc"

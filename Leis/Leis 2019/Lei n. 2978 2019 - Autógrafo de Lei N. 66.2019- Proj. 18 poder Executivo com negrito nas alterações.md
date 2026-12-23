@@ -3,6 +3,7 @@ titulo: "Lei n. 2978 2019 - Autógrafo de Lei N. 66.2019- Proj. 18 poder Executi
 tipo: "Lei Ordinária"
 numero: "2978"
 ano: 2019
+data: "2019-09-18"
 ementa: "Institui o Programa de Auxílio transporte para atletas do Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2978/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2978 2019 - Autógrafo de Lei N. 66.2019- Proj. 18 poder Executivo com negrito nas alterações.doc"

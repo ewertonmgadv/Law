@@ -3,6 +3,7 @@ titulo: "Dec. 7431 2026 - Abre crédito suplementar 971.382,40"
 tipo: "Decreto"
 numero: "7431"
 ano: 2026
+data: "2026-01-19"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7431/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7431 2026 - Abre crédito suplementar 971.382,40.docx"

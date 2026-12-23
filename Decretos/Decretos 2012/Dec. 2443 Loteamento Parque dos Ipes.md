@@ -3,6 +3,7 @@ titulo: "Dec. 2443 Loteamento Parque dos Ipes"
 tipo: "Decreto"
 numero: "2443"
 ano: 2012
+data: "2012-12-17"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Parque dos Ipês”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2443/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2443 Loteamento Parque dos Ipes.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5260 2021 - Composição do Comite de Investimento"
 tipo: "Decreto"
 numero: "5260"
 ano: 2021
+data: "2021-01-12"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5260/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5260 2021 - Composição do Comite de Investimento.doc"

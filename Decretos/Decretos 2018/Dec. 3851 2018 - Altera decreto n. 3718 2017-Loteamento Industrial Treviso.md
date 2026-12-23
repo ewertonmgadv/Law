@@ -3,6 +3,7 @@ titulo: "Dec. 3851 2018 - Altera decreto n. 3718 2017-Loteamento Industrial Trev
 tipo: "Decreto"
 numero: "3851"
 ano: 2018
+data: "2018-03-26"
 ementa: "Altera o artigo 1° e acrescenta dispositivo ao Decreto n. 3.718, de 05 de dezembro de 2017, que aprova o loteamento urbano denominado “Loteamento Urbano Industrial Treviso” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3851/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3851 2018 - Altera decreto n. 3718 2017-Loteamento Industrial Treviso.doc"

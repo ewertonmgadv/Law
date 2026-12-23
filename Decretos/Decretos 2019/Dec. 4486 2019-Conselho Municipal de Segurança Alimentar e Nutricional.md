@@ -3,6 +3,7 @@ titulo: "Dec. 4486 2019-Conselho Municipal de Segurança Alimentar e Nutricional
 tipo: "Decreto"
 numero: "4486"
 ano: 2019
+data: "2019-09-27"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4486/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4486 2019-Conselho Municipal de Segurança Alimentar e Nutricional.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5114 2020 - Abre crédito suplementar - 163.963,75 - LEI ESPECÍFI
 tipo: "Decreto"
 numero: "5114"
 ano: 2020
+data: "2020-11-05"
 ementa: "Abre crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5114/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5114 2020 - Abre crédito suplementar - 163.963,75 - LEI ESPECÍFICA 3110 - 2020.doc"

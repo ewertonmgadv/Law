@@ -3,6 +3,7 @@ titulo: "Dec. 6793 2024 - Repasse do CMDCA-FMDCA ALNA - R$ 244.800,00"
 tipo: "Decreto"
 numero: "6793"
 ano: 2024
+data: "2024-04-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6793/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6793 2024 - Repasse do CMDCA-FMDCA ALNA - R$ 244.800,00.doc"
 formato_original: "doc"

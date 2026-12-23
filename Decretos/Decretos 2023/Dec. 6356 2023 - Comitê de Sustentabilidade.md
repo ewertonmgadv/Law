@@ -3,6 +3,7 @@ titulo: "Dec. 6356 2023 - Comitê de Sustentabilidade"
 tipo: "Decreto"
 numero: "6356"
 ano: 2023
+data: "2023-06-02"
 ementa: "Institui o Comitê de Sustentabilidade no âmbito do Poder Executivo Municipal para fins de planejamento e execução de ações relativas à Sustentabilidade no Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6356/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6356 2023 - Comitê de Sustentabilidade.doc"

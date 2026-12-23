@@ -3,6 +3,7 @@ titulo: "DEc. 3917 2018- Medicamentos componente especializado"
 tipo: "Decreto"
 numero: "3917"
 ano: 2018
+data: "2018-05-17"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica e aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3917/d"
 arquivo_original: "Decretos/Decretos 2018/DEc. 3917 2018- Medicamentos componente especializado.odt"

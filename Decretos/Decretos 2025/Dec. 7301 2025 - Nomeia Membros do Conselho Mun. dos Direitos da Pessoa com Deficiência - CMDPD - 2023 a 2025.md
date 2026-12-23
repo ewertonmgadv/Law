@@ -3,6 +3,7 @@ titulo: "Dec. 7301 2025 - Nomeia Membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "7301"
 ano: 2025
+data: "2025-09-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa com Deficiência - CMDPD, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7301/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7301 2025 - Nomeia Membros do Conselho Mun. dos Direitos da Pessoa com Deficiência - CMDPD - 2023 a 2025.doc"

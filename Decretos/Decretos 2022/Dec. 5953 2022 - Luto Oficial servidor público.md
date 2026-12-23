@@ -3,6 +3,7 @@ titulo: "Dec. 5953 2022 - Luto Oficial servidor público"
 tipo: "Decreto"
 numero: "5953"
 ano: 2022
+data: "2022-06-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5953/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5953 2022 - Luto Oficial servidor público.doc"
 formato_original: "doc"

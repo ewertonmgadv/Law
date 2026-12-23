@@ -3,6 +3,7 @@ titulo: "Dec. 4248 2019 - Suspende Campanhas NF e IPVA Luverdense"
 tipo: "Decreto"
 numero: "4248"
 ano: 2019
+data: "2019-02-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4248/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4248 2019 - Suspende Campanhas NF e IPVA Luverdense.doc"
 formato_original: "doc"

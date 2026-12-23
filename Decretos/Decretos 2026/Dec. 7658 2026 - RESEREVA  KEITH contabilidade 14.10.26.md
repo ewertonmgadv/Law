@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 7658 2026 - RESEREVA  KEITH contabilidade 14.10.26"
 tipo: "Decreto"
-numero: "7658"
+numero: "7655"
 ano: 2026
+data: "2026-10-09"
 ementa: "Dispõe sobre a nomeação dos membros da Câmara de Prevenção e Resolução Administrativa de Conflitos da Regularização Fundiária Urbana do Núcleo Urbano Informal Consolidado Colina Verde - CPRAC/Colina Verde, e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7658/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7655/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7658 2026 - RESEREVA  KEITH contabilidade 14.10.26.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "7658"
 ---
 # Dec. 7658 2026 - RESEREVA  KEITH contabilidade 14.10.26
 

@@ -3,6 +3,7 @@ titulo: "Dec. 7588 2026 - Revoga Dispositivo REFIS"
 tipo: "Decreto"
 numero: "7588"
 ano: 2026
+data: "2026-07-23"
 ementa: "Revoga dispositivo do Decreto nº 7.577, de 15 de julho de 2026, que “Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7588/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7588 2026 - Revoga Dispositivo REFIS.docx"

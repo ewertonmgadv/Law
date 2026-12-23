@@ -3,6 +3,7 @@ titulo: "Dec. 7480 2026 - Regulamenta atividades passiveis de licenciamento"
 tipo: "Decreto"
 numero: "7480"
 ano: 2026
+data: "2026-03-23"
 ementa: "Regulamenta as atividades de infraestrutura passíveis de licenciamento ambiental no âmbito municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7480/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7480 2026 - Regulamenta atividades passiveis de licenciamento.docx"

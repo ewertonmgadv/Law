@@ -3,6 +3,7 @@ titulo: "Dec. 7220 2025 - Desapropriação Vilmar Leseux L 01 Q 181"
 tipo: "Decreto"
 numero: "7220"
 ano: 2025
+data: "2025-05-26"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7220/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7220 2025 - Desapropriação Vilmar Leseux L 01 Q 181.doc"

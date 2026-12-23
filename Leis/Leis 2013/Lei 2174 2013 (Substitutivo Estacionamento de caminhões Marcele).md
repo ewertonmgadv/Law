@@ -3,6 +3,7 @@ titulo: "Lei 2174 2013 (Substitutivo Estacionamento de caminhões Marcele)"
 tipo: "Lei Ordinária"
 numero: "2174"
 ano: 2013
+data: "2013-10-08"
 ementa: "Regulamenta área para estacionamento exclusivo de veículos pesados no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2174/l"
 arquivo_original: "Leis/Leis 2013/Lei 2174 2013 (Substitutivo Estacionamento de caminhões Marcele).docx"

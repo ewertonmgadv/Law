@@ -3,6 +3,7 @@ titulo: "Dec. 4008 2018 - Institui Grupo Condutor da Rede de Atenção Psicossoc
 tipo: "Decreto"
 numero: "4008"
 ano: 2018
+data: "2018-07-27"
 ementa: "Institui o Grupo Condutor da Rede de Atenção Psicossocial-RAPS, conforme Portaria MS/GM n. 3.088, de 23 de dezembro de 2011, que institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4008/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4008 2018 - Institui Grupo Condutor da Rede de Atenção Psicossocial-RAPS.doc"

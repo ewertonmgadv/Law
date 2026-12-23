@@ -3,6 +3,7 @@ titulo: "Dec. 7541 2026 Institui que as atividades que envolvam manutencao e rep
 tipo: "Decreto"
 numero: "7541"
 ano: 2026
+data: "2026-05-28"
 ementa: "Institui que as atividades que envolvam manutenção e reparação de veículos automotores e manutenção de outros equipamentos que gerem resíduos perigosos, são passiveis de licenciamento."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7541/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7541 2026 Institui que as atividades que envolvam manutencao e reparacao de veiculos automotores.docx"

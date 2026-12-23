@@ -3,6 +3,7 @@ titulo: "Dec. 5772 2022 Recadastramento Aposentados e Pensionistas - 2022"
 tipo: "Decreto"
 numero: "5772"
 ano: 2022
+data: "2022-01-18"
 ementa: "Dispõe sobre o recadastramento dos servidores inativos e pensionistas que recebem benefício previdenciário de aposentadoria e/ou pensão pagos pelo PREVILUCAS - Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5772/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5772 2022 Recadastramento Aposentados e Pensionistas - 2022.doc"

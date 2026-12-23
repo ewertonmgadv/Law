@@ -3,6 +3,7 @@ titulo: "Dec. 6748 2024 - Prêmio Escola que Transforma"
 tipo: "Decreto"
 numero: "6748"
 ano: 2024
+data: "2024-04-01"
 ementa: "Regulamenta a Lei Ordinária nº 3.564, de 22 de agosto de 2023 para dispor sobre a implantação do Prêmio Escola Que Transforma no âmbito da Rede Pública Municipal de Ensino de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6748/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6748 2024 - Prêmio Escola que Transforma.doc"

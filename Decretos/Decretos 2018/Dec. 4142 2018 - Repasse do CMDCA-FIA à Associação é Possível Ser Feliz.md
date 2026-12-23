@@ -3,6 +3,7 @@ titulo: "Dec. 4142 2018 - Repasse do CMDCA-FIA à Associação é Possível Ser 
 tipo: "Decreto"
 numero: "4142"
 ano: 2018
+data: "2018-11-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4142/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4142 2018 - Repasse do CMDCA-FIA à Associação é Possível Ser Feliz.doc"
 formato_original: "doc"

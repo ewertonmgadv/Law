@@ -3,6 +3,7 @@ titulo: "LEI N. 2271.2014 (Instituiu o Dia de Combate a Homofobia em LRV)"
 tipo: "Lei Ordinária"
 numero: "2271"
 ano: 2014
+data: "2014-05-20"
 ementa: "Institui o Dia de Combate a Homofobia no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2271/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2271.2014 (Instituiu o Dia de Combate a Homofobia em LRV).doc"

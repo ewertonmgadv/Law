@@ -3,6 +3,7 @@ titulo: "Lei n. 3036 2020 - Autógrafo de Lei 17 2020_Proj. 13 2020 -Termo de Fo
 tipo: "Lei Ordinária"
 numero: "3036"
 ano: 2020
+data: "2020-03-12"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Fundação Luverdense de Saúde-Hospital São Lucas, no valor de até R$ 2.400.000,00 (dois milhões e quatrocentos mil reais), altera a Lei n.2725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n. 3.018/2019 (Lei Orçamentária Anual para 2020) e dá"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3036/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3036 2020 - Autógrafo de Lei 17 2020_Proj. 13 2020 -Termo de Fomento-Fundação Luv. Saúde-UTI-2020-2.400.000,00.doc"

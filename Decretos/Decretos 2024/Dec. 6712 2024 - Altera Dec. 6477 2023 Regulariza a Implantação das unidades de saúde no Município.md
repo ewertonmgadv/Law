@@ -3,6 +3,7 @@ titulo: "Dec. 6712 2024 - Altera Dec. 6477 2023 Regulariza a Implantação das u
 tipo: "Decreto"
 numero: "6712"
 ano: 2024
+data: "2024-03-06"
 ementa: "Altera o anexo único do Decreto nº 6.477, de 31 de agosto de 2023, que regulariza a instalação das Unidades de Saúde do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6712/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6712 2024 - Altera Dec. 6477 2023 Regulariza a Implantação das unidades de saúde no Município.doc"

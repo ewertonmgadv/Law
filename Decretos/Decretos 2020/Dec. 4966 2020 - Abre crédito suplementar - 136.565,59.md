@@ -3,6 +3,7 @@ titulo: "Dec. 4966 2020 - Abre crédito suplementar - 136.565,59"
 tipo: "Decreto"
 numero: "4966"
 ano: 2020
+data: "2020-08-17"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4966/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4966 2020 - Abre crédito suplementar - 136.565,59.doc"

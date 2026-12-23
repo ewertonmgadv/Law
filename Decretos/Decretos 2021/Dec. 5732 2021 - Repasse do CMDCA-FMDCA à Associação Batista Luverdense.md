@@ -3,6 +3,7 @@ titulo: "Dec. 5732 2021 - Repasse do CMDCA-FMDCA à Associação Batista Luverde
 tipo: "Decreto"
 numero: "5732"
 ano: 2021
+data: "2021-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5732/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5732 2021 - Repasse do CMDCA-FMDCA à Associação Batista Luverdense.doc"
 formato_original: "doc"

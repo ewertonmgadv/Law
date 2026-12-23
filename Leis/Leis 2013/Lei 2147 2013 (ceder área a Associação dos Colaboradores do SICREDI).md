@@ -3,6 +3,7 @@ titulo: "Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI)
 tipo: "Lei Ordinária"
 numero: "2147"
 ano: 2013
+data: "2013-08-21"
 ementa: "Autoriza o Poder Executivo a ceder o uso do lote 2-A, da quadra 52-A, com área de 720,00m², à Associação dos Colaboradores e Associados da Sicredi Ouro Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2147/l"
 arquivo_original: "Leis/Leis 2013/Lei 2147 2013 (ceder área a Associação dos Colaboradores do SICREDI).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7347 2025 - Altera o Dec. 7298 2025 - Protocolo de Atestados Médi
 tipo: "Decreto"
 numero: "7347"
 ano: 2025
+data: "2025-10-22"
 ementa: "Altera dispositivos do Decreto nº 7.298, de 04 de setembro de 2025, que “Regulamenta os procedimentos referentes à entrega de documentos para concessão de Licença para Tratamento de Saúde do Servidor, Licença para Tratar da Saúde de Pessoa da Família, Flexibilização de Jornada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7347/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7347 2025 - Altera o Dec. 7298 2025 - Protocolo de Atestados Médicos.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2436 2015 -  AUTÓGRAFO DE LEI N. 55.2015 - N. 09.2015 (28.04) c
 tipo: "Lei Ordinária"
 numero: "2436"
 ano: 2015
+data: "2015-06-17"
 ementa: "Acrescenta dispositivos na Lei n. 2124/2013, que regula o acesso a informações previsto no inciso XXXIII do art. 5º, inciso II, do § 3º, do art. 37 e no § 2º do art. 216 da Constituição Federal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2436/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2436 2015 -  AUTÓGRAFO DE LEI N. 55.2015 - N. 09.2015 (28.04) com emenda modificativa -.doc"

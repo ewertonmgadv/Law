@@ -3,6 +3,7 @@ titulo: "Dec. 3996 2018 - abre crédito suplementar -22.350,00"
 tipo: "Decreto"
 numero: "3996"
 ano: 2018
+data: "2018-07-13"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3996/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3996 2018 - abre crédito suplementar -22.350,00.doc"

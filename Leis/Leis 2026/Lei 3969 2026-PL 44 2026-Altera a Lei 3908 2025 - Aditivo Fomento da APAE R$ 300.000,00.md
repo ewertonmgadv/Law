@@ -3,6 +3,7 @@ titulo: "Lei 3969 2026-PL 44 2026-Altera a Lei 3908 2025 - Aditivo Fomento da AP
 tipo: "Lei Ordinária"
 numero: "3969"
 ano: 2026
+data: "2026-07-14"
 ementa: "Altera dispositivos da lei nº 3.908, de 09 de dezembro de 2025, que “Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Associação de Pais e Amigos dos Excepcionais - APAE para concessão de auxílio financeiro no valor de R$ 1.911.813,64 (um milhão, novecentos e onze mil, oitocentos e treze reais e sessenta e quatro centavos) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3969/l"
 arquivo_original: "Leis/Leis 2026/Lei 3969 2026-PL 44 2026-Altera a Lei 3908 2025 - Aditivo Fomento da APAE R$ 300.000,00.docx"

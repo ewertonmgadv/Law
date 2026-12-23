@@ -3,6 +3,7 @@ titulo: "LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF)"
 tipo: "Lei Ordinária"
 numero: "2335"
 ano: 2014
+data: "2014-09-30"
 ementa: "Dispõe sobre a concessão de isenção sobre o Imposto Sobre Transmissão de Bens Imóveis - ITBI, incidentes sobre os imóveis localizados nos Loteamentos Luiz Carlos Tessele Junior, Luiz Carlos Tessele Junior II e Setor Industrial III e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2335/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2335.2014 (29.09) Proj. 101 2014 (Isenção de ITBI Casas BRF).docx"

@@ -3,6 +3,7 @@ titulo: "Lei 4008 2026-PL 72 2026 - Altera Lei 3278 2021 - Processo Seletivo Eme
 tipo: "Lei Ordinária"
 numero: "4008"
 ano: 2026
+data: "2026-10-23"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4008/l"
 arquivo_original: "Leis/Leis 2026/Lei 4008 2026-PL 72 2026 - Altera Lei 3278 2021 - Processo Seletivo Emergencial.docx"
 formato_original: "docx"

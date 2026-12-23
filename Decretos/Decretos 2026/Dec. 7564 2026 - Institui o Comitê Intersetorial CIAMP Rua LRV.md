@@ -3,6 +3,7 @@ titulo: "Dec. 7564 2026 - Institui o Comitê Intersetorial CIAMP Rua LRV"
 tipo: "Decreto"
 numero: "7564"
 ano: 2026
+data: "2026-07-02"
 ementa: "Institui o Comitê Intersetorial de Acompanhamento e Monitoramento da Política Municipal para a População em Situação de Rua de Lucas do Rio Verde – CIAMP Rua/LRV e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7564/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7564 2026 - Institui o Comitê Intersetorial CIAMP Rua LRV.docx"

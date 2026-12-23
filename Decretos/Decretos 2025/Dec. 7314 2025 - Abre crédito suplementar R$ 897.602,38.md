@@ -3,6 +3,7 @@ titulo: "Dec. 7314 2025 - Abre crédito suplementar R$ 897.602,38"
 tipo: "Decreto"
 numero: "7314"
 ano: 2025
+data: "2025-09-22"
 ementa: "Abre Crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7314/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7314 2025 - Abre crédito suplementar R$ 897.602,38.doc"

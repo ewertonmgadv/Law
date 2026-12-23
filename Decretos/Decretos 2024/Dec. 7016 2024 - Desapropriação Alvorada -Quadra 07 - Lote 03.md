@@ -3,6 +3,7 @@ titulo: "Dec. 7016 2024 - Desapropriação Alvorada -Quadra 07 - Lote 03"
 tipo: "Decreto"
 numero: "7016"
 ano: 2024
+data: "2024-10-10"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7016/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7016 2024 - Desapropriação Alvorada -Quadra 07 - Lote 03.doc"

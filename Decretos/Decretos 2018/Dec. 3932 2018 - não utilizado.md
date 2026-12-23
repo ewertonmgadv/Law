@@ -3,6 +3,7 @@ titulo: "Dec. 3932 2018 - não utilizado"
 tipo: "Decreto"
 numero: "3932"
 ano: 2018
+data: "2018-05-29"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3932/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3932 2018 - não utilizado.doc"
 formato_original: "doc"

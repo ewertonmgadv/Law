@@ -3,6 +3,7 @@ titulo: "Dec. 5286 2021 - Homologa o Resultado Final do Concurso Público n. 001
 tipo: "Decreto"
 numero: "5286"
 ano: 2021
+data: "2021-01-29"
 ementa: "Homologa o Resultado Final do Concurso Público n. 001/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5286/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5286 2021 - Homologa o Resultado Final do Concurso Público n. 001-2020.doc"

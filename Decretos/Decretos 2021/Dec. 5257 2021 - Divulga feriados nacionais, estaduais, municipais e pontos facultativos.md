@@ -3,6 +3,7 @@ titulo: "Dec. 5257 2021 - Divulga feriados nacionais, estaduais, municipais e po
 tipo: "Decreto"
 numero: "5257"
 ano: 2021
+data: "2021-01-08"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5257/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5257 2021 - Divulga feriados nacionais, estaduais, municipais e pontos facultativos.doc"
 formato_original: "doc"

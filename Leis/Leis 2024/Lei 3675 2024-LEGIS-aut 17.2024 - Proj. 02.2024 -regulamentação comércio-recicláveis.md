@@ -3,6 +3,7 @@ titulo: "Lei 3675 2024-LEGIS-aut 17.2024 - Proj. 02.2024 -regulamentação comé
 tipo: "Lei Ordinária"
 numero: "3675"
 ano: 2024
+data: "2024-04-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3675/l"
 arquivo_original: "Leis/Leis 2024/Lei 3675 2024-LEGIS-aut 17.2024 - Proj. 02.2024 -regulamentação comércio-recicláveis.doc"
 formato_original: "doc"

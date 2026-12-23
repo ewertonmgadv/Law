@@ -3,6 +3,7 @@ titulo: "Dec. 6598 2023 - Criação do Grupo de Ronda Preventiva Escolar - ROPE"
 tipo: "Decreto"
 numero: "6598"
 ano: 2023
+data: "2023-11-28"
 ementa: "Dispõe sobre a criação do Grupo da Ronda Preventiva Escolar – ROPE, da Guarda Civil Municipal de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6598/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6598 2023 - Criação do Grupo de Ronda Preventiva Escolar - ROPE.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3043 2020 - Autógrafo de Lei N. 20.2020 - Revoga a Lei 2926.202
 tipo: "Lei Ordinária"
 numero: "3043"
 ano: 2020
+data: "2020-03-16"
 ementa: "Revoga a Lei Municipal N. 2926, de 17 de maio de 2019."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3043/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3043 2020 - Autógrafo de Lei N. 20.2020 - Revoga a Lei 2926.2020 - cesta de páscoa.doc"

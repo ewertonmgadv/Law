@@ -3,6 +3,7 @@ titulo: "Dec. 2737 2014- Ativos de Infraestrutura"
 tipo: "Decreto"
 numero: "2737"
 ano: 2014
+data: "2014-09-09"
 ementa: "Institui a obrigatoriedade promover o reconhecimento, mensuração e evidenciação dos ativos de infraestrutura do Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2737/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2737 2014- Ativos de Infraestrutura.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3257 2016 - Limitação de Despesas"
 tipo: "Decreto"
 numero: "3257"
 ano: 2016
+data: "2016-10-06"
 ementa: "Dispõe sobre a limitação de despesas do orçamento municipal 2016, constantes da Lei Municipal de n. 2503, de 15 dezembro de 2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3257/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3257 2016 - Limitação de Despesas.doc"

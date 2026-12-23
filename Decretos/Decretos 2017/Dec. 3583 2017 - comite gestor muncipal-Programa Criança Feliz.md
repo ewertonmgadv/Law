@@ -3,6 +3,7 @@ titulo: "Dec. 3583 2017 - comite gestor muncipal-Programa Criança Feliz"
 tipo: "Decreto"
 numero: "3583"
 ano: 2017
+data: "2017-08-22"
 ementa: "Nomeia o Comitê Gestor Municipal de Políticas Públicas para a Primeira Infância/Programa Criança Feliz, vinculado à Secretaria Municipal de Assistência Social, do Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3583/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3583 2017 - comite gestor muncipal-Programa Criança Feliz.doc"

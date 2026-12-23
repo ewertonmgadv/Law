@@ -3,6 +3,7 @@ titulo: "Dec. 6940 2024 - Pontos de coleta Fretamento"
 tipo: "Decreto"
 numero: "6940"
 ano: 2024
+data: "2024-07-30"
 ementa: "Determina os pontos de coleta do transporte coletivo por fretamento no perímetro urbano de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6940/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6940 2024 - Pontos de coleta Fretamento.doc"

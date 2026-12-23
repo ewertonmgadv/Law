@@ -3,6 +3,7 @@ titulo: "Dec. 3564 2017 - Repasse do CMDCA-Associação Terapêutica Portal da S
 tipo: "Decreto"
 numero: "3564"
 ano: 2017
+data: "2017-08-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3564/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3564 2017 - Repasse do CMDCA-Associação Terapêutica Portal da Sobriedade.doc"
 formato_original: "doc"

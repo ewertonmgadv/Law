@@ -3,6 +3,7 @@ titulo: "Dec. 6407 2023 - Nomeia membros para compor o Conselho de Alimentação
 tipo: "Decreto"
 numero: "6407"
 ano: 2023
+data: "2023-07-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6407/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6407 2023 - Nomeia membros para compor o Conselho de Alimentação Escolar..doc"
 formato_original: "doc"

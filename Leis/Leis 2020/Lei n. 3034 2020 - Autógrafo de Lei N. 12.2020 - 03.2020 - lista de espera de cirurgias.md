@@ -3,6 +3,7 @@ titulo: "Lei n. 3034 2020 - Autógrafo de Lei N. 12.2020 - 03.2020 - lista de es
 tipo: "Lei Ordinária"
 numero: "3034"
 ano: 2020
+data: "2020-03-09"
 ementa: "Dispõe sobre a publicação, na internet, da lista de espera dos pacientes que aguardam por consultas (discriminadas por especialidade), exames e intervenções cirúrgicas e outros procedimentos nos estabelecimentos da rede pública de saúde do município, e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3034/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3034 2020 - Autógrafo de Lei N. 12.2020 - 03.2020 - lista de espera de cirurgias.doc"

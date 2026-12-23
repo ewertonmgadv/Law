@@ -3,6 +3,7 @@ titulo: "Dec. 7183 2025 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "7183"
 ano: 2025
+data: "2025-04-03"
 ementa: "Nomeia novos membros para comporem o Conselho Gestor da Mobilidade Urbana e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7183/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7183 2025 - Nomeia membros do Conselho Gestor de Mobilidade Urbana - 2025.doc"

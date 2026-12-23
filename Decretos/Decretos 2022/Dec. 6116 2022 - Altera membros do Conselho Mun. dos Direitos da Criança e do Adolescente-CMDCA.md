@@ -3,6 +3,7 @@ titulo: "Dec. 6116 2022 - Altera membros do Conselho Mun. dos Direitos da Crian�
 tipo: "Decreto"
 numero: "6116"
 ano: 2022
+data: "2022-10-25"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6116/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6116 2022 - Altera membros do Conselho Mun. dos Direitos da Criança e do Adolescente-CMDCA.doc"

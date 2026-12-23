@@ -3,6 +3,7 @@ titulo: "Dec. 5733 2021 - Repasse do CMDCA-FMDCA ao Grupo Escoteiro Calango"
 tipo: "Decreto"
 numero: "5733"
 ano: 2021
+data: "2021-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5733/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5733 2021 - Repasse do CMDCA-FMDCA ao Grupo Escoteiro Calango.doc"
 formato_original: "doc"

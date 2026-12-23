@@ -3,6 +3,7 @@ titulo: "Dec. 5305 2021 - Nova Composição do Conselho Municipal dos Direitos d
 tipo: "Decreto"
 numero: "5305"
 ano: 2021
+data: "2021-02-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5305/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5305 2021 - Nova Composição do Conselho Municipal dos Direitos da Mulher.doc"
 formato_original: "doc"

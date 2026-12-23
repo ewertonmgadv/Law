@@ -3,6 +3,7 @@ titulo: "Dec 1721 2007 - Loteamento Quadra 148"
 tipo: "Decreto"
 numero: "1721"
 ano: 2007
+data: "2007-12-12"
 ementa: "Aprova a regularização do loteamento urbano denominado “Loteamento Urbano da Quadra* 148*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1721/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1721 2007 - Loteamento Quadra 148.doc"

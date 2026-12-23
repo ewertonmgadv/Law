@@ -3,6 +3,7 @@ titulo: "Dec 1606 2007 - Loteamento Imperial"
 tipo: "Decreto"
 numero: "1606"
 ano: 2007
+data: "2007-02-13"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Imperial”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1606/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1606 2007 - Loteamento Imperial.doc"

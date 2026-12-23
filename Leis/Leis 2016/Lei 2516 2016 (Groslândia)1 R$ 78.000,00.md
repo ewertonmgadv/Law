@@ -3,6 +3,7 @@ titulo: "Lei 2516 2016 (Groslândia)1 R$ 78.000,00"
 tipo: "Lei Ordinária"
 numero: "2516"
 ano: 2016
+data: "2016-02-05"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação de Desenvolvimento Comunitário da Agrovila Groslândia para concessão de auxílio financeiro no valor de R$ 78.000,00 (setenta e oito mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2516/l"
 arquivo_original: "Leis/Leis 2016/Lei 2516 2016 (Groslândia)1 R$ 78.000,00.doc"

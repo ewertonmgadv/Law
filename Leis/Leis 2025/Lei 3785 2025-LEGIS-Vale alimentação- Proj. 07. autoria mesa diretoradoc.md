@@ -3,6 +3,7 @@ titulo: "Lei 3785 2025-LEGIS-Vale alimentação- Proj. 07. autoria mesa diretora
 tipo: "Lei Ordinária"
 numero: "3785"
 ano: 2025
+data: "2025-03-13"
 ementa: "Altera a Lei Municipal n. 2.402, de 18 de março de 2015, e a Lei Municipal n. 3.393, de 19 de agosto de 2022, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3785/l"
 arquivo_original: "Leis/Leis 2025/Lei 3785 2025-LEGIS-Vale alimentação- Proj. 07. autoria mesa diretoradoc.doc"

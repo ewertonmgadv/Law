@@ -3,7 +3,7 @@ titulo: "Emenda a Lei Orgânica 12 2014"
 tipo: "Decreto"
 numero: "12"
 ano: 2014
-ementa: "Altera dispositivos da Lei Orgânica Municipal e dá"
+ementa: "Altera dispositivos da Lei Orgânica Municipal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/12/d"
 arquivo_original: "Decretos/Decretos 2014/Emenda a Lei Orgânica 12 2014.pdf"
 formato_original: "pdf"

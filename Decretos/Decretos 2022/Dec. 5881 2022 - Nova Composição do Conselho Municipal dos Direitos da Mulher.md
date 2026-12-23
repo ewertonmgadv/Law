@@ -3,6 +3,7 @@ titulo: "Dec. 5881 2022 - Nova Composição do Conselho Municipal dos Direitos d
 tipo: "Decreto"
 numero: "5881"
 ano: 2022
+data: "2022-04-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5881/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5881 2022 - Nova Composição do Conselho Municipal dos Direitos da Mulher.doc"
 formato_original: "doc"

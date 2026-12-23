@@ -3,6 +3,7 @@ titulo: "Dec. 5326 2021 - Nomeação Conselho Municipal de Esporte-CMEL"
 tipo: "Decreto"
 numero: "5326"
 ano: 2021
+data: "2021-02-26"
 ementa: "Nomeia membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT- CMEL, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5326/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5326 2021 - Nomeação Conselho Municipal de Esporte-CMEL.doc"

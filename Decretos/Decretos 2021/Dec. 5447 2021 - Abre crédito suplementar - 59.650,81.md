@@ -3,6 +3,7 @@ titulo: "Dec. 5447 2021 - Abre crédito suplementar - 59.650,81"
 tipo: "Decreto"
 numero: "5447"
 ano: 2021
+data: "2021-06-07"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5447/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5447 2021 - Abre crédito suplementar - 59.650,81.doc"

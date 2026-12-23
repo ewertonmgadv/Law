@@ -3,6 +3,7 @@ titulo: "Dec. 2368 2012  afetação Av Tuiuus"
 tipo: "Decreto"
 numero: "2368"
 ano: 2012
+data: "2012-06-04"
 ementa: "Desafeta da classe dos bens dominiais e afeta para classe dos bens de uso comum do povo a quadra 15-A, do Loteamento Parque das Emas para compor o traçado da Avenida dos Tuiuiús e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2368/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2368 2012  afetação Av Tuiuus.doc"

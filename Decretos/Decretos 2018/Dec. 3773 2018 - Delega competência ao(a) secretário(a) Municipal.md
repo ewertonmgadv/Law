@@ -3,6 +3,7 @@ titulo: "Dec. 3773 2018 - Delega competência ao(a) secretário(a) Municipal"
 tipo: "Decreto"
 numero: "3773"
 ano: 2018
+data: "2018-01-19"
 ementa: "Delega competência ao(a) Secretário(a) Municipal de Administração e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3773/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3773 2018 - Delega competência ao(a) secretário(a) Municipal.doc"

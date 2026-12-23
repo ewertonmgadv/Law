@@ -3,6 +3,7 @@ titulo: "Lei 2653 2017-(convênio clube do idoso de bem com a vida)"
 tipo: "Lei Ordinária"
 numero: "2653"
 ano: 2017
+data: "2017-06-06"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com o Clube do Idoso “De Bem com a Vida” para concessão de auxílio financeiro no valor de R$ 12.600,00 (doze mil e seiscentos reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2653/l"
 arquivo_original: "Leis/Leis 2017/Lei 2653 2017-(convênio clube do idoso de bem com a vida).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7542 2026  Nomeia membros para compor o Conselho Municipal dos Dir
 tipo: "Decreto"
 numero: "7542"
 ano: 2026
+data: "2026-05-28"
 ementa: "Nomeia membros para compor o Conselho Municipal dos Direitos da Mulher, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7542/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7542 2026  Nomeia membros para compor o Conselho Municipal dos Direitos da Mulhe.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6547 2023 - Nomeia Membros do Conselho Municipal de Saneamento Bá
 tipo: "Decreto"
 numero: "6547"
 ano: 2023
+data: "2023-10-24"
 ementa: "Nomeia os membros para comporem o Conselho Municipal de Saneamento Básico, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6547/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6547 2023 - Nomeia Membros do Conselho Municipal de Saneamento Básico.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2751 2014 recadastramento_Previlucas"
 tipo: "Decreto"
 numero: "2751"
 ano: 2014
+data: "2014-09-26"
 ementa: "Dispõe sobre o Recadastramento dos servidores ativos do Município de Lucas do Rio Verde, os quais são vinculados ao Previlucas - Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2751/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2751 2014 recadastramento_Previlucas.doc"

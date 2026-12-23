@@ -3,6 +3,7 @@ titulo: "Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação
 tipo: "Lei Ordinária"
 numero: "4029"
 ano: 2026
+data: "2026-12-08"
 ementa: "Autoriza o poder executivo municipal a desmembrar e alterar a destinação de uso o imóvel da Quadra 73 do Loteamento Vival dos Ipês, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4029/l"
 arquivo_original: "Leis/Leis 2026/Lei 4029 2026-PL 97 2026 - Autoriza a Desmembrar e Alterar Destinação - SAAE - Vival dos IPÊS.docx"

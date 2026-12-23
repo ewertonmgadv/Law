@@ -3,6 +3,7 @@ titulo: "Dec. 5528 2021 - Aprova Instruções Normativas - SAAE - Adesivo de Cor
 tipo: "Decreto"
 numero: "5528"
 ano: 2021
+data: "2021-08-10"
 ementa: "Dispõe sobre a aprovação da implementação de Instrução Normativa no Sistemas de Controle Interno – SCI do Poder Executivo Municipal, no caso em tela no Serviço Autônomo de Água e Esgoto - SAAE, e dá outras Providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5528/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5528 2021 - Aprova Instruções Normativas - SAAE - Adesivo de Corte de Água.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja"
 tipo: "Lei Ordinária"
 numero: "3545"
 ano: 2023
+data: "2023-07-18"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3545/l"
 arquivo_original: "Leis/Leis 2023/Lei 3545 2023-LEGIS-Aut - 86.2023-Proj. 27 2023-Maio Laranja.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6295 2023 - Abre crédito suplementar 122.284,80"
 tipo: "Decreto"
 numero: "6295"
 ano: 2023
+data: "2023-04-10"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6295/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6295 2023 - Abre crédito suplementar 122.284,80.doc"

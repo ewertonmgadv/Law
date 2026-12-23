@@ -3,6 +3,7 @@ titulo: "Dec. 4547 2019 - Repasse do CMDCA-FMDCA à Associação Terapêutica Po
 tipo: "Decreto"
 numero: "4547"
 ano: 2019
+data: "2019-11-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4547/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4547 2019 - Repasse do CMDCA-FMDCA à Associação Terapêutica Portal da Sobriedade.doc"
 formato_original: "doc"

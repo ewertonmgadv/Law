@@ -3,6 +3,7 @@ titulo: "Dec. 4365 2019 - Criação Orquestra-Não Utilizado"
 tipo: "Decreto"
 numero: "4365"
 ano: 2019
+data: "2019-06-13"
 ementa: "Regulamenta o uso da modalidade de licitação na modalidade pregão presencial para aquisição de bens e serviços comuns."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4365/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4365 2019 - Criação Orquestra-Não Utilizado.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2716 2017-SAAE- excesso de arrecadação"
 tipo: "Lei Ordinária"
 numero: "2716"
 ano: 2017
+data: "2017-11-08"
 ementa: "Altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2.597/2016 (LDO exercício de 2017) e alterações e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2716/l"
 arquivo_original: "Leis/Leis 2017/Lei 2716 2017-SAAE- excesso de arrecadação.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7135 2025 - Nomeia a Comissão Técnica Multidisciplinar de Análi
 tipo: "Decreto"
 numero: "7135"
 ano: 2025
+data: "2025-01-31"
 ementa: "Nomeia os membros para compor a Comissão Técnica Multidisciplinar de Análise de Estudo de Impacto de Vizinhança e Relatório de Impacto de Trânsito, no âmbito do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7135/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7135 2025 - Nomeia a Comissão Técnica Multidisciplinar de Análise do EIV e RIT.doc"

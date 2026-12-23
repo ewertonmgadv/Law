@@ -3,6 +3,7 @@ titulo: "Dec. 5728 2021 - Repasse do CMDCA-FMDCA à Associação Luverdense de N
 tipo: "Decreto"
 numero: "5728"
 ano: 2021
+data: "2021-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5728/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5728 2021 - Repasse do CMDCA-FMDCA à Associação Luverdense de Natação.doc"
 formato_original: "doc"

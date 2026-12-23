@@ -3,6 +3,7 @@ titulo: "Dec. 2415 2012 - Repasse do CMDCA à ASPM"
 tipo: "Decreto"
 numero: "2415"
 ano: 2012
+data: "2012-10-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2415/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2415 2012 - Repasse do CMDCA à ASPM.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2637 2017-(Convênio Construtores do Futuro)"
 tipo: "Lei Ordinária"
 numero: "2637"
 ano: 2017
+data: "2017-04-11"
 ementa: "Autoriza o Poder Executivo Municipal firmar Convênio com a Associação dos Construtores do Futuro de Lucas do Rio Verde-MT para concessão de auxílio financeiro no valor de R$ 100.000,00 (cem mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2637/l"
 arquivo_original: "Leis/Leis 2017/Lei 2637 2017-(Convênio Construtores do Futuro).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7474 2026 - Nomeação de membros do Conselho Municipal de Inovaç
 tipo: "Decreto"
 numero: "7474"
 ano: 2026
+data: "2026-03-12"
 ementa: "Nomeia membros para compor o Conselho Municipal de Inovação, Ciência e Tecnologia de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7474/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7474 2026 - Nomeação de membros do Conselho Municipal de Inovação, Ciencia e Tecnologia de Lucas do Rio Verde.docx"

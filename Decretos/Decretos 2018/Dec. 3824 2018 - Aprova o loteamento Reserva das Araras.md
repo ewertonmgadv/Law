@@ -3,6 +3,7 @@ titulo: "Dec. 3824 2018 - Aprova o loteamento Reserva das Araras"
 tipo: "Decreto"
 numero: "3824"
 ano: 2018
+data: "2018-03-06"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Reserva das Araras”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3824/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3824 2018 - Aprova o loteamento Reserva das Araras.doc"

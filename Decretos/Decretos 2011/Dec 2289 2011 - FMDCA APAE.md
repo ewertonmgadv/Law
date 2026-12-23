@@ -3,6 +3,7 @@ titulo: "Dec 2289 2011 - FMDCA APAE"
 tipo: "Decreto"
 numero: "2289"
 ano: 2011
+data: "2011-12-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2289/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2289 2011 - FMDCA APAE.doc"
 formato_original: "doc"

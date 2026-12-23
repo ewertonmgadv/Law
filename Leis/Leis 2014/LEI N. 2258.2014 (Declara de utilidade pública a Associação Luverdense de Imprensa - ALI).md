@@ -3,6 +3,7 @@ titulo: "LEI N. 2258.2014 (Declara de utilidade pública a Associação Luverden
 tipo: "Lei Ordinária"
 numero: "2258"
 ano: 2014
+data: "2014-04-28"
 ementa: "Declara de utilidade pública a Associação Luverdense de Imprensa – ALI de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2258/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2258.2014 (Declara de utilidade pública a Associação Luverdense de Imprensa - ALI).doc"

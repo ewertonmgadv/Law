@@ -3,6 +3,7 @@ titulo: "Dec. 5973 2022- COVID -19-Medidas restritivas"
 tipo: "Decreto"
 numero: "5973"
 ano: 2022
+data: "2022-07-06"
 ementa: "Dispõe sobre novas medidas para o controle e combate à Pandemia de Covid-19."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5973/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5973 2022- COVID -19-Medidas restritivas.doc"

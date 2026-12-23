@@ -3,6 +3,7 @@ titulo: "Dec. 4522 2019 - Abre crédito suplementar - Câmara"
 tipo: "Decreto"
 numero: "4522"
 ano: 2019
+data: "2019-10-25"
 ementa: "Abre crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4522/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4522 2019 - Abre crédito suplementar - Câmara.doc"

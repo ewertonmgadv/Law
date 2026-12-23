@@ -3,6 +3,7 @@ titulo: "Dec. 3892 2018 - Abre crédito Suplementar-613.600,00"
 tipo: "Decreto"
 numero: "3892"
 ano: 2018
+data: "2018-04-26"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3892/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3892 2018 - Abre crédito Suplementar-613.600,00.doc"

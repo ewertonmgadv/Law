@@ -3,6 +3,7 @@ titulo: "LEI N. 2276.2014 (Auxílio Financeiro construção Rede Elétrica Quat�
 tipo: "Lei Ordinária"
 numero: "2276"
 ano: 2014
+data: "2014-05-27"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação Luverdense de Chacareiros do Projeto Quatá para concessão de auxílio financeiro no valor de até R$ 160.000,00 (cento e sessenta mil reais) para a execução de 5.6 Km (cinco quilômetros e seiscentos metros) de rede de energia elétrica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2276/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2276.2014 (Auxílio Financeiro construção Rede Elétrica Quatá).doc"

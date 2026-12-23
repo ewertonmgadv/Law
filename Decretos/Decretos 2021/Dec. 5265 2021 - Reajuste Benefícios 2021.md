@@ -3,6 +3,7 @@ titulo: "Dec. 5265 2021 - Reajuste Benefícios 2021"
 tipo: "Decreto"
 numero: "5265"
 ano: 2021
+data: "2021-01-14"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde/MT - PREVILUCAS, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5265/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5265 2021 - Reajuste Benefícios 2021.doc"

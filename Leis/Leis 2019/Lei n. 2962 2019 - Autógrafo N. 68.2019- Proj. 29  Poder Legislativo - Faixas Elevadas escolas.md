@@ -3,7 +3,8 @@ titulo: "Lei n. 2962 2019 - Autógrafo N. 68.2019- Proj. 29  Poder Legislativo -
 tipo: "Lei Ordinária"
 numero: "2962"
 ano: 2019
-ementa: "Dispõe sobre a obrigatoriedade de instalar faixas elevadas para pedestres em frente à todas as instituições de ensino, públicas ou privadas, localizadas no município de Lucas do Rio Verde-MT"
+data: "2019-07-18"
+ementa: "Dispõe sobre a obrigatoriedade de instalar faixas elevadas para pedestres em frente à todas as instituições de ensino, públicas ou privadas, localizadas no município de Lucas do Rio Verde-MT O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara municipal aprovou e eu sanciono e promulgo a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2962/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2962 2019 - Autógrafo N. 68.2019- Proj. 29  Poder Legislativo - Faixas Elevadas escolas.doc"
 formato_original: "doc"

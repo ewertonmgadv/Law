@@ -3,6 +3,7 @@ titulo: "LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 201
 tipo: "Lei Ordinária"
 numero: "2481"
 ano: 2015
+data: "2015-11-17"
 ementa: "Autoriza o Poder Executivo Municipal, a alienar dois lotes urbanos a beneficiários de Programa Habitacional do Governo Federal, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2481/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2481 2015 - AUTÓGRAFO DE LEI N. 103.2015 (16.11) - Proj. 91 2015 ( Aliena Imóveis Projeto Habitacional- Venturini).doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3481 2023 - LEGIS- Proj 04 2023 - Denomina Mercado do Produtor-Luiz
 tipo: "Lei Ordinária"
 numero: "3481"
 ano: 2023
+data: "2023-03-22"
 ementa: "Denomina de Mercado do Produtor Luiz Alberto Tecchio, feira localizada no Bairro Parque das Emas, no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3481/l"
 arquivo_original: "Leis/Leis 2023/Lei 3481 2023 - LEGIS- Proj 04 2023 - Denomina Mercado do Produtor-Luiz Alberto Tecchio.doc"

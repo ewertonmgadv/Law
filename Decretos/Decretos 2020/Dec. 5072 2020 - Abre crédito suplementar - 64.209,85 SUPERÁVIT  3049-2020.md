@@ -3,6 +3,7 @@ titulo: "Dec. 5072 2020 - Abre crédito suplementar - 64.209,85 SUPERÁVIT  3049
 tipo: "Decreto"
 numero: "5072"
 ano: 2020
+data: "2020-10-14"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5072/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5072 2020 - Abre crédito suplementar - 64.209,85 SUPERÁVIT  3049-2020.doc"

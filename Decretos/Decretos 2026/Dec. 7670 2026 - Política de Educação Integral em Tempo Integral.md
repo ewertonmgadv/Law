@@ -3,6 +3,7 @@ titulo: "Dec. 7670 2026 - Política de Educação Integral em Tempo Integral"
 tipo: "Decreto"
 numero: "7670"
 ano: 2026
+data: "2026-10-21"
 ementa: "Institui a Política Municipal de Educação Integral em Tempo Integral no Sistema Municipal de Ensino de Lucas do Rio Verde, Estado de Mato Grosso, e estabelece disposições para sua implementação, organização, acompanhamento e avaliação dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7670/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7670 2026 - Política de Educação Integral em Tempo Integral.docx"

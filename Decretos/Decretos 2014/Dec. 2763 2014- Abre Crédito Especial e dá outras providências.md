@@ -3,6 +3,7 @@ titulo: "Dec. 2763 2014- Abre Crédito Especial e dá outras providências"
 tipo: "Decreto"
 numero: "2763"
 ano: 2014
+data: "2014-10-21"
 ementa: "Abre Crédito Especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2763/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2763 2014- Abre Crédito Especial e dá outras providências.doc"

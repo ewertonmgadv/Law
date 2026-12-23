@@ -3,6 +3,7 @@ titulo: "Dec. 7687 2026 - Institui a Política Municipal de Educação Especial 
 tipo: "Decreto"
 numero: "7687"
 ano: 2026
+data: "2026-11-16"
 ementa: "Institui a Política Municipal de Educação Especial Inclusiva na rede Municipal de Ensino de Lucas do Rio Verde/MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7687/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7687 2026 - Institui a Política Municipal de Educação Especial Inclusiva.docx"

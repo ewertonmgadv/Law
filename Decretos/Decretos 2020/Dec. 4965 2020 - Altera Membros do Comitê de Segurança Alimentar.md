@@ -3,6 +3,7 @@ titulo: "Dec. 4965 2020 - Altera Membros do Comitê de Segurança Alimentar"
 tipo: "Decreto"
 numero: "4965"
 ano: 2020
+data: "2020-08-18"
 ementa: "Altera os membros do Comitê de Segurança Alimentar, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4965/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4965 2020 - Altera Membros do Comitê de Segurança Alimentar.doc"

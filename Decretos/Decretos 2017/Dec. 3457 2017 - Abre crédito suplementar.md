@@ -3,6 +3,7 @@ titulo: "Dec. 3457 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3457"
 ano: 2017
+data: "2017-05-10"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3457/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3457 2017 - Abre crédito suplementar.doc"

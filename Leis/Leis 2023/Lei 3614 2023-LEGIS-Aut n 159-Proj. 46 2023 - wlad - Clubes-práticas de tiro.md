@@ -3,6 +3,7 @@ titulo: "Lei 3614 2023-LEGIS-Aut n 159-Proj. 46 2023 - wlad - Clubes-práticas d
 tipo: "Lei Ordinária"
 numero: "3614"
 ano: 2023
+data: "2023-12-11"
 ementa: "Dispõe sobre o ordenamento territorial de clubes, escolas e demais empreendimentos voltados à prática de tiro desportivo, no Município Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3614/l"
 arquivo_original: "Leis/Leis 2023/Lei 3614 2023-LEGIS-Aut n 159-Proj. 46 2023 - wlad - Clubes-práticas de tiro.doc"

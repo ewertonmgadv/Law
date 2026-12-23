@@ -3,6 +3,7 @@ titulo: "Dec. 7093 2024 - Aprova o loteamento Jardim Esperança I"
 tipo: "Decreto"
 numero: "7093"
 ano: 2024
+data: "2024-12-16"
 ementa: "Aprova o loteamento urbano denominado “Jardim Esperança I”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7093/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7093 2024 - Aprova o loteamento Jardim Esperança I.doc"

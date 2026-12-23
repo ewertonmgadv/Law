@@ -3,6 +3,7 @@ titulo: "Dec. 3961 2018 - registro biométrico-servidores"
 tipo: "Decreto"
 numero: "3961"
 ano: 2018
+data: "2018-06-26"
 ementa: "Dispõe sobre o registro eletrônico de efetividade funcional dos servidores municipais de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3961/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3961 2018 - registro biométrico-servidores.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3147 2016 - (Nomeia novos membros do Comitê de Investimentos da P
 tipo: "Decreto"
 numero: "3147"
 ano: 2016
+data: "2016-06-24"
 ementa: "Nomeia os membros do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3147/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3147 2016 - (Nomeia novos membros do Comitê de Investimentos da Previlucas).doc"

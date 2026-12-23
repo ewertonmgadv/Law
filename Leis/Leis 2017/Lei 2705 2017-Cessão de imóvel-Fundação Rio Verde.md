@@ -3,6 +3,7 @@ titulo: "Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde"
 tipo: "Lei Ordinária"
 numero: "2705"
 ano: 2017
+data: "2017-10-17"
 ementa: "Autoriza o Poder Executivo a ceder o uso a título não oneroso de imóvel urbano e imóvel rural de propriedade deste Município à Fundação de Pesquisa e Desenvolvimento Tecnológico Rio Verde, “Fundação Rio Verde”, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2705/l"
 arquivo_original: "Leis/Leis 2017/Lei 2705 2017-Cessão de imóvel-Fundação Rio Verde.doc"

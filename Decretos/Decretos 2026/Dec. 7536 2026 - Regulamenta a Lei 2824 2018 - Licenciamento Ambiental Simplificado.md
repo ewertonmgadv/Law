@@ -3,6 +3,7 @@ titulo: "Dec. 7536 2026 - Regulamenta a Lei 2824 2018 - Licenciamento Ambiental 
 tipo: "Decreto"
 numero: "7536"
 ano: 2026
+data: "2026-05-22"
 ementa: "Regulamenta as atividades passíveis de Licenciamento Ambiental Simplificado – AS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7536/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7536 2026 - Regulamenta a Lei 2824 2018 - Licenciamento Ambiental Simplificado.docx"

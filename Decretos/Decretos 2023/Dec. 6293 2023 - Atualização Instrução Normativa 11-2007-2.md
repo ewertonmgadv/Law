@@ -3,6 +3,7 @@ titulo: "Dec. 6293 2023 - Atualização Instrução Normativa 11-2007-2"
 tipo: "Decreto"
 numero: "6293"
 ano: 2023
+data: "2023-04-06"
 ementa: "Dispõe sobre a aprovação da atualização, implantação e reestruturação das Instruções Normativas Pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6293/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6293 2023 - Atualização Instrução Normativa 11-2007-2.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2639 2017-slogan institucional"
 tipo: "Lei Ordinária"
 numero: "2639"
 ano: 2017
+data: "2017-04-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2639/l"
 arquivo_original: "Leis/Leis 2017/Lei 2639 2017-slogan institucional.doc"
 formato_original: "doc"

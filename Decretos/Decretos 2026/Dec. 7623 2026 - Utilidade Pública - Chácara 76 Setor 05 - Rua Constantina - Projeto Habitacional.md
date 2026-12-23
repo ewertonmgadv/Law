@@ -3,6 +3,7 @@ titulo: "Dec. 7623 2026 - Utilidade Pública - Chácara 76 Setor 05 - Rua Consta
 tipo: "Decreto"
 numero: "7623"
 ano: 2026
+data: "2026-09-09"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural que menciona, para fins de implantação de Programa Habitacional."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7623/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7623 2026 - Utilidade Pública - Chácara 76 Setor 05 - Rua Constantina - Projeto Habitacional.docx"

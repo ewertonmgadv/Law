@@ -3,6 +3,7 @@ titulo: "Dec. 5795 2022 - Comitê Gestor de Proteção de Dados-LGPD"
 tipo: "Decreto"
 numero: "5795"
 ano: 2022
+data: "2022-02-03"
 ementa: "Institui o Comitê Gestor de Proteção de Dados (CGPD) no âmbito do Poder Executivo Municipal para estabelecer as diretrizes e procedimentos de conformidade à Lei Federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5795/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5795 2022 - Comitê Gestor de Proteção de Dados-LGPD.doc"

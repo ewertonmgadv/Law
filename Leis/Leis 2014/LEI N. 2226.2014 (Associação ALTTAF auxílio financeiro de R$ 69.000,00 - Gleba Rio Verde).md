@@ -3,6 +3,7 @@ titulo: "LEI N. 2226.2014 (Associação ALTTAF auxílio financeiro de R$ 69.000,
 tipo: "Lei Ordinária"
 numero: "2226"
 ano: 2014
+data: "2014-03-13"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação Luverdense das Trabalhadoras e Trabalhadores na Agricultura Familiar - ALTTAF para concessão de auxílio financeiro no valor de R$ 69.000,00 (sessenta e nove mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2226/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2226.2014 (Associação ALTTAF auxílio financeiro de R$ 69.000,00 - Gleba Rio Verde).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4003 2018 - abre crédito suplementar - 209.275,55"
 tipo: "Decreto"
 numero: "4003"
 ano: 2018
+data: "2018-07-20"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4003/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4003 2018 - abre crédito suplementar - 209.275,55.doc"

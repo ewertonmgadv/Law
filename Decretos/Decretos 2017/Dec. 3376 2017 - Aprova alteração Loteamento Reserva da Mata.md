@@ -3,6 +3,7 @@ titulo: "Dec. 3376 2017 - Aprova alteração Loteamento Reserva da Mata"
 tipo: "Decreto"
 numero: "3376"
 ano: 2017
+data: "2017-01-16"
 ementa: "Aprova alteração na área dos lotes privativos e Projetos Complementares do loteamento urbano denominado “Loteamento Reserva da Mata”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3376/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3376 2017 - Aprova alteração Loteamento Reserva da Mata.doc"

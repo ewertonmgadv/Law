@@ -3,6 +3,7 @@ titulo: "Dec. 5574 2021 - Nomeia os membros do CODEPA"
 tipo: "Decreto"
 numero: "5574"
 ano: 2021
+data: "2021-09-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5574/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5574 2021 - Nomeia os membros do CODEPA.doc"
 formato_original: "doc"

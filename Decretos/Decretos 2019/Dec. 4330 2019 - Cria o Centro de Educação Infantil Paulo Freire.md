@@ -3,6 +3,7 @@ titulo: "Dec. 4330 2019 - Cria o Centro de Educação Infantil Paulo Freire"
 tipo: "Decreto"
 numero: "4330"
 ano: 2019
+data: "2019-05-08"
 ementa: "Cria o “Centro de Educação Infantil Paulo Freire” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4330/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4330 2019 - Cria o Centro de Educação Infantil Paulo Freire.doc"

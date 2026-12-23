@@ -3,6 +3,7 @@ titulo: "Lei 2137 2013 (Altera Valor para o Consórcio Saude Teles Pires R$ 220.
 tipo: "Lei Ordinária"
 numero: "2137"
 ano: 2013
+data: "2013-07-15"
 ementa: "Altera o § 1º do artigo 1º da Lei Municipal n. 2.102, de 1º de abril de 2013, que autoriza o Poder Executivo Municipal firmar Convênio com o Consórcio Intermunicipal de Saúde da Região Teles Pires e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2137/l"
 arquivo_original: "Leis/Leis 2013/Lei 2137 2013 (Altera Valor para o Consórcio Saude Teles Pires R$ 220.000,00) WORD.docx"

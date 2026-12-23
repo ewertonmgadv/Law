@@ -3,6 +3,7 @@ titulo: "Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde O
 tipo: "Lei Ordinária"
 numero: "4002"
 ano: 2026
+data: "2026-10-01"
 ementa: "Autoriza o Poder Executivo Municipal a realizar doação do imóvel urbano deste Município ao SESI – Serviço Social da Indústria, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4002/l"
 arquivo_original: "Leis/Leis 2026/Lei 4002 2026-PL 68 2026 - Doação Imóvel SESI - Clínica de Saúde Ocupacional.docx"

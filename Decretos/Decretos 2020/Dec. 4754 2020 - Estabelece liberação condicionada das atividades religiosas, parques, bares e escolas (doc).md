@@ -3,6 +3,7 @@ titulo: "Dec. 4754 2020 - Estabelece liberação condicionada das atividades rel
 tipo: "Decreto"
 numero: "4754"
 ano: 2020
+data: "2020-04-23"
 ementa: "Dispõe sobre a liberação parcial e condicionada das atividades que especifica durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4754/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4754 2020 - Estabelece liberação condicionada das atividades religiosas, parques, bares e escolas.doc"

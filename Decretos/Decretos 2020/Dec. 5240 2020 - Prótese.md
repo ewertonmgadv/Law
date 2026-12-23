@@ -3,6 +3,7 @@ titulo: "Dec. 5240 2020 - Prótese"
 tipo: "Decreto"
 numero: "5240"
 ano: 2020
+data: "2020-12-28"
 ementa: "Estabelece critérios para a concessão de prótese total e parcial odontológica aos munícipes de Lucas do Rio Verde/MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5240/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5240 2020 - Prótese.doc"

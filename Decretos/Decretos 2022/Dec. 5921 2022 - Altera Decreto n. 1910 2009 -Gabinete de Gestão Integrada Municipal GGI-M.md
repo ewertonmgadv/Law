@@ -3,6 +3,7 @@ titulo: "Dec. 5921 2022 - Altera Decreto n. 1910 2009 -Gabinete de Gestão Integ
 tipo: "Decreto"
 numero: "5921"
 ano: 2022
+data: "2022-05-18"
 ementa: "Altera e acrescenta dispositivos ao Decreto n. 1.910/2009 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5921/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5921 2022 - Altera Decreto n. 1910 2009 -Gabinete de Gestão Integrada Municipal GGI-M.doc"

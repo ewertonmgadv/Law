@@ -3,6 +3,7 @@ titulo: "Dec. 2851 2015 - Repasse do CMDCA à Flor do Cerrado"
 tipo: "Decreto"
 numero: "2851"
 ano: 2015
+data: "2015-03-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2851/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2851 2015 - Repasse do CMDCA à Flor do Cerrado.doc"
 formato_original: "doc"

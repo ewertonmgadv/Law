@@ -3,6 +3,7 @@ titulo: "Dec. 6118 2022 - Abre crédito suplementar 1.294.935,58"
 tipo: "Decreto"
 numero: "6118"
 ano: 2022
+data: "2022-10-26"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6118/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6118 2022 - Abre crédito suplementar 1.294.935,58.doc"

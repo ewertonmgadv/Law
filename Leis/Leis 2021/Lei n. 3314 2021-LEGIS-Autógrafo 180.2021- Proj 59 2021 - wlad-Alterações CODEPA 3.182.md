@@ -3,6 +3,7 @@ titulo: "Lei n. 3314 2021-LEGIS-Autógrafo 180.2021- Proj 59 2021 - wlad-Altera�
 tipo: "Lei Ordinária"
 numero: "3314"
 ano: 2021
+data: "2021-12-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3314/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3314 2021-LEGIS-Autógrafo 180.2021- Proj 59 2021 - wlad-Alterações CODEPA 3.182.doc"
 formato_original: "doc"

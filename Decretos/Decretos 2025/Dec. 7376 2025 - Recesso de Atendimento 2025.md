@@ -3,6 +3,7 @@ titulo: "Dec. 7376 2025 - Recesso de Atendimento 2025"
 tipo: "Decreto"
 numero: "7376"
 ano: 2025
+data: "2025-11-24"
 ementa: "Dispõe sobre o expediente nos órgãos e entidades da Administração Pública Municipal, direta e autárquica, no período de 22 de dezembro de 2025 a 09 de janeiro de 2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7376/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7376 2025 - Recesso de Atendimento 2025.doc"

@@ -3,6 +3,7 @@ titulo: "Dec 2291 2011 -  LoteamentoFujii  II"
 tipo: "Decreto"
 numero: "2291"
 ano: 2011
+data: "2011-12-14"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jaime Seiti Fujii II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2291/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2291 2011 -  LoteamentoFujii  II.doc"

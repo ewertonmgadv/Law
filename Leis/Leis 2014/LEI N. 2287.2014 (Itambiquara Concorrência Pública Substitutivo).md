@@ -3,6 +3,7 @@ titulo: "LEI N. 2287.2014 (Itambiquara Concorrência Pública Substitutivo)"
 tipo: "Lei Ordinária"
 numero: "2287"
 ano: 2014
+data: "2014-06-17"
 ementa: "Autoriza o Poder Executivo Municipal a alienar, através de concorrência pública, os lotes do Loteamento Itambiquara e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2287/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2287.2014 (Itambiquara Concorrência Pública Substitutivo).doc"

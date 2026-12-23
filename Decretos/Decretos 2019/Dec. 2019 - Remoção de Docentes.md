@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 2019 - Remoção de Docentes"
 tipo: "Decreto"
-numero: "2019"
+numero: "4354"
 ano: 2019
+data: "2019-06-04"
 ementa: "Regulamenta sobre a Remoção dos Profissionais Docentes da Educação Básica e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/2019/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4354/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 2019 - Remoção de Docentes.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2019"
 ---
 # Dec. 2019 - Remoção de Docentes
 

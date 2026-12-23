@@ -3,6 +3,7 @@ titulo: "Dec. 5362 2021 - Prorrogação desconto-Taxas Alvará"
 tipo: "Decreto"
 numero: "5362"
 ano: 2021
+data: "2021-03-29"
 ementa: "Prorroga o prazo para pagamento com desconto da taxa de licença para localização e funcionamento de estabelecimentos de produção, comércio, indústria e prestação de serviço - ALVARÁ e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5362/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5362 2021 - Prorrogação desconto-Taxas Alvará.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2543 2013 - comissão para Plano Municipal de Medidas Sócio Educa
 tipo: "Decreto"
 numero: "2543"
 ano: 2013
+data: "2013-08-28"
 ementa: "Cria a Comissão Municipal para organização dos trabalhos de elaboração do Plano Municipal de Atendimento de Medida Socioeducativa em meio aberto."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2543/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2543 2013 - comissão para Plano Municipal de Medidas Sócio Educativas.doc"

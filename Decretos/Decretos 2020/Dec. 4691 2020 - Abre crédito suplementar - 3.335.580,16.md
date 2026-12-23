@@ -3,6 +3,7 @@ titulo: "Dec. 4691 2020 - Abre crédito suplementar - 3.335.580,16"
 tipo: "Decreto"
 numero: "4691"
 ano: 2020
+data: "2020-03-26"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4691/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4691 2020 - Abre crédito suplementar - 3.335.580,16.doc"

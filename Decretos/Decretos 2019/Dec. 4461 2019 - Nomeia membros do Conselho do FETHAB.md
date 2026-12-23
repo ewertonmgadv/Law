@@ -3,6 +3,7 @@ titulo: "Dec. 4461 2019 - Nomeia membros do Conselho do FETHAB"
 tipo: "Decreto"
 numero: "4461"
 ano: 2019
+data: "2019-09-09"
 ementa: "Nomeia os membros do Conselho do Fundo de Transportes e Habitação-FETHAB e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4461/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4461 2019 - Nomeia membros do Conselho do FETHAB.doc"

@@ -3,6 +3,7 @@ titulo: "Dec 1879 2008 - Alteração Regulamento taxi"
 tipo: "Decreto"
 numero: "1879"
 ano: 2008
+data: "2008-11-05"
 ementa: "Altera dispositivo do Decreto Municipal nº 1.780 de 22 de abril de 2008 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1879/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1879 2008 - Alteração Regulamento taxi.doc"

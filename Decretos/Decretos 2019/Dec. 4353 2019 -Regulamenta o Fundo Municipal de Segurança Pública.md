@@ -3,6 +3,7 @@ titulo: "Dec. 4353 2019 -Regulamenta o Fundo Municipal de Segurança Pública"
 tipo: "Decreto"
 numero: "4353"
 ano: 2019
+data: "2019-06-04"
 ementa: "Regulamenta a Lei Municipal n. 2.909, de 17 de abril de 2019 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4353/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4353 2019 -Regulamenta o Fundo Municipal de Segurança Pública.doc"

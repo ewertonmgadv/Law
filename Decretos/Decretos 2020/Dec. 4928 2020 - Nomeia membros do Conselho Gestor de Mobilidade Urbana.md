@@ -3,6 +3,7 @@ titulo: "Dec. 4928 2020 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "4928"
 ano: 2020
+data: "2020-07-28"
 ementa: "Nomeia os membros do Conselho Gestor da Mobilidade Urbana de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4928/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4928 2020 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

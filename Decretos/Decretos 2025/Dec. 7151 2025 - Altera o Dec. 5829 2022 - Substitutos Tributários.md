@@ -3,6 +3,7 @@ titulo: "Dec. 7151 2025 - Altera o Dec. 5829 2022 - Substitutos Tributários"
 tipo: "Decreto"
 numero: "7151"
 ano: 2025
+data: "2025-02-21"
 ementa: "Altera o Anexo Único do Decreto nº 5.829, de 2022 que “Regulamenta a responsabilidade tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7151/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7151 2025 - Altera o Dec. 5829 2022 - Substitutos Tributários.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7058 2024 - Nomeia Membros do CAISAN"
 tipo: "Decreto"
 numero: "7058"
 ano: 2024
+data: "2024-11-21"
 ementa: "Nomeia membros para compor a Câmara Intersetorial de Segurança Alimentar e Nutricional – CAISAN de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7058/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7058 2024 - Nomeia Membros do CAISAN.doc"

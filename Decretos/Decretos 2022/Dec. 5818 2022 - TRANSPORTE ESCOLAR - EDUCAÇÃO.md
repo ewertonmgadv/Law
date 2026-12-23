@@ -3,6 +3,7 @@ titulo: "Dec. 5818 2022 - TRANSPORTE ESCOLAR - EDUCAÇÃO"
 tipo: "Decreto"
 numero: "5818"
 ano: 2022
+data: "2022-02-23"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5818/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5818 2022 - TRANSPORTE ESCOLAR - EDUCAÇÃO.doc"
 formato_original: "doc"

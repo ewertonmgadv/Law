@@ -3,6 +3,7 @@ titulo: "Dec 2247 2011 -  Loteamento Amazônia II"
 tipo: "Decreto"
 numero: "2247"
 ano: 2011
+data: "2011-08-22"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jardim Amazônia II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2247/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2247 2011 -  Loteamento Amazônia II.doc"

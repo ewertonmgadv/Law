@@ -3,6 +3,7 @@ titulo: "Lei 3850 2025-LEGIS-Proj - 35 2025 Mesa diretoria doação uno executiv
 tipo: "Lei Ordinária"
 numero: "3850"
 ano: 2025
+data: "2025-07-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3850/l"
 arquivo_original: "Leis/Leis 2025/Lei 3850 2025-LEGIS-Proj - 35 2025 Mesa diretoria doação uno executivo museu_histórico.doc"
 formato_original: "doc"

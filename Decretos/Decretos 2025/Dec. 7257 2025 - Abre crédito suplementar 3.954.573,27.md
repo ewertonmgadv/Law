@@ -3,6 +3,7 @@ titulo: "Dec. 7257 2025 - Abre crédito suplementar 3.954.573,27"
 tipo: "Decreto"
 numero: "7257"
 ano: 2025
+data: "2025-07-14"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7257/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7257 2025 - Abre crédito suplementar 3.954.573,27.doc"

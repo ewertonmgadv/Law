@@ -3,6 +3,7 @@ titulo: "LEI N. 2277.2014 (Isenção de ITBI Beneficiários faixa 1)"
 tipo: "Lei Ordinária"
 numero: "2277"
 ano: 2014
+data: "2014-06-03"
 ementa: "Dispõe sobre a concessão de isenção sobre o Imposto sobre Transmissão de Bens Imóveis - ITBI, incidentes sobre os beneficiados do Programa Minha Casa Minha Vida, enquadrados na faixa 1, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2277/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2277.2014 (Isenção de ITBI Beneficiários faixa 1).docx"

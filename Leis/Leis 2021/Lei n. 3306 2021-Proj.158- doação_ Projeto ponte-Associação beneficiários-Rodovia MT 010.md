@@ -3,6 +3,7 @@ titulo: "Lei n. 3306 2021-Proj.158- doação_ Projeto ponte-Associação benefic
 tipo: "Lei Ordinária"
 numero: "3306"
 ano: 2021
+data: "2021-12-16"
 ementa: "Autoriza o Poder Executivo Municipal a doar o Projeto de implantação de ponte de concreto à Associação de beneficiários da rodovia MT 010, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3306/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3306 2021-Proj.158- doação_ Projeto ponte-Associação beneficiários-Rodovia MT 010.doc"

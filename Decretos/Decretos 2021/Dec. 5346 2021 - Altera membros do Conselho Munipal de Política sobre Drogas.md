@@ -3,6 +3,7 @@ titulo: "Dec. 5346 2021 - Altera membros do Conselho Munipal de Política sobre 
 tipo: "Decreto"
 numero: "5346"
 ano: 2021
+data: "2021-03-18"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Políticas sobre Drogas, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5346/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5346 2021 - Altera membros do Conselho Munipal de Política sobre Drogas.doc"

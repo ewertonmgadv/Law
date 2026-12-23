@@ -3,6 +3,7 @@ titulo: "Dec. 6335 2023 -Regulamenta Programa-Aquisição Alimentos agricultura 
 tipo: "Decreto"
 numero: "6335"
 ano: 2023
+data: "2023-05-16"
 ementa: "Regulamenta o Programa Municipal de Aquisição de Alimentos da Agricultura Familiar instituído pela Lei nº 3.426, de 16 de novembro de 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6335/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6335 2023 -Regulamenta Programa-Aquisição Alimentos agricultura familiar.doc"

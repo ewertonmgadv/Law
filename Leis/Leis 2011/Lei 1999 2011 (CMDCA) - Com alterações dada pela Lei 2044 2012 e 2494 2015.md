@@ -3,6 +3,7 @@ titulo: "Lei 1999 2011 (CMDCA) - Com alterações dada pela Lei 2044 2012 e 2494
 tipo: "Lei Ordinária"
 numero: "1999"
 ano: 2011
+data: "2011-12-15"
 ementa: "Dispõe sobre a reformulação da Política Municipal de Atendimento dos Direitos da Criança e do Adolescente do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1999/l"
 arquivo_original: "Leis/Leis 2011/Lei 1999 2011 (CMDCA) - Com alterações dada pela Lei 2044 2012 e 2494 2015.doc"

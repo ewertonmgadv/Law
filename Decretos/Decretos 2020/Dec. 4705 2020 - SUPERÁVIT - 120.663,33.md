@@ -3,6 +3,7 @@ titulo: "Dec. 4705 2020 - SUPERÁVIT - 120.663,33"
 tipo: "Decreto"
 numero: "4705"
 ano: 2020
+data: "2020-04-01"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4705/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4705 2020 - SUPERÁVIT - 120.663,33.doc"

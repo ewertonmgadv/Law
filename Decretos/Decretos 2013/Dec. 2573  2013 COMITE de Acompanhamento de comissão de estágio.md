@@ -3,6 +3,7 @@ titulo: "Dec. 2573  2013 COMITE de Acompanhamento de comissão de estágio"
 tipo: "Decreto"
 numero: "2573"
 ano: 2013
+data: "2013-10-31"
 ementa: "Cria o Comitê de Acompanhamento das Comissões de avaliação de estágio probatório e progressão por merecimento, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2573/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2573  2013 COMITE de Acompanhamento de comissão de estágio.doc"

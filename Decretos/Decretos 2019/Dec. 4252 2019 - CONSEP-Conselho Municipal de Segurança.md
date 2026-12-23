@@ -3,6 +3,7 @@ titulo: "Dec. 4252 2019 - CONSEP-Conselho Municipal de Segurança"
 tipo: "Decreto"
 numero: "4252"
 ano: 2019
+data: "2019-02-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4252/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4252 2019 - CONSEP-Conselho Municipal de Segurança.doc"
 formato_original: "doc"

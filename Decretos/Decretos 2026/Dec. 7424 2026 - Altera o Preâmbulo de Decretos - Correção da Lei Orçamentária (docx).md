@@ -3,6 +3,7 @@ titulo: "Dec. 7424 2026 - Altera o Preâmbulo de Decretos - Correção da Lei Or
 tipo: "Decreto"
 numero: "7424"
 ano: 2026
+data: "2026-01-13"
 ementa: "Altera o Preâmbulo dos Decretos que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7424/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7424 2026 - Altera o Preâmbulo de Decretos - Correção da Lei Orçamentária.docx"

@@ -3,6 +3,7 @@ titulo: "Lei 3956 2026 - LEGIS - Aut. 38 2026 - Alfa Braziian Projeto de Utilida
 tipo: "Lei Ordinária"
 numero: "3956"
 ano: 2026
+data: "2026-06-09"
 ementa: "Declara de Utilidade Pública a Associação de Artes Marciais e Esportiva Alfa Brazilian Jiu Jitsu e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3956/l"
 arquivo_original: "Leis/Leis 2026/Lei 3956 2026 - LEGIS - Aut. 38 2026 - Alfa Braziian Projeto de Utilidade Publica.docx"

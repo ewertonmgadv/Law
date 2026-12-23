@@ -3,6 +3,7 @@ titulo: "Lei 2709 2017-Empresa amiga da segurança"
 tipo: "Lei Ordinária"
 numero: "2709"
 ano: 2017
+data: "2017-10-25"
 ementa: "Dispõe sobre a criação do Programa “Empresa Amiga da Segurança” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2709/l"
 arquivo_original: "Leis/Leis 2017/Lei 2709 2017-Empresa amiga da segurança.doc"

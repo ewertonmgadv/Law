@@ -3,6 +3,7 @@ titulo: "Dec 1843 2008 - Pontos de taxi"
 tipo: "Decreto"
 numero: "1843"
 ano: 2008
+data: "2008-07-28"
 ementa: "Fixa a lotação dos pontos de táxi do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1843/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1843 2008 - Pontos de taxi.doc"

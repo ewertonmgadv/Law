@@ -3,6 +3,7 @@ titulo: "Dec. 7336 2025 - Nomeia Membros do Conselho Municipal de Contribuintes"
 tipo: "Decreto"
 numero: "7336"
 ano: 2025
+data: "2025-10-13"
 ementa: "Nomeia membros para compor o Conselho Municipal de Contribuintes, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7336/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7336 2025 - Nomeia Membros do Conselho Municipal de Contribuintes.doc"

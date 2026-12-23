@@ -3,6 +3,7 @@ titulo: "Dec. 7294 2025 - Aprova o Regimento Interno da Comissão de Avaliação
 tipo: "Decreto"
 numero: "7294"
 ano: 2025
+data: "2025-08-29"
 ementa: "Aprova o Regimento Interno da Comissão Municipal de Avaliação Imobiliária e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7294/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7294 2025 - Aprova o Regimento Interno da Comissão de Avaliação Imobiliária.doc"

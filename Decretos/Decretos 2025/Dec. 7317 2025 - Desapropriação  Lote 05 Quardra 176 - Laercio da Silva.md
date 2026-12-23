@@ -3,6 +3,7 @@ titulo: "Dec. 7317 2025 - Desapropriação  Lote 05 Quardra 176 - Laercio da Sil
 tipo: "Decreto"
 numero: "7317"
 ano: 2025
+data: "2025-09-24"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7317/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7317 2025 - Desapropriação  Lote 05 Quardra 176 - Laercio da Silva.doc"

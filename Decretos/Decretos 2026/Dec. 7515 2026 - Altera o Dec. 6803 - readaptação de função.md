@@ -3,6 +3,7 @@ titulo: "Dec. 7515 2026 - Altera o Dec. 6803 - readaptação de função"
 tipo: "Decreto"
 numero: "7515"
 ano: 2026
+data: "2026-04-28"
 ementa: "Altera o Decreto nº 6.803, de 25 de abril de 2024, que “Regulamenta o Sistema de Readaptação de Função previsto no art. 24, da Lei Complementar nº 223, de 07 de abril de 2022, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7515/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7515 2026 - Altera o Dec. 6803 - readaptação de função.docx"

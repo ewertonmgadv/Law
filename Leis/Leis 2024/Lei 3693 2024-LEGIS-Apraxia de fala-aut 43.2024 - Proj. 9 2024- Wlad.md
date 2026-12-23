@@ -3,6 +3,7 @@ titulo: "Lei 3693 2024-LEGIS-Apraxia de fala-aut 43.2024 - Proj. 9 2024- Wlad"
 tipo: "Lei Ordinária"
 numero: "3693"
 ano: 2024
+data: "2024-06-12"
 ementa: "Institui o dia municipal de conscientização da Apraxia de Fala na Infância (AFI), no município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3693/l"
 arquivo_original: "Leis/Leis 2024/Lei 3693 2024-LEGIS-Apraxia de fala-aut 43.2024 - Proj. 9 2024- Wlad.doc"

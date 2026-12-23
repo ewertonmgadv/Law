@@ -3,6 +3,7 @@ titulo: "Dec 2071  2010 - Loteamento Parque dos Buritis 2"
 tipo: "Decreto"
 numero: "2071"
 ano: 2010
+data: "2010-02-01"
 ementa: "Altera a cláusula terceira do Termo de Compromisso de Caução, anexo único do Decreto 2.033, de 01 de fevereiro de 2010."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2071/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2071  2010 - Loteamento Parque dos Buritis 2.doc"

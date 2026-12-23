@@ -3,6 +3,7 @@ titulo: "Dec. 5230 2020 - Altera membros do Conselho Municipal de Saúde 2020"
 tipo: "Decreto"
 numero: "5230"
 ano: 2020
+data: "2020-12-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5230/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5230 2020 - Altera membros do Conselho Municipal de Saúde 2020.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2814 2015 Aline Contabilidade"
 tipo: "Decreto"
 numero: "2814"
 ano: 2015
+data: "2015-01-02"
 ementa: "Aprova o orçamento do SAAE - Serviço Autônomo de Água e Esgoto para o exercício de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2814/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2814 2015 Aline Contabilidade.doc"

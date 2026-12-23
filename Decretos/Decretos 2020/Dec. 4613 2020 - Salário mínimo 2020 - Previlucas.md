@@ -3,6 +3,7 @@ titulo: "Dec. 4613 2020 - Salário mínimo 2020 - Previlucas"
 tipo: "Decreto"
 numero: "4613"
 ano: 2020
+data: "2020-01-17"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2020, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4613/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4613 2020 - Salário mínimo 2020 - Previlucas.doc"

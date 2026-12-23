@@ -3,6 +3,7 @@ titulo: "Dec. 6651 2023 - Nomeia Membros do Conselho Municipal de Educação - 2
 tipo: "Decreto"
 numero: "6651"
 ano: 2023
+data: "2023-12-28"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6651/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6651 2023 - Nomeia Membros do Conselho Municipal de Educação - 2024 a 2026.doc"
 formato_original: "doc"

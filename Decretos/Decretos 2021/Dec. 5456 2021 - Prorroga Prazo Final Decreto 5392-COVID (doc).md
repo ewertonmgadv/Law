@@ -3,6 +3,7 @@ titulo: "Dec. 5456 2021 - Prorroga Prazo Final Decreto 5392-COVID"
 tipo: "Decreto"
 numero: "5456"
 ano: 2021
+data: "2021-06-15"
 ementa: "Prorroga o prazo final do Decreto n° 5.392/2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5456/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5456 2021 - Prorroga Prazo Final Decreto 5392-COVID.doc"

@@ -1,13 +1,15 @@
 ---
 titulo: "Dec. 6720 2024 - Regulariza a Implantação das unidades de saúde no Município"
 tipo: "Decreto"
-numero: "6720"
-ano: 2024
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6720/d"
+numero: "6477"
+ano: 2023
+data: "2023-08-31"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6477/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6720 2024 - Regulariza a Implantação das unidades de saúde no Município.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "6720"
 ---
 # Dec. 6720 2024 - Regulariza a Implantação das unidades de saúde no Município
 

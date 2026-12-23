@@ -3,6 +3,7 @@ titulo: "LEI N. 2293.2014 (Lei  Meia Entrada)"
 tipo: "Lei Ordinária"
 numero: "2293"
 ano: 2014
+data: "2014-07-02"
 ementa: "Dispõe sobre o benefício do pagamento de meia-entrada para estudantes, idosos, pessoas com deficiência e jovens de 15 a 29 anos comprovadamente carentes em espetáculos artístico-culturais e esportivos no Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2293/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2293.2014 (Lei  Meia Entrada).docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 7544 2026  - Abre Crédito Especial - R$ 7.130.293,10"
 tipo: "Decreto"
 numero: "7544"
 ano: 2026
+data: "2026-06-01"
 ementa: "Abre Crédito Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7544/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7544 2026  - Abre Crédito Especial - R$ 7.130.293,10.docx"

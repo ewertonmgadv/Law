@@ -3,6 +3,7 @@ titulo: "Dec. 4138 2018 - Repasse do CMDCA-FIA à Associação de artes marciais
 tipo: "Decreto"
 numero: "4138"
 ano: 2018
+data: "2018-11-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4138/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4138 2018 - Repasse do CMDCA-FIA à Associação de artes marciais.doc"
 formato_original: "doc"

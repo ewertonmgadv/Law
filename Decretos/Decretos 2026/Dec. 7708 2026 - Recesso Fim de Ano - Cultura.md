@@ -3,6 +3,7 @@ titulo: "Dec. 7708 2026 - Recesso Fim de Ano - Cultura"
 tipo: "Decreto"
 numero: "7708"
 ano: 2026
+data: "2026-12-08"
 ementa: "Dispõe sobre a jornada de trabalho excepcional dos servidores da Secretaria Municipal de Cultura e Turismo no período que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7708/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7708 2026 - Recesso Fim de Ano - Cultura.docx"

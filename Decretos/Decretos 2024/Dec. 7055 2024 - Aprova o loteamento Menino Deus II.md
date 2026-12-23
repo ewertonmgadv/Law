@@ -3,6 +3,7 @@ titulo: "Dec. 7055 2024 - Aprova o loteamento Menino Deus II"
 tipo: "Decreto"
 numero: "7055"
 ano: 2024
+data: "2024-11-18"
 ementa: "Aprova o loteamento urbano denominado “Menino Deus II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7055/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7055 2024 - Aprova o loteamento Menino Deus II.doc"

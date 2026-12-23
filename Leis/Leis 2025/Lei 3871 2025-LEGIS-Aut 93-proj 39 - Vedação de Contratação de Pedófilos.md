@@ -3,6 +3,7 @@ titulo: "Lei 3871 2025-LEGIS-Aut 93-proj 39 - Vedação de Contratação de Ped�
 tipo: "Lei Ordinária"
 numero: "3871"
 ano: 2025
+data: "2025-09-05"
 ementa: "Dispõe sobre a vedação à contratação, nomeação ou admissão de pessoas condenadas por crimes de natureza sexual praticados contra crianças e adolescentes em instituições públicas e privadas com atendimento direto a esse público no âmbito do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3871/l"
 arquivo_original: "Leis/Leis 2025/Lei 3871 2025-LEGIS-Aut 93-proj 39 - Vedação de Contratação de Pedófilos.doc"

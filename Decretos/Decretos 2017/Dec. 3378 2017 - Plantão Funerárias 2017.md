@@ -3,6 +3,7 @@ titulo: "Dec. 3378 2017 - Plantão Funerárias 2017"
 tipo: "Decreto"
 numero: "3378"
 ano: 2017
+data: "2017-01-17"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 01 de janeiro de 2017 a 01 de janeiro de 2018, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3378/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3378 2017 - Plantão Funerárias 2017.doc"

@@ -2,9 +2,10 @@
 titulo: "Dec. 7597 2026 - Abre Credito Suplementar - R$ 572.230,20"
 tipo: "Decreto"
 numero: "7597"
-ano: 2026
+ano: 2025
+data: "2025-12-08"
 ementa: "Abre Crédito suplementar e dá outras Providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7597/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7597/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7597 2026 - Abre Credito Suplementar - R$ 572.230,20.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

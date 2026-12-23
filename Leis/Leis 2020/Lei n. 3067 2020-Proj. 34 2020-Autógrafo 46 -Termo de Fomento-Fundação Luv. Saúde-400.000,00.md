@@ -3,6 +3,7 @@ titulo: "Lei n. 3067 2020-Proj. 34 2020-Autógrafo 46 -Termo de Fomento-Fundaç�
 tipo: "Lei Ordinária"
 numero: "3067"
 ano: 2020
+data: "2020-06-23"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Fundação Luverdense de Saúde-Hospital São Lucas, no valor de R$ 400.000,00 (quatrocentos mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3067/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3067 2020-Proj. 34 2020-Autógrafo 46 -Termo de Fomento-Fundação Luv. Saúde-400.000,00.doc"

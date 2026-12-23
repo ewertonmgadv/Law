@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 6058 2022 - Abre crédito suplementar - 21-09 José Paulo"
 tipo: "Decreto"
-numero: "6058"
+numero: "6053"
 ano: 2022
+data: "2022-09-19"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6058/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6053/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6058 2022 - Abre crédito suplementar - 21-09 José Paulo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "6058"
 ---
 # Dec. 6058 2022 - Abre crédito suplementar - 21-09 José Paulo
 

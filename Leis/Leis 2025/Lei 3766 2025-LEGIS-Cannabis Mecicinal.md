@@ -3,6 +3,7 @@ titulo: "Lei 3766 2025-LEGIS-Cannabis Mecicinal"
 tipo: "Lei Ordinária"
 numero: "3766"
 ano: 2025
+data: "2025-01-02"
 ementa: "Institui sobre os procedimentos para a distribuição e uso de CANNABIS MEDICINAL, por intermédio do Sistema Único de Saúde – SUS, no Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3766/l"
 arquivo_original: "Leis/Leis 2025/Lei 3766 2025-LEGIS-Cannabis Mecicinal.doc"

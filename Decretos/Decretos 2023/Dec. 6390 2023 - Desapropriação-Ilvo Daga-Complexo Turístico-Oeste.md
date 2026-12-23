@@ -3,6 +3,7 @@ titulo: "Dec. 6390 2023 - Desapropriação-Ilvo Daga-Complexo Turístico-Oeste"
 tipo: "Decreto"
 numero: "6390"
 ano: 2023
+data: "2023-06-29"
 ementa: "Declara de utilidade pública para fins de* *desapropriação* *amigável ou judicial, o imóvel rural denominado Lote 94A4 do Setor 02, para fins de implantação do Complexo Turístico Oeste."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6390/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6390 2023 - Desapropriação-Ilvo Daga-Complexo Turístico-Oeste.doc"

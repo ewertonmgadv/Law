@@ -3,6 +3,7 @@ titulo: "Lei 2057 2012 (crédito Suplementar Educação R$ 898.731,30) Convênio
 tipo: "Lei Ordinária"
 numero: "2057"
 ano: 2012
+data: "2012-07-04"
 ementa: "Altera a Lei n. 1989/2011 (PPA exercício 2010/2013), a Lei n. 1990/2011 (LDO exercício de 2012 e alterações, e abre Crédito Suplementar na Lei n. 1991/2011 (Lei Orçamentária Anual para 2012) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2012/2057/l"
 arquivo_original: "Leis/Leis 2012/Lei 2057 2012 (crédito Suplementar Educação R$ 898.731,30) Convênio.doc"

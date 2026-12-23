@@ -3,6 +3,7 @@ titulo: "Dec. 6223 2023 - Regulamenta a utilização do Fundo de Honorários"
 tipo: "Decreto"
 numero: "6223"
 ano: 2023
+data: "2023-01-24"
 ementa: "Regulamenta a utilização de verba honorária destinada para o reaparelhamento da Procuradoria Geral do Município e treinamento de seus servidores de que trata o inciso I do §1º do art. 10 da Lei Municipal nº 3.348/2022, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6223/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6223 2023 - Regulamenta a utilização do Fundo de Honorários.doc"

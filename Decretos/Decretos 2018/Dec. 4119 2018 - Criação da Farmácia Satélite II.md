@@ -3,6 +3,7 @@ titulo: "Dec. 4119 2018 - Criação da Farmácia Satélite II"
 tipo: "Decreto"
 numero: "4119"
 ano: 2018
+data: "2018-10-29"
 ementa: "Dispõe sobre a criação, instalação e funcionamento da Farmácia Satélite II de Dispensação de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4119/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4119 2018 - Criação da Farmácia Satélite II.doc"

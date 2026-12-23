@@ -3,6 +3,7 @@ titulo: "Dec. 2873 2015 Luto"
 tipo: "Decreto"
 numero: "2873"
 ano: 2015
+data: "2015-05-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2873/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2873 2015 Luto.doc"
 formato_original: "doc"

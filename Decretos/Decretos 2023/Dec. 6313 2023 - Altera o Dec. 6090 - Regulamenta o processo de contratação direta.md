@@ -3,6 +3,7 @@ titulo: "Dec. 6313 2023 - Altera o Dec. 6090 - Regulamenta o processo de contrat
 tipo: "Decreto"
 numero: "6313"
 ano: 2023
+data: "2023-04-19"
 ementa: "Altera o Decreto nº 6.090, de 11 de outubro de 2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6313/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6313 2023 - Altera o Dec. 6090 - Regulamenta o processo de contratação direta.doc"

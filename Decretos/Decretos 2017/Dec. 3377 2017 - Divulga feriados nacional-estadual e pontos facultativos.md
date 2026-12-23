@@ -3,6 +3,7 @@ titulo: "Dec. 3377 2017 - Divulga feriados nacional-estadual e pontos facultativ
 tipo: "Decreto"
 numero: "3377"
 ano: 2017
+data: "2017-01-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3377/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3377 2017 - Divulga feriados nacional-estadual e pontos facultativos.doc"
 formato_original: "doc"

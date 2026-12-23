@@ -3,6 +3,7 @@ titulo: "LEI N. 2259.2014 (Consórcio Saude Teles Pires R$ 600.000,00)"
 tipo: "Lei Ordinária"
 numero: "2259"
 ano: 2014
+data: "2014-04-28"
 ementa: "Autoriza o Poder Executivo Municipal firmar Termo de Convênio com o Consórcio Intermunicipal de Saúde da Região Teles Pires e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2259/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2259.2014 (Consórcio Saude Teles Pires R$ 600.000,00).doc"

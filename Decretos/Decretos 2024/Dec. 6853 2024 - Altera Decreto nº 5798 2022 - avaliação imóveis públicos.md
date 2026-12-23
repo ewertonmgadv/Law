@@ -3,6 +3,7 @@ titulo: "Dec. 6853 2024 - Altera Decreto nº 5798 2022 - avaliação imóveis p�
 tipo: "Decreto"
 numero: "6853"
 ano: 2024
+data: "2024-06-03"
 ementa: "Acrescenta e altera dispositivo do Decreto Municipal nº 5.798/2022 que “*Estabelece novos critérios para avaliação de bens imóveis públicos e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6853/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6853 2024 - Altera Decreto nº 5798 2022 - avaliação imóveis públicos.doc"

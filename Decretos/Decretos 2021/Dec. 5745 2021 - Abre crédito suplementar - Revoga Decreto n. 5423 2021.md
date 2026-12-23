@@ -3,6 +3,7 @@ titulo: "Dec. 5745 2021 - Abre crédito suplementar - Revoga Decreto n. 5423 202
 tipo: "Decreto"
 numero: "5745"
 ano: 2021
+data: "2021-12-17"
 ementa: "Revoga Decreto nº 5.423, de 10 de maio de 2021, que abriu crédito adicional suplementar no orçamento anual de 2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5745/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5745 2021 - Abre crédito suplementar - Revoga Decreto n. 5423 2021.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6483 2023 - Desapropriação Veneza -Quadra 176-Lote 12"
 tipo: "Decreto"
 numero: "6483"
 ano: 2023
+data: "2023-09-04"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal Nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6483/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6483 2023 - Desapropriação Veneza -Quadra 176-Lote 12.doc"

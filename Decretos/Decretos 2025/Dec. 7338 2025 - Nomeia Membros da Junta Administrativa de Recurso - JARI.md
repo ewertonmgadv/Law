@@ -3,6 +3,7 @@ titulo: "Dec. 7338 2025 - Nomeia Membros da Junta Administrativa de Recurso - JA
 tipo: "Decreto"
 numero: "7338"
 ano: 2025
+data: "2025-10-14"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações – JARI e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7338/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7338 2025 - Nomeia Membros da Junta Administrativa de Recurso - JARI.doc"

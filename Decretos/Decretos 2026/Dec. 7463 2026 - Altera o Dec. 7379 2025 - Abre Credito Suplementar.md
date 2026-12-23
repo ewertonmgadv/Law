@@ -3,6 +3,7 @@ titulo: "Dec. 7463 2026 - Altera o Dec. 7379 2025 - Abre Credito Suplementar"
 tipo: "Decreto"
 numero: "7463"
 ano: 2026
+data: "2026-02-27"
 ementa: "Altera o Decreto nº 7.379, de 26 de novembro de 2025, que “Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7463/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7463 2026 - Altera o Dec. 7379 2025 - Abre Credito Suplementar.docx"

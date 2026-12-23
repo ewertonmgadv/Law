@@ -3,6 +3,7 @@ titulo: "Dec. 2799 2014 Altera a Composição do Conselho Municipal de Seguranç
 tipo: "Decreto"
 numero: "2799"
 ano: 2014
+data: "2014-12-04"
 ementa: "Altera membros do Conselho Municipal de Habitação, nomeados pelo Decreto nº 2580 de 12 de novembro de 2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2799/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2799 2014 Altera a Composição do Conselho Municipal de Segurança Alimentar e Nutricional de Lucas do Rio Verde.doc"

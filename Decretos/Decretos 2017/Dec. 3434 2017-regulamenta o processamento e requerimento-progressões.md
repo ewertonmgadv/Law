@@ -3,6 +3,7 @@ titulo: "Dec. 3434 2017-regulamenta o processamento e requerimento-progressões"
 tipo: "Decreto"
 numero: "3434"
 ano: 2017
+data: "2017-04-07"
 ementa: "Regulamenta a requisição e o processamento dos requerimentos para fins de progressão na carreira do servidor público municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3434/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3434 2017-regulamenta o processamento e requerimento-progressões.doc"

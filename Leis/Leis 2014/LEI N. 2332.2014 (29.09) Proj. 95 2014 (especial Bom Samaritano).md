@@ -3,6 +3,7 @@ titulo: "LEI N. 2332.2014 (29.09) Proj. 95 2014 (especial Bom Samaritano)"
 tipo: "Lei Ordinária"
 numero: "2332"
 ano: 2014
+data: "2014-09-30"
 ementa: "Autoriza o Poder Executivo a executar ampliação e reforma na sede da Acolhida Bom Samaritano e altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014) e alterações e abre crédito especial na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2332/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2332.2014 (29.09) Proj. 95 2014 (especial Bom Samaritano).doc"

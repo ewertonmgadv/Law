@@ -3,6 +3,7 @@ titulo: "Dec. 4385 2019 - Cria o Programa Anjos da Escola"
 tipo: "Decreto"
 numero: "4385"
 ano: 2019
+data: "2019-07-08"
 ementa: "Cria o PROGRAMA DE ATENDIMENTO MULTIDISCIPLINAR ESPECIALIZADO – ANJOS DA ESCOLA e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4385/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4385 2019 - Cria o Programa Anjos da Escola.doc"

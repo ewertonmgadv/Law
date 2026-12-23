@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 7644 2026 - Revoga Dec. 7.634 de 21 de setembro de 2026."
 tipo: "Decreto"
-numero: "7644"
+numero: "7637"
 ano: 2026
+data: "2026-10-01"
 ementa: "Revoga o Decreto nº 7.634, de 21 de setembro de 2026."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7644/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7637/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7644 2026 - Revoga Dec. 7.634 de 21 de setembro de 2026..docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "7644"
 ---
 # Dec. 7644 2026 - Revoga Dec. 7.634 de 21 de setembro de 2026.
 

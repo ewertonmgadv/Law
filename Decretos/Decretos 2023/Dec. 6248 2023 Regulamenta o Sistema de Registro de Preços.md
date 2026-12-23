@@ -3,6 +3,7 @@ titulo: "Dec. 6248 2023 Regulamenta o Sistema de Registro de Preços"
 tipo: "Decreto"
 numero: "6248"
 ano: 2023
+data: "2023-02-13"
 ementa: "Regulamenta no âmbito do Município de Lucas do Rio Verde – MT o Sistema de Registro de Preços previsto no art. 82 a 86 da Lei Federal nº 14.133 de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6248/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6248 2023 Regulamenta o Sistema de Registro de Preços.doc"

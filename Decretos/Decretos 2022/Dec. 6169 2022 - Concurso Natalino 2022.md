@@ -3,6 +3,7 @@ titulo: "Dec. 6169 2022 - Concurso Natalino 2022"
 tipo: "Decreto"
 numero: "6169"
 ano: 2022
+data: "2022-11-30"
 ementa: "Regulamenta a Lei Ordinária nº 3.431, de 24 de novembro de 2022, que Institui o Concurso de Decoração Natalina no Município de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6169/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6169 2022 - Concurso Natalino 2022.odt"

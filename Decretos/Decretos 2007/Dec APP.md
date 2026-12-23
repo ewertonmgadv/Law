@@ -1,7 +1,11 @@
 ---
 titulo: "Dec APP"
 tipo: "Decreto"
+numero: "1669"
+ano: 2007
+data: "2007-08-17"
 ementa: "Define as “Áreas de Preservação Permanentes - APP” como áreas prioritárias de ação governamental no âmbito do Município de Lucas do Rio Verde."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1669/d"
 arquivo_original: "Decretos/Decretos 2007/Dec APP.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

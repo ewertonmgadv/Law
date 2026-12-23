@@ -3,6 +3,7 @@ titulo: "Dec. 4117 2018 - Nomeação Conselho Municipal de Esporte-CMEL"
 tipo: "Decreto"
 numero: "4117"
 ano: 2018
+data: "2018-10-29"
 ementa: "Nomeia membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT- CMEL, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4117/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4117 2018 - Nomeação Conselho Municipal de Esporte-CMEL.doc"

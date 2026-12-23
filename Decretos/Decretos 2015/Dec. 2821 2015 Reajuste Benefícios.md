@@ -3,6 +3,7 @@ titulo: "Dec. 2821 2015 Reajuste Benefícios"
 tipo: "Decreto"
 numero: "2821"
 ano: 2015
+data: "2015-01-14"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT - PREVILUCAS, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2821/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2821 2015 Reajuste Benefícios.doc"

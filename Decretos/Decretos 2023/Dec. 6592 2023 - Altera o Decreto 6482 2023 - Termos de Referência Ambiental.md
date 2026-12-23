@@ -3,6 +3,7 @@ titulo: "Dec. 6592 2023 - Altera o Decreto 6482 2023 - Termos de Referência Amb
 tipo: "Decreto"
 numero: "6592"
 ano: 2023
+data: "2023-11-23"
 ementa: "Altera o Decreto nº 6.482, de 04 de setembro de 2023, que “estabelece termos de referência e procedimentos administrativos de licenciamento ambiental de atividades degradadoras do meio ambiente regularizadas junto ao município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6592/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6592 2023 - Altera o Decreto 6482 2023 - Termos de Referência Ambiental.doc"

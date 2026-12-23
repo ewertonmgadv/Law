@@ -3,6 +3,7 @@ titulo: "Dec. 2700 2014-  Abre Crédito Especial e dá outras providências"
 tipo: "Decreto"
 numero: "2700"
 ano: 2014
+data: "2014-07-08"
 ementa: "Abre Crédito Especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2700/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2700 2014-  Abre Crédito Especial e dá outras providências.doc"

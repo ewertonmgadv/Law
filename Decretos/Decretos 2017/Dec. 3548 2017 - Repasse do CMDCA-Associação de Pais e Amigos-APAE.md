@@ -3,6 +3,7 @@ titulo: "Dec. 3548 2017 - Repasse do CMDCA-Associação de Pais e Amigos-APAE"
 tipo: "Decreto"
 numero: "3548"
 ano: 2017
+data: "2017-07-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3548/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3548 2017 - Repasse do CMDCA-Associação de Pais e Amigos-APAE.doc"
 formato_original: "doc"

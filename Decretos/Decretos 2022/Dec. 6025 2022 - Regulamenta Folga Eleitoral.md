@@ -3,6 +3,7 @@ titulo: "Dec. 6025 2022 - Regulamenta Folga Eleitoral"
 tipo: "Decreto"
 numero: "6025"
 ano: 2022
+data: "2022-08-23"
 ementa: "Regulamenta a folga compensatória de servidor público da Administração Direta e Indireta do Poder Executivo Municipal em virtude de dia de serviço prestado à Justiça Eleitoral."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6025/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6025 2022 - Regulamenta Folga Eleitoral.doc"

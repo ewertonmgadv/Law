@@ -4,6 +4,7 @@ tipo: "Decreto"
 numero: "1334"
 ano: 2004
 data: "2004-12-02"
+ementa: "Aprova, com ressalvas, o Loteamento denominado *“LOTEAMENTO DALASTRA*“."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2004/1334/d"
 arquivo_original: "Decretos/Decretos 2004/Dec 1334 2004  Loteamento Dalastra.doc"
 formato_original: "doc"

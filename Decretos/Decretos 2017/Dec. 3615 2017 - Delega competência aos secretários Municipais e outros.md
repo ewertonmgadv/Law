@@ -3,6 +3,7 @@ titulo: "Dec. 3615 2017 - Delega competência aos secretários Municipais e outr
 tipo: "Decreto"
 numero: "3615"
 ano: 2017
+data: "2017-09-14"
 ementa: "Delega competência ao(a) Diretor(a) de Desenvolvimento Humano e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3615/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3615 2017 - Delega competência aos secretários Municipais e outros.doc"

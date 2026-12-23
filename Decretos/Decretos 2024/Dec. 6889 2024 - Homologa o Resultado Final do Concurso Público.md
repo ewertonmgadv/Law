@@ -3,6 +3,7 @@ titulo: "Dec. 6889 2024 - Homologa o Resultado Final do Concurso Público"
 tipo: "Decreto"
 numero: "6889"
 ano: 2024
+data: "2024-06-26"
 ementa: "Homologa o Resultado Final do Concurso Público nº 01/2024."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6889/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6889 2024 - Homologa o Resultado Final do Concurso Público.doc"

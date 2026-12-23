@@ -3,6 +3,7 @@ titulo: "Lei 4031 2026-PL 99 2026 - Contratação de Profissionais de Saúde - U
 tipo: "Lei Ordinária"
 numero: "4031"
 ano: 2026
+data: "2026-12-08"
 ementa: "Autoriza o Poder Executivo a adotar as providências necessárias para disponibilizar profissionais de saúde à Unidade de Suporte Intermediário de atendimento pré-hospitalar móvel e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4031/l"
 arquivo_original: "Leis/Leis 2026/Lei 4031 2026-PL 99 2026 - Contratação de Profissionais de Saúde - Unidade de Atendimento de Saúde - Corpo de Bombeiros.docx"

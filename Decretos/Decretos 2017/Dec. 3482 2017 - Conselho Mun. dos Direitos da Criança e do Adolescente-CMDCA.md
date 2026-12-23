@@ -3,6 +3,7 @@ titulo: "Dec. 3482 2017 - Conselho Mun. dos Direitos da Criança e do Adolescent
 tipo: "Decreto"
 numero: "3482"
 ano: 2017
+data: "2017-05-31"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3482/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3482 2017 - Conselho Mun. dos Direitos da Criança e do Adolescente-CMDCA.doc"
 formato_original: "doc"

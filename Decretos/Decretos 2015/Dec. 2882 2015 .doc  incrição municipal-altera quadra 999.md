@@ -3,6 +3,7 @@ titulo: "Dec. 2882 2015 .doc  incrição municipal-altera quadra 999"
 tipo: "Decreto"
 numero: "2882"
 ano: 2015
+data: "2015-06-09"
 ementa: "Dispõe sobre as inscrições municipais da “quadra 999” do cadastro imobiliário dos imóveis do perímetro urbano do Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2882/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2882 2015 .doc  incrição municipal-altera quadra 999.doc"

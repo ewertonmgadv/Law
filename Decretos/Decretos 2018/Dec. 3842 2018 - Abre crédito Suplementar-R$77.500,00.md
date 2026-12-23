@@ -3,6 +3,7 @@ titulo: "Dec. 3842 2018 - Abre crédito Suplementar-R$77.500,00"
 tipo: "Decreto"
 numero: "3842"
 ano: 2018
+data: "2018-03-16"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3842/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3842 2018 - Abre crédito Suplementar-R$77.500,00.doc"

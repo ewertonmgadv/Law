@@ -3,6 +3,7 @@ titulo: "Dec. 3882 2018 - Nomeação Conselho de Educação-CME"
 tipo: "Decreto"
 numero: "3882"
 ano: 2018
+data: "2018-04-19"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Educação, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3882/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3882 2018 - Nomeação Conselho de Educação-CME.doc"

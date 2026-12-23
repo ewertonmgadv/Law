@@ -3,6 +3,7 @@ titulo: "Dec. 7025 2024 - Aprova o loteamento Jardim Europa IV"
 tipo: "Decreto"
 numero: "7025"
 ano: 2024
+data: "2024-10-21"
 ementa: "Aprova o loteamento urbano denominado “Jardim Europa IV”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7025/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7025 2024 - Aprova o loteamento Jardim Europa IV.doc"

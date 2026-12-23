@@ -3,6 +3,7 @@ titulo: "Dec. 3652 2017- Dispõe sobre o horário funcionamento interno e atendi
 tipo: "Decreto"
 numero: "3652"
 ano: 2017
+data: "2017-10-16"
 ementa: "Dispõe sobre o funcionamento interno da Administração Direta e Indireta do dia 23 de outubro de 2017 a 31 de dezembro de 2017 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3652/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3652 2017- Dispõe sobre o horário funcionamento interno e atendimento ao público prefeitura.doc"

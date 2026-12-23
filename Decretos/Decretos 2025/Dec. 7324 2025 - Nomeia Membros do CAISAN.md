@@ -3,6 +3,7 @@ titulo: "Dec. 7324 2025 - Nomeia Membros do CAISAN"
 tipo: "Decreto"
 numero: "7324"
 ano: 2025
+data: "2025-10-02"
 ementa: "Nomeia membros para compor a Câmara Intersetorial de Segurança Alimentar e Nutricional – CAISAN de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7324/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7324 2025 - Nomeia Membros do CAISAN.doc"

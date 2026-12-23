@@ -3,6 +3,7 @@ titulo: "Dec. 3756 2017 - Abre crédito suplementar 3.362.473,79"
 tipo: "Decreto"
 numero: "3756"
 ano: 2017
+data: "2017-12-27"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3756/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3756 2017 - Abre crédito suplementar 3.362.473,79.doc"

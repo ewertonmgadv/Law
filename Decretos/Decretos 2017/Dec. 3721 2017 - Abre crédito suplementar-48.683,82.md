@@ -3,6 +3,7 @@ titulo: "Dec. 3721 2017 - Abre crédito suplementar-48.683,82"
 tipo: "Decreto"
 numero: "3721"
 ano: 2017
+data: "2017-12-06"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3721/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3721 2017 - Abre crédito suplementar-48.683,82.doc"

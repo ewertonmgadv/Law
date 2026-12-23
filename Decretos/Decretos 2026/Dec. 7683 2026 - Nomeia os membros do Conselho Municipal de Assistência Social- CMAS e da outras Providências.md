@@ -3,6 +3,7 @@ titulo: "Dec. 7683 2026 - Nomeia os membros do Conselho Municipal de Assistênci
 tipo: "Decreto"
 numero: "7683"
 ano: 2026
+data: "2026-11-06"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social- CMAS, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7683/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7683 2026 - Nomeia os membros do Conselho Municipal de Assistência Social- CMAS e da outras Providências.docx"

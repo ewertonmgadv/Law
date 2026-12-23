@@ -1,13 +1,15 @@
 ---
 titulo: "Dec.  2018 - Nova Composição do Conselho Municipal dos Direitos da Mulher"
 tipo: "Decreto"
-numero: "2018"
+numero: "3766"
 ano: 2018
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/2018/d"
+data: "2018-01-03"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3766/d"
 arquivo_original: "Decretos/Decretos 2018/Dec.  2018 - Nova Composição do Conselho Municipal dos Direitos da Mulher.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2018"
 ---
 # Dec.  2018 - Nova Composição do Conselho Municipal dos Direitos da Mulher
 

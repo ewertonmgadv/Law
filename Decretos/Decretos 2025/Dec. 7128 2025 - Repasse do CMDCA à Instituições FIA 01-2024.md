@@ -3,6 +3,7 @@ titulo: "Dec. 7128 2025 - Repasse do CMDCA à Instituições FIA 01-2024"
 tipo: "Decreto"
 numero: "7128"
 ano: 2025
+data: "2025-01-21"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7128/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7128 2025 - Repasse do CMDCA à Instituições FIA 01-2024.doc"
 formato_original: "doc"

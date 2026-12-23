@@ -3,6 +3,7 @@ titulo: "Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas)"
 tipo: "Lei Ordinária"
 numero: "2152"
 ano: 2013
+data: "2013-09-11"
 ementa: "Autoriza o Poder Executivo a retificar limites e confrontações, desmembrar e descaracterizar imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2152/l"
 arquivo_original: "Leis/Leis 2013/Lei 2152 2013 (Retifica lotes do entorno do Córrego Lucas).doc"

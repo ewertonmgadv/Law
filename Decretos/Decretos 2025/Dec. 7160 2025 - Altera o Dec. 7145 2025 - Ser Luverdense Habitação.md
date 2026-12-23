@@ -3,6 +3,7 @@ titulo: "Dec. 7160 2025 - Altera o Dec. 7145 2025 - Ser Luverdense Habitação"
 tipo: "Decreto"
 numero: "7160"
 ano: 2025
+data: "2025-03-10"
 ementa: "Altera a redação do Decreto nº 7.145, de 13 de fevereiro de 2025, que “Regulamenta o Programa Municipal de Subsídio à Habitação ‘Ser Luverdense Habitação’ instituído pela Lei Municipal nº 3.634/2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7160/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7160 2025 - Altera o Dec. 7145 2025 - Ser Luverdense Habitação.doc"

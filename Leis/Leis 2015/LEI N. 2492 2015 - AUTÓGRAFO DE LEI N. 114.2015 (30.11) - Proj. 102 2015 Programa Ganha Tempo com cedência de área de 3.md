@@ -3,6 +3,7 @@ titulo: "LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 20
 tipo: "Lei Ordinária"
 numero: "2492"
 ano: 2015
+data: "2015-12-02"
 ementa: "Autoriza o Poder Executivo Municipal a ceder o uso, a título não oneroso, de imóvel urbano de propriedade deste Município ao Estado de Mato Grosso e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2492/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2492 2015 - AUTÓGRAFO DE LEI N. 114.2015 (30.11) - Proj. 102 2015 Programa Ganha Tempo com cedência de área de 3.doc"

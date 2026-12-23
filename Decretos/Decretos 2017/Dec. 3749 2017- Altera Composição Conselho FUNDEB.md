@@ -3,6 +3,7 @@ titulo: "Dec. 3749 2017- Altera Composição Conselho FUNDEB"
 tipo: "Decreto"
 numero: "3749"
 ano: 2017
+data: "2017-12-22"
 ementa: "Altera composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, reestruturado pela Lei Municipal N. 2485/2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3749/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3749 2017- Altera Composição Conselho FUNDEB.doc"

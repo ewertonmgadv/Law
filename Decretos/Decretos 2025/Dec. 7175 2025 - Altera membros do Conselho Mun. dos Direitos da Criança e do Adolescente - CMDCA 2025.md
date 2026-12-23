@@ -3,6 +3,7 @@ titulo: "Dec. 7175 2025 - Altera membros do Conselho Mun. dos Direitos da Crian�
 tipo: "Decreto"
 numero: "7175"
 ano: 2025
+data: "2025-03-31"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7175/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7175 2025 - Altera membros do Conselho Mun. dos Direitos da Criança e do Adolescente - CMDCA 2025.doc"

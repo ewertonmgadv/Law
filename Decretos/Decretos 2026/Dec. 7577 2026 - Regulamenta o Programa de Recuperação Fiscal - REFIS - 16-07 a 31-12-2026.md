@@ -3,6 +3,7 @@ titulo: "Dec. 7577 2026 - Regulamenta o Programa de Recuperação Fiscal - REFIS
 tipo: "Decreto"
 numero: "7577"
 ano: 2026
+data: "2026-07-15"
 ementa: "Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7577/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7577 2026 - Regulamenta o Programa de Recuperação Fiscal - REFIS - 16-07 a 31-12-2026.docx"

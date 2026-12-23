@@ -3,6 +3,7 @@ titulo: "Dec. 6928 2024 - Altera o Dec. 6027 2022 - Dispoe sobre Licença Saúde
 tipo: "Decreto"
 numero: "6928"
 ano: 2024
+data: "2024-07-22"
 ementa: "Altera a redação do Decreto nº 6.027, de 25 de agosto de 2022 que “Regulamenta a entrega de documentos referentes à concessão de licença para tratamento de saúde do servidor, licença para o tratamento de saúde de pessoa da família do servidor, flexibilização de jornada e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6928/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6928 2024 - Altera o Dec. 6027 2022 - Dispoe sobre Licença Saúde.doc"

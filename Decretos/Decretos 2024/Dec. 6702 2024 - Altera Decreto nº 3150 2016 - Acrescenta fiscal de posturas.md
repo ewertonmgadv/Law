@@ -3,6 +3,7 @@ titulo: "Dec. 6702 2024 - Altera Decreto nº 3150 2016 - Acrescenta fiscal de po
 tipo: "Decreto"
 numero: "6702"
 ano: 2024
+data: "2024-02-29"
 ementa: "Altera dispositivo do Decreto nº 3.150, de 27 de junho de 2016, que regulamenta o Regime de Plantão da Fiscalização do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6702/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6702 2024 - Altera Decreto nº 3150 2016 - Acrescenta fiscal de posturas.doc"

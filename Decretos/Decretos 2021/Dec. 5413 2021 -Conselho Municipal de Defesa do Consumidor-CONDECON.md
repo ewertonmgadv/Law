@@ -3,6 +3,7 @@ titulo: "Dec. 5413 2021 -Conselho Municipal de Defesa do Consumidor-CONDECON"
 tipo: "Decreto"
 numero: "5413"
 ano: 2021
+data: "2021-04-30"
 ementa: "Nomeia membros para compor o Conselho Municipal de Defesa do Consumidor - CONDECON, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5413/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5413 2021 -Conselho Municipal de Defesa do Consumidor-CONDECON.doc"

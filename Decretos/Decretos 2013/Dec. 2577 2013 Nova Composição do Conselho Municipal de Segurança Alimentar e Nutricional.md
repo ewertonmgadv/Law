@@ -3,6 +3,7 @@ titulo: "Dec. 2577 2013 Nova Composição do Conselho Municipal de Segurança Al
 tipo: "Decreto"
 numero: "2577"
 ano: 2013
+data: "2013-11-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2577/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2577 2013 Nova Composição do Conselho Municipal de Segurança Alimentar e Nutricional.doc"
 formato_original: "doc"

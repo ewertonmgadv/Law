@@ -3,6 +3,7 @@ titulo: "Dec. 4070 2018 - Abre crédito suplementar - 32.288,08"
 tipo: "Decreto"
 numero: "4070"
 ano: 2018
+data: "2018-09-21"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4070/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4070 2018 - Abre crédito suplementar - 32.288,08.doc"

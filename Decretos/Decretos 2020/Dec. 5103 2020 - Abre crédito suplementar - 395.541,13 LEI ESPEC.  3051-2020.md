@@ -3,6 +3,7 @@ titulo: "Dec. 5103 2020 - Abre crédito suplementar - 395.541,13 LEI ESPEC.  305
 tipo: "Decreto"
 numero: "5103"
 ano: 2020
+data: "2020-10-27"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5103/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5103 2020 - Abre crédito suplementar - 395.541,13 LEI ESPEC.  3051-2020.doc"

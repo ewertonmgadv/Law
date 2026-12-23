@@ -3,6 +3,7 @@ titulo: "Dec. 7277 2025 - Altera a Escala dos Plantões da Funerária 2025"
 tipo: "Decreto"
 numero: "7277"
 ano: 2025
+data: "2025-08-12"
 ementa: "Altera o Decreto nº 7.130, de 24 de janeiro de 2025, que “Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 04 de janeiro de 2025 a 31 de janeiro de 2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7277/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7277 2025 - Altera a Escala dos Plantões da Funerária 2025.doc"

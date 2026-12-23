@@ -3,6 +3,7 @@ titulo: "LEI N. 2370.2014 Proj. 137 2014 (Altera Lei n. 1.818 2010)"
 tipo: "Lei Ordinária"
 numero: "2370"
 ano: 2014
+data: "2014-12-09"
 ementa: "Acrescenta dispositivos na Lei Municipal n. 1818, de 1º de março de 2010 e da outras previdências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2370/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2370.2014 Proj. 137 2014 (Altera Lei n. 1.818 2010).doc"

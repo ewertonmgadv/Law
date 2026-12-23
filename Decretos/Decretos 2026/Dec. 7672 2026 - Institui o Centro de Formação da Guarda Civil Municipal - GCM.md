@@ -3,6 +3,7 @@ titulo: "Dec. 7672 2026 - Institui o Centro de Formação da Guarda Civil Munici
 tipo: "Decreto"
 numero: "7672"
 ano: 2026
+data: "2026-10-22"
 ementa: "Institui o Centro de Formação da Guarda Civil Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7672/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7672 2026 - Institui o Centro de Formação da Guarda Civil Municipal - GCM.docx"

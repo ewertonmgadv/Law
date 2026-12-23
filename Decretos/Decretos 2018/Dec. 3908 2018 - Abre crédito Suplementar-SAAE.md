@@ -3,6 +3,7 @@ titulo: "Dec. 3908 2018 - Abre crédito Suplementar-SAAE"
 tipo: "Decreto"
 numero: "3908"
 ano: 2018
+data: "2018-05-14"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3908/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3908 2018 - Abre crédito Suplementar-SAAE.doc"

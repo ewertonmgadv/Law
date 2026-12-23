@@ -3,6 +3,7 @@ titulo: "Dec. 4304 2019 -Nomeia os membros do Conselho Municipal de Agricultura"
 tipo: "Decreto"
 numero: "4304"
 ano: 2019
+data: "2019-04-15"
 ementa: "Nomeia membros para compor o Conselho Municipal de Agricultura, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4304/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4304 2019 -Nomeia os membros do Conselho Municipal de Agricultura.doc"

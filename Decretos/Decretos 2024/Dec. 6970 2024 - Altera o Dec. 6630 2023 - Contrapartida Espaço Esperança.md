@@ -3,6 +3,7 @@ titulo: "Dec. 6970 2024 - Altera o Dec. 6630 2023 - Contrapartida Espaço Espera
 tipo: "Decreto"
 numero: "6970"
 ano: 2024
+data: "2024-08-29"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6970/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6970 2024 - Altera o Dec. 6630 2023 - Contrapartida Espaço Esperança.doc"
 formato_original: "doc"

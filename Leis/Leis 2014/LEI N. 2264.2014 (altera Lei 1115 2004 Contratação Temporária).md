@@ -3,6 +3,7 @@ titulo: "LEI N. 2264.2014 (altera Lei 1115 2004 Contratação Temporária)"
 tipo: "Lei Ordinária"
 numero: "2264"
 ano: 2014
+data: "2014-05-06"
 ementa: "Acrescenta e altera dispositivos na Lei n. 1.115, de 22 de dezembro de 2004."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2264/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2264.2014 (altera Lei 1115 2004 Contratação Temporária).doc"

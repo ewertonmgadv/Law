@@ -3,6 +3,7 @@ titulo: "Dec. 5770 2022 - suplementação 611.025,22"
 tipo: "Decreto"
 numero: "5770"
 ano: 2022
+data: "2022-01-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5770/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5770 2022 - suplementação 611.025,22.doc"

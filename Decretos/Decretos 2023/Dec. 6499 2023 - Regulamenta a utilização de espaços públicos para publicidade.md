@@ -3,6 +3,7 @@ titulo: "Dec. 6499 2023 - Regulamenta a utilização de espaços públicos para 
 tipo: "Decreto"
 numero: "6499"
 ano: 2023
+data: "2023-09-18"
 ementa: "Regulamenta o procedimento de concessão para o uso de espaços públicos de domínio do Município de Lucas Do Rio Verde /MT, previsto no art. 134 e seguintes da lei complementar 60/2008 e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6499/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6499 2023 - Regulamenta a utilização de espaços públicos para publicidade.doc"

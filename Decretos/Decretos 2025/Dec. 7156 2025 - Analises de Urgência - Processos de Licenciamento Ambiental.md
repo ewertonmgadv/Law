@@ -3,6 +3,7 @@ titulo: "Dec. 7156 2025 - Analises de Urgência - Processos de Licenciamento Amb
 tipo: "Decreto"
 numero: "7156"
 ano: 2025
+data: "2025-03-06"
 ementa: "Dispõe sobre os procedimentos para solicitação de urgência na análise de Processos de Licenciamento Ambiental no âmbito do município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7156/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7156 2025 - Analises de Urgência - Processos de Licenciamento Ambiental.doc"

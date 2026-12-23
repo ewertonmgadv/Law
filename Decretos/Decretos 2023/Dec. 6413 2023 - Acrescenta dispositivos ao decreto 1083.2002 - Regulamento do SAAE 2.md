@@ -3,6 +3,7 @@ titulo: "Dec. 6413 2023 - Acrescenta dispositivos ao decreto 1083.2002 - Regulam
 tipo: "Decreto"
 numero: "6413"
 ano: 2023
+data: "2023-07-18"
 ementa: "Altera redação e acrescenta dispositivos ao Regulamento de Serviços de Água e Esgoto do Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde - MT, aprovado pelo Decreto Municipal nº 1.083, de 2002."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6413/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6413 2023 - Acrescenta dispositivos ao decreto 1083.2002 - Regulamento do SAAE 2.doc"

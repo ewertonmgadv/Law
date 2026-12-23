@@ -3,6 +3,7 @@ titulo: "Dec. 7284 2025 - Aprova o Regimento Interno do Conselho de Políticas C
 tipo: "Decreto"
 numero: "7284"
 ano: 2025
+data: "2025-08-18"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Políticas Culturais de Lucas do Rio Verde – CMPC/LRV."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7284/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7284 2025 - Aprova o Regimento Interno do Conselho de Políticas Culturais CMPC 2024-2026.doc"

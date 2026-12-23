@@ -3,6 +3,7 @@ titulo: "Lei 2655 2017-legislativo-RGA prefeito-vice-vereadores e secretários"
 tipo: "Lei Ordinária"
 numero: "2655"
 ano: 2017
+data: "2017-06-13"
 ementa: "Dispõe sobre a revisão geral anual da remuneração dos Vereadores, Secretários Municipais, Prefeito e Vice-Prefeito."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2655/l"
 arquivo_original: "Leis/Leis 2017/Lei 2655 2017-legislativo-RGA prefeito-vice-vereadores e secretários.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2755 2014- Conselho Municipal do Trabalho"
 tipo: "Decreto"
 numero: "2755"
 ano: 2014
+data: "2014-10-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2755/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2755 2014- Conselho Municipal do Trabalho.doc"
 formato_original: "doc"

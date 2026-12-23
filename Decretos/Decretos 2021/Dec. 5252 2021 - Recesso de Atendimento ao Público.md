@@ -3,6 +3,7 @@ titulo: "Dec. 5252 2021 - Recesso de Atendimento ao Público"
 tipo: "Decreto"
 numero: "5252"
 ano: 2021
+data: "2021-01-04"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde, estabelece expediente interno em datas que especifica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5252/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5252 2021 - Recesso de Atendimento ao Público.doc"

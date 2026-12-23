@@ -3,6 +3,7 @@ titulo: "Dec. 6717 2024 - Altera membros do Conselho Municipal de Saúde 2024-2
 tipo: "Decreto"
 numero: "6717"
 ano: 2024
+data: "2024-03-07"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Saúde, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6717/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6717 2024 - Altera membros do Conselho Municipal de Saúde 2024-2025.doc"

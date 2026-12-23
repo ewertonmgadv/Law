@@ -3,6 +3,7 @@ titulo: "LEI N. 2246.2014 (São Cristóvão alteração valores para R$ 35.500,0
 tipo: "Lei Ordinária"
 numero: "2246"
 ano: 2014
+data: "2014-04-16"
 ementa: "Altera a súmula e o artigo 1º da Lei Municipal n. 2.205, de 12 de fevereiro de 2014, que autoriza o Poder Executivo Municipal firmar convênio com a Associação Recreativa, Esportiva e Cultural São Cristóvão para a concessão de auxílio financeiro dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2246/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2246.2014 (São Cristóvão alteração valores para R$ 35.500,00).doc"

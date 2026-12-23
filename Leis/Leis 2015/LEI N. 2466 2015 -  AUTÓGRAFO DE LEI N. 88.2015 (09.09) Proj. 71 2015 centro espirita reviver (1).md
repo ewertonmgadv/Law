@@ -3,6 +3,7 @@ titulo: "LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 
 tipo: "Lei Ordinária"
 numero: "2466"
 ano: 2015
+data: "2015-09-15"
 ementa: "Autoriza o Poder Executivo a ceder o uso de imóvel urbano de propriedade do Município à Associação Espírita Reviver e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2466/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2466 2015 -  AUTÓGRAFO DE LEI N. 88.2015 (09.09) Proj. 71 2015 centro espirita reviver (1).doc"

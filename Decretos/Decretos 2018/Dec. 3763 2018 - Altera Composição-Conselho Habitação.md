@@ -3,6 +3,7 @@ titulo: "Dec. 3763 2018 - Altera Composição-Conselho Habitação"
 tipo: "Decreto"
 numero: "3763"
 ano: 2018
+data: "2018-01-02"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3763/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3763 2018 - Altera Composição-Conselho Habitação.doc"

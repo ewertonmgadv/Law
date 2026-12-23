@@ -3,6 +3,7 @@ titulo: "Dec. 3505 2017 - Nova Composição do Conselho Municipal dos Direitos d
 tipo: "Decreto"
 numero: "3505"
 ano: 2017
+data: "2017-06-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3505/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3505 2017 - Nova Composição do Conselho Municipal dos Direitos da Mulher.doc"
 formato_original: "doc"

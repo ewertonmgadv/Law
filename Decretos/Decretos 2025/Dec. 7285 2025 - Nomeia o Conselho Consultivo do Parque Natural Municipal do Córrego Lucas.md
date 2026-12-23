@@ -3,6 +3,7 @@ titulo: "Dec. 7285 2025 - Nomeia o Conselho Consultivo do Parque Natural Municip
 tipo: "Decreto"
 numero: "7285"
 ano: 2025
+data: "2025-08-19"
 ementa: "Nomeia os membros para comporem o Conselho Consultivo do Parque Natural Municipal do Córrego Lucas e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7285/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7285 2025 - Nomeia o Conselho Consultivo do Parque Natural Municipal do Córrego Lucas.doc"

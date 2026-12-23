@@ -3,6 +3,7 @@ titulo: "Dec. 6905 2024 - Componente Especializado SAÚDE"
 tipo: "Decreto"
 numero: "6905"
 ano: 2024
+data: "2024-07-08"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; aprova o regulamento dos procedimentos de solicitação, intermediação e dispensação de medicações da Farmácia de Alto Custo, dos Programas do Ministério, no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6905/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6905 2024 - Componente Especializado SAÚDE.doc"

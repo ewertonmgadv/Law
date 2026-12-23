@@ -3,6 +3,7 @@ titulo: "Dec. 5832 2022 - Regulamenta utilização do Centro de Eventos Munarett
 tipo: "Decreto"
 numero: "5832"
 ano: 2022
+data: "2022-03-11"
 ementa: "Dispõe sobre o uso do Parque de Exposições Roberto Munaretto fixa preço público para utilização do espaço por particulares e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5832/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5832 2022 - Regulamenta utilização do Centro de Eventos Munaretto.doc"

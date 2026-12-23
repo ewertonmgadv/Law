@@ -3,6 +3,7 @@ titulo: "Dec. 4542 2019 - Critérios Nacionais e Critérios Adicionais Municipai
 tipo: "Decreto"
 numero: "4542"
 ano: 2019
+data: "2019-11-12"
 ementa: "Dispõe sobre os critérios nacionais e os critérios adicionais municipais para priorização de candidatos a beneficiários do Programa Minha Casa Minha Vida – PMCMV pontualmente no Residencial Vida Nova II e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4542/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4542 2019 - Critérios Nacionais e Critérios Adicionais Municipais - Minha Casa Minha Vida.doc"

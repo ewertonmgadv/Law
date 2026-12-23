@@ -3,6 +3,7 @@ titulo: "Dec. 4022 2018 - abre crédito suplementar-496.600,00"
 tipo: "Decreto"
 numero: "4022"
 ano: 2018
+data: "2018-08-09"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4022/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4022 2018 - abre crédito suplementar-496.600,00.doc"

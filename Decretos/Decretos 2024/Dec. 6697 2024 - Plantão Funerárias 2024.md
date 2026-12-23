@@ -3,6 +3,7 @@ titulo: "Dec. 6697 2024 - Plantão Funerárias 2024"
 tipo: "Decreto"
 numero: "6697"
 ano: 2024
+data: "2024-02-27"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 04 de janeiro de 2024 a 04 de janeiro de 2025, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6697/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6697 2024 - Plantão Funerárias 2024.doc"

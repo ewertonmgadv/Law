@@ -3,6 +3,7 @@ titulo: "Dec. 6734 2024 - Abre crédito suplementar 1.347.691,18"
 tipo: "Decreto"
 numero: "6734"
 ano: 2024
+data: "2024-03-19"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6734/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6734 2024 - Abre crédito suplementar 1.347.691,18.doc"

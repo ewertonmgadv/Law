@@ -3,6 +3,7 @@ titulo: "Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementa�
 tipo: "Lei Ordinária"
 numero: "3071"
 ano: 2020
+data: "2020-07-01"
 ementa: "Altera a Lei n° 2.725/2017 e alterações (PPA exercício 2018/2021), a Lei n° 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n° 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3071/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3071 2020 - Autógrafo de Lei N. 52 - Proj. 44 2020 (Suplementação excesso para apoio financeiro da União aos entes que recebem FPM contrato de gestão).doc"

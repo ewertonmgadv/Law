@@ -3,6 +3,7 @@ titulo: "Dec. 4039 2018 - Doação TRT"
 tipo: "Decreto"
 numero: "4039"
 ano: 2018
+data: "2018-08-27"
 ementa: "Dispõe sobre a desafetação de área pública que especifica e autoriza a proceder a posterior doação sem encargos para a União Federal, para uso do Tribunal Regional do Trabalho-23ª Região."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4039/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4039 2018 - Doação TRT.doc"

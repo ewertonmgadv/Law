@@ -3,6 +3,7 @@ titulo: "Dec. 7300 2025 - Nomeia Membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "7300"
 ano: 2025
+data: "2025-09-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa Idosa - COMDIPI, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7300/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7300 2025 - Nomeia Membros do Conselho Mun. dos Direitos da Pessoa Idosa 2025.doc"

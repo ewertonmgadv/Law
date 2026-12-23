@@ -3,6 +3,7 @@ titulo: "Dec. 5378 2021 - EQUIPE TECNICA DE MONITORAMENTO PLANO MUNICIPAL DE EDU
 tipo: "Decreto"
 numero: "5378"
 ano: 2021
+data: "2021-04-07"
 ementa: "Nomeia Equipe técnica de monitoramento do Plano Municipal de Educação do município de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5378/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5378 2021 - EQUIPE TECNICA DE MONITORAMENTO PLANO MUNICIPAL DE EDUCAÇÃO.doc"

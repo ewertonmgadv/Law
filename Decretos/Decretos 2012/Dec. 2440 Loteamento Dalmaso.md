@@ -3,6 +3,7 @@ titulo: "Dec. 2440 Loteamento Dalmaso"
 tipo: "Decreto"
 numero: "2440"
 ano: 2012
+data: "2012-12-13"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Dalmaso”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2440/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2440 Loteamento Dalmaso.doc"

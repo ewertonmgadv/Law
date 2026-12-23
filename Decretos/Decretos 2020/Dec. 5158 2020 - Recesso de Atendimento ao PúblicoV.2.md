@@ -3,6 +3,7 @@ titulo: "Dec. 5158 2020 - Recesso de Atendimento ao PúblicoV.2"
 tipo: "Decreto"
 numero: "5158"
 ano: 2020
+data: "2020-11-27"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde, estabelece expediente interno em datas que especifica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5158/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5158 2020 - Recesso de Atendimento ao PúblicoV.2.doc"

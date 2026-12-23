@@ -3,6 +3,7 @@ titulo: "Dec. 7445 2026 - Luto - Sheila Patrícia de Santana"
 tipo: "Decreto"
 numero: "7445"
 ano: 2026
+data: "2026-02-06"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7445/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7445 2026 - Luto - Sheila Patrícia de Santana.docx"
 formato_original: "docx"

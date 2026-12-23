@@ -3,6 +3,7 @@ titulo: "Dec. 5709 2021 - Altera dispositivos do Decreto n. 5.256-2021"
 tipo: "Decreto"
 numero: "5709"
 ano: 2021
+data: "2021-12-02"
 ementa: "Altera dispositivos do Decreto n. 5.256/2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5709/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5709 2021 - Altera dispositivos do Decreto n. 5.256-2021.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3172 2021 - Autógrafo 44-Proj.12 2021-Legis-Declara de Utilidad
 tipo: "Lei Ordinária"
 numero: "3172"
 ano: 2021
+data: "2021-05-19"
 ementa: "Declara de utilidade pública a Igreja Evangélica Pentecostal A Palavra de Cristo para o Brasil de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3172/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3172 2021 - Autógrafo 44-Proj.12 2021-Legis-Declara de Utilidade Pública.doc"

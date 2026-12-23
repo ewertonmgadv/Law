@@ -3,6 +3,7 @@ titulo: "Dec. 5946 2022 - Revoga Decreto n. 4.113-2018 - Horário de expediente 
 tipo: "Decreto"
 numero: "5946"
 ano: 2022
+data: "2022-06-10"
 ementa: "Revoga o Decreto n. 4.113/2018, que dispõe sobre o horário de expediente da equipe volante do PSF IX-Rural do Município de Lucas do rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5946/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5946 2022 - Revoga Decreto n. 4.113-2018 - Horário de expediente equipe volante PSF IX Rural.doc"

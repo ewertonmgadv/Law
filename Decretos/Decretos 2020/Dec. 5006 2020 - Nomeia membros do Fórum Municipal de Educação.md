@@ -3,6 +3,7 @@ titulo: "Dec. 5006 2020 - Nomeia membros do Fórum Municipal de Educação"
 tipo: "Decreto"
 numero: "5006"
 ano: 2020
+data: "2020-09-03"
 ementa: "Nomeia membros para compor o Fórum Municipal de Educação para acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5006/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5006 2020 - Nomeia membros do Fórum Municipal de Educação.doc"

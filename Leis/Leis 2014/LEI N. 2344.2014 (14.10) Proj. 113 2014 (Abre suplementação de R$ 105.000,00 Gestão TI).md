@@ -3,6 +3,7 @@ titulo: "LEI N. 2344.2014 (14.10) Proj. 113 2014 (Abre suplementação de R$ 105
 tipo: "Lei Ordinária"
 numero: "2344"
 ano: 2014
+data: "2014-10-14"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014 e alterações e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2344/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2344.2014 (14.10) Proj. 113 2014 (Abre suplementação de R$ 105.000,00 Gestão TI).doc"

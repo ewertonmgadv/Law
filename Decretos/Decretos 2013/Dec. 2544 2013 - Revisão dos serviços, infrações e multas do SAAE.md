@@ -3,6 +3,7 @@ titulo: "Dec. 2544 2013 - Revisão dos serviços, infrações e multas do SAAE"
 tipo: "Decreto"
 numero: "2544"
 ano: 2013
+data: "2013-08-28"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2544/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2544 2013 - Revisão dos serviços, infrações e multas do SAAE.doc"
 formato_original: "doc"

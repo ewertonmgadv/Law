@@ -3,6 +3,7 @@ titulo: "Dec. 3656 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3656"
 ano: 2017
+data: "2017-10-17"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3656/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3656 2017 - Abre crédito suplementar.doc"

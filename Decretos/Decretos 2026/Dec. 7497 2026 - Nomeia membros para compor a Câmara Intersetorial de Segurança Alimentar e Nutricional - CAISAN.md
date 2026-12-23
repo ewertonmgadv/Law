@@ -3,6 +3,7 @@ titulo: "Dec. 7497 2026 - Nomeia membros para compor a Câmara Intersetorial de 
 tipo: "Decreto"
 numero: "7497"
 ano: 2026
+data: "2026-04-07"
 ementa: "Nomeia membros para compor a Câmara Intersetorial de Segurança Alimentar e Nutricional - CAISAN de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7497/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7497 2026 - Nomeia membros para compor a Câmara Intersetorial de Segurança Alimentar e Nutricional - CAISAN.docx"

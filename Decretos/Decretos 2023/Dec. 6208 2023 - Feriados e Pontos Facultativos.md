@@ -3,6 +3,7 @@ titulo: "Dec. 6208 2023 - Feriados e Pontos Facultativos"
 tipo: "Decreto"
 numero: "6208"
 ano: 2023
+data: "2023-01-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6208/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6208 2023 - Feriados e Pontos Facultativos.doc"
 formato_original: "doc"

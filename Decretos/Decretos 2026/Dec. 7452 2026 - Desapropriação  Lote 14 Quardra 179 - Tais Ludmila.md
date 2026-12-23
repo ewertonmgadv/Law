@@ -3,6 +3,7 @@ titulo: "Dec. 7452 2026 - Desapropriação  Lote 14 Quardra 179 - Tais Ludmila"
 tipo: "Decreto"
 numero: "7452"
 ano: 2026
+data: "2026-02-13"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7452/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7452 2026 - Desapropriação  Lote 14 Quardra 179 - Tais Ludmila.docx"

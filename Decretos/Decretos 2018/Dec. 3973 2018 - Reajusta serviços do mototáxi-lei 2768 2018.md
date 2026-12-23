@@ -3,6 +3,7 @@ titulo: "Dec. 3973 2018 - Reajusta serviços do mototáxi-lei 2768 2018"
 tipo: "Decreto"
 numero: "3973"
 ano: 2018
+data: "2018-07-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3973/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3973 2018 - Reajusta serviços do mototáxi-lei 2768 2018.doc"
 formato_original: "doc"

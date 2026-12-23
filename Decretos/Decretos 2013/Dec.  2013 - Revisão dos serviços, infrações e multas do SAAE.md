@@ -1,14 +1,16 @@
 ---
 titulo: "Dec.  2013 - Revisão dos serviços, infrações e multas do SAAE"
 tipo: "Decreto"
-numero: "2013"
+numero: "2544"
 ano: 2013
+data: "2013-08-28"
 ementa: "Reajusta o valor dos custos dos serviços, infrações e multas aplicados pela Autarquia Municipal SAAE - Serviço Autônomo de Água e Esgoto e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2013/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2544/d"
 arquivo_original: "Decretos/Decretos 2013/Dec.  2013 - Revisão dos serviços, infrações e multas do SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2013"
 ---
 # Dec.  2013 - Revisão dos serviços, infrações e multas do SAAE
 

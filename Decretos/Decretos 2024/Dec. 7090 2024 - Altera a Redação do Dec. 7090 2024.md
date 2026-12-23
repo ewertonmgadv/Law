@@ -3,6 +3,7 @@ titulo: "Dec. 7090 2024 - Altera a Redação do Dec. 7090 2024"
 tipo: "Decreto"
 numero: "7090"
 ano: 2024
+data: "2024-12-12"
 ementa: "Altera a redação do Decreto nº 6.769, de 04 de abril de 2024, que “Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7090/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7090 2024 - Altera a Redação do Dec. 7090 2024.doc"

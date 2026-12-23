@@ -3,6 +3,7 @@ titulo: "Dec. 2480 2013 SAAE"
 tipo: "Decreto"
 numero: "2480"
 ano: 2013
+data: "2013-03-27"
 ementa: "Autoriza abertura de Crédito Adicional Suplementar para o Serviço Autônomo de Água e Esgoto – SAAE de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2480/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2480 2013 SAAE.doc"

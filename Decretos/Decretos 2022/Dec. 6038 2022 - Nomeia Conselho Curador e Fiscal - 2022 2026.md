@@ -3,6 +3,7 @@ titulo: "Dec. 6038 2022 - Nomeia Conselho Curador e Fiscal - 2022 2026"
 tipo: "Decreto"
 numero: "6038"
 ano: 2022
+data: "2022-09-01"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Deliberativo e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6038/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6038 2022 - Nomeia Conselho Curador e Fiscal - 2022 2026.doc"

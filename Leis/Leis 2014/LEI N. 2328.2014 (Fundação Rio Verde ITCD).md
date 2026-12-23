@@ -3,6 +3,7 @@ titulo: "LEI N. 2328.2014 (Fundação Rio Verde ITCD)"
 tipo: "Lei Ordinária"
 numero: "2328"
 ano: 2014
+data: "2014-09-16"
 ementa: "Autoriza o Poder Executivo Municipal a firmar contrato de cessão uso de bem imóvel com a Fundação de Pesquisa e Desenvolvimento Tecnológico Rio Verde e altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 e alterações (LDO exercício de 2014) e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2328/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2328.2014 (Fundação Rio Verde ITCD).doc"

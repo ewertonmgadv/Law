@@ -3,6 +3,7 @@ titulo: "Dec. 7603 2026 - Nomeia os membros para compor o Conselho Municipal de 
 tipo: "Decreto"
 numero: "7603"
 ano: 2026
+data: "2026-08-17"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7603/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7603 2026 - Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD.docx"

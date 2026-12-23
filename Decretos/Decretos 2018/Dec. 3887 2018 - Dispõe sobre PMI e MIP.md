@@ -3,6 +3,7 @@ titulo: "Dec. 3887 2018 - Dispõe sobre PMI e MIP"
 tipo: "Decreto"
 numero: "3887"
 ano: 2018
+data: "2018-04-23"
 ementa: "Dispõe sobre o Procedimento de Manifestação de Interesse - PMI e sobre a Manifestação de Interesse da Iniciativa Privada – MIP e estabelece outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3887/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3887 2018 - Dispõe sobre PMI e MIP.doc"

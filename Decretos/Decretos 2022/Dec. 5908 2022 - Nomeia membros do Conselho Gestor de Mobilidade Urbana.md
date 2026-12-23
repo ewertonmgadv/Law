@@ -3,6 +3,7 @@ titulo: "Dec. 5908 2022 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "5908"
 ano: 2022
+data: "2022-05-11"
 ementa: "Nomeia os membros do Conselho Gestor da Mobilidade Urbana de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5908/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5908 2022 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

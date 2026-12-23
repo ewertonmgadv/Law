@@ -3,6 +3,7 @@ titulo: "Dec. 6775 2024 - Revoga o Decreto nº 5599 2021 - COMCITE"
 tipo: "Decreto"
 numero: "6775"
 ano: 2024
+data: "2024-04-04"
 ementa: "Revoga o Decreto nº 5.599, de 29 de setembro de 2021, que “Nomeia novos membros para composição do Conselho Municipal de Ciência, Inovação e Tecnologia Educacional - COMCITE, do Município de Lucas do Rio Verde e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6775/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6775 2024 - Revoga o Decreto nº 5599 2021 - COMCITE.doc"

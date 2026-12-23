@@ -3,6 +3,7 @@ titulo: "Dec. 7217 2025 - Abre crédito suplementar 1.084.159,71"
 tipo: "Decreto"
 numero: "7217"
 ano: 2025
+data: "2025-05-19"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7217/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7217 2025 - Abre crédito suplementar 1.084.159,71.doc"

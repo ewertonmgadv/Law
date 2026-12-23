@@ -3,6 +3,7 @@ titulo: "Lei 2539 2016- Bonus SAÚDE de R$ 100,00 a R$ 1.000,00"
 tipo: "Lei Ordinária"
 numero: "2539"
 ano: 2016
+data: "2016-04-01"
 ementa: "Autoriza o Poder Executivo a conceder bônus, a título de gratificação, aos servidores efetivos que forem designados para gerenciarem Postos de Saúde da Família-PSF e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2539/l"
 arquivo_original: "Leis/Leis 2016/Lei 2539 2016- Bonus SAÚDE de R$ 100,00 a R$ 1.000,00.doc"

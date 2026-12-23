@@ -3,6 +3,7 @@ titulo: "Dec. 4601 2019 - Abre crédito suplementar - 1.641.213,82"
 tipo: "Decreto"
 numero: "4601"
 ano: 2019
+data: "2019-12-26"
 ementa: "Abre Crédito Especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4601/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4601 2019 - Abre crédito suplementar - 1.641.213,82.doc"

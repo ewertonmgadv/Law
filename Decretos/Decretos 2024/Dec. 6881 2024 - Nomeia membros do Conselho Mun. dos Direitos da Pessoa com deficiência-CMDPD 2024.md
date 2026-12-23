@@ -3,6 +3,7 @@ titulo: "Dec. 6881 2024 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "6881"
 ano: 2024
+data: "2024-06-24"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa com Deficiência, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6881/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6881 2024 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa com deficiência-CMDPD 2024.doc"

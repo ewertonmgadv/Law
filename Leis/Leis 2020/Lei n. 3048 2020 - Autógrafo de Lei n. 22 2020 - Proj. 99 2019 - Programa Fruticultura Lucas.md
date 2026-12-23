@@ -3,6 +3,7 @@ titulo: "Lei n. 3048 2020 - Autógrafo de Lei n. 22 2020 - Proj. 99 2019 - Progr
 tipo: "Lei Ordinária"
 numero: "3048"
 ano: 2020
+data: "2020-03-23"
 ementa: "Institui o Programa Municipal de Incentivos a Fruticultura Irrigada – Frutifica Lucas, no Município de Lucas do Rio Verde-MT, e autoriza a concessão de incentivo aos produtores rurais estabelecidos no Município a fim de fomentar a implantação da fruticultura irrigada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3048/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3048 2020 - Autógrafo de Lei n. 22 2020 - Proj. 99 2019 - Programa Fruticultura Lucas.doc"

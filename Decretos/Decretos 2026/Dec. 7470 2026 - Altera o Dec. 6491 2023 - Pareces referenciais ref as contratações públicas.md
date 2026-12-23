@@ -3,6 +3,7 @@ titulo: "Dec. 7470 2026 - Altera o Dec. 6491 2023 - Pareces referenciais ref as 
 tipo: "Decreto"
 numero: "7470"
 ano: 2026
+data: "2026-03-06"
 ementa: "Revoga dispositivo do Decreto nº 6.491, de 11 de setembro de 2023, que “Adota os pareceres referenciais relacionados às contratações públicas e às minutas padronizadas de editais de licitação, contratos, convênios e congêneres e termos aditivos, no âmbito da Administração Pública Direta e Indireta do Município de Lucas do Rio Verde/MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7470/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7470 2026 - Altera o Dec. 6491 2023 - Pareces referenciais ref as contratações públicas.docx"

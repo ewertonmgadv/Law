@@ -3,7 +3,7 @@ titulo: "EMENDA A LEI ORGÂNICA N. 04.2005"
 tipo: "Lei Orgânica"
 numero: "4"
 ano: 2005
-ementa: "Institui a Comissão Especial de Revisão da Lei"
+ementa: "Institui a Comissão Especial de Revisão da Lei Orgânica Municipal, e dá outras providências."
 arquivo_original: "Leis/Lei Orgânica/Emenda Lei Orgânica scaneadas/EMENDA A LEI ORGÂNICA N. 04.2005.pdf"
 formato_original: "pdf"
 paginas: 64

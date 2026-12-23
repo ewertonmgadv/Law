@@ -3,6 +3,7 @@ titulo: "Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas"
 tipo: "Lei Ordinária"
 numero: "2538"
 ano: 2016
+data: "2016-04-01"
 ementa: "Altera dispositivos e os Anexos I, II e V da Lei Municipal n. 2.423/2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2538/l"
 arquivo_original: "Leis/Leis 2016/Lei 2538 2016 (alteração Lei 2134 2013)-Previlucas.doc"

@@ -3,6 +3,7 @@ titulo: "Dec 2002 2009 - Comissão Urbanismo alteração"
 tipo: "Decreto"
 numero: "2002"
 ano: 2009
+data: "2009-11-10"
 ementa: "Altera a alínea “a”, do inciso I, do §1º, do artigo 2º, do Decreto 1919/2009."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/2002/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 2002 2009 - Comissão Urbanismo alteração.doc"

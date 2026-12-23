@@ -3,6 +3,7 @@ titulo: "Dec. 3613 2017 - COMITE DE INVESTIMENTOS-PREVILUCAS"
 tipo: "Decreto"
 numero: "3613"
 ano: 2017
+data: "2017-09-13"
 ementa: "Dispõe sobre a estruturação do regulamento do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3613/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3613 2017 - COMITE DE INVESTIMENTOS-PREVILUCAS.doc"

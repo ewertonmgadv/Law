@@ -3,6 +3,7 @@ titulo: "LEI N. 2305.2014 (alteração PPA 2014 - 2017)"
 tipo: "Lei Ordinária"
 numero: "2305"
 ano: 2014
+data: "2014-07-31"
 ementa: "Altera a Lei Municipal n. 2159/2013 (PPA exercício 2014/2017) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2305/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2305.2014 (alteração PPA 2014 - 2017).doc"

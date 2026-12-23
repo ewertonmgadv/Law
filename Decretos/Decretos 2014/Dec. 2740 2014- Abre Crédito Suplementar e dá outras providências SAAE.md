@@ -3,6 +3,7 @@ titulo: "Dec. 2740 2014- Abre Crédito Suplementar e dá outras providências SA
 tipo: "Decreto"
 numero: "2740"
 ano: 2014
+data: "2014-09-11"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2740/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2740 2014- Abre Crédito Suplementar e dá outras providências SAAE.doc"

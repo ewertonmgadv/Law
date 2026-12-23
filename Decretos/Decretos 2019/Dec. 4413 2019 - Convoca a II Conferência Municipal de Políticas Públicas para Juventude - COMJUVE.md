@@ -3,6 +3,7 @@ titulo: "Dec. 4413 2019 - Convoca a II Conferência Municipal de Políticas Púb
 tipo: "Decreto"
 numero: "4413"
 ano: 2019
+data: "2019-07-26"
 ementa: "Convoca a II Conferência Municipal de Políticas Públicas para a Juventude do município de Lucas do Rio Verde MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4413/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4413 2019 - Convoca a II Conferência Municipal de Políticas Públicas para Juventude - COMJUVE.doc"

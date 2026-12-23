@@ -3,6 +3,7 @@ titulo: "Dec. 7111 2025 - Altera o Dec. 6871 2024 - GGI-M - Inclui Cavalaria e P
 tipo: "Decreto"
 numero: "7111"
 ano: 2025
+data: "2025-01-07"
 ementa: "Altera dispositivo do Decreto nº 6.871, de 18 de junho de 2024 que “Cria o Gabinete de Gestão Integrada Municipal GGI-M, vinculado a chefia de gabinete e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7111/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7111 2025 - Altera o Dec. 6871 2024 - GGI-M - Inclui Cavalaria e Politec.doc"

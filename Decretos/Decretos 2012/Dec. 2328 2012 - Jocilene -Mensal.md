@@ -3,6 +3,7 @@ titulo: "Dec. 2328 2012 - Jocilene -Mensal"
 tipo: "Decreto"
 numero: "2328"
 ano: 2012
+data: "2012-03-01"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2328/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2328 2012 - Jocilene -Mensal.doc"

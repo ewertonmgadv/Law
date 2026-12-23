@@ -3,6 +3,7 @@ titulo: "Lei 3518 2023-LEGIS- Aut 45 - Proj. 12.2023 - PREVENÇÃO DE ATENTADO E
 tipo: "Lei Ordinária"
 numero: "3518"
 ano: 2023
+data: "2023-05-17"
 ementa: "Institui a política municipal de prevenção e enfrentamento a atentados violentos praticados nas dependências das escolas públicas municipais e da rede conveniada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3518/l"
 arquivo_original: "Leis/Leis 2023/Lei 3518 2023-LEGIS- Aut 45 - Proj. 12.2023 - PREVENÇÃO DE ATENTADO EM ESCOLAS.doc"

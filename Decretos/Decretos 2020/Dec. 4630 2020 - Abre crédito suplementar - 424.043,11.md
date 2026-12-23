@@ -3,6 +3,7 @@ titulo: "Dec. 4630 2020 - Abre crédito suplementar - 424.043,11"
 tipo: "Decreto"
 numero: "4630"
 ano: 2020
+data: "2020-02-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4630/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4630 2020 - Abre crédito suplementar - 424.043,11.doc"

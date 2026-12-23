@@ -3,6 +3,7 @@ titulo: "Lei 3946 2026 -LEGIS- Aut. 20 2026 - Proj. 10 2026 - Altera a Lei 2639 
 tipo: "Lei Ordinária"
 numero: "3946"
 ano: 2026
+data: "2026-05-18"
 ementa: "Altera dispositivos da Lei Municipal nº 2.639, de 19 de abril de 2017, que institui o slogan institucional do Município de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3946/l"
 arquivo_original: "Leis/Leis 2026/Lei 3946 2026 -LEGIS- Aut. 20 2026 - Proj. 10 2026 - Altera a Lei 2639 2017 - Slogan Municipal.docx"

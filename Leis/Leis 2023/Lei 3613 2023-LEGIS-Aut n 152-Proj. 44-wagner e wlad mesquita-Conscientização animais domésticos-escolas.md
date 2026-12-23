@@ -3,6 +3,7 @@ titulo: "Lei 3613 2023-LEGIS-Aut n 152-Proj. 44-wagner e wlad mesquita-Conscient
 tipo: "Lei Ordinária"
 numero: "3613"
 ano: 2023
+data: "2023-12-11"
 ementa: "Autoriza o Poder Executivo a instituir o Programa sobre campanha de conscientização a ser desenvolvida nas escolas de rede pública municipal sobre a posse e propriedade de animais domésticos e/ou de estimação, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3613/l"
 arquivo_original: "Leis/Leis 2023/Lei 3613 2023-LEGIS-Aut n 152-Proj. 44-wagner e wlad mesquita-Conscientização animais domésticos-escolas.doc"

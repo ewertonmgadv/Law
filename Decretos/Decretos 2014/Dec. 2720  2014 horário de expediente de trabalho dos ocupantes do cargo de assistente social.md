@@ -3,6 +3,7 @@ titulo: "Dec. 2720  2014 horário de expediente de trabalho dos ocupantes do car
 tipo: "Decreto"
 numero: "2720"
 ano: 2014
+data: "2014-08-15"
 ementa: "Dispõe sobre o horário de expediente de trabalho dos ocupantes do cargo de assistente social 30 horas semanais da Administração Pública Municipal Direta e Indireta, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2720/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2720  2014 horário de expediente de trabalho dos ocupantes do cargo de assistente social.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5764 2022 - Luto Oficial Ex Vereador"
 tipo: "Decreto"
 numero: "5764"
 ano: 2022
+data: "2022-01-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5764/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5764 2022 - Luto Oficial Ex Vereador.doc"
 formato_original: "doc"

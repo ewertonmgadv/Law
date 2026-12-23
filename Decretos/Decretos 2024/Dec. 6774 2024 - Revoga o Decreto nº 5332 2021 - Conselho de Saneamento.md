@@ -3,6 +3,7 @@ titulo: "Dec. 6774 2024 - Revoga o Decreto nº 5332 2021 - Conselho de Saneament
 tipo: "Decreto"
 numero: "6774"
 ano: 2024
+data: "2024-04-04"
 ementa: "Revoga o Decreto nº 5.332, de 05 de março de 2021, que “Nomeia novos membros para comporem o Conselho Municipal de Saneamento Básico, e dá outras Providências.”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6774/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6774 2024 - Revoga o Decreto nº 5332 2021 - Conselho de Saneamento.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5465 2021 - Aprova Regimento Interno do CONDECON"
 tipo: "Decreto"
 numero: "5465"
 ano: 2021
+data: "2021-06-21"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Defesa do Consumidor– CONDECON e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5465/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5465 2021 - Aprova Regimento Interno do CONDECON.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6838 2024 - Regulamenta o Procesos Seletivo Emergencial - Terapeut
 tipo: "Decreto"
 numero: "6838"
 ano: 2024
+data: "2024-05-20"
 ementa: "Regulamenta a Contratação para atender necessidade temporária de forma urgente e emergencial, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6838/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6838 2024 - Regulamenta o Procesos Seletivo Emergencial - Terapeuta.doc"

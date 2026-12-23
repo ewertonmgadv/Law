@@ -3,6 +3,7 @@ titulo: "Dec. 6067 2022 - Abre crédito suplementar - 1.300.000,00"
 tipo: "Decreto"
 numero: "6067"
 ano: 2022
+data: "2022-09-27"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6067/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6067 2022 - Abre crédito suplementar - 1.300.000,00.doc"

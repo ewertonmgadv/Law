@@ -3,6 +3,7 @@ titulo: "Dec. 7607 2026 - Regulamenta o CADPCD"
 tipo: "Decreto"
 numero: "7607"
 ano: 2026
+data: "2026-08-18"
 ementa: "Dispõe sobre a regulamentação do Cadastro Municipal da Pessoa com Deficiência – CADPCD, e institui a Carteira de Identificação da PCD no Município de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7607/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7607 2026 - Regulamenta o CADPCD.docx"

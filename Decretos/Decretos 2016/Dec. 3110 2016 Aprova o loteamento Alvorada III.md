@@ -3,6 +3,7 @@ titulo: "Dec. 3110 2016 Aprova o loteamento Alvorada III"
 tipo: "Decreto"
 numero: "3110"
 ano: 2016
+data: "2016-05-20"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Alvorada III”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3110/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3110 2016 Aprova o loteamento Alvorada III.doc"

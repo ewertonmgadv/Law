@@ -3,6 +3,7 @@ titulo: "Dec. 3448 2017 - Cria o Conselho do Fundo de Transportes e Habitação-
 tipo: "Decreto"
 numero: "3448"
 ano: 2017
+data: "2017-04-26"
 ementa: "Cria o Conselho do Fundo de Transportes e Habitação - FETHAB e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3448/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3448 2017 - Cria o Conselho do Fundo de Transportes e Habitação- FETHAB.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3618 2017-Nomeia os membros do CMDA-Conselho D Agroambiental"
 tipo: "Decreto"
 numero: "3618"
 ano: 2017
+data: "2017-09-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3618/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3618 2017-Nomeia os membros do CMDA-Conselho D Agroambiental.doc"
 formato_original: "doc"

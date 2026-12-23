@@ -3,6 +3,7 @@ titulo: "Dec. 7585 2026 - Nomeia os membros da Junta Administrativa de Recursos 
 tipo: "Decreto"
 numero: "7585"
 ano: 2026
+data: "2026-07-22"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações - JARI e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7585/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7585 2026 - Nomeia os membros da Junta Administrativa de Recursos de Infrações - JARI.docx"

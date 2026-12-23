@@ -3,6 +3,7 @@ titulo: "Dec. 7201 2025 - Nomeia membros do Conselho de Assistência Social-CMAS
 tipo: "Decreto"
 numero: "7201"
 ano: 2025
+data: "2025-04-29"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social - CMAS, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7201/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7201 2025 - Nomeia membros do Conselho de Assistência Social-CMAS 2025-2027.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6388 2023 - Aprova A ATUALIZAÇAO DAS Instruções Normativas  32 
 tipo: "Decreto"
 numero: "6388"
 ano: 2023
+data: "2023-06-28"
 ementa: "Dispõe sobre a aprovação da atualização e reestruturação das Instruções Normativas nº 32/2010 e 55/2018, revoga dispositivos do Decreto nº 4.354/2019 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6388/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6388 2023 - Aprova A ATUALIZAÇAO DAS Instruções Normativas  32 E 55.doc"

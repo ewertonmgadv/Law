@@ -3,6 +3,7 @@ titulo: "Dec. 5321 2021 - Nomeia membros Fórum Municipal de Educação"
 tipo: "Decreto"
 numero: "5321"
 ano: 2021
+data: "2021-02-24"
 ementa: "Nomeia novos membros para composição do Fórum Municipal de Educação para, acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5321/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5321 2021 - Nomeia membros Fórum Municipal de Educação.doc"

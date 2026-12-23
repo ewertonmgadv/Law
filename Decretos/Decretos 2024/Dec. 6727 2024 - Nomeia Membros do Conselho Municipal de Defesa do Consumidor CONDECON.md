@@ -3,6 +3,7 @@ titulo: "Dec. 6727 2024 - Nomeia Membros do Conselho Municipal de Defesa do Cons
 tipo: "Decreto"
 numero: "6727"
 ano: 2024
+data: "2024-03-14"
 ementa: "Nomeia membros para compor o Conselho Municipal de Defesa do Consumidor - CONDECON, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6727/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6727 2024 - Nomeia Membros do Conselho Municipal de Defesa do Consumidor CONDECON.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3115 2016 Aprova o loteamento Urbano Industrial Treviso"
 tipo: "Decreto"
 numero: "3115"
 ano: 2016
+data: "2016-05-25"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Industrial Treviso”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3115/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3115 2016 Aprova o loteamento Urbano Industrial Treviso.doc"

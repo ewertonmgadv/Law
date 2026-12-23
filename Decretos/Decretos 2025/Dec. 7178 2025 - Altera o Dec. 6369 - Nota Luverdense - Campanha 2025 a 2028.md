@@ -3,6 +3,7 @@ titulo: "Dec. 7178 2025 - Altera o Dec. 6369 - Nota Luverdense - Campanha 2025 a
 tipo: "Decreto"
 numero: "7178"
 ano: 2025
+data: "2025-04-01"
 ementa: "Altera o Decreto nº 6.369, de 19 de junho de 2023, que Regulamenta a Lei nº 3.531, de 06 de junho de 2023, que autoriza o Executivo Municipal a promover a Campanha de incentivo à solicitação de Nota Fiscal de Prestação de Serviços denominada \"Campanha da Nota Luverdense\" e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7178/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7178 2025 - Altera o Dec. 6369 - Nota Luverdense - Campanha 2025 a 2028.doc"

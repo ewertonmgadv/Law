@@ -3,6 +3,7 @@ titulo: "Dec. 4701 2020 -Conselho de Turismo - COMTUR-Membros"
 tipo: "Decreto"
 numero: "4701"
 ano: 2020
+data: "2020-03-31"
 ementa: "Nomeia membros para compor o Conselho Municipal de Turismo-COMTUR, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4701/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4701 2020 -Conselho de Turismo - COMTUR-Membros.doc"

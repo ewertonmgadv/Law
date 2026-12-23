@@ -3,6 +3,7 @@ titulo: "Dec. 6822 2024 - Altera regulamento SAAE"
 tipo: "Decreto"
 numero: "6822"
 ano: 2024
+data: "2024-05-08"
 ementa: "Altera redação e acrescenta dispositivos ao Regulamento do SAAE - Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT, aprovado pelo Decreto municipal nº 1.083/2002."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6822/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6822 2024 - Altera regulamento SAAE.doc"

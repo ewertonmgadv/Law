@@ -3,6 +3,7 @@ titulo: "Lei 3852 2025-LEGIS-72_2025_Proj_16_2025_Gênero competições"
 tipo: "Lei Ordinária"
 numero: "3852"
 ano: 2025
+data: "2025-07-21"
 ementa: "Determina que o sexo biológico será o único critério para definição do gênero de competidores em partidas esportivas no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3852/l"
 arquivo_original: "Leis/Leis 2025/Lei 3852 2025-LEGIS-72_2025_Proj_16_2025_Gênero competições.doc"

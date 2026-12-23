@@ -3,6 +3,7 @@ titulo: "Dec. 3938 2018 - Prorroga concurso 01 2016"
 tipo: "Decreto"
 numero: "3938"
 ano: 2018
+data: "2018-06-06"
 ementa: "Prorroga o prazo de validade do Concurso Público referente ao Edital nº 01/2016, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3938/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3938 2018 - Prorroga concurso 01 2016.doc"

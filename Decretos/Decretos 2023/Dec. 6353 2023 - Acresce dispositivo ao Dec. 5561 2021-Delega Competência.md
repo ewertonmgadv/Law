@@ -3,6 +3,7 @@ titulo: "Dec. 6353 2023 - Acresce dispositivo ao Dec. 5561 2021-Delega Competên
 tipo: "Decreto"
 numero: "6353"
 ano: 2023
+data: "2023-05-30"
 ementa: "Acrescenta dispositivo ao Decreto nº 5.561, de 2021 que “Delega competência ao(a) Secretário(a) Municipal de Administração e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6353/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6353 2023 - Acresce dispositivo ao Dec. 5561 2021-Delega Competência.doc"

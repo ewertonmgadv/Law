@@ -3,6 +3,7 @@ titulo: "Lei 3568 2023 - LEGIS- Aut n 67.2023-Proj. 24.2023 - wlad - BANCO DE RA
 tipo: "Lei Ordinária"
 numero: "3568"
 ano: 2023
+data: "2023-08-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3568/l"
 arquivo_original: "Leis/Leis 2023/Lei 3568 2023 - LEGIS- Aut n 67.2023-Proj. 24.2023 - wlad - BANCO DE RAÇÃO.doc"
 formato_original: "doc"

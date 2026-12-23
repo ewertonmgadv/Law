@@ -3,6 +3,7 @@ titulo: "Dec. 6906 2024 - Material Médico Hospitalar SAÚDE"
 tipo: "Decreto"
 numero: "6906"
 ano: 2024
+data: "2024-07-08"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6906/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6906 2024 - Material Médico Hospitalar SAÚDE.doc"

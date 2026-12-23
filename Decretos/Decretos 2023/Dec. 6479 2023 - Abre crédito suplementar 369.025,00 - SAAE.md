@@ -3,6 +3,7 @@ titulo: "Dec. 6479 2023 - Abre crédito suplementar 369.025,00 - SAAE"
 tipo: "Decreto"
 numero: "6479"
 ano: 2023
+data: "2023-09-01"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6479/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6479 2023 - Abre crédito suplementar 369.025,00 - SAAE.doc"

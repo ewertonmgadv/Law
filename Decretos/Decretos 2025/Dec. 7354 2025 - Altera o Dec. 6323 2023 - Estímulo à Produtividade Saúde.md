@@ -3,6 +3,7 @@ titulo: "Dec. 7354 2025 - Altera o Dec. 6323 2023 - Estímulo à Produtividade S
 tipo: "Decreto"
 numero: "7354"
 ano: 2025
+data: "2025-10-28"
 ementa: "Altera o Anexo I do Decreto nº 6.323, de 02 de maio de 2023, que “Regulamenta a Lei Municipal nº 1.830 de 05 de abril de 2010, que dispõe sobre a gratificação de estímulo à produtividade no âmbito da Secretaria Municipal de Saúde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7354/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7354 2025 - Altera o Dec. 6323 2023 - Estímulo à Produtividade Saúde.doc"

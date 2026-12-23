@@ -3,6 +3,7 @@ titulo: "Dec. 4284 2019 - Ponto Facultativo - Show Safra"
 tipo: "Decreto"
 numero: "4284"
 ano: 2019
+data: "2019-03-28"
 ementa: "Estabelece horário de expediente e ponto facultativo para os servidores municipais lotados no Paço Municipal do Município de Lucas do Rio Verde-MT para o dia 29 de março e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4284/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4284 2019 - Ponto Facultativo - Show Safra.doc"

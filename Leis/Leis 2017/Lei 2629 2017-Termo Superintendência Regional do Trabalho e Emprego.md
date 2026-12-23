@@ -3,6 +3,7 @@ titulo: "Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego"
 tipo: "Lei Ordinária"
 numero: "2629"
 ano: 2017
+data: "2017-03-28"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cooperação com a Superintendência Regional do Trabalho e Emprego em Mato Grosso, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2629/l"
 arquivo_original: "Leis/Leis 2017/Lei 2629 2017-Termo Superintendência Regional do Trabalho e Emprego.doc"

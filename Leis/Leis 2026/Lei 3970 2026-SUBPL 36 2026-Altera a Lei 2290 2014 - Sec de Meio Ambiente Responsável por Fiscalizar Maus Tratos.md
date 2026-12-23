@@ -3,6 +3,7 @@ titulo: "Lei 3970 2026-SUBPL 36 2026-Altera a Lei 2290 2014 - Sec de Meio Ambien
 tipo: "Lei Ordinária"
 numero: "3970"
 ano: 2026
+data: "2026-07-14"
 ementa: "Altera dispositivos da Lei nº 2.290, de 02 de julho de 2014, que “Estabelece multa para maus tratos a animais e sanções administrativas a serem aplicadas a quem os praticar, sejam eles Pessoas Físicas ou Jurídicas, no âmbito do município de Lucas do Rio Verde - MT e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3970/l"
 arquivo_original: "Leis/Leis 2026/Lei 3970 2026-SUBPL 36 2026-Altera a Lei 2290 2014 - Sec de Meio Ambiente Responsável por Fiscalizar Maus Tratos.docx"

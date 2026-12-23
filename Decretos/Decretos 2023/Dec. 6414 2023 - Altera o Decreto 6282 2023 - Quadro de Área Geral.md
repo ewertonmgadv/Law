@@ -3,6 +3,7 @@ titulo: "Dec. 6414 2023 - Altera o Decreto 6282 2023 - Quadro de Área Geral"
 tipo: "Decreto"
 numero: "6414"
 ano: 2023
+data: "2023-07-19"
 ementa: "Altera o Decreto nº 6.282, de 23 de março de 2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6414/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6414 2023 - Altera o Decreto 6282 2023 - Quadro de Área Geral.doc"

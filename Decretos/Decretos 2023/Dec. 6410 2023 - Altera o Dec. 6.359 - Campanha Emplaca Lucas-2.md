@@ -3,6 +3,7 @@ titulo: "Dec. 6410 2023 - Altera o Dec. 6.359 - Campanha Emplaca Lucas-2"
 tipo: "Decreto"
 numero: "6410"
 ano: 2023
+data: "2023-07-17"
 ementa: "Altera o Decreto nº 6.359, de 06 de junho de 2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6410/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6410 2023 - Altera o Dec. 6.359 - Campanha Emplaca Lucas-2.doc"

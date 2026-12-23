@@ -3,6 +3,7 @@ titulo: "Dec. 2747 2014 - Nomeação do Conselho Municipal Antidrogas"
 tipo: "Decreto"
 numero: "2747"
 ano: 2014
+data: "2014-09-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2747/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2747 2014 - Nomeação do Conselho Municipal Antidrogas.doc"
 formato_original: "doc"

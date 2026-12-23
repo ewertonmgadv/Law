@@ -3,6 +3,8 @@ titulo: "Dec. 6917 2024 - Aprova o loteamento Alamedas dos Buritis-Assinado"
 tipo: "Decreto"
 numero: "6917"
 ano: 2024
+data: "2024-07-12"
+ementa: "Aprova denominado “Alamedas dos Buritis”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6917/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6917 2024 - Aprova o loteamento Alamedas dos Buritis-Assinado.pdf"
 formato_original: "pdf"

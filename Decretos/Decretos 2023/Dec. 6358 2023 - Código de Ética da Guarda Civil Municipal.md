@@ -3,6 +3,7 @@ titulo: "Dec. 6358 2023 - Código de Ética da Guarda Civil Municipal"
 tipo: "Decreto"
 numero: "6358"
 ano: 2023
+data: "2023-06-06"
 ementa: "Dispõe sobre o Código de Ética da Guarda Civil Municipal de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6358/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6358 2023 - Código de Ética da Guarda Civil Municipal.doc"

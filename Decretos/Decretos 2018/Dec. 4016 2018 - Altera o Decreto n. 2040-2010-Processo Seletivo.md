@@ -3,6 +3,7 @@ titulo: "Dec. 4016 2018 - Altera o Decreto n. 2040-2010-Processo Seletivo"
 tipo: "Decreto"
 numero: "4016"
 ano: 2018
+data: "2018-08-02"
 ementa: "Revoga o §2° do art. 11 do Decreto n. 2.040/2010 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4016/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4016 2018 - Altera o Decreto n. 2040-2010-Processo Seletivo.doc"

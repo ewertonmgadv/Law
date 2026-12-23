@@ -3,6 +3,7 @@ titulo: "Dec. 4313 2019 - Nomeia novos membros para composição do COMCITE"
 tipo: "Decreto"
 numero: "4313"
 ano: 2019
+data: "2019-04-25"
 ementa: "Nomeia novos membros para composição do Conselho Municipal de Ciência, Inovação e Tecnologia Educacional – COMCITE, do Município de Lucas do Rio Verde e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4313/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4313 2019 - Nomeia novos membros para composição do COMCITE.doc"

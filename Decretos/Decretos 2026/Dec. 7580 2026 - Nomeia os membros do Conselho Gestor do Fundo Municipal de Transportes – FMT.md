@@ -3,6 +3,7 @@ titulo: "Dec. 7580 2026 - Nomeia os membros do Conselho Gestor do Fundo Municipa
 tipo: "Decreto"
 numero: "7580"
 ano: 2026
+data: "2026-07-20"
 ementa: "Nomeia os membros do Conselho Gestor do Fundo Municipal de Transportes – FMT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7580/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7580 2026 - Nomeia os membros do Conselho Gestor do Fundo Municipal de Transportes – FMT.docx"

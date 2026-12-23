@@ -3,6 +3,7 @@ titulo: "Dec. 3567 2017-ADI-Meritocracia-2294.2014-Lei n. 2397.2015"
 tipo: "Decreto"
 numero: "3567"
 ano: 2017
+data: "2017-08-08"
 ementa: "Regulamenta a Lei Municipal n. 2.669 de 18 de julho de 2017 e dispõe sobre a Avaliação de Desempenho Individual – ADI e o pagamento de Bônus por Desempenho e Participação nos Resultados aos servidores públicos da administração direta e indireta do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3567/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3567 2017-ADI-Meritocracia-2294.2014-Lei n. 2397.2015.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4543 2019 - Abre crédito suplementar - 224.771,00"
 tipo: "Decreto"
 numero: "4543"
 ano: 2019
+data: "2019-11-12"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4543/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4543 2019 - Abre crédito suplementar - 224.771,00.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3401 2022-LEGIS-Aut de lei 84-Proj.30.2022 -denomina praças bai
 tipo: "Lei Ordinária"
 numero: "3401"
 ano: 2022
+data: "2022-09-19"
 ementa: "Denomina Praças Públicas, localizadas no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3401/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3401 2022-LEGIS-Aut de lei 84-Proj.30.2022 -denomina praças bairro cerrado-cidade nova-imperial - Plenário.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6698 2024 - Procedimentos Encerramento do Exercício Financeiro"
 tipo: "Decreto"
 numero: "6698"
 ano: 2024
+data: "2024-02-27"
 ementa: "Dispõe sobre os procedimentos a serem observados pelos órgãos e entidades da Administração Pública Municipal com vistas ao encerramento do exercício financeiro."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6698/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6698 2024 - Procedimentos Encerramento do Exercício Financeiro.doc"

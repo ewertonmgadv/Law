@@ -3,6 +3,7 @@ titulo: "Dec. 2731 2014- Abre Crédito Especial e da outras providências SAAE"
 tipo: "Decreto"
 numero: "2731"
 ano: 2014
+data: "2014-09-03"
 ementa: "Abre Crédito Suplementar e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2731/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2731 2014- Abre Crédito Especial e da outras providências SAAE.doc"

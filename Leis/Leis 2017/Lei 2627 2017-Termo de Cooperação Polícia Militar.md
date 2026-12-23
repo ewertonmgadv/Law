@@ -3,6 +3,7 @@ titulo: "Lei 2627 2017-Termo de Cooperação Polícia Militar"
 tipo: "Lei Ordinária"
 numero: "2627"
 ano: 2017
+data: "2017-03-21"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cooperação Técnica com o 13º Batalhão de Polícia Militar de Lucas do Rio Verde, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2627/l"
 arquivo_original: "Leis/Leis 2017/Lei 2627 2017-Termo de Cooperação Polícia Militar.doc"

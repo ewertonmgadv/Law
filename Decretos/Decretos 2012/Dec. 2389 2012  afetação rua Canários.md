@@ -3,6 +3,7 @@ titulo: "Dec. 2389 2012  afetação rua Canários"
 tipo: "Decreto"
 numero: "2389"
 ano: 2012
+data: "2012-08-09"
 ementa: "Desafeta da classe dos bens dominiais e afeta para classe dos bens de uso comum do povo os lotes 15D para compor o traçado da rua das Araras e lote 15F para compor o traçado da rua dos Canários, no Loteamento Parque das Emas e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2389/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2389 2012  afetação rua Canários.doc"

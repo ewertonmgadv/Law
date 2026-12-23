@@ -3,6 +3,7 @@ titulo: "Dec. 7118 2025 - Nomeia o Conselho de Políticas Culturais CMPC 2024-20
 tipo: "Decreto"
 numero: "7118"
 ano: 2025
+data: "2025-01-15"
 ementa: "Dispõe sobre a nomeação dos membros do Conselho Municipal Políticas Culturais - C.M.P.C. e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7118/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7118 2025 - Nomeia o Conselho de Políticas Culturais CMPC 2024-2026.doc"

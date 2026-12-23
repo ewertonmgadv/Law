@@ -3,6 +3,7 @@ titulo: "Lei 2175 2013 (Altera a Lei 2076 2012 e 2077 2012 e abre crédito espec
 tipo: "Lei Ordinária"
 numero: "2175"
 ano: 2013
+data: "2013-10-15"
 ementa: "Altera a Lei n. 2076/2012 (PPA exercício 2010/2013), a Lei n. 2077/2012 (LDO exercício de 2013), e abre Crédito Especial na Lei n. 2078/2012 (Lei Orçamentária Anual para 2013) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2175/l"
 arquivo_original: "Leis/Leis 2013/Lei 2175 2013 (Altera a Lei 2076 2012 e 2077 2012 e abre crédito especial na Lei 2078 2012).doc"

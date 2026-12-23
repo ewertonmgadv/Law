@@ -3,6 +3,7 @@ titulo: "Dec. 5900 2022 - Decreto DES-IF - Finanças"
 tipo: "Decreto"
 numero: "5900"
 ano: 2022
+data: "2022-05-09"
 ementa: "Regulamenta a declaração eletrônica de serviços de instituições financeiras - DES-IF e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5900/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5900 2022 - Decreto DES-IF - Finanças.doc"

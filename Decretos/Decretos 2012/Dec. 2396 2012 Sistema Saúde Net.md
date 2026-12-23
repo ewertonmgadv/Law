@@ -3,6 +3,7 @@ titulo: "Dec. 2396 2012 Sistema Saúde Net"
 tipo: "Decreto"
 numero: "2396"
 ano: 2012
+data: "2012-09-03"
 ementa: "Dispõe sobre criação, instalação e funcionamento do Sistema Saúde Net de Lucas do Rio Verde e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2396/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2396 2012 Sistema Saúde Net.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5149 2020 - Abre crédito suplementar - 548.694,06 LEI ESPECÍFICA
 tipo: "Decreto"
 numero: "5149"
 ano: 2020
+data: "2020-11-24"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5149/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5149 2020 - Abre crédito suplementar - 548.694,06 LEI ESPECÍFICA 3051 - 2020.doc"

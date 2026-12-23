@@ -3,6 +3,7 @@ titulo: "Dec. 6599 2023 - Nucleo de Educação Permanente do Sistema Único de A
 tipo: "Decreto"
 numero: "6599"
 ano: 2023
+data: "2023-11-28"
 ementa: "Institui o Núcleo Municipal de Educação Permanente no Âmbito do Sistema Único de Assistência Social e da Outras Providencias"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6599/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6599 2023 - Nucleo de Educação Permanente do Sistema Único de Assistência Social.doc"

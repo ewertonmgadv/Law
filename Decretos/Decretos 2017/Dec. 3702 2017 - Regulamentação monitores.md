@@ -3,6 +3,7 @@ titulo: "Dec. 3702 2017 - Regulamentação monitores"
 tipo: "Decreto"
 numero: "3702"
 ano: 2017
+data: "2017-11-24"
 ementa: "Dispõe sobre os critérios e procedimentos a serem observados no processo de regime/jornada de trabalho dos(as) monitores(as) da Rede Municipal de Educação, e demais providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3702/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3702 2017 - Regulamentação monitores.doc"

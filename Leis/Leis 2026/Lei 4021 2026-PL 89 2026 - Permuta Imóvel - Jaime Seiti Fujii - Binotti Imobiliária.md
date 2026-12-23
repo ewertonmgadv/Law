@@ -3,6 +3,7 @@ titulo: "Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binott
 tipo: "Lei Ordinária"
 numero: "4021"
 ano: 2026
+data: "2026-11-23"
 ementa: "Autoriza o poder executivo municipal a desmembrar, desafetar, afetar e permutar imóveis de propriedade do Município de Lucas do Rio Verde com Binotti Imobiliária e Incorporadora Ltda., para fins de realocação de áreas verdes e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4021/l"
 arquivo_original: "Leis/Leis 2026/Lei 4021 2026-PL 89 2026 - Permuta Imóvel - Jaime Seiti Fujii - Binotti Imobiliária.docx"

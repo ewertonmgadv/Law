@@ -3,6 +3,7 @@ titulo: "Lei 2169 2013 (Altera Leis n. 1994.2011 e n. 2073.2012 - Algodoeira em 
 tipo: "Lei Ordinária"
 numero: "2169"
 ano: 2013
+data: "2013-10-08"
 ementa: "Altera o parágrafo único do artigo 3º da Lei 1994, de 15 de dezembro de 2011 e o parágrafo único do artigo 3º da Lei 2073, de 27 de novembro de 2012 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2169/l"
 arquivo_original: "Leis/Leis 2013/Lei 2169 2013 (Altera Leis n. 1994.2011 e n. 2073.2012 - Algodoeira em Itambiquara).doc"

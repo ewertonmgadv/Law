@@ -3,6 +3,7 @@ titulo: "Dec. 4478 2019 - Abre crédito suplementar - 473.024,15 EXCESSO"
 tipo: "Decreto"
 numero: "4478"
 ano: 2019
+data: "2019-09-19"
 ementa: "Abre crédito especial e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4478/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4478 2019 - Abre crédito suplementar - 473.024,15 EXCESSO.doc"

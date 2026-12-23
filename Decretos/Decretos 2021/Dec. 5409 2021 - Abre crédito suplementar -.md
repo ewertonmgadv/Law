@@ -3,6 +3,7 @@ titulo: "Dec. 5409 2021 - Abre crédito suplementar -"
 tipo: "Decreto"
 numero: "5409"
 ano: 2021
+data: "2021-04-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5409/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5409 2021 - Abre crédito suplementar -.doc"

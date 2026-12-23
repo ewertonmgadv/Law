@@ -3,6 +3,7 @@ titulo: "Dec. 3406 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3406"
 ano: 2017
+data: "2017-02-24"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3406/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3406 2017 - Abre crédito suplementar.doc"

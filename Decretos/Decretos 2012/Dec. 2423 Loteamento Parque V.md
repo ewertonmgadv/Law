@@ -3,6 +3,7 @@ titulo: "Dec. 2423 Loteamento Parque V"
 tipo: "Decreto"
 numero: "2423"
 ano: 2012
+data: "2012-11-19"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Parque das Emas V”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2423/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2423 Loteamento Parque V.doc"

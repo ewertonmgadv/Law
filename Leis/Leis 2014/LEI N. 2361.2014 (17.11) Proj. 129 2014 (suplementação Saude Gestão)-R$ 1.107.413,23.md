@@ -3,6 +3,7 @@ titulo: "LEI N. 2361.2014 (17.11) Proj. 129 2014 (suplementação Saude Gestão)
 tipo: "Lei Ordinária"
 numero: "2361"
 ano: 2014
+data: "2014-11-17"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 e alterações (LDO exercício de 2014) e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2361/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2361.2014 (17.11) Proj. 129 2014 (suplementação Saude Gestão)-R$ 1.107.413,23.doc"

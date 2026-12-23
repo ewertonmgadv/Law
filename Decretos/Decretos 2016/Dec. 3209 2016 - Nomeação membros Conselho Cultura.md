@@ -3,6 +3,7 @@ titulo: "Dec. 3209 2016 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "3209"
 ano: 2016
+data: "2016-08-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3209/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3209 2016 - Nomeação membros Conselho Cultura.doc"
 formato_original: "doc"

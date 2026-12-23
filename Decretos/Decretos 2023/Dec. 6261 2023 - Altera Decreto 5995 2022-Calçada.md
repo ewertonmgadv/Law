@@ -3,6 +3,7 @@ titulo: "Dec. 6261 2023 - Altera Decreto 5995 2022-Calçada"
 tipo: "Decreto"
 numero: "6261"
 ano: 2023
+data: "2023-02-23"
 ementa: "Altera dispositivo do Decreto nº 5.995/2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6261/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6261 2023 - Altera Decreto 5995 2022-Calçada.doc"

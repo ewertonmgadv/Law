@@ -3,6 +3,7 @@ titulo: "Dec. 7123 2025 - Institui a Cârmara Técnica de Vigilância e Analise 
 tipo: "Decreto"
 numero: "7123"
 ano: 2025
+data: "2025-01-17"
 ementa: "Institui a Câmara Técnica de Vigilância e Análise dos Óbitos Materno, Fetal, Infantil, e de Mulheres em Idade Fértil, do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7123/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7123 2025 - Institui a Cârmara Técnica de Vigilância e Analise de Obitos Maternos.doc"

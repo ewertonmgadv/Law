@@ -3,6 +3,7 @@ titulo: "Dec. 5735 2021 - Abre crédito suplementar - 180.000,00 - CAMARA"
 tipo: "Decreto"
 numero: "5735"
 ano: 2021
+data: "2021-12-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5735/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5735 2021 - Abre crédito suplementar - 180.000,00 - CAMARA.doc"

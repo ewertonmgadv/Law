@@ -3,6 +3,7 @@ titulo: "Lei 3616 2023-LEGIS-Aut n 158-Proj-43.2023 - ideiva - Ultrasson Morfol�
 tipo: "Lei Ordinária"
 numero: "3616"
 ano: 2023
+data: "2023-12-11"
 ementa: "Autoriza o Poder Executivo a realizar a Ultrassonografia Morfológica nas Gestantes do Município, disponibilizada pela Secretaria Municipal de Saúde, entre 20 e 24 semanas de gestação."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3616/l"
 arquivo_original: "Leis/Leis 2023/Lei 3616 2023-LEGIS-Aut n 158-Proj-43.2023 - ideiva - Ultrasson Morfológica.doc"

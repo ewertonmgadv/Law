@@ -3,6 +3,7 @@ titulo: "Dec. 4409 2019 - MACRORREGIOES-Programas de saúde"
 tipo: "Decreto"
 numero: "4409"
 ano: 2019
+data: "2019-07-24"
 ementa: "Determina as macrorregiões de abrangência dos Programas de Saúde da Família e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4409/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4409 2019 - MACRORREGIOES-Programas de saúde.doc"

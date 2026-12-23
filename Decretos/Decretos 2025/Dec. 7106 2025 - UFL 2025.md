@@ -3,6 +3,7 @@ titulo: "Dec. 7106 2025 - UFL 2025"
 tipo: "Decreto"
 numero: "7106"
 ano: 2025
+data: "2025-01-02"
 ementa: "Atualiza o valor da Unidade Fiscal de Lucas (UFL) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7106/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7106 2025 - UFL 2025.doc"

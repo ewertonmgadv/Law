@@ -3,6 +3,7 @@ titulo: "Dec. 7267 2025 - Prorroga a Vigência do Concurso nº 01 2023 - SAAE"
 tipo: "Decreto"
 numero: "7267"
 ano: 2025
+data: "2025-07-24"
 ementa: "Prorroga o prazo de validade do Concurso Público nº 01/2023 do Serviço Autônomo de Água e Esgoto – SAAE, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7267/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7267 2025 - Prorroga a Vigência do Concurso nº 01 2023 - SAAE.doc"

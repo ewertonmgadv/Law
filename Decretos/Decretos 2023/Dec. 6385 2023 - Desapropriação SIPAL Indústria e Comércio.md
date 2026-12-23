@@ -3,6 +3,7 @@ titulo: "Dec. 6385 2023 - Desapropriação SIPAL Indústria e Comércio"
 tipo: "Decreto"
 numero: "6385"
 ano: 2023
+data: "2023-06-26"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural que menciona, para fins de implantação de Programa Habitacional."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6385/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6385 2023 - Desapropriação SIPAL Indústria e Comércio.doc"

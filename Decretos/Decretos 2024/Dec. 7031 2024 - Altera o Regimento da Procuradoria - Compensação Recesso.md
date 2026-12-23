@@ -3,6 +3,7 @@ titulo: "Dec. 7031 2024 - Altera o Regimento da Procuradoria - Compensação Rec
 tipo: "Decreto"
 numero: "7031"
 ano: 2024
+data: "2024-10-23"
 ementa: "Altera o Regimento Interno da Procuradoria Geral do Município, aprovado pelo Decreto nº 6.877, de 20 de junho de 2024."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7031/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7031 2024 - Altera o Regimento da Procuradoria - Compensação Recesso.doc"

@@ -2,9 +2,10 @@
 titulo: "Dec. 4058 2018-Regulamenta Incentivos-Lei 1830 e 2561"
 tipo: "Decreto"
 numero: "4058"
-ano: 2010
+ano: 2018
+data: "2018-09-11"
 ementa: "Regulamenta a Lei Municipal n. 1830 de 05 de abril de 2010, alterada pela Lei 2.561, de 30 de junho de 2016, que dispõem sobre a gratificação de estímulo à produtividade no âmbito da Secretaria Municipal de Saúde e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/4058/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4058/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4058 2018-Regulamenta Incentivos-Lei 1830 e 2561.odt"
 formato_original: "odt"
 metodo_conversao: "extracao_texto"

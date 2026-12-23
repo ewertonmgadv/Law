@@ -3,6 +3,7 @@ titulo: "Dec. 4207 2019 - Calendário Feriados e Pontos Facultativos 2019"
 tipo: "Decreto"
 numero: "4207"
 ano: 2019
+data: "2019-01-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4207/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4207 2019 - Calendário Feriados e Pontos Facultativos 2019.doc"
 formato_original: "doc"

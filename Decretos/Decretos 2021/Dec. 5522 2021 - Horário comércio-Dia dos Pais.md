@@ -3,6 +3,7 @@ titulo: "Dec. 5522 2021 - Horário comércio-Dia dos Pais"
 tipo: "Decreto"
 numero: "5522"
 ano: 2021
+data: "2021-08-03"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT considerando o feriado do dia dos Pais, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5522/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5522 2021 - Horário comércio-Dia dos Pais.doc"

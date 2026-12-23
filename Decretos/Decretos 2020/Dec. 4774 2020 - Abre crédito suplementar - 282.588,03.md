@@ -3,6 +3,7 @@ titulo: "Dec. 4774 2020 - Abre crédito suplementar - 282.588,03"
 tipo: "Decreto"
 numero: "4774"
 ano: 2020
+data: "2020-05-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4774/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4774 2020 - Abre crédito suplementar - 282.588,03.doc"

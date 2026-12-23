@@ -3,6 +3,7 @@ titulo: "Lei 2731 2017-Cessão de imóvel-Seduc-Estado de Mato Grosso"
 tipo: "Lei Ordinária"
 numero: "2731"
 ano: 2017
+data: "2017-12-19"
 ementa: "Autoriza o Poder Executivo a ceder o uso a título não oneroso de parte de imóvel urbano de propriedade deste Município à Secretaria de Estado de Educação, Esporte e Lazer-SEDUC, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2731/l"
 arquivo_original: "Leis/Leis 2017/Lei 2731 2017-Cessão de imóvel-Seduc-Estado de Mato Grosso.doc"

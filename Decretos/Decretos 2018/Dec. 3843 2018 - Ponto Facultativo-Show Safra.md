@@ -3,6 +3,7 @@ titulo: "Dec. 3843 2018 - Ponto Facultativo-Show Safra"
 tipo: "Decreto"
 numero: "3843"
 ano: 2018
+data: "2018-03-19"
 ementa: "Estabelece horário de expediente e ponto facultativo para os servidores municipais lotados no Paço Municipal do Município de Lucas do Rio Verde-MT para o dia 23 de março e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3843/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3843 2018 - Ponto Facultativo-Show Safra.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4018 2018 - código-conduta-ética-servidores"
 tipo: "Decreto"
 numero: "4018"
 ano: 2018
+data: "2018-08-03"
 ementa: "Institui o Código de Conduta Ética dos agentes públicos da Administração Pública Direta e Indireta lotados no âmbito do Poder Executivo municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4018/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4018 2018 - código-conduta-ética-servidores.doc"

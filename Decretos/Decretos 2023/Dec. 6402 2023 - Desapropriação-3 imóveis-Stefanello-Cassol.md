@@ -3,6 +3,7 @@ titulo: "Dec. 6402 2023 - Desapropriação-3 imóveis-Stefanello-Cassol"
 tipo: "Decreto"
 numero: "6402"
 ano: 2023
+data: "2023-07-10"
 ementa: "Declara de utilidade pública para fins de* *desapropriação* *amigável ou judicial, os imóveis que menciona, para fins de ampliação de praça pública."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6402/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6402 2023 - Desapropriação-3 imóveis-Stefanello-Cassol.doc"

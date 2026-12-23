@@ -3,6 +3,7 @@ titulo: "Dec. 4233 2019 - Atestados médicos - atualizado 2019"
 tipo: "Decreto"
 numero: "4233"
 ano: 2019
+data: "2019-02-01"
 ementa: "Regulamenta a entrega de documentos referente a concessão de Licença para Tratamento de Saúde do Servidor e Licença para o Tratamento de Saúde de Pessoa da família do Servidor e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4233/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4233 2019 - Atestados médicos - atualizado 2019.doc"

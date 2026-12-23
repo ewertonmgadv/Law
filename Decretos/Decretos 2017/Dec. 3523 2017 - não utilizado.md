@@ -3,6 +3,7 @@ titulo: "Dec. 3523 2017 - não utilizado"
 tipo: "Decreto"
 numero: "3523"
 ano: 2017
+data: "2017-07-07"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Reserva das Araras”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3523/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3523 2017 - não utilizado.doc"

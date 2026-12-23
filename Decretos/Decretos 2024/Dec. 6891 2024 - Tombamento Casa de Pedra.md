@@ -3,6 +3,7 @@ titulo: "Dec. 6891 2024 - Tombamento Casa de Pedra"
 tipo: "Decreto"
 numero: "6891"
 ano: 2024
+data: "2024-06-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6891/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6891 2024 - Tombamento Casa de Pedra.doc"
 formato_original: "doc"

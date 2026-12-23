@@ -3,6 +3,7 @@ titulo: "Dec. 6902 2024 - Altera o Dec. 6888 2024 - Férias 15 dias dos professo
 tipo: "Decreto"
 numero: "6902"
 ano: 2024
+data: "2024-07-03"
 ementa: "Altera o Decreto nº 6.888 de 25 de junho de 2024, que “Dispõe sobre o gozo de quinze dias de férias para professores efetivos e contratados que integram o quadro de pessoal da Secretaria Municipal de Educação do Município de Lucas do Rio Verde-MT, exercício 2024”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6902/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6902 2024 - Altera o Dec. 6888 2024 - Férias 15 dias dos professores.doc"

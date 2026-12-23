@@ -3,6 +3,7 @@ titulo: "LEI N. 2310.2014 (Associação dos Beneficiários da Agroestrada Linha 
 tipo: "Lei Ordinária"
 numero: "2310"
 ano: 2014
+data: "2014-08-13"
 ementa: "Altera a súmula e o artigo 1º da Lei n. 2.282/2014 e acrescenta dispositivos ao art. 8º da Lei n. 2.269/2014, que autoriza o Poder Executivo Municipal firmar convênio com a Associação dos Beneficiários da Agroestrada Setor B-2 Lucas do Rio Verde – MT para a concessão de auxílio financeiro e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2310/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2310.2014 (Associação dos Beneficiários da Agroestrada Linha 05 2º  aditivo de R$ 575.990,00) R$ 1.785.990,00 SUBSTITUTIVO DO LEGISLATIVO.doc"

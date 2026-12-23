@@ -3,6 +3,7 @@ titulo: "Lei n. 3459 2022-LEGIS-Autógrafo 145 -Proj. 40.2022 - Denomina Praça-
 tipo: "Lei Ordinária"
 numero: "3459"
 ano: 2022
+data: "2022-12-14"
 ementa: "Denomina Praça Pública, localizada no bairro Jardim Primaveras, no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3459/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3459 2022-LEGIS-Autógrafo 145 -Proj. 40.2022 - Denomina Praça-bairro Primaveras.doc"

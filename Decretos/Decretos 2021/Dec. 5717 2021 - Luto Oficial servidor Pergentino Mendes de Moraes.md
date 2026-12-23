@@ -3,6 +3,7 @@ titulo: "Dec. 5717 2021 - Luto Oficial servidor Pergentino Mendes de Moraes"
 tipo: "Decreto"
 numero: "5717"
 ano: 2021
+data: "2021-12-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5717/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5717 2021 - Luto Oficial servidor Pergentino Mendes de Moraes.doc"
 formato_original: "doc"

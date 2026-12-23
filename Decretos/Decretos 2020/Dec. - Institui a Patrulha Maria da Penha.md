@@ -1,7 +1,11 @@
 ---
 titulo: "Dec. - Institui a Patrulha Maria da Penha"
 tipo: "Decreto"
+numero: "4644"
+ano: 2020
+data: "2020-02-20"
 ementa: "Institui a Patrulha Maria da Penha - PMP no Município de Lucas do Rio Verde-MT e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4644/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. - Institui a Patrulha Maria da Penha.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

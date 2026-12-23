@@ -3,6 +3,7 @@ titulo: "Lei 4003 2026-PL 69 2026 - Cessão de Uso - SOS Animais"
 tipo: "Lei Ordinária"
 numero: "4003"
 ano: 2026
+data: "2026-10-01"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Cessão de Uso de bem público imóvel com a entidade SOS Animais de Rua, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4003/l"
 arquivo_original: "Leis/Leis 2026/Lei 4003 2026-PL 69 2026 - Cessão de Uso - SOS Animais.docx"

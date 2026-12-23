@@ -3,6 +3,7 @@ titulo: "Dec. 3371 2017 Comissao avaliacao"
 tipo: "Decreto"
 numero: "3371"
 ano: 2017
+data: "2017-01-10"
 ementa: "Estabelece novos critérios para avaliação de bens imóveis públicos e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3371/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3371 2017 Comissao avaliacao.doc"

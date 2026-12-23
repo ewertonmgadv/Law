@@ -3,6 +3,7 @@ titulo: "Dec. 6174 2022 - Abre crédito suplementar - 170.000,00 SAAE SUPERÁVIT
 tipo: "Decreto"
 numero: "6174"
 ano: 2022
+data: "2022-12-05"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6174/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6174 2022 - Abre crédito suplementar - 170.000,00 SAAE SUPERÁVIT.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7401 2025 Decreto Professor Volante e Remoção"
 tipo: "Decreto"
 numero: "7401"
 ano: 2025
+data: "2025-12-18"
 ementa: "Regulamenta a função de Professor Volante e dispõe sobre a remoção dos profissionais da Educação Básica da Rede Pública Municipal de Lucas do Rio Verde – MT, nos termos da Lei nº 1.514/2008, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7401/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7401 2025 Decreto Professor Volante e Remoção.doc"

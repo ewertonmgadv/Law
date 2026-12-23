@@ -3,6 +3,7 @@ titulo: "Dec. 5914 2022 - Componente Especializado"
 tipo: "Decreto"
 numero: "5914"
 ano: 2022
+data: "2022-05-12"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e/ou dispensação de medicações para o manejo dos pacientes com suspeita e/ou diagnóstico de COVID-19, da Farmácia de Alto Custo"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5914/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5914 2022 - Componente Especializado.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6314 2023 - Assinatura Digital"
 tipo: "Decreto"
 numero: "6314"
 ano: 2023
+data: "2023-04-20"
 ementa: "Dispõe sobre o uso de assinatura eletrônica no âmbito dos Atos e Processos Administrativos do Município de Lucas do Rio Verde dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6314/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6314 2023 - Assinatura Digital.doc"

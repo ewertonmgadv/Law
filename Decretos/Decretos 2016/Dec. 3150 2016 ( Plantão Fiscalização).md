@@ -3,6 +3,7 @@ titulo: "Dec. 3150 2016 ( Plantão Fiscalização)"
 tipo: "Decreto"
 numero: "3150"
 ano: 2016
+data: "2016-06-27"
 ementa: "Regulamenta o Regime de Plantão da Fiscalização do Município"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3150/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3150 2016 ( Plantão Fiscalização).doc"

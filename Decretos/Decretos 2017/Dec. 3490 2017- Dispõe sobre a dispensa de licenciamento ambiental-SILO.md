@@ -3,6 +3,7 @@ titulo: "Dec. 3490 2017- Dispõe sobre a dispensa de licenciamento ambiental-SIL
 tipo: "Decreto"
 numero: "3490"
 ano: 2017
+data: "2017-06-12"
 ementa: "Dispõe sobre a dispensa de licenciamento ambiental para implantação e operação de armazéns, silos, equipamentos de secagem e beneficiamento de produtos agrícolas em propriedades rurais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3490/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3490 2017- Dispõe sobre a dispensa de licenciamento ambiental-SILO.doc"

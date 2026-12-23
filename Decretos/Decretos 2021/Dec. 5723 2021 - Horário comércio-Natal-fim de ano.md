@@ -3,6 +3,7 @@ titulo: "Dec. 5723 2021 - Horário comércio-Natal-fim de ano"
 tipo: "Decreto"
 numero: "5723"
 ano: 2021
+data: "2021-12-09"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT em vésperas de feriados e datas comemorativas no mês de dezembro no ano de 2021, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5723/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5723 2021 - Horário comércio-Natal-fim de ano.doc"

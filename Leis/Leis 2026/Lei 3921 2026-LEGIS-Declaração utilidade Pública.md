@@ -3,6 +3,7 @@ titulo: "Lei 3921 2026-LEGIS-Declaração utilidade Pública"
 tipo: "Lei Ordinária"
 numero: "3921"
 ano: 2026
+data: "2026-02-18"
 ementa: "Declara de utilidade pública municipal a Associação de Motociclistas do Tribu’s Moto Clube e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3921/l"
 arquivo_original: "Leis/Leis 2026/Lei 3921 2026-LEGIS-Declaração utilidade Pública.docx"

@@ -3,6 +3,7 @@ titulo: "Lei 2000 2011 (Suplementacao) Cooperlucas"
 tipo: "Lei Ordinária"
 numero: "2000"
 ano: 2011
+data: "2011-12-20"
 ementa: "Altera a Lei nº 1788/2009 (PPA exercício 2010/2013); a Lei nº* 1868/2010 *(LDO exercício de 2011 e alterações, e abre Crédito suplementar na Lei nº1901/2010 (Lei Orçamentária Anual para 2011) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/2000/l"
 arquivo_original: "Leis/Leis 2011/Lei 2000 2011 (Suplementacao) Cooperlucas.doc"

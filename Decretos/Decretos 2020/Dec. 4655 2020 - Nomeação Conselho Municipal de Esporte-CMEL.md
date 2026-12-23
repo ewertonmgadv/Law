@@ -3,6 +3,7 @@ titulo: "Dec. 4655 2020 - Nomeação Conselho Municipal de Esporte-CMEL"
 tipo: "Decreto"
 numero: "4655"
 ano: 2020
+data: "2020-03-03"
 ementa: "Nomeia membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT- CMEL, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4655/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4655 2020 - Nomeação Conselho Municipal de Esporte-CMEL.doc"

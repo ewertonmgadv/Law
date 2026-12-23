@@ -3,6 +3,7 @@ titulo: "Dec. 5768 2022 - Plantão Funerárias 2022"
 tipo: "Decreto"
 numero: "5768"
 ano: 2022
+data: "2022-01-07"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 04 de janeiro de 2022 a 05 de janeiro de 2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5768/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5768 2022 - Plantão Funerárias 2022.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6238 2023 - Nomeia Membros do Conselho Municipal de Turismo"
 tipo: "Decreto"
 numero: "6238"
 ano: 2023
+data: "2023-02-01"
 ementa: "Nomeia membros para compor o Conselho Municipal de Turismo - COMTUR, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6238/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6238 2023 - Nomeia Membros do Conselho Municipal de Turismo.doc"

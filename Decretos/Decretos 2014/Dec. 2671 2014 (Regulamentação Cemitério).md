@@ -3,6 +3,7 @@ titulo: "Dec. 2671 2014 (Regulamentação Cemitério)"
 tipo: "Decreto"
 numero: "2671"
 ano: 2014
+data: "2014-05-23"
 ementa: "Regulamenta os procedimentos do Cemitério Municipal Jardim da Paz, no Município de Lucas do Rio Verde e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2671/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2671 2014 (Regulamentação Cemitério).doc"

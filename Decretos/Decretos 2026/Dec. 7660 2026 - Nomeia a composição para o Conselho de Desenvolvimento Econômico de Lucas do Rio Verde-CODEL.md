@@ -3,6 +3,7 @@ titulo: "Dec. 7660 2026 - Nomeia a composição para o Conselho de Desenvolvimen
 tipo: "Decreto"
 numero: "7660"
 ano: 2026
+data: "2026-10-15"
 ementa: "Nomeia membros para compor o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7660/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7660 2026 - Nomeia a composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL.docx"

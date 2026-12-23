@@ -3,6 +3,7 @@ titulo: "Dec. 6158 2022 - Abre crédito suplementar - 112.500,00 - SAAE"
 tipo: "Decreto"
 numero: "6158"
 ano: 2022
+data: "2022-11-23"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6158/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6158 2022 - Abre crédito suplementar - 112.500,00 - SAAE.doc"

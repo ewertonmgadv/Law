@@ -3,6 +3,7 @@ titulo: "Dec. 5726 2021 - Recesso de Atendimento ao Público"
 tipo: "Decreto"
 numero: "5726"
 ano: 2021
+data: "2021-12-10"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5726/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5726 2021 - Recesso de Atendimento ao Público.doc"

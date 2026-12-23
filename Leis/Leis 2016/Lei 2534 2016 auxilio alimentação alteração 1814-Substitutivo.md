@@ -3,6 +3,7 @@ titulo: "Lei 2534 2016 auxilio alimentação alteração 1814-Substitutivo"
 tipo: "Lei Ordinária"
 numero: "2534"
 ano: 2016
+data: "2016-03-30"
 ementa: "Altera o caput e o § 2º, do artigo 1º e o inciso II do artigo 3º da Lei n. 2.176/2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2534/l"
 arquivo_original: "Leis/Leis 2016/Lei 2534 2016 auxilio alimentação alteração 1814-Substitutivo.doc"

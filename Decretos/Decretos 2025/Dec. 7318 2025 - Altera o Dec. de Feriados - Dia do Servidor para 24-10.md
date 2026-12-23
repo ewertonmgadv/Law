@@ -3,6 +3,7 @@ titulo: "Dec. 7318 2025 - Altera o Dec. de Feriados - Dia do Servidor para 24-10
 tipo: "Decreto"
 numero: "7318"
 ano: 2025
+data: "2025-09-29"
 ementa: "Altera a redação do Decreto nº 7.108, de 06 de janeiro de 2025, que “Divulga os dias de feriados nacionais, estaduais, municipais e pontos facultativos, no Município de Lucas do Rio Verde, do ano de 2025 e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7318/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7318 2025 - Altera o Dec. de Feriados - Dia do Servidor para 24-10.doc"

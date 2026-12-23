@@ -3,6 +3,7 @@ titulo: "Lei 2201 2013 (Altera Lei n. 2176.2013 que Concede auxílio alimentaç�
 tipo: "Lei Ordinária"
 numero: "2201"
 ano: 2013
+data: "2013-12-19"
 ementa: "Altera o inciso I, do artigo 1º, da Lei n. 2.176, de 22 de outubro de 2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2201/l"
 arquivo_original: "Leis/Leis 2013/Lei 2201 2013 (Altera Lei n. 2176.2013 que Concede auxílio alimentação a servidores públicos que recebem até R$ 1.190,03 para até R$ 1.250,00).doc"

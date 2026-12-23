@@ -3,6 +3,7 @@ titulo: "Dec. 4242 2019 - Altera membros- Conselho CODEL"
 tipo: "Decreto"
 numero: "4242"
 ano: 2019
+data: "2019-02-11"
 ementa: "Nomeia a composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4242/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4242 2019 - Altera membros- Conselho CODEL.doc"

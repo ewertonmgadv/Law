@@ -3,6 +3,7 @@ titulo: "Dec. 2433 2012 - Abre Crédito Adicional Suplementar e dá outras provi
 tipo: "Decreto"
 numero: "2433"
 ano: 2012
+data: "2012-12-03"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2433/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2433 2012 - Abre Crédito Adicional Suplementar e dá outras providência.doc"

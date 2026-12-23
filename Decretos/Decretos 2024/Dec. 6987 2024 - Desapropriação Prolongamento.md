@@ -3,6 +3,7 @@ titulo: "Dec. 6987 2024 - Desapropriação Prolongamento"
 tipo: "Decreto"
 numero: "6987"
 ano: 2024
+data: "2024-09-16"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, imóveis particulares, para fins de prolongamento de via urbana."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6987/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6987 2024 - Desapropriação Prolongamento.doc"

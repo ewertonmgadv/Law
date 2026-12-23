@@ -3,6 +3,7 @@ titulo: "Dec. 6325 2023 - Extinção Cargos Vagos-2"
 tipo: "Decreto"
 numero: "6325"
 ano: 2023
+data: "2023-05-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6325/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6325 2023 - Extinção Cargos Vagos-2.doc"
 formato_original: "doc"

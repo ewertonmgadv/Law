@@ -3,6 +3,7 @@ titulo: "Dec. 7668 2026 - Aprova o Condomínio de Chácaras de Recreio Florest R
 tipo: "Decreto"
 numero: "7668"
 ano: 2026
+data: "2026-10-21"
 ementa: "Aprova o Condomínio de Lotes de Chácaras de Recreio denominado “Condomínio Florest Rios”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7668/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7668 2026 - Aprova o Condomínio de Chácaras de Recreio Florest Rios.docx"

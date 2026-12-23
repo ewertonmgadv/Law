@@ -3,6 +3,7 @@ titulo: "Dec. 6437 2023 - Nomeia membros do Conselho Municipal dos Diretos da Mu
 tipo: "Decreto"
 numero: "6437"
 ano: 2023
+data: "2023-08-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6437/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6437 2023 - Nomeia membros do Conselho Municipal dos Diretos da Mulher.doc"
 formato_original: "doc"

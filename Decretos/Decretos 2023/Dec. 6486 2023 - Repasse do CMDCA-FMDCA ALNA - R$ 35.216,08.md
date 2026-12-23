@@ -3,6 +3,7 @@ titulo: "Dec. 6486 2023 - Repasse do CMDCA-FMDCA ALNA - R$ 35.216,08"
 tipo: "Decreto"
 numero: "6486"
 ano: 2023
+data: "2023-09-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6486/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6486 2023 - Repasse do CMDCA-FMDCA ALNA - R$ 35.216,08.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3186 2016 -  loteamento Alvorada III.doc revogação"
 tipo: "Decreto"
 numero: "3186"
 ano: 2016
+data: "2016-07-29"
 ementa: "Revoga o Decreto 3.110 de 20 de maio de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3186/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3186 2016 -  loteamento Alvorada III.doc revogação.doc"

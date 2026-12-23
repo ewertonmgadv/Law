@@ -3,6 +3,7 @@ titulo: "Lei 3816 2025-LEGIS-aut50.2025 -Pro. 19.2025 wlad mesquita"
 tipo: "Lei Ordinária"
 numero: "3816"
 ano: 2025
+data: "2025-05-12"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3816/l"
 arquivo_original: "Leis/Leis 2025/Lei 3816 2025-LEGIS-aut50.2025 -Pro. 19.2025 wlad mesquita.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3062 2020 - Autógrafo de Lei N. 43- Proj.  11.2020 -LEG. dia le
 tipo: "Lei Ordinária"
 numero: "3062"
 ano: 2020
+data: "2020-06-10"
 ementa: "Institui o Dia Municipal da Leitura e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3062/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3062 2020 - Autógrafo de Lei N. 43- Proj.  11.2020 -LEG. dia leitura.doc"

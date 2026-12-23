@@ -3,6 +3,7 @@ titulo: "Lei 2626 2017-Termo de Cooperação Bombeiros"
 tipo: "Lei Ordinária"
 numero: "2626"
 ano: 2017
+data: "2017-03-21"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cooperação Técnica com a 13ª Companhia Independente de Bombeiro de Lucas do Rio Verde, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2626/l"
 arquivo_original: "Leis/Leis 2017/Lei 2626 2017-Termo de Cooperação Bombeiros.doc"

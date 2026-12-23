@@ -3,6 +3,7 @@ titulo: "Dec. 3866 2018 - Abre crédito Suplementar-R$41.300,00"
 tipo: "Decreto"
 numero: "3866"
 ano: 2018
+data: "2018-04-09"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3866/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3866 2018 - Abre crédito Suplementar-R$41.300,00.doc"

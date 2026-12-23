@@ -3,6 +3,7 @@ titulo: "Dec. 5494 2021 - Nomeia novos membros Conselho Municipal de Cidade"
 tipo: "Decreto"
 numero: "5494"
 ano: 2021
+data: "2021-07-09"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal da Cidade, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5494/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5494 2021 - Nomeia novos membros Conselho Municipal de Cidade.doc"

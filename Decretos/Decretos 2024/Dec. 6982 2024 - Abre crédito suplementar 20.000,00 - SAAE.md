@@ -3,6 +3,7 @@ titulo: "Dec. 6982 2024 - Abre crédito suplementar 20.000,00 - SAAE"
 tipo: "Decreto"
 numero: "6982"
 ano: 2024
+data: "2024-09-12"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6982/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6982 2024 - Abre crédito suplementar 20.000,00 - SAAE.doc"

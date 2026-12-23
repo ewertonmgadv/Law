@@ -3,6 +3,7 @@ titulo: "Dec. 2707 2014 Determina o horário especial de funcionamento do comér
 tipo: "Decreto"
 numero: "2707"
 ano: 2014
+data: "2014-07-21"
 ementa: "Determina o horário especial de funcionamento do comércio nos dias 02 e 09 de agosto de 2014."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2707/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2707 2014 Determina o horário especial de funcionamento do comércio no dia 02 e 09 de agosto de 2014.doc"

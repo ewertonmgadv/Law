@@ -3,6 +3,7 @@ titulo: "Dec. 7233 2025 - Recomposição CACS FUNDEB 2023-2026"
 tipo: "Decreto"
 numero: "7233"
 ano: 2025
+data: "2025-06-09"
 ementa: "Institui o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS - FUNDEB, para a Gestão 2023/2026 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7233/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7233 2025 - Recomposição CACS FUNDEB 2023-2026.doc"

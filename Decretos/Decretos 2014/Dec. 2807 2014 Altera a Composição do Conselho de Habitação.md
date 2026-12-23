@@ -3,6 +3,7 @@ titulo: "Dec. 2807 2014 Altera a Composição do Conselho de Habitação"
 tipo: "Decreto"
 numero: "2807"
 ano: 2014
+data: "2014-12-19"
 ementa: "Altera membros do Conselho Municipal de Segurança Alimentar e Nutricional de Lucas do Rio Verde, nomeados pelo Decreto nº 2577 de 05 de novembro de 2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2807/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2807 2014 Altera a Composição do Conselho de Habitação.doc"

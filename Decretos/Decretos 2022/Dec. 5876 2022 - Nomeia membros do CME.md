@@ -3,6 +3,7 @@ titulo: "Dec. 5876 2022 - Nomeia membros do CME"
 tipo: "Decreto"
 numero: "5876"
 ano: 2022
+data: "2022-04-18"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5876/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5876 2022 - Nomeia membros do CME.doc"
 formato_original: "doc"

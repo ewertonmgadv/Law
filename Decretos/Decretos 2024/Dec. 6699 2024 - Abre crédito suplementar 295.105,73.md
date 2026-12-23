@@ -3,6 +3,7 @@ titulo: "Dec. 6699 2024 - Abre crédito suplementar 295.105,73"
 tipo: "Decreto"
 numero: "6699"
 ano: 2024
+data: "2024-02-27"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6699/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6699 2024 - Abre crédito suplementar 295.105,73.doc"

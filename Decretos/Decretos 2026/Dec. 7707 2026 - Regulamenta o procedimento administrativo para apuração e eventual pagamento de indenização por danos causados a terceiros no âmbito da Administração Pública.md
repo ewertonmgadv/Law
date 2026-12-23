@@ -3,6 +3,7 @@ titulo: "Dec. 7707 2026 - Regulamenta o procedimento administrativo para apuraç
 tipo: "Decreto"
 numero: "7707"
 ano: 2026
+data: "2026-12-07"
 ementa: "Regulamenta o procedimento administrativo para apuração e eventual pagamento de indenização por danos causados a terceiros no âmbito da Administração Pública Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7707/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7707 2026 - Regulamenta o procedimento administrativo para apuração e eventual pagamento de indenização por danos causados a terceiros no âmbito da Administração Pública.docx"

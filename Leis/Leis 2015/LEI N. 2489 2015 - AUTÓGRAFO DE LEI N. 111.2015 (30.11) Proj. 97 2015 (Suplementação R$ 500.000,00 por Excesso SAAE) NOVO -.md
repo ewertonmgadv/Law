@@ -3,6 +3,7 @@ titulo: "LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 
 tipo: "Lei Ordinária"
 numero: "2489"
 ano: 2015
+data: "2015-12-02"
 ementa: "Altera a Lei n. 2.159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.306/2014 e alterações (LDO exercício de 2015) e abre crédito suplementar na Lei n. 2.374/2014 (Lei Orçamentária Anual de 2015) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2489/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2489 2015 - AUTÓGRAFO DE LEI N. 111.2015 (30.11) Proj. 97 2015 (Suplementação R$ 500.000,00 por Excesso SAAE) NOVO -.doc"

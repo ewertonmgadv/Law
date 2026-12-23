@@ -3,6 +3,7 @@ titulo: "Dec. 5799 2022 -Conselho Municipal de Defesa do Consumidor-CONDECON"
 tipo: "Decreto"
 numero: "5799"
 ano: 2022
+data: "2022-02-04"
 ementa: "Nomeia membros para compor o Conselho Municipal de Defesa do Consumidor - CONDECON, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5799/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5799 2022 -Conselho Municipal de Defesa do Consumidor-CONDECON.doc"

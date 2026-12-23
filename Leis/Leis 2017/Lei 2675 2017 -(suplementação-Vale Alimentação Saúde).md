@@ -3,6 +3,7 @@ titulo: "Lei 2675 2017 -(suplementação-Vale Alimentação Saúde)"
 tipo: "Lei Ordinária"
 numero: "2675"
 ano: 2017
+data: "2017-08-28"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.566/2016 e alterações (LDO exercício de 2017) e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2675/l"
 arquivo_original: "Leis/Leis 2017/Lei 2675 2017 -(suplementação-Vale Alimentação Saúde).doc"

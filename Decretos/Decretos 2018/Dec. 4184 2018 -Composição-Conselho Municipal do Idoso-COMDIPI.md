@@ -3,6 +3,7 @@ titulo: "Dec. 4184 2018 -Composição-Conselho Municipal do Idoso-COMDIPI"
 tipo: "Decreto"
 numero: "4184"
 ano: 2018
+data: "2018-12-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4184/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4184 2018 -Composição-Conselho Municipal do Idoso-COMDIPI.doc"
 formato_original: "doc"

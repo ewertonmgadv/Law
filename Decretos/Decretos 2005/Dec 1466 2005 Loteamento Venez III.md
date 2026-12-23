@@ -4,6 +4,7 @@ tipo: "Decreto"
 numero: "1466"
 ano: 2005
 data: "2005-12-16"
+ementa: "Aprova, com ressalvas, o Loteamento denominado “*LOTEAMENTO VENEZA III*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2005/1466/d"
 arquivo_original: "Decretos/Decretos 2005/Dec 1466 2005 Loteamento Venez III.doc"
 formato_original: "doc"

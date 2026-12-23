@@ -3,6 +3,7 @@ titulo: "Dec. 3770 2018 - Reajuste Benefícios 2018-PREVILUCAS"
 tipo: "Decreto"
 numero: "3770"
 ano: 2018
+data: "2018-01-17"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3770/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3770 2018 - Reajuste Benefícios 2018-PREVILUCAS.doc"

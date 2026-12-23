@@ -3,6 +3,7 @@ titulo: "Dec. 6225 2023 - Decreto Salário mínimo 2023"
 tipo: "Decreto"
 numero: "6225"
 ano: 2023
+data: "2023-01-26"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6225/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6225 2023 - Decreto Salário mínimo 2023.doc"

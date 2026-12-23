@@ -3,6 +3,7 @@ titulo: "Dec. 5452 2021 - Horário funcionamento dia dos namorados"
 tipo: "Decreto"
 numero: "5452"
 ano: 2021
+data: "2021-06-10"
 ementa: "Dispõe sobre o horário de funcionamento do comércio em geral, bares, restaurante, lanchonetes e similares, para o dia 12 de junho de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5452/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5452 2021 - Horário funcionamento dia dos namorados.doc"

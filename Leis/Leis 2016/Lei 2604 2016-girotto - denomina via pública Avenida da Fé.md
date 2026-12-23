@@ -3,6 +3,7 @@ titulo: "Lei 2604 2016-girotto - denomina via pública Avenida da Fé"
 tipo: "Lei Ordinária"
 numero: "2604"
 ano: 2016
+data: "2016-12-13"
 ementa: "Denomina via pública urbana, localizada no município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2604/l"
 arquivo_original: "Leis/Leis 2016/Lei 2604 2016-girotto - denomina via pública Avenida da Fé.doc"

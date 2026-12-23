@@ -3,6 +3,7 @@ titulo: "Dec 2266 2011 -  Loteamento Primaveras II"
 tipo: "Decreto"
 numero: "2266"
 ano: 2011
+data: "2011-10-13"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jardim Primaveras II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2266/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2266 2011 -  Loteamento Primaveras II.doc"

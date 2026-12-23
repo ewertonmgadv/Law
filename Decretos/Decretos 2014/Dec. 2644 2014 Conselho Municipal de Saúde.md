@@ -3,6 +3,7 @@ titulo: "Dec. 2644 2014 Conselho Municipal de Saúde"
 tipo: "Decreto"
 numero: "2644"
 ano: 2014
+data: "2014-03-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2644/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2644 2014 Conselho Municipal de Saúde.doc"
 formato_original: "doc"

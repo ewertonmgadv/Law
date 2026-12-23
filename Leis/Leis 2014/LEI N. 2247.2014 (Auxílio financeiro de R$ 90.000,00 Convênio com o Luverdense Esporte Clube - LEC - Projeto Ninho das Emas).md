@@ -3,6 +3,7 @@ titulo: "LEI N. 2247.2014 (Auxílio financeiro de R$ 90.000,00 Convênio com o L
 tipo: "Lei Ordinária"
 numero: "2247"
 ano: 2014
+data: "2014-04-16"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com Luverdense Esporte Clube - LEC no valor de R$ 90.000,00 (noventa mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2247/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2247.2014 (Auxílio financeiro de R$ 90.000,00 Convênio com o Luverdense Esporte Clube - LEC - Projeto Ninho das Emas).doc"

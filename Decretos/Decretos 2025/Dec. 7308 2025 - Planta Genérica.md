@@ -3,6 +3,7 @@ titulo: "Dec. 7308 2025 - Planta Genérica"
 tipo: "Decreto"
 numero: "7308"
 ano: 2025
+data: "2025-09-08"
 ementa: "Dispõe sobre critérios e procedimentos para atualização da Planta Genérica de Valores de imóveis do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7308/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7308 2025 - Planta Genérica.doc"

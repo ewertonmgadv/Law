@@ -3,6 +3,7 @@ titulo: "Dec. 7032 2024 - Ponto Facultativo Vespera de Natal e Ano Novo"
 tipo: "Decreto"
 numero: "7032"
 ano: 2024
+data: "2024-10-23"
 ementa: "Estabelece ponto facultativo no âmbito da Administração Pública Direta e Indireta nos dias que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7032/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7032 2024 - Ponto Facultativo Vespera de Natal e Ano Novo.doc"

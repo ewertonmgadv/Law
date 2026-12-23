@@ -3,6 +3,7 @@ titulo: "Dec. 3712 2017 - Abre crédito suplementar - SAAE 30-11-1"
 tipo: "Decreto"
 numero: "3712"
 ano: 2017
+data: "2017-11-30"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3712/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3712 2017 - Abre crédito suplementar - SAAE 30-11-1.doc"

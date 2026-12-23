@@ -3,6 +3,7 @@ titulo: "Dec. 5281 2021 - Revogação e estabelecimento de realocação em razã
 tipo: "Decreto"
 numero: "5281"
 ano: 2021
+data: "2021-02-04"
 ementa: "Altera o artigo 12 do Decreto n° 4.724/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5281/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5281 2021 - Revogação e estabelecimento de realocação em razão do covid.doc"

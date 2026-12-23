@@ -3,6 +3,7 @@ titulo: "Dec. 5376 2021 - Altera dispositivo do Decreto 5297-2021-retorno das au
 tipo: "Decreto"
 numero: "5376"
 ano: 2021
+data: "2021-04-06"
 ementa: "Altera dispositivos do Decreto n. 5.297/2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5376/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5376 2021 - Altera dispositivo do Decreto 5297-2021-retorno das aulas-COVID.doc"

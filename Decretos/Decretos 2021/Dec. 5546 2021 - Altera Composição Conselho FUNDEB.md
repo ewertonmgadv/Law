@@ -3,6 +3,7 @@ titulo: "Dec. 5546 2021 - Altera Composição Conselho FUNDEB"
 tipo: "Decreto"
 numero: "5546"
 ano: 2021
+data: "2021-08-26"
 ementa: "Altera composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, reestruturado pela Lei Municipal nº 3.151/2021, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5546/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5546 2021 - Altera Composição Conselho FUNDEB.doc"

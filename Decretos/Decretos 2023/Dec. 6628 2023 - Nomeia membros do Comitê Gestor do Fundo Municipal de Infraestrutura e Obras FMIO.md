@@ -3,6 +3,7 @@ titulo: "Dec. 6628 2023 - Nomeia membros do Comitê Gestor do Fundo Municipal de
 tipo: "Decreto"
 numero: "6628"
 ano: 2023
+data: "2023-12-12"
 ementa: "Nomeia membros do Conselho Gestor do Fundo Municipal de Infraestrutura e Obras."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6628/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6628 2023 - Nomeia membros do Comitê Gestor do Fundo Municipal de Infraestrutura e Obras FMIO.doc"

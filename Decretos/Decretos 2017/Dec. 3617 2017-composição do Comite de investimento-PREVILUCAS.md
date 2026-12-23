@@ -3,6 +3,7 @@ titulo: "Dec. 3617 2017-composição do Comite de investimento-PREVILUCAS"
 tipo: "Decreto"
 numero: "3617"
 ano: 2017
+data: "2017-09-15"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3617/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3617 2017-composição do Comite de investimento-PREVILUCAS.doc"

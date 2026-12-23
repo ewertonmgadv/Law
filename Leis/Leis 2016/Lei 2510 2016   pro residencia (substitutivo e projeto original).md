@@ -3,6 +3,7 @@ titulo: "Lei 2510 2016   pro residencia (substitutivo e projeto original)"
 tipo: "Lei Ordinária"
 numero: "2510"
 ano: 2016
+data: "2016-02-05"
 ementa: "Dispõe sobre o Programa de Residência Médica do Município de Lucas do Rio Verde, disciplina o pagamento de bolsa destinada aos Médicos Residentes e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2510/l"
 arquivo_original: "Leis/Leis 2016/Lei 2510 2016   pro residencia (substitutivo e projeto original).doc"

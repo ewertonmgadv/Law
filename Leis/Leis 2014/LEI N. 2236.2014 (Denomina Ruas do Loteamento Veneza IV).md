@@ -3,6 +3,7 @@ titulo: "LEI N. 2236.2014 (Denomina Ruas do Loteamento Veneza IV)"
 tipo: "Lei Ordinária"
 numero: "2236"
 ano: 2014
+data: "2014-03-13"
 ementa: "Altera a denominação das vias públicas urbanas localizada no Loteamento Veneza IV, no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2236/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2236.2014 (Denomina Ruas do Loteamento Veneza IV).docx"

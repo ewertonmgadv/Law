@@ -3,6 +3,7 @@ titulo: "Dec. 3697 2017 - Repasse do CMDCA-Associação Luverdense de Natação"
 tipo: "Decreto"
 numero: "3697"
 ano: 2017
+data: "2017-11-23"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3697/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3697 2017 - Repasse do CMDCA-Associação Luverdense de Natação.doc"
 formato_original: "doc"

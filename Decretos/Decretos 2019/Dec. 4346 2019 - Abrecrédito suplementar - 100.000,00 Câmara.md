@@ -3,6 +3,7 @@ titulo: "Dec. 4346 2019 - Abrecrédito suplementar - 100.000,00 Câmara"
 tipo: "Decreto"
 numero: "4346"
 ano: 2019
+data: "2019-05-27"
 ementa: "Abre crédito especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4346/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4346 2019 - Abrecrédito suplementar - 100.000,00 Câmara.doc"

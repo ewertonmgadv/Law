@@ -3,6 +3,7 @@ titulo: "Dec. 6229 2023 - Abre crédito suplementar 2.273.831,16"
 tipo: "Decreto"
 numero: "6229"
 ano: 2023
+data: "2023-01-30"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6229/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6229 2023 - Abre crédito suplementar 2.273.831,16.doc"

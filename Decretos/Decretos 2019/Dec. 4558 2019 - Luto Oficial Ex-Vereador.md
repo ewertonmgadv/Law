@@ -3,6 +3,7 @@ titulo: "Dec. 4558 2019 - Luto Oficial Ex-Vereador"
 tipo: "Decreto"
 numero: "4558"
 ano: 2019
+data: "2019-11-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4558/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4558 2019 - Luto Oficial Ex-Vereador.doc"
 formato_original: "doc"

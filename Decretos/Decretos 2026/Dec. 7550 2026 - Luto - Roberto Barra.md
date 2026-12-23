@@ -3,6 +3,7 @@ titulo: "Dec. 7550 2026 - Luto - Roberto Barra"
 tipo: "Decreto"
 numero: "7550"
 ano: 2026
+data: "2026-06-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7550/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7550 2026 - Luto - Roberto Barra.docx"
 formato_original: "docx"

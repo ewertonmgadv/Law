@@ -3,6 +3,7 @@ titulo: "Dec. 7325 2025 - Nomeia Membros dos Conselhos Deliberativo e Fiscal do 
 tipo: "Decreto"
 numero: "7325"
 ano: 2025
+data: "2025-10-03"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Deliberativo e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7325/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7325 2025 - Nomeia Membros dos Conselhos Deliberativo e Fiscal do PREVILUCAS.doc"

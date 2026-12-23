@@ -3,6 +3,7 @@ titulo: "Dec. 6328 2023 - REURB Colina Verde-Publicação"
 tipo: "Decreto"
 numero: "6328"
 ano: 2023
+data: "2023-05-08"
 ementa: "Dispõe sobre a instauração da Regularização Fundiária Urbana (REURB) do Núcleo Informal Consolidado Colina Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6328/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6328 2023 - REURB Colina Verde-Publicação.doc"

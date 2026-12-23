@@ -3,6 +3,7 @@ titulo: "Dec. 7195 2025 - Material de Uso Domiciliar - Saúde"
 tipo: "Decreto"
 numero: "7195"
 ano: 2025
+data: "2025-04-25"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7195/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7195 2025 - Material de Uso Domiciliar - Saúde.doc"

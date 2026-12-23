@@ -3,6 +3,7 @@ titulo: "Dec. 7496 2026 - Repasse do CMDCA-FMDCA ALNA R$ 87.200,00"
 tipo: "Decreto"
 numero: "7496"
 ano: 2026
+data: "2026-04-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7496/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7496 2026 - Repasse do CMDCA-FMDCA ALNA R$ 87.200,00.docx"
 formato_original: "docx"

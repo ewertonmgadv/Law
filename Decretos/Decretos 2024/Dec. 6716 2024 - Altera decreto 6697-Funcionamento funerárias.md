@@ -3,6 +3,7 @@ titulo: "Dec. 6716 2024 - Altera decreto 6697-Funcionamento funerárias"
 tipo: "Decreto"
 numero: "6716"
 ano: 2024
+data: "2024-03-07"
 ementa: "Altera o Anexo Único do Decreto n. 6.697 que “Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 04 de janeiro de 2024 a 04 de janeiro de 2025, e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6716/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6716 2024 - Altera decreto 6697-Funcionamento funerárias.doc"

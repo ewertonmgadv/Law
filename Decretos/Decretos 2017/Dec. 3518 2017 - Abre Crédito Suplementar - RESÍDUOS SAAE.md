@@ -3,6 +3,8 @@ titulo: "Dec. 3518 2017 - Abre Crédito Suplementar - RESÍDUOS SAAE"
 tipo: "Decreto"
 numero: "3518"
 ano: 2017
+data: "2017-07-05"
+ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3518/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3518 2017 - Abre Crédito Suplementar - RESÍDUOS SAAE.doc"
 formato_original: "doc"

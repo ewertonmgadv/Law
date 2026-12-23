@@ -3,6 +3,7 @@ titulo: "Dec. 4703 2020 - Revoga Decreto n. 3618-2017-Conselho Agroambiental"
 tipo: "Decreto"
 numero: "4703"
 ano: 2020
+data: "2020-04-01"
 ementa: "Revoga os Decretos n. 3.072/2016, 3.140/2016 e 3.618/2017."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4703/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4703 2020 - Revoga Decreto n. 3618-2017-Conselho Agroambiental.doc"

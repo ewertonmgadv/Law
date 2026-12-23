@@ -3,6 +3,7 @@ titulo: "Dec. 2824 2015 Determina o horário especial de funcionamento do comér
 tipo: "Decreto"
 numero: "2824"
 ano: 2015
+data: "2015-01-29"
 ementa: "Determina o horário especial de funcionamento para Papelarias no dia 31 de janeiro de 2015."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2824/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2824 2015 Determina o horário especial de funcionamento do comércio no dia 31 de janeiro de 2015.doc"

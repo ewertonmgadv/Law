@@ -3,6 +3,7 @@ titulo: "Lei 3855 2025-LEGIS-89_2025_38_2025_helio_e_wlad_Selo_TEA_Autista"
 tipo: "Lei Ordinária"
 numero: "3855"
 ano: 2025
+data: "2025-08-06"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3855/l"
 arquivo_original: "Leis/Leis 2025/Lei 3855 2025-LEGIS-89_2025_38_2025_helio_e_wlad_Selo_TEA_Autista.doc"
 formato_original: "doc"

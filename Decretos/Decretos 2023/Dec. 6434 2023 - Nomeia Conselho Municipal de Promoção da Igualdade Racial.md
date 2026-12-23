@@ -3,6 +3,7 @@ titulo: "Dec. 6434 2023 - Nomeia Conselho Municipal de Promoção da Igualdade R
 tipo: "Decreto"
 numero: "6434"
 ano: 2023
+data: "2023-08-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6434/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6434 2023 - Nomeia Conselho Municipal de Promoção da Igualdade Racial.doc"
 formato_original: "doc"

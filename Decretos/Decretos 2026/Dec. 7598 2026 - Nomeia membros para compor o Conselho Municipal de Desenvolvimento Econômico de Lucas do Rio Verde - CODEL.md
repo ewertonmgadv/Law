@@ -3,6 +3,7 @@ titulo: "Dec. 7598 2026 - Nomeia membros para compor o Conselho Municipal de Des
 tipo: "Decreto"
 numero: "7598"
 ano: 2026
+data: "2026-08-06"
 ementa: "Nomeia membros para compor o Conselho Municipal de* *Desenvolvimento Econômico de Lucas do Rio Verde - CODEL, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7598/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7598 2026 - Nomeia membros para compor o Conselho Municipal de Desenvolvimento Econômico de Lucas do Rio Verde - CODEL.docx"

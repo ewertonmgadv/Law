@@ -3,6 +3,7 @@ titulo: "Dec. 4107 2018 - Altera membros do Conselho Municipal de Saúde 2018"
 tipo: "Decreto"
 numero: "4107"
 ano: 2018
+data: "2018-10-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4107/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4107 2018 - Altera membros do Conselho Municipal de Saúde 2018.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.
 tipo: "Lei Ordinária"
 numero: "2477"
 ano: 2015
+data: "2015-10-28"
 ementa: "Declara de Utilidade Pública a Associação Filantrópica Luverdence de Esportes Motorizados e Afins (Motor Club)."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2477/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2477 2015 - AUTÓGRAFO DE LEI N. 98.2015 (26.10) N. 24.2015 (15.10) Callai - Declara de Utilidade Pública o Motor Club de LRV - MT-1.doc"

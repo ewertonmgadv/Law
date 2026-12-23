@@ -3,6 +3,7 @@ titulo: "Dec. 6692 2024 - Aprova o loteamento Las Industriale VIII"
 tipo: "Decreto"
 numero: "6692"
 ano: 2024
+data: "2024-02-22"
 ementa: "Aprova o loteamento urbano denominado “Las Industriale VIII”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6692/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6692 2024 - Aprova o loteamento Las Industriale VIII.doc"

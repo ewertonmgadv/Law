@@ -3,6 +3,7 @@ titulo: "Lei 2198 2013 Plano de Saneamento"
 tipo: "Lei Ordinária"
 numero: "2198"
 ano: 2013
+data: "2013-12-18"
 ementa: "Dispõe sobre a Política Municipal de Saneamento Básico e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2198/l"
 arquivo_original: "Leis/Leis 2013/Lei 2198 2013 Plano de Saneamento.doc"

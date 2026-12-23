@@ -3,6 +3,7 @@ titulo: "Dec. 7484 2026 - Altera o Dec. 7427 2026 - Extensão de Jornada Escolas
 tipo: "Decreto"
 numero: "7484"
 ano: 2026
+data: "2026-03-27"
 ementa: "Altera a redação do Decreto nº 7.427, de 16 de janeiro de 2026 que “Regulamenta a extensão temporária da carga horária para professores da Rede Pública Municipal de Ensino de Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7484/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7484 2026 - Altera o Dec. 7427 2026 - Extensão de Jornada Escolas com Período Integral.docx"

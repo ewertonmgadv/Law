@@ -3,6 +3,7 @@ titulo: "Dec. 4376 2019 - Abre crédito suplementar - 552.379,81"
 tipo: "Decreto"
 numero: "4376"
 ano: 2019
+data: "2019-06-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4376/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4376 2019 - Abre crédito suplementar - 552.379,81.doc"

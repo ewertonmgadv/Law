@@ -3,6 +3,7 @@ titulo: "Dec. 6587 2023 - Altera o Decreto 5895 2022 - Altera membros do CODEL"
 tipo: "Decreto"
 numero: "6587"
 ano: 2023
+data: "2023-11-21"
 ementa: "Altera o Decreto nº 5.895, de 04 de maio de 2022, que “Nomeia a composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6587/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6587 2023 - Altera o Decreto 5895 2022 - Altera membros do CODEL.doc"

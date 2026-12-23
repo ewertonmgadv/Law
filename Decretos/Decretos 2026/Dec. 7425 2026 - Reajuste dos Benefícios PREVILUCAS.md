@@ -3,6 +3,7 @@ titulo: "Dec. 7425 2026 - Reajuste dos Benefícios PREVILUCAS"
 tipo: "Decreto"
 numero: "7425"
 ano: 2026
+data: "2026-01-13"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT - PREVILUCAS, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7425/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7425 2026 - Reajuste dos Benefícios PREVILUCAS.docx"

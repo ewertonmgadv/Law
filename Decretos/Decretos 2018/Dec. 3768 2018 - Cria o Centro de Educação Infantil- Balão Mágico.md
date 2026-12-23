@@ -3,6 +3,7 @@ titulo: "Dec. 3768 2018 - Cria o Centro de Educação Infantil- Balão Mágico"
 tipo: "Decreto"
 numero: "3768"
 ano: 2018
+data: "2018-01-11"
 ementa: "Cria o “Centro de Educação Infantil Balão Mágico”, no Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3768/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3768 2018 - Cria o Centro de Educação Infantil- Balão Mágico.doc"

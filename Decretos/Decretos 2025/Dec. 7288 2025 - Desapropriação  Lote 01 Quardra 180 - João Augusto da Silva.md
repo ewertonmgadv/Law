@@ -3,6 +3,7 @@ titulo: "Dec. 7288 2025 - Desapropriação  Lote 01 Quardra 180 - João Augusto 
 tipo: "Decreto"
 numero: "7288"
 ano: 2025
+data: "2025-08-22"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7288/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7288 2025 - Desapropriação  Lote 01 Quardra 180 - João Augusto da Silva.doc"

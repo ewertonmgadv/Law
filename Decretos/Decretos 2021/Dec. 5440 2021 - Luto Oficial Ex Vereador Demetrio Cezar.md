@@ -3,6 +3,7 @@ titulo: "Dec. 5440 2021 - Luto Oficial Ex Vereador Demetrio Cezar"
 tipo: "Decreto"
 numero: "5440"
 ano: 2021
+data: "2021-05-29"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5440/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5440 2021 - Luto Oficial Ex Vereador Demetrio Cezar.doc"
 formato_original: "doc"

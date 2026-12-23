@@ -3,6 +3,7 @@ titulo: "LEI N. 2225.2014 (Autoriza aleinar 01 lote a beneficiário de Programa 
 tipo: "Lei Ordinária"
 numero: "2225"
 ano: 2014
+data: "2014-03-13"
 ementa: "Autoriza o Poder Executivo Municipal a alienar um lote urbano a beneficiário de Programa Habitacional realizado em parceria com a Caixa Econômica Federal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2225/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2225.2014 (Autoriza aleinar 01 lote a beneficiário de Programa Habitacional em parceria com a CAIXA).doc"

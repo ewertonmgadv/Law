@@ -3,6 +3,7 @@ titulo: "Dec. 7194 2025 - Componente Especializado - Saúde"
 tipo: "Decreto"
 numero: "7194"
 ano: 2025
+data: "2025-04-25"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e/ou dispensação de medicações da Farmácia de Alto Custo e dos Programas do Ministério, no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7194/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7194 2025 - Componente Especializado - Saúde.doc"

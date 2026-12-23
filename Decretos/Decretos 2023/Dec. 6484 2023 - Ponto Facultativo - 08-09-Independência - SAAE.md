@@ -3,6 +3,7 @@ titulo: "Dec. 6484 2023 - Ponto Facultativo - 08-09-Independência - SAAE"
 tipo: "Decreto"
 numero: "6484"
 ano: 2023
+data: "2023-09-05"
 ementa: "Estabelece ponto facultativo no âmbito da Administração Pública Direta e Indireta no dia que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6484/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6484 2023 - Ponto Facultativo - 08-09-Independência - SAAE.doc"

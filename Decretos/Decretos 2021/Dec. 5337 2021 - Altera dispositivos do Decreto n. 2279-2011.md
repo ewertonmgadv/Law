@@ -3,6 +3,7 @@ titulo: "Dec. 5337 2021 - Altera dispositivos do Decreto n. 2279-2011"
 tipo: "Decreto"
 numero: "5337"
 ano: 2021
+data: "2021-03-11"
 ementa: "Altera dispositivos do Anexo I do Decreto n. 2.279/2011 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5337/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5337 2021 - Altera dispositivos do Decreto n. 2279-2011.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3561 2023-LEGIS-Aut - 90.2023-Proj. 03 2023 - Semana Conscientizaç
 tipo: "Lei Ordinária"
 numero: "3561"
 ano: 2023
+data: "2023-08-16"
 ementa: "Institui no município de Lucas do Rio Verde-MT a ‘SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO DO AUTISMO’ e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3561/l"
 arquivo_original: "Leis/Leis 2023/Lei 3561 2023-LEGIS-Aut - 90.2023-Proj. 03 2023 - Semana Conscientização do Autismo.doc"

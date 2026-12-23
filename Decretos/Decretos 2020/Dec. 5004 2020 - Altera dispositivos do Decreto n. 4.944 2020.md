@@ -3,6 +3,7 @@ titulo: "Dec. 5004 2020 - Altera dispositivos do Decreto n. 4.944 2020"
 tipo: "Decreto"
 numero: "5004"
 ano: 2020
+data: "2020-09-02"
 ementa: "Altera dispositivos do Decreto n. 4.944/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5004/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5004 2020 - Altera dispositivos do Decreto n. 4.944 2020.doc"

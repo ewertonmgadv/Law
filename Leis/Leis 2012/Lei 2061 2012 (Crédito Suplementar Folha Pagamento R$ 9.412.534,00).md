@@ -3,6 +3,7 @@ titulo: "Lei 2061 2012 (Crédito Suplementar Folha Pagamento R$ 9.412.534,00)"
 tipo: "Lei Ordinária"
 numero: "2061"
 ano: 2012
+data: "2012-07-11"
 ementa: "Altera a Lei n. 1989/2011 (PPA exercício 2010/2013), a Lei n. 1990/2011 (LDO exercício de 2012 e alterações e abre Crédito Suplementar na Lei n. 1991/2011 (Lei Orçamentária Anual para 2012) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2012/2061/l"
 arquivo_original: "Leis/Leis 2012/Lei 2061 2012 (Crédito Suplementar Folha Pagamento R$ 9.412.534,00).doc"

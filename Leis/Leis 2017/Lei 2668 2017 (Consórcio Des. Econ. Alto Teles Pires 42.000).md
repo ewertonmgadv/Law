@@ -3,6 +3,7 @@ titulo: "Lei 2668 2017 (Consórcio Des. Econ. Alto Teles Pires 42.000)"
 tipo: "Lei Ordinária"
 numero: "2668"
 ano: 2017
+data: "2017-07-18"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar convênio com o Consórcio Intermunicipal de Desenvolvimento Econômico Social e Ambiental do Alto Teles Pires, no valor de R$ 42.000,00 (quarenta e dois mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2668/l"
 arquivo_original: "Leis/Leis 2017/Lei 2668 2017 (Consórcio Des. Econ. Alto Teles Pires 42.000).doc"

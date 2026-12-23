@@ -3,6 +3,7 @@ titulo: "Dec. 7432 2026 - Desvinculação Parcial da Receita da COSIP"
 tipo: "Decreto"
 numero: "7432"
 ano: 2026
+data: "2026-01-20"
 ementa: "Dispõe sobre a desvinculação parcial da receita da Contribuição para Custeio do Serviço de Iluminação Pública - COSIP, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7432/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7432 2026 - Desvinculação Parcial da Receita da COSIP.docx"

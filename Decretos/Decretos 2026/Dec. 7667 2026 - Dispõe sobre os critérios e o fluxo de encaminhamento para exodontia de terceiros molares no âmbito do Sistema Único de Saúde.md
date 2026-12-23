@@ -3,6 +3,7 @@ titulo: "Dec. 7667 2026 - Dispõe sobre os critérios e o fluxo de encaminhament
 tipo: "Decreto"
 numero: "7667"
 ano: 2026
+data: "2026-10-20"
 ementa: "Dispõe sobre os critérios e o fluxo de encaminhamento para exodontia de terceiros molares no âmbito do Sistema Único de Saúde (SUS) do Município de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7667/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7667 2026 - Dispõe sobre os critérios e o fluxo de encaminhamento para exodontia de terceiros molares no âmbito do Sistema Único de Saúde.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6704 2024 - Altera membros do Conselho de Meio Ambiente"
 tipo: "Decreto"
 numero: "6704"
 ano: 2024
+data: "2024-02-29"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6704/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6704 2024 - Altera membros do Conselho de Meio Ambiente.doc"

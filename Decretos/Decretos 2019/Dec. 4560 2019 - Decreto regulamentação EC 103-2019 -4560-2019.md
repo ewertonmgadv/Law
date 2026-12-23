@@ -3,6 +3,7 @@ titulo: "Dec. 4560 2019 - Decreto regulamentação EC 103-2019 -4560-2019"
 tipo: "Decreto"
 numero: "4560"
 ano: 2019
+data: "2019-11-25"
 ementa: "Regulamenta a aplicação da Emenda Constitucional nº 103/2019 no âmbito do Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4560/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4560 2019 - Decreto regulamentação EC 103-2019 -4560-2019.doc"

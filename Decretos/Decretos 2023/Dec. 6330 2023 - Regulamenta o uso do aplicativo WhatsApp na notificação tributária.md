@@ -3,6 +3,7 @@ titulo: "Dec. 6330 2023 - Regulamenta o uso do aplicativo WhatsApp na notificaç
 tipo: "Decreto"
 numero: "6330"
 ano: 2023
+data: "2023-05-08"
 ementa: "Regulamenta o uso do aplicativo de mensagens instantâneas WhatsApp, e-mail e seus similares como meios de notificar o contribuinte do lançamento e constituição dos créditos tributários devidos ao Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6330/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6330 2023 - Regulamenta o uso do aplicativo WhatsApp na notificação tributária.doc"

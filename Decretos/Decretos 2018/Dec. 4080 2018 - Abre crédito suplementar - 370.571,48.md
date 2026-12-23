@@ -3,6 +3,7 @@ titulo: "Dec. 4080 2018 - Abre crédito suplementar - 370.571,48"
 tipo: "Decreto"
 numero: "4080"
 ano: 2018
+data: "2018-09-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4080/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4080 2018 - Abre crédito suplementar - 370.571,48.doc"

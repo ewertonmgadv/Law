@@ -3,6 +3,7 @@ titulo: "Dec. 4215 2019-Decreto Reajuste Benefícios 2019-Previlucas"
 tipo: "Decreto"
 numero: "4215"
 ano: 2019
+data: "2019-01-18"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4215/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4215 2019-Decreto Reajuste Benefícios 2019-Previlucas.doc"

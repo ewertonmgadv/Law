@@ -3,6 +3,7 @@ titulo: "Dec. 2586 2013 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "2586"
 ano: 2013
+data: "2013-11-21"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2586/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2586 2013 - Nomeação membros Conselho Cultura.doc"
 formato_original: "doc"

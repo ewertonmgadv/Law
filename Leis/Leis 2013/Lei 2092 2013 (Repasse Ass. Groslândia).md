@@ -3,6 +3,7 @@ titulo: "Lei 2092 2013 (Repasse Ass. Groslândia)"
 tipo: "Lei Ordinária"
 numero: "2092"
 ano: 2013
+data: "2013-02-19"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação de Desenvolvimento Comunitário da Agrovila Groslândia para concessão de auxílio financeiro no valor de R$ 55.000,00 (cinquenta e cinco mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2092/l"
 arquivo_original: "Leis/Leis 2013/Lei 2092 2013 (Repasse Ass. Groslândia).doc"

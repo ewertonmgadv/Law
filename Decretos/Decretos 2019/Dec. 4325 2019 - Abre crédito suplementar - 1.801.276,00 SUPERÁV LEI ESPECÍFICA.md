@@ -3,6 +3,7 @@ titulo: "Dec. 4325 2019 - Abre crédito suplementar - 1.801.276,00 SUPERÁV LEI 
 tipo: "Decreto"
 numero: "4325"
 ano: 2019
+data: "2019-05-08"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4325/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4325 2019 - Abre crédito suplementar - 1.801.276,00 SUPERÁV LEI ESPECÍFICA.doc"

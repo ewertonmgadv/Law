@@ -3,6 +3,7 @@ titulo: "Dec. 3830 2018 - Abre crédito Suplementar-R$8.000,00"
 tipo: "Decreto"
 numero: "3830"
 ano: 2018
+data: "2018-03-08"
 ementa: "Abre crédito especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3830/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3830 2018 - Abre crédito Suplementar-R$8.000,00.doc"

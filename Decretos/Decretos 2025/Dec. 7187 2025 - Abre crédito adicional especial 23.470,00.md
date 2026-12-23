@@ -3,6 +3,7 @@ titulo: "Dec. 7187 2025 - Abre crédito adicional especial 23.470,00"
 tipo: "Decreto"
 numero: "7187"
 ano: 2025
+data: "2025-04-08"
 ementa: "Abre Crédito Adicional Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7187/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7187 2025 - Abre crédito adicional especial 23.470,00.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3658 2024 - LEGIS - Aut. n 16.2024 - Proj. 05.2024 vale alimentaç�
 tipo: "Lei Ordinária"
 numero: "3658"
 ano: 2024
+data: "2024-03-20"
 ementa: "Altera a Lei Municipal n. 2402, de 18 de março de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3658/l"
 arquivo_original: "Leis/Leis 2024/Lei 3658 2024 - LEGIS - Aut. n 16.2024 - Proj. 05.2024 vale alimentação.doc"

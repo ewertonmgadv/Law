@@ -3,6 +3,7 @@ titulo: "Dec. 4400 2019 - Fundo Municipal dos Direitos da Mulher"
 tipo: "Decreto"
 numero: "4400"
 ano: 2019
+data: "2019-07-19"
 ementa: "Regulamenta a Lei Municipal n. 2.435, de 17 de junho de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4400/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4400 2019 - Fundo Municipal dos Direitos da Mulher.doc"

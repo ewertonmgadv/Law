@@ -3,6 +3,7 @@ titulo: "Dec. 7167 2025 - Aprova a atualização da Instrução Normativa nº 11
 tipo: "Decreto"
 numero: "7167"
 ano: 2025
+data: "2025-03-19"
 ementa: "Dispõe sobre a aprovação da atualização, implantação e reestruturação das Instruções Normativas Pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7167/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7167 2025 - Aprova a atualização da Instrução Normativa nº 11 2007.doc"

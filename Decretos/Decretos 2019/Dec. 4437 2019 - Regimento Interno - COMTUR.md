@@ -3,6 +3,7 @@ titulo: "Dec. 4437 2019 - Regimento Interno - COMTUR"
 tipo: "Decreto"
 numero: "4437"
 ano: 2019
+data: "2019-08-20"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Turismo de Lucas do Rio Verde – COMTUR/LRV."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4437/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4437 2019 - Regimento Interno - COMTUR.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6003 2022 - Institui a semana do bebê e regulamenta o título beb
 tipo: "Decreto"
 numero: "6003"
 ano: 2022
+data: "2022-08-01"
 ementa: "Institui no Município a Semana do Bebê no Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6003/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6003 2022 - Institui a semana do bebê e regulamenta o título bebê prefeito.doc"

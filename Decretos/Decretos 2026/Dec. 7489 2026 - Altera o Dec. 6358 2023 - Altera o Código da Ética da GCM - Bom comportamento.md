@@ -3,6 +3,7 @@ titulo: "Dec. 7489 2026 - Altera o Dec. 6358 2023 - Altera o Código da Ética d
 tipo: "Decreto"
 numero: "7489"
 ano: 2026
+data: "2026-03-30"
 ementa: "Altera dispositivos do Código de Ética da Guarda Civil Municipal de Lucas do Rio Verde, aprovado pelo Decreto nº 6.358, de 06 de junho de 2023."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7489/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7489 2026 - Altera o Dec. 6358 2023 - Altera o Código da Ética da GCM - Bom comportamento.docx"

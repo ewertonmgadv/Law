@@ -1,7 +1,11 @@
 ---
 titulo: "Dec. Fundo Mun Ass Soc"
 tipo: "Decreto"
+numero: "2304"
+ano: 2012
+data: "2012-02-23"
 ementa: "Regulamenta o Fundo Municipal de Assistência Social e dá outras providências"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2304/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. Fundo Mun Ass Soc.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"

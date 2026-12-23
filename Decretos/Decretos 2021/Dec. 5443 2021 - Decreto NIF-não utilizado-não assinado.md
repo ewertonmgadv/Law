@@ -3,6 +3,7 @@ titulo: "Dec. 5443 2021 - Decreto NIF-não utilizado-não assinado"
 tipo: "Decreto"
 numero: "5443"
 ano: 2021
+data: "2021-06-01"
 ementa: "Institui o Núcleo Integrado de Fiscalização – NIF, nomeia membros e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5443/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5443 2021 - Decreto NIF-não utilizado-não assinado.doc"

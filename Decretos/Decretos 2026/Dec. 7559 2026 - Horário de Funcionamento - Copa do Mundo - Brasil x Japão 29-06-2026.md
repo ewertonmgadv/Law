@@ -3,6 +3,7 @@ titulo: "Dec. 7559 2026 - Horário de Funcionamento - Copa do Mundo - Brasil x J
 tipo: "Decreto"
 numero: "7559"
 ano: 2026
+data: "2026-06-26"
 ementa: "Regulamenta o horário de funcionamento dos serviços públicos municipais no dia que menciona, em virtude do jogo da Seleção Brasileira de Futebol durante a Copa do Mundo de 2026."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7559/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7559 2026 - Horário de Funcionamento - Copa do Mundo - Brasil x Japão 29-06-2026.docx"

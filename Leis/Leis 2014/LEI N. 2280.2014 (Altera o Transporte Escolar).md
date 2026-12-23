@@ -3,6 +3,7 @@ titulo: "LEI N. 2280.2014 (Altera o Transporte Escolar)"
 tipo: "Lei Ordinária"
 numero: "2280"
 ano: 2014
+data: "2014-06-03"
 ementa: "Altera a Lei n. 1.971, de 22 de Setembro de 2011 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2280/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2280.2014 (Altera o Transporte Escolar).doc"

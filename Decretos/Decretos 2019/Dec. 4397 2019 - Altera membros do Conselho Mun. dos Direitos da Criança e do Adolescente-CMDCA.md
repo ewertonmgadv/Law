@@ -3,6 +3,7 @@ titulo: "Dec. 4397 2019 - Altera membros do Conselho Mun. dos Direitos da Crian�
 tipo: "Decreto"
 numero: "4397"
 ano: 2019
+data: "2019-07-16"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4397/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4397 2019 - Altera membros do Conselho Mun. dos Direitos da Criança e do Adolescente-CMDCA.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2346.2014 (20.10) Proj. 116 2014 (Auxílio Conseg) (Alterada pel
 tipo: "Lei Ordinária"
 numero: "2346"
 ano: 2014
+data: "2014-10-21"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com o Conselho Comunitário de Segurança Pública - CONSEG para concessão de auxílio financeiro no valor de até R$ 20.000,00 (vinte mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2346/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2346.2014 (20.10) Proj. 116 2014 (Auxílio Conseg) (Alterada pela Lei nº 2411-2015).odt"

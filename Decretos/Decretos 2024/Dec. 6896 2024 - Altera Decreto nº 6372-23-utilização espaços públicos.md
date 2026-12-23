@@ -3,6 +3,7 @@ titulo: "Dec. 6896 2024 - Altera Decreto nº 6372-23-utilização espaços públ
 tipo: "Decreto"
 numero: "6896"
 ano: 2024
+data: "2024-07-01"
 ementa: "Acrescenta e altera dispositivo do Decreto Municipal nº 6.372/2023 que “*Estabelece as regras e procedimentos para autorização de uso de espaços, estruturas e equipamentos nos imóveis públicos utilizados para fins culturais no município de Lucas do Rio Verde - MT”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6896/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6896 2024 - Altera Decreto nº 6372-23-utilização espaços públicos.doc"

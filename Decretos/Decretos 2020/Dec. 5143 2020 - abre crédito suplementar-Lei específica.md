@@ -3,6 +3,7 @@ titulo: "Dec. 5143 2020 - abre crédito suplementar-Lei específica"
 tipo: "Decreto"
 numero: "5143"
 ano: 2020
+data: "2020-11-19"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5143/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5143 2020 - abre crédito suplementar-Lei específica.doc"

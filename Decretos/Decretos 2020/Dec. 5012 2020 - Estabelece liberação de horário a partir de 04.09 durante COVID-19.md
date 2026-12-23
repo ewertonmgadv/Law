@@ -3,6 +3,7 @@ titulo: "Dec. 5012 2020 - Estabelece liberação de horário a partir de 04.09 d
 tipo: "Decreto"
 numero: "5012"
 ano: 2020
+data: "2020-09-04"
 ementa: "Estabelece novos regramentos do funcionamento do comércio e prestação de serviço durante a pandemia do Novo Coronavírus (COVID-19)"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5012/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5012 2020 - Estabelece liberação de horário a partir de 04.09 durante COVID-19.doc"

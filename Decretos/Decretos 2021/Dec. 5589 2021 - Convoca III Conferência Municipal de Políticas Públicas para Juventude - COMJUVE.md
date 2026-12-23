@@ -3,6 +3,7 @@ titulo: "Dec. 5589 2021 - Convoca III Conferência Municipal de Políticas Públ
 tipo: "Decreto"
 numero: "5589"
 ano: 2021
+data: "2021-09-24"
 ementa: "Convoca a III Conferência Municipal de Políticas Públicas para a Juventude do município de Lucas do Rio Verde MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5589/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5589 2021 - Convoca III Conferência Municipal de Políticas Públicas para Juventude - COMJUVE.doc"

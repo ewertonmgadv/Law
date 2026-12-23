@@ -3,6 +3,7 @@ titulo: "Dec. 5834 2022 - Revoga Decretos n. 5.781 e 4924-Gratificação COVID"
 tipo: "Decreto"
 numero: "5834"
 ano: 2022
+data: "2022-03-14"
 ementa: "Revoga os Decretos n. 4.924/2020 e 5.781/2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5834/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5834 2022 - Revoga Decretos n. 5.781 e 4924-Gratificação COVID.doc"

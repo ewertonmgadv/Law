@@ -3,6 +3,7 @@ titulo: "Dec. 5399 2021 - Altera Decreto n 2612 2014 - Grupo de Trabalho Interse
 tipo: "Decreto"
 numero: "5399"
 ano: 2021
+data: "2021-04-20"
 ementa: "Altera dispositivo do Decreto n. 2.612/2014 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5399/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5399 2021 - Altera Decreto n 2612 2014 - Grupo de Trabalho Intersetorial - GTI.doc"

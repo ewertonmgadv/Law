@@ -3,6 +3,7 @@ titulo: "Dec. 6323 2023 - Regulamenta Lei 1830 2010-gratificação de estímulo 
 tipo: "Decreto"
 numero: "6323"
 ano: 2023
+data: "2023-05-02"
 ementa: "Regulamenta a Lei Municipal nº [1.830](https://leismunicipais.com.br/a/mt/l/lucas-do-rio-verde/lei-ordinaria/2010/183/1830/lei-ordinaria-n-1830-2010-dispoe-sobre-a-gratificacao-de-estimulo-a-produtividade-paga-aos-servidores-em-exercicio-na-secretaria-municipal-de-saude) de 05 de abril de 2010, que dispõe sobre a gratificação de estímulo à produtividade no âmbito da Secretaria Municipal de Saúde e"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6323/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6323 2023 - Regulamenta Lei 1830 2010-gratificação de estímulo à produtividade.doc"

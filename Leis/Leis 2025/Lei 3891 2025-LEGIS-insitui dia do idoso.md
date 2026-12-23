@@ -3,6 +3,7 @@ titulo: "Lei 3891 2025-LEGIS-insitui dia do idoso"
 tipo: "Lei Ordinária"
 numero: "3891"
 ano: 2025
+data: "2025-10-21"
 ementa: "Institui o Dia do Idoso no Município de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3891/l"
 arquivo_original: "Leis/Leis 2025/Lei 3891 2025-LEGIS-insitui dia do idoso.doc"

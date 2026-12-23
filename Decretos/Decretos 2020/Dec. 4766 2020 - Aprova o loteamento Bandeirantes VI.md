@@ -3,6 +3,7 @@ titulo: "Dec. 4766 2020 - Aprova o loteamento Bandeirantes VI"
 tipo: "Decreto"
 numero: "4766"
 ano: 2020
+data: "2020-04-30"
 ementa: "Aprova o loteamento urbano denominado “Bandeirantes VI”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4766/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4766 2020 - Aprova o loteamento Bandeirantes VI.doc"

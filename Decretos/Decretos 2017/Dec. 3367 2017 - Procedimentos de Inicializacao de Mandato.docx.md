@@ -3,6 +3,7 @@ titulo: "Dec. 3367 2017 - Procedimentos de Inicializacao de Mandato.docx"
 tipo: "Decreto"
 numero: "3367"
 ano: 2017
+data: "2017-01-02"
 ementa: "Dispõe sobre normas e medidas administrativas que regulamentam as tomadas de decisões quanto aos atos financeiros, contábeis, administrativos e patrimoniais a serem observados pelos órgãos e entidades da administração municipal pertinentes ao início do exercício de 2017."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3367/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3367 2017 - Procedimentos de Inicializacao de Mandato.docx.doc"

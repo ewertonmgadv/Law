@@ -3,6 +3,7 @@ titulo: "Dec. 2414 2012 - Repasse do CMDCA ao Instituto Pe. João Peter"
 tipo: "Decreto"
 numero: "2414"
 ano: 2012
+data: "2012-10-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2414/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2414 2012 - Repasse do CMDCA ao Instituto Pe. João Peter.doc"
 formato_original: "doc"

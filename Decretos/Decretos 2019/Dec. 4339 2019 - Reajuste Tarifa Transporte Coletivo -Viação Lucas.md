@@ -3,6 +3,7 @@ titulo: "Dec. 4339 2019 - Reajuste Tarifa Transporte Coletivo -Viação Lucas"
 tipo: "Decreto"
 numero: "4339"
 ano: 2019
+data: "2019-05-17"
 ementa: "Reajusta a Tarifa de Transporte Coletivo Público de Passageiros e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4339/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4339 2019 - Reajuste Tarifa Transporte Coletivo -Viação Lucas.doc"

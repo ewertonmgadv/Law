@@ -3,6 +3,7 @@ titulo: "Dec. 4513 2019 - REGIMENTO INTERNO COMCITE"
 tipo: "Decreto"
 numero: "4513"
 ano: 2019
+data: "2019-10-21"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Ciência, Inovação e Tecnologia Educacional - COMCITE."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4513/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4513 2019 - REGIMENTO INTERNO COMCITE.doc"

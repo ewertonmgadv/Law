@@ -3,6 +3,7 @@ titulo: "Dec. 4195 2019 - Contabilidade- UFL 2019"
 tipo: "Decreto"
 numero: "4195"
 ano: 2019
+data: "2019-01-02"
 ementa: "Atualiza o valor da Unidade Fiscal de Lucas (UFL) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4195/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4195 2019 - Contabilidade- UFL 2019.doc"

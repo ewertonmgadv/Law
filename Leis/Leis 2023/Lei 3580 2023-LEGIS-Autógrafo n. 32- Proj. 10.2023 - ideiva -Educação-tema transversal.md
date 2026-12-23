@@ -3,6 +3,7 @@ titulo: "Lei 3580 2023-LEGIS-Autógrafo n. 32- Proj. 10.2023 - ideiva -Educaçã
 tipo: "Lei Ordinária"
 numero: "3580"
 ano: 2023
+data: "2023-09-12"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3580/l"
 arquivo_original: "Leis/Leis 2023/Lei 3580 2023-LEGIS-Autógrafo n. 32- Proj. 10.2023 - ideiva -Educação-tema transversal.doc"
 formato_original: "doc"

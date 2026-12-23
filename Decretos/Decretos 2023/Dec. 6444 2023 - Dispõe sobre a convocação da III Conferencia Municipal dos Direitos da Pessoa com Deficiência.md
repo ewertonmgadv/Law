@@ -3,6 +3,7 @@ titulo: "Dec. 6444 2023 - Dispõe sobre a convocação da III Conferencia Munici
 tipo: "Decreto"
 numero: "6444"
 ano: 2023
+data: "2023-08-09"
 ementa: "Dispõe sobre a Convocação da III Conferência Municipal dos Direitos da Pessoa com Deficiência, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6444/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6444 2023 - Dispõe sobre a convocação da III Conferencia Municipal dos Direitos da Pessoa com Deficiência.doc"

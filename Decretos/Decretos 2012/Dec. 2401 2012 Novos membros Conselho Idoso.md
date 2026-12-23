@@ -3,6 +3,7 @@ titulo: "Dec. 2401 2012 Novos membros Conselho Idoso"
 tipo: "Decreto"
 numero: "2401"
 ano: 2012
+data: "2012-09-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2401/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2401 2012 Novos membros Conselho Idoso.doc"
 formato_original: "doc"

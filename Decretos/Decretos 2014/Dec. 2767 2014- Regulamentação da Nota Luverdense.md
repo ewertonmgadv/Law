@@ -3,6 +3,7 @@ titulo: "Dec. 2767 2014- Regulamentação da Nota Luverdense"
 tipo: "Decreto"
 numero: "2767"
 ano: 2014
+data: "2014-10-22"
 ementa: "Regulamenta a lei nº 2.340, de 30 de Setembro de 2014, que autoriza o Executivo Municipal a incentivar a solicitação de Nota Fiscal de Prestação de Serviços, denominada Campanha de Nota Luverdense Premiada e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2767/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2767 2014- Regulamentação da Nota Luverdense.doc"

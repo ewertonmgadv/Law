@@ -3,6 +3,7 @@ titulo: "Dec. 7532 2026 - Altera o Dec. 4212 2019 - PMI"
 tipo: "Decreto"
 numero: "7532"
 ano: 2026
+data: "2026-05-15"
 ementa: "Altera dispositivos do Decreto nº 4.212, de 18 de janeiro de 2019, que “Dispõe sobre o Procedimento de Manifestação de Interesse - PMI e sobre a Manifestação de Interesse da Iniciativa Privada - MIP e estabelece outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7532/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7532 2026 - Altera o Dec. 4212 2019 - PMI.docx"

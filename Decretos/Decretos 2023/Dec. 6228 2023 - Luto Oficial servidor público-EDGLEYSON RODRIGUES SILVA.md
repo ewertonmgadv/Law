@@ -3,6 +3,7 @@ titulo: "Dec. 6228 2023 - Luto Oficial servidor público-EDGLEYSON RODRIGUES SIL
 tipo: "Decreto"
 numero: "6228"
 ano: 2023
+data: "2023-01-27"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6228/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6228 2023 - Luto Oficial servidor público-EDGLEYSON RODRIGUES SILVA.doc"
 formato_original: "doc"

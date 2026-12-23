@@ -3,6 +3,7 @@ titulo: "Lei 3962 2026 - LEGIS - Aut. 35 2026 - Medidas Contra Compulsão por Jo
 tipo: "Lei Ordinária"
 numero: "3962"
 ano: 2026
+data: "2026-06-29"
 ementa: "Institui medidas de prevenção e enfrentamento à compulsão por jogos de aposta no Município de Lucas do Rio Verde-MT, com vistas à proteção da saúde pública e do bem-estar da população, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3962/l"
 arquivo_original: "Leis/Leis 2026/Lei 3962 2026 - LEGIS - Aut. 35 2026 - Medidas Contra Compulsão por Jogos de Apostas.docx"

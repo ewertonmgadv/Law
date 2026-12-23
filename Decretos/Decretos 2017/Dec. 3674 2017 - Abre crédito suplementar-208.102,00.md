@@ -3,6 +3,7 @@ titulo: "Dec. 3674 2017 - Abre crédito suplementar-208.102,00"
 tipo: "Decreto"
 numero: "3674"
 ano: 2017
+data: "2017-10-30"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3674/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3674 2017 - Abre crédito suplementar-208.102,00.doc"

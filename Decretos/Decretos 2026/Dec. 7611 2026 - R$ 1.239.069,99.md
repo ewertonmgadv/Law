@@ -3,6 +3,7 @@ titulo: "Dec. 7611 2026 - R$ 1.239.069,99"
 tipo: "Decreto"
 numero: "7611"
 ano: 2026
+data: "2026-08-25"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7611/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7611 2026 - R$ 1.239.069,99.docx"

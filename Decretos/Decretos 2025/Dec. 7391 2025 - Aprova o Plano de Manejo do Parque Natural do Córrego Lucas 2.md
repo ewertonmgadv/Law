@@ -3,7 +3,8 @@ titulo: "Dec. 7391 2025 - Aprova o Plano de Manejo do Parque Natural do Córrego
 tipo: "Decreto"
 numero: "7391"
 ano: 2025
-ementa: "Aprova o Plano de Manejo do Parque"
+data: "2025-12-10"
+ementa: "Aprova o Plano de Manejo do Parque Natural Municipal do Córrego Lucas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7391/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7391 2025 - Aprova o Plano de Manejo do Parque Natural do Córrego Lucas 2.pdf"
 formato_original: "pdf"

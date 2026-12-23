@@ -3,6 +3,7 @@ titulo: "Dec. 7307 2025 - Nomeia Membros do Conselho Municipal de Segurança Ali
 tipo: "Decreto"
 numero: "7307"
 ano: 2025
+data: "2025-09-08"
 ementa: "Nomeia membros do Conselho Municipal de Segurança Alimentar e Nutricional – COMSEA, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7307/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7307 2025 - Nomeia Membros do Conselho Municipal de Segurança Alimentar e Nutricional - COMSEA 2025 a 2027.doc"

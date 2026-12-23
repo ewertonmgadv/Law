@@ -3,6 +3,7 @@ titulo: "Dec. 2405 2012 - Executivo"
 tipo: "Decreto"
 numero: "2405"
 ano: 2012
+data: "2012-09-27"
 ementa: "Abre Crédito Adicional Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2405/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2405 2012 - Executivo.doc"

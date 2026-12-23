@@ -3,6 +3,7 @@ titulo: "Dec. 3232 2016 - Revoga Decreto n. 3218"
 tipo: "Decreto"
 numero: "3232"
 ano: 2016
+data: "2016-09-14"
 ementa: "Revoga o Decreto 3.218 de 31 de agosto de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3232/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3232 2016 - Revoga Decreto n. 3218.doc"

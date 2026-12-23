@@ -3,6 +3,7 @@ titulo: "Lei n. 3047 2020 - Autógrafo de Lei n. 24 2020 - Proj. 10 2020 (Suplem
 tipo: "Lei Ordinária"
 numero: "3047"
 ano: 2020
+data: "2020-03-23"
 ementa: "Altera a Lei n.2725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n. 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3047/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3047 2020 - Autógrafo de Lei n. 24 2020 - Proj. 10 2020 (Suplementação - Centro Multiplo Uso).doc"

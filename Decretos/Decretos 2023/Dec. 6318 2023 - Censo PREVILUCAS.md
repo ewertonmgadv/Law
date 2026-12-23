@@ -3,6 +3,7 @@ titulo: "Dec. 6318 2023 - Censo PREVILUCAS"
 tipo: "Decreto"
 numero: "6318"
 ano: 2023
+data: "2023-04-26"
 ementa: "Dispõe sobre realização do Censo Previdenciário dos servidores ativos e seus respectivos dependentes e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6318/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6318 2023 - Censo PREVILUCAS.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2257.2014 (auxilio financeiro R$ 30.000,00 ao Clube de Terceira 
 tipo: "Lei Ordinária"
 numero: "2257"
 ano: 2014
+data: "2014-04-28"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com o Grupo de Terceira Idade Alegria de Viver no valor de R$ 30.000,00 (trinta mil reais), altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014) e alterações e abre Crédito Especial na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2257/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2257.2014 (auxilio financeiro R$ 30.000,00 ao Clube de Terceira Idade Alegria de Viver).doc"

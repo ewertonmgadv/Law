@@ -3,6 +3,7 @@ titulo: "Dec. 5923 2022 - Nomeia membros do Gabinete de Gestão Integrada Munici
 tipo: "Decreto"
 numero: "5923"
 ano: 2022
+data: "2022-05-18"
 ementa: "Nomeia os membros do Gabinete de Gestão Integrada Municipal - GGI-M e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5923/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5923 2022 - Nomeia membros do Gabinete de Gestão Integrada Municipal - GGI-M.doc"

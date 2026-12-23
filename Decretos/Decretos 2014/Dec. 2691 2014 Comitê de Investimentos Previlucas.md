@@ -3,6 +3,7 @@ titulo: "Dec. 2691 2014 Comitê de Investimentos Previlucas"
 tipo: "Decreto"
 numero: "2691"
 ano: 2014
+data: "2014-06-27"
 ementa: "Altera a redação do inciso I, do caput, do art.3º, do Decreto nº 2.398, de 06 de setembro de 2012, o qual trata da criação e regulamentação do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de\\_Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2691/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2691 2014 Comitê de Investimentos Previlucas.doc"

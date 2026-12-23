@@ -3,6 +3,7 @@ titulo: "Dec. 2775 2014- Altera a composição do “Comitê de Investimentos do
 tipo: "Decreto"
 numero: "2775"
 ano: 2014
+data: "2014-10-29"
 ementa: "Altera a composição do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2775/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2775 2014- Altera a composição do “Comitê de Investimentos do Instituto de Previdência Social.docx"

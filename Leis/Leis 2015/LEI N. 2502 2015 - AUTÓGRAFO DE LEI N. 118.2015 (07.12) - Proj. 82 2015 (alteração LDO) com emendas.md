@@ -3,6 +3,7 @@ titulo: "LEI N. 2502 2015 - AUTÓGRAFO DE LEI N. 118.2015 (07.12) - Proj. 82 201
 tipo: "Lei Ordinária"
 numero: "2502"
 ano: 2015
+data: "2015-12-15"
 ementa: "Altera a Lei n. 2449/2015 (LDO exercício 2016) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2502/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2502 2015 - AUTÓGRAFO DE LEI N. 118.2015 (07.12) - Proj. 82 2015 (alteração LDO) com emendas.doc"

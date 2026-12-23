@@ -3,6 +3,7 @@ titulo: "Dec. 3888 2018 - Institui o Regimento Interno do Comitê Gestor do Prog
 tipo: "Decreto"
 numero: "3888"
 ano: 2018
+data: "2018-04-23"
 ementa: "Institui o Regimento Interno do Comitê Gestor do Programa Municipal de Parcerias Público-Privadas do Município de Lucas do Rio Verde - CGPPP, criada pelo art. 4º da Lei Municipal nº 2.239, de 18 de março de 2014 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3888/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3888 2018 - Institui o Regimento Interno do Comitê Gestor do Programa Municipal de Parcerias Público-Privadas.doc"

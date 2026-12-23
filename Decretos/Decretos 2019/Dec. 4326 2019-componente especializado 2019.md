@@ -3,6 +3,7 @@ titulo: "Dec. 4326 2019-componente especializado 2019"
 tipo: "Decreto"
 numero: "4326"
 ano: 2019
+data: "2019-05-08"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica e aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4326/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4326 2019-componente especializado 2019.odt"

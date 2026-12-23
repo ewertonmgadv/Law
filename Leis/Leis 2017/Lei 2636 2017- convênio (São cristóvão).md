@@ -3,6 +3,7 @@ titulo: "Lei 2636 2017- convênio (São cristóvão)"
 tipo: "Lei Ordinária"
 numero: "2636"
 ano: 2017
+data: "2017-04-11"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação de Recreativa, Esportiva e Cultural São Cristóvão para concessão de auxílio financeiro no valor de R$ 45.000,00 (quarenta e cinco mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2636/l"
 arquivo_original: "Leis/Leis 2017/Lei 2636 2017- convênio (São cristóvão).doc"

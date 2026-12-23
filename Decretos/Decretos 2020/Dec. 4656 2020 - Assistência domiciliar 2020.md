@@ -3,6 +3,7 @@ titulo: "Dec. 4656 2020 - Assistência domiciliar 2020"
 tipo: "Decreto"
 numero: "4656"
 ano: 2020
+data: "2020-03-05"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4656/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4656 2020 - Assistência domiciliar 2020.odt"

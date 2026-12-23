@@ -3,6 +3,7 @@ titulo: "Dec. 5332 2021 - CONSELHO SANEAMENTO BÁSICO"
 tipo: "Decreto"
 numero: "5332"
 ano: 2021
+data: "2021-03-05"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Saneamento Básico, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5332/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5332 2021 - CONSELHO SANEAMENTO BÁSICO.doc"

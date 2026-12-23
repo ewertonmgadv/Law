@@ -3,6 +3,7 @@ titulo: "Dec. 3479 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3479"
 ano: 2017
+data: "2017-05-29"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3479/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3479 2017 - Abre crédito suplementar.doc"

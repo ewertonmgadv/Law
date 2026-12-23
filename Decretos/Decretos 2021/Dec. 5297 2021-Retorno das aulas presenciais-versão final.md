@@ -3,6 +3,7 @@ titulo: "Dec. 5297 2021-Retorno das aulas presenciais-versão final"
 tipo: "Decreto"
 numero: "5297"
 ano: 2021
+data: "2021-02-11"
 ementa: "Dispõe sobre a retomada segura das atividades educacionais das instituições da rede pública municipal de ensino e as mantidas pela iniciativa privada no âmbito do município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5297/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5297 2021-Retorno das aulas presenciais-versão final.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3810 2018 - Altera Decreto n. 1083.2002 - SAAE"
 tipo: "Decreto"
 numero: "3810"
 ano: 2018
+data: "2018-02-26"
 ementa: "Altera art. 116 do Decreto n. 1083/2002 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3810/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3810 2018 - Altera Decreto n. 1083.2002 - SAAE.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7204 2025 - Convoca a 2ª Conferência de Direitos da Mulher"
 tipo: "Decreto"
 numero: "7204"
 ano: 2025
+data: "2025-05-02"
 ementa: "Convoca a 2ª Conferência Municipal de Políticas para as Mulheres – 2ª CMPM e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7204/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7204 2025 - Convoca a 2ª Conferência de Direitos da Mulher.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3148 2016 -Repasse do CMDCA-FIA à APAE-Pessoas com deficiência"
 tipo: "Decreto"
 numero: "3148"
 ano: 2016
+data: "2016-06-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3148/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3148 2016 -Repasse do CMDCA-FIA à APAE-Pessoas com deficiência.doc"
 formato_original: "doc"

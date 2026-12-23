@@ -3,6 +3,7 @@ titulo: "Dec. 7417 2026 - Abre crédito suplementar 2.466.296,42"
 tipo: "Decreto"
 numero: "7417"
 ano: 2026
+data: "2026-01-07"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7417/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7417 2026 - Abre crédito suplementar 2.466.296,42.docx"

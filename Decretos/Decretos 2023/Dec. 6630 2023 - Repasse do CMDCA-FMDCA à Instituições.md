@@ -3,6 +3,7 @@ titulo: "Dec. 6630 2023 - Repasse do CMDCA-FMDCA à Instituições"
 tipo: "Decreto"
 numero: "6630"
 ano: 2023
+data: "2023-12-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6630/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6630 2023 - Repasse do CMDCA-FMDCA à Instituições.doc"
 formato_original: "doc"

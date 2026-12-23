@@ -1,7 +1,11 @@
 ---
 titulo: "Dec afetação Av Mato Grosso"
 tipo: "Decreto"
+numero: "2304"
+ano: 2012
+data: "2012-01-17"
 ementa: "Cria afetada como bens de uso comum do povo o imóvel que indica como traçado da Avenida Mato Grosso e dá outras providências*."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2304/d"
 arquivo_original: "Decretos/Decretos 2012/Dec afetação Av Mato Grosso.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,7 @@ titulo: "Dec. 7416 2026 - Feriados e Pontos Facultativos 2026"
 tipo: "Decreto"
 numero: "7416"
 ano: 2026
+data: "2026-01-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7416/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7416 2026 - Feriados e Pontos Facultativos 2026.docx"
 formato_original: "docx"

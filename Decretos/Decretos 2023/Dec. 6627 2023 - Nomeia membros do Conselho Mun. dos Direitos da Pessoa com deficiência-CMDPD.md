@@ -3,6 +3,7 @@ titulo: "Dec. 6627 2023 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "6627"
 ano: 2023
+data: "2023-12-12"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa com Deficiência, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6627/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6627 2023 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa com deficiência-CMDPD.doc"

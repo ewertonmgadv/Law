@@ -3,6 +3,7 @@ titulo: "Dec. 3883 2018 - Nomeia os membros do Fórum Permanente de Educação"
 tipo: "Decreto"
 numero: "3883"
 ano: 2018
+data: "2018-04-19"
 ementa: "Nomeia membros para compor o Fórum Municipal de Educação para, acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3883/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3883 2018 - Nomeia os membros do Fórum Permanente de Educação.doc"

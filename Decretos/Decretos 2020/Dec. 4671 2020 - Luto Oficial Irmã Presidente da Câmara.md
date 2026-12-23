@@ -3,6 +3,7 @@ titulo: "Dec. 4671 2020 - Luto Oficial Irmã Presidente da Câmara"
 tipo: "Decreto"
 numero: "4671"
 ano: 2020
+data: "2020-03-18"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4671/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4671 2020 - Luto Oficial Irmã Presidente da Câmara.doc"
 formato_original: "doc"

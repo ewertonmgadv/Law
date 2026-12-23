@@ -3,6 +3,7 @@ titulo: "Lei 2088 2013 (Convênio Bom Samaritano)"
 tipo: "Lei Ordinária"
 numero: "2088"
 ano: 2013
+data: "2013-02-19"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a entidade Acolhida Bom Samaritano, para a concessão de auxílio financeiro no valor de R$ 60.000,00 (sessenta mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2088/l"
 arquivo_original: "Leis/Leis 2013/Lei 2088 2013 (Convênio Bom Samaritano).doc"

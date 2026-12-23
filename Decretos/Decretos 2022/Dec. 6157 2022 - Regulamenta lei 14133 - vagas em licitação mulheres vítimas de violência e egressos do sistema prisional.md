@@ -3,6 +3,7 @@ titulo: "Dec. 6157 2022 - Regulamenta lei 14133 - vagas em licitação mulheres 
 tipo: "Decreto"
 numero: "6157"
 ano: 2022
+data: "2022-11-23"
 ementa: "Regulamenta o disposto pelo §9º, do art. 25, da Lei Federal nº 14.133, de 01 de Abril de 2021, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6157/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6157 2022 - Regulamenta lei 14133 - vagas em licitação mulheres vítimas de violência e egressos do sistema prisional.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3750 2017 - Nomeação Conselho de Educação-CME"
 tipo: "Decreto"
 numero: "3750"
 ano: 2017
+data: "2017-12-22"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Educação, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3750/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3750 2017 - Nomeação Conselho de Educação-CME.doc"

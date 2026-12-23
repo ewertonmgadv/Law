@@ -3,6 +3,7 @@ titulo: "Dec. 7592 2026 - Abre Credito Suplementar - R$ 66.520,62"
 tipo: "Decreto"
 numero: "7592"
 ano: 2026
+data: "2026-07-27"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7592/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7592 2026 - Abre Credito Suplementar - R$ 66.520,62.docx"

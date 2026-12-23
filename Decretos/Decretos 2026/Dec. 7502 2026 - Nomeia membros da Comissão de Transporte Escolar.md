@@ -3,6 +3,7 @@ titulo: "Dec. 7502 2026 - Nomeia membros da Comissão de Transporte Escolar"
 tipo: "Decreto"
 numero: "7502"
 ano: 2026
+data: "2026-04-10"
 ementa: "Nomeia membros da Comissão de Transporte Escolar, no âmbito do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7502/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7502 2026 - Nomeia membros da Comissão de Transporte Escolar.docx"

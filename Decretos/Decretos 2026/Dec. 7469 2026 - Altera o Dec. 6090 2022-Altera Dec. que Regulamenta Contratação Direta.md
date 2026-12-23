@@ -3,6 +3,7 @@ titulo: "Dec. 7469 2026 - Altera o Dec. 6090 2022-Altera Dec. que Regulamenta Co
 tipo: "Decreto"
 numero: "7469"
 ano: 2026
+data: "2026-03-06"
 ementa: "Altera e acrescenta dispositivo ao Decreto nº 6.090, de 11 de outubro de 2022, que “Regulamenta o processo de contratação direta nos casos previstos pela Lei Nacional nº [14.133](https://leis.org/federais/br/brasil/lei/lei-ordinaria/2021/14133/lei-ordinaria-n-14133-2021-lei-de-licitacoes-e-contratos-administrativos), de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7469/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7469 2026 - Altera o Dec. 6090 2022-Altera Dec. que Regulamenta Contratação Direta.docx"

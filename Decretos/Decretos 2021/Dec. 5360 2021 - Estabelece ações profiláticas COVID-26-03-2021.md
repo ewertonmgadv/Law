@@ -3,6 +3,7 @@ titulo: "Dec. 5360 2021 - Estabelece ações profiláticas COVID-26-03-2021"
 tipo: "Decreto"
 numero: "5360"
 ano: 2021
+data: "2021-03-27"
 ementa: "Dispõe sobre o cumprimento do disposto no decreto Estadual nº 874, de 25 de março de 2021 e estabelece ações de enfrentamento durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5360/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5360 2021 - Estabelece ações profiláticas COVID-26-03-2021.doc"

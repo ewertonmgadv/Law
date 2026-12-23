@@ -3,6 +3,7 @@ titulo: "Dec. 5384 2021 - Delega Poder de Fiscalização a servidores frente a p
 tipo: "Decreto"
 numero: "5384"
 ano: 2021
+data: "2021-04-08"
 ementa: "Delega poder fiscalizatório a servidores municipais, em cumprimento às ações em saúde pública voltadas ao enfrentamento e à eliminação dos riscos de disseminação e contágio do CORONAVÍRUS (COVID-19), e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5384/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5384 2021 - Delega Poder de Fiscalização a servidores frente a pandemia.doc"

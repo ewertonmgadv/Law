@@ -3,6 +3,7 @@ titulo: "Lei 2536 2016 (Nova Estrutura Administrativa)"
 tipo: "Lei Ordinária"
 numero: "2536"
 ano: 2016
+data: "2016-04-01"
 ementa: "Estabelece nova Estrutura Administrativa Organizacional do Poder Executivo Municipal de Lucas do Rio Verde-MT e dá outras providências correlatas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2536/l"
 arquivo_original: "Leis/Leis 2016/Lei 2536 2016 (Nova Estrutura Administrativa).doc"

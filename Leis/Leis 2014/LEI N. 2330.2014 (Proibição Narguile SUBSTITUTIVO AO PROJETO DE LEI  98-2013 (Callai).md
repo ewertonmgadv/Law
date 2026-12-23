@@ -3,6 +3,7 @@ titulo: "LEI N. 2330.2014 (Proibição Narguile SUBSTITUTIVO AO PROJETO DE LEI  
 tipo: "Lei Ordinária"
 numero: "2330"
 ano: 2014
+data: "2014-09-16"
 ementa: "Dispõe sobre a proibição da comercialização e utilização do cachimbo denominado “narguilé” em lugares públicos e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2330/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2330.2014 (Proibição Narguile SUBSTITUTIVO AO PROJETO DE LEI  98-2013 (Callai).doc"

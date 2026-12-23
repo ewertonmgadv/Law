@@ -3,6 +3,7 @@ titulo: "Dec. 3023 2016 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "3023"
 ano: 2016
+data: "2016-02-29"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3023/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3023 2016 - Nomeação membros Conselho Cultura.doc"
 formato_original: "doc"

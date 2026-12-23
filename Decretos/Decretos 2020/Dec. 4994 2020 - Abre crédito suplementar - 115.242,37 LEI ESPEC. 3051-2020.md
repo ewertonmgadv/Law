@@ -3,6 +3,7 @@ titulo: "Dec. 4994 2020 - Abre crédito suplementar - 115.242,37 LEI ESPEC. 3051
 tipo: "Decreto"
 numero: "4994"
 ano: 2020
+data: "2020-08-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4994/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4994 2020 - Abre crédito suplementar - 115.242,37 LEI ESPEC. 3051-2020.doc"

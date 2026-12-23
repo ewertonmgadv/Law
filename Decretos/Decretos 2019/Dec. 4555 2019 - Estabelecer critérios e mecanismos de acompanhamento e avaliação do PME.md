@@ -3,6 +3,7 @@ titulo: "Dec. 4555 2019 - Estabelecer critérios e mecanismos de acompanhamento 
 tipo: "Decreto"
 numero: "4555"
 ano: 2019
+data: "2019-11-21"
 ementa: "Dispõe sobre o estabelecimento de critérios e mecanismos de acompanhamento e avaliação das metas constantes do Plano Municipal de Educação, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4555/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4555 2019 - Estabelecer critérios e mecanismos de acompanhamento e avaliação do PME.doc"

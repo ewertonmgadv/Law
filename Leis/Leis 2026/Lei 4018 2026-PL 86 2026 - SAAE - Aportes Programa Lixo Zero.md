@@ -3,6 +3,7 @@ titulo: "Lei 4018 2026-PL 86 2026 - SAAE - Aportes Programa Lixo Zero"
 tipo: "Lei Ordinária"
 numero: "4018"
 ano: 2026
+data: "2026-11-05"
 ementa: "Autoriza o Serviço Autônomo de Água e Esgoto – SAAE a receber recursos financeiros de pessoas jurídicas de direito privado para o fomento e desenvolvimento do Programa Lixo Zero no Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4018/l"
 arquivo_original: "Leis/Leis 2026/Lei 4018 2026-PL 86 2026 - SAAE - Aportes Programa Lixo Zero.docx"

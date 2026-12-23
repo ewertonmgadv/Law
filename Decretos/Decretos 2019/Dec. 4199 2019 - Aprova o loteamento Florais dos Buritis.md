@@ -3,6 +3,7 @@ titulo: "Dec. 4199 2019 - Aprova o loteamento Florais dos Buritis"
 tipo: "Decreto"
 numero: "4199"
 ano: 2019
+data: "2019-01-08"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Florais dos Buritis”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4199/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4199 2019 - Aprova o loteamento Florais dos Buritis.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6827 2024 - Altera membros do Conselho Mun. de Habitação 2024"
 tipo: "Decreto"
 numero: "6827"
 ano: 2024
+data: "2024-05-14"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6827/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6827 2024 - Altera membros do Conselho Mun. de Habitação 2024.doc"

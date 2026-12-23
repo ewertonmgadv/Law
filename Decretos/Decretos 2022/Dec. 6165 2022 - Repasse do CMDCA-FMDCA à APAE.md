@@ -3,6 +3,7 @@ titulo: "Dec. 6165 2022 - Repasse do CMDCA-FMDCA à APAE"
 tipo: "Decreto"
 numero: "6165"
 ano: 2022
+data: "2022-11-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6165/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6165 2022 - Repasse do CMDCA-FMDCA à APAE.doc"
 formato_original: "doc"

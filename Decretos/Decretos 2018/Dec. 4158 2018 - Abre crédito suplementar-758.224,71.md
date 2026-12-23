@@ -3,6 +3,7 @@ titulo: "Dec. 4158 2018 - Abre crédito suplementar-758.224,71"
 tipo: "Decreto"
 numero: "4158"
 ano: 2018
+data: "2018-11-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4158/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4158 2018 - Abre crédito suplementar-758.224,71.doc"

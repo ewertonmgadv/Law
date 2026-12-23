@@ -3,6 +3,7 @@ titulo: "Dec. 7693 2026 - Abre Credito Suplementar - R$ 6.838.217,29"
 tipo: "Decreto"
 numero: "7693"
 ano: 2026
+data: "2026-11-24"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7693/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7693 2026 - Abre Credito Suplementar - R$ 6.838.217,29.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 7328 2025 - Nomeia Membros do Conselho Municipal de Saúde"
 tipo: "Decreto"
 numero: "7328"
 ano: 2025
+data: "2025-10-06"
 ementa: "Nomeia membros para compor o Conselho Municipal de Saúde, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7328/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7328 2025 - Nomeia Membros do Conselho Municipal de Saúde.doc"

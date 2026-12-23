@@ -3,6 +3,7 @@ titulo: "Dec. 6221 2023 - Regulamenta retenção IR"
 tipo: "Decreto"
 numero: "6221"
 ano: 2023
+data: "2023-01-24"
 ementa: "Dispõe sobre a retenção de imposto de renda no pagamento a fornecedores por órgãos e entidades do Poder Executivo, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6221/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6221 2023 - Regulamenta retenção IR.doc"

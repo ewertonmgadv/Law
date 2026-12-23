@@ -3,6 +3,7 @@ titulo: "Dec. 2815 2015 Aline Contabilidade"
 tipo: "Decreto"
 numero: "2815"
 ano: 2015
+data: "2015-01-02"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2015, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2815/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2815 2015 Aline Contabilidade.doc"

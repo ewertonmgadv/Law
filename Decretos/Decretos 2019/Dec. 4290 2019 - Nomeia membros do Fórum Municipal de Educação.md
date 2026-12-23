@@ -3,6 +3,7 @@ titulo: "Dec. 4290 2019 - Nomeia membros do Fórum Municipal de Educação"
 tipo: "Decreto"
 numero: "4290"
 ano: 2019
+data: "2019-04-01"
 ementa: "Nomeia membros para compor o Fórum Municipal de Educação para acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4290/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4290 2019 - Nomeia membros do Fórum Municipal de Educação.doc"

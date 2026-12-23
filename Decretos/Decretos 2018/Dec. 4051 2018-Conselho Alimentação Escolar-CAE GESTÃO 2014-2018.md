@@ -3,6 +3,7 @@ titulo: "Dec. 4051 2018-Conselho Alimentação Escolar-CAE GESTÃO 2014-2018"
 tipo: "Decreto"
 numero: "4051"
 ano: 2018
+data: "2018-09-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4051/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4051 2018-Conselho Alimentação Escolar-CAE GESTÃO 2014-2018.doc"
 formato_original: "doc"

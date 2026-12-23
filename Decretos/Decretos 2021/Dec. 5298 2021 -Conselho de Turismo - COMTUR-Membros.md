@@ -3,6 +3,7 @@ titulo: "Dec. 5298 2021 -Conselho de Turismo - COMTUR-Membros"
 tipo: "Decreto"
 numero: "5298"
 ano: 2021
+data: "2021-02-11"
 ementa: "Nomeia membros para compor o Conselho Municipal de Turismo-COMTUR, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5298/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5298 2021 -Conselho de Turismo - COMTUR-Membros.doc"

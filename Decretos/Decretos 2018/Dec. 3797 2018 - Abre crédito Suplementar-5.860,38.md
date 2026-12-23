@@ -3,6 +3,7 @@ titulo: "Dec. 3797 2018 - Abre crédito Suplementar-5.860,38"
 tipo: "Decreto"
 numero: "3797"
 ano: 2018
+data: "2018-02-08"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3797/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3797 2018 - Abre crédito Suplementar-5.860,38.doc"

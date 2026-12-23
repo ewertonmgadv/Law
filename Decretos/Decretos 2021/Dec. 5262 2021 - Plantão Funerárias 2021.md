@@ -3,6 +3,7 @@ titulo: "Dec. 5262 2021 - Plantão Funerárias 2021"
 tipo: "Decreto"
 numero: "5262"
 ano: 2021
+data: "2021-01-13"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 03 de janeiro de 2021 a 04 de janeiro de 2022, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5262/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5262 2021 - Plantão Funerárias 2021.doc"

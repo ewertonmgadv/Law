@@ -3,6 +3,7 @@ titulo: "Dec. 4049 2018 - abre crédito suplementar-56.520,00"
 tipo: "Decreto"
 numero: "4049"
 ano: 2018
+data: "2018-09-03"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4049/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4049 2018 - abre crédito suplementar-56.520,00.doc"

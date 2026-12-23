@@ -3,6 +3,7 @@ titulo: "Dec. 6249 2023 - Luto Oficial medica residente-JULIA ASSIS DE MENEZES"
 tipo: "Decreto"
 numero: "6249"
 ano: 2023
+data: "2023-02-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6249/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6249 2023 - Luto Oficial medica residente-JULIA ASSIS DE MENEZES.doc"
 formato_original: "doc"

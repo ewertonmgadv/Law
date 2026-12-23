@@ -3,6 +3,7 @@ titulo: "LEI N. 2228.2014 (Associação Quatá auxílio financeiro R$ 23.000,00)
 tipo: "Lei Ordinária"
 numero: "2228"
 ano: 2014
+data: "2014-03-13"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação Luverdense de Chacareiros do Projeto Quatá para concessão de auxílio financeiro no valor de R$ 23.000,00 (vinte e três mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2228/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2228.2014 (Associação Quatá auxílio financeiro R$ 23.000,00).doc"

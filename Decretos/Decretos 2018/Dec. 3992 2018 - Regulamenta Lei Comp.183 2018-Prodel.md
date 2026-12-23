@@ -3,6 +3,7 @@ titulo: "Dec. 3992 2018 - Regulamenta Lei Comp.183 2018-Prodel"
 tipo: "Decreto"
 numero: "3992"
 ano: 2018
+data: "2018-07-12"
 ementa: "Regulamenta a Lei Complementar n. 183/2018, que cria o Programa de Desenvolvimento Econômico de Lucas do Rio Verde-PRODEL."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3992/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3992 2018 - Regulamenta Lei Comp.183 2018-Prodel.doc"

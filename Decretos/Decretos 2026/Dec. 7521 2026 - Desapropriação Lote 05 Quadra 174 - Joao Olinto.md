@@ -3,6 +3,7 @@ titulo: "Dec. 7521 2026 - Desapropriação Lote 05 Quadra 174 - Joao Olinto"
 tipo: "Decreto"
 numero: "7521"
 ano: 2026
+data: "2026-05-04"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7521/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7521 2026 - Desapropriação Lote 05 Quadra 174 - Joao Olinto.docx"

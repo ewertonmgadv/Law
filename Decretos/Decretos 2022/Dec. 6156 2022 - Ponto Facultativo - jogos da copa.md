@@ -3,6 +3,7 @@ titulo: "Dec. 6156 2022 - Ponto Facultativo - jogos da copa"
 tipo: "Decreto"
 numero: "6156"
 ano: 2022
+data: "2022-11-22"
 ementa: "Regulamenta o horário de funcionamento dos serviços públicos municipais em dias de jogos da Seleção Brasileira de Futebol durante a Copa do Mundo de 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6156/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6156 2022 - Ponto Facultativo - jogos da copa.doc"

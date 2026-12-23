@@ -3,6 +3,7 @@ titulo: "Dec 2054 2010 -Desapropriação Olvepar"
 tipo: "Decreto"
 numero: "2054"
 ano: 2010
+data: "2010-03-23"
 ementa: "Declara de utilidade pública para fins de desapropriação o imóvel que especifica para fins de alargamento da Avenida da Produção e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2054/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2054 2010 -Desapropriação Olvepar.doc"

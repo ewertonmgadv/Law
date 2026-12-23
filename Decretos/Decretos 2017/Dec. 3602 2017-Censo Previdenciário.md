@@ -3,6 +3,7 @@ titulo: "Dec. 3602 2017-Censo Previdenciário"
 tipo: "Decreto"
 numero: "3602"
 ano: 2017
+data: "2017-09-04"
 ementa: "Dispõe sobre realização do Censo Previdenciário dos servidores efetivos, inativos e pensionistas, e seus respectivos dependentes e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3602/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3602 2017-Censo Previdenciário.doc"

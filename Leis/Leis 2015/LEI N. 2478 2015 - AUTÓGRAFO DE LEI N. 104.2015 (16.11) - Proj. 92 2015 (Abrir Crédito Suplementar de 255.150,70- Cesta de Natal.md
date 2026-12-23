@@ -3,6 +3,7 @@ titulo: "LEI N. 2478 2015 - AUTÓGRAFO DE LEI N. 104.2015 (16.11) - Proj. 92 201
 tipo: "Lei Ordinária"
 numero: "2478"
 ano: 2015
+data: "2015-11-16"
 ementa: "Autoriza o Poder Executivo Municipal a conceder aos Servidores Públicos da Administração Municipal, cestas de Natal e, altera a Lei n. 2.159/2013 (PPA exercício 2014/2017) e alterações, a Lei n. 2.306/2014 (LDO exercício de 2015) e alterações e a abrir crédito suplementar na Lei n. 2.374/2014 (Lei Orçamentária de 2015) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2478/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2478 2015 - AUTÓGRAFO DE LEI N. 104.2015 (16.11) - Proj. 92 2015 (Abrir Crédito Suplementar de 255.150,70- Cesta de Natal.doc"

@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 2017- Reestrutura o GGI"
 tipo: "Decreto"
-numero: "2017"
+numero: "3371"
 ano: 2017
+data: "2017-01-05"
 ementa: "Reestrutura o Gabinete de Gestão Integrada Municipal GGI-M, vinculado a Chefia de Gabinete e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/2017/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3371/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 2017- Reestrutura o GGI.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2017"
 ---
 # Dec. 2017- Reestrutura o GGI
 

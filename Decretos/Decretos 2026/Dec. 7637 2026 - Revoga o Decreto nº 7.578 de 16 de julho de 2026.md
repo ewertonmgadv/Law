@@ -3,6 +3,7 @@ titulo: "Dec. 7637 2026 - Revoga o Decreto nº 7.578 de 16 de julho de 2026"
 tipo: "Decreto"
 numero: "7637"
 ano: 2026
+data: "2026-09-24"
 ementa: "Revoga o Decreto nº 7.578, de 16 de julho de 2026."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7637/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7637 2026 - Revoga o Decreto nº 7.578 de 16 de julho de 2026.docx"

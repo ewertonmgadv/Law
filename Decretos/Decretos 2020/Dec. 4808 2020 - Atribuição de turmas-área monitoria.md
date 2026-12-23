@@ -3,6 +3,7 @@ titulo: "Dec. 4808 2020 - Atribuição de turmas-área monitoria"
 tipo: "Decreto"
 numero: "4808"
 ano: 2020
+data: "2020-05-28"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional - Área Monitoria, efetivos e/ou removidos, atribuição de turma (s) e jornada de trabalho das Instituições de Educação Infantil da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4808/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4808 2020 - Atribuição de turmas-área monitoria.doc"

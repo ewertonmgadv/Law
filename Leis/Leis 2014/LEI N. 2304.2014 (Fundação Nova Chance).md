@@ -3,6 +3,7 @@ titulo: "LEI N. 2304.2014 (Fundação Nova Chance)"
 tipo: "Lei Ordinária"
 numero: "2304"
 ano: 2014
+data: "2014-07-11"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Convênio de Cooperação Mútua com a Fundação Nova Chance - FUNAC, por intermédio da Secretaria de Estado de Justiça e Direitos Humanos – SEJUDH - MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2304/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2304.2014 (Fundação Nova Chance).docx"

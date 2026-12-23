@@ -3,6 +3,7 @@ titulo: "Dec. 7050 2024 - Altera o Dec. 6464 2023 - Quadro de Monitores"
 tipo: "Decreto"
 numero: "7050"
 ano: 2024
+data: "2024-11-13"
 ementa: "Altera dispositivos do Decreto nº 6.464, de 24 de agosto de 2023, que “Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional Área Monitoria, efetivos e/ou removidos, atribuição de turma (s) e jornada de trabalho das Instituições Educacionais da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7050/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7050 2024 - Altera o Dec. 6464 2023 - Quadro de Monitores.doc"

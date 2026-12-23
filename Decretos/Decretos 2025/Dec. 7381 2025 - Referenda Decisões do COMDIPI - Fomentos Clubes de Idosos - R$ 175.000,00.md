@@ -3,6 +3,7 @@ titulo: "Dec. 7381 2025 - Referenda Decisões do COMDIPI - Fomentos Clubes de Id
 tipo: "Decreto"
 numero: "7381"
 ano: 2025
+data: "2025-12-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7381/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7381 2025 - Referenda Decisões do COMDIPI - Fomentos Clubes de Idosos - R$ 175.000,00.doc"
 formato_original: "doc"

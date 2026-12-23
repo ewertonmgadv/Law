@@ -3,6 +3,7 @@ titulo: "Dec. 5989 2022 - Abre crédito suplementar - 398.094,93"
 tipo: "Decreto"
 numero: "5989"
 ano: 2022
+data: "2022-07-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5989/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5989 2022 - Abre crédito suplementar - 398.094,93.doc"

@@ -2,8 +2,9 @@
 titulo: "Dec. 7108 2024 - Feriados e Pontos Facultativos 2025"
 tipo: "Decreto"
 numero: "7108"
-ano: 2024
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7108/d"
+ano: 2025
+data: "2025-01-06"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7108/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7108 2024 - Feriados e Pontos Facultativos 2025.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

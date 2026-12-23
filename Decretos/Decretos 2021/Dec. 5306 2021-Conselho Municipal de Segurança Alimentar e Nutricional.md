@@ -3,6 +3,7 @@ titulo: "Dec. 5306 2021-Conselho Municipal de Segurança Alimentar e Nutricional
 tipo: "Decreto"
 numero: "5306"
 ano: 2021
+data: "2021-02-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5306/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5306 2021-Conselho Municipal de Segurança Alimentar e Nutricional.doc"
 formato_original: "doc"

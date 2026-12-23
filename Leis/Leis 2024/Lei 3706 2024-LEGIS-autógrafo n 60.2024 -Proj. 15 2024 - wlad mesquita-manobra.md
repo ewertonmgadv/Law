@@ -3,6 +3,7 @@ titulo: "Lei 3706 2024-LEGIS-autógrafo n 60.2024 -Proj. 15 2024 - wlad mesquita
 tipo: "Lei Ordinária"
 numero: "3706"
 ano: 2024
+data: "2024-07-02"
 ementa: "Institui a Campanha \"Abraço pela Vida\" no Mês de Março, para Informação e Conscientização sobre a Manobra de Heimlich."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3706/l"
 arquivo_original: "Leis/Leis 2024/Lei 3706 2024-LEGIS-autógrafo n 60.2024 -Proj. 15 2024 - wlad mesquita-manobra.doc"

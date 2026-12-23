@@ -3,6 +3,7 @@ titulo: "Dec. 6231 2023 - Homologa o Resultado Final do Concurso Público n. 01-
 tipo: "Decreto"
 numero: "6231"
 ano: 2023
+data: "2023-01-30"
 ementa: "Homologa o Resultado Final do Concurso Público nº 01/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6231/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6231 2023 - Homologa o Resultado Final do Concurso Público n. 01-2022.doc"

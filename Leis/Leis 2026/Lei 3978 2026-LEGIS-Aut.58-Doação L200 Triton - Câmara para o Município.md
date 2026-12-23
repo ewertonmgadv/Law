@@ -3,7 +3,8 @@ titulo: "Lei 3978 2026-LEGIS-Aut.58-Doação L200 Triton - Câmara para o Munic�
 tipo: "Lei Ordinária"
 numero: "3978"
 ano: 2026
-ementa: "Dispõe sobre a doação do Veículo Mitsubishi/L200, placa RRW-1A39, fabricação/modelo 2022/2023, com inscrição no patrimônio da Câmara Municipal sob n. 1204 ao Poder Executivo Municipal de Lucas do Rio Verde – MT"
+data: "2026-08-11"
+ementa: "Dispõe sobre a doação do Veículo Mitsubishi/L200, placa RRW-1A39, fabricação/modelo 2022/2023, com inscrição no patrimônio da Câmara Municipal sob n. 1204 ao Poder Executivo Municipal de Lucas do Rio Verde – MT Poder Legislativo"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3978/l"
 arquivo_original: "Leis/Leis 2026/Lei 3978 2026-LEGIS-Aut.58-Doação L200 Triton - Câmara para o Município.docx"
 formato_original: "docx"

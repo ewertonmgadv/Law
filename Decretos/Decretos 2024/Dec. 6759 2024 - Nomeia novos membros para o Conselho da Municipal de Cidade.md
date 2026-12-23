@@ -3,6 +3,7 @@ titulo: "Dec. 6759 2024 - Nomeia novos membros para o Conselho da Municipal de C
 tipo: "Decreto"
 numero: "6759"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Cidade, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6759/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6759 2024 - Nomeia novos membros para o Conselho da Municipal de Cidade.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6212 2023 - Prorrogação de prazo de vencimento -Decreto n° 6176
 tipo: "Decreto"
 numero: "6212"
 ano: 2023
+data: "2023-01-05"
 ementa: "Prorroga o prazo de vigência do Decreto Municipal nº 6.176/2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6212/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6212 2023 - Prorrogação de prazo de vencimento -Decreto n° 6176 2022-COVID.doc"

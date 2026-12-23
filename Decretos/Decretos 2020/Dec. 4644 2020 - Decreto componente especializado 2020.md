@@ -3,6 +3,7 @@ titulo: "Dec. 4644 2020 - Decreto componente especializado 2020"
 tipo: "Decreto"
 numero: "4644"
 ano: 2020
+data: "2020-02-20"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e dispensação de medicações da Farmácia de Alto Custo, Programas do Ministério e prescritas para pacientes acompanhados no CAPS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4644/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4644 2020 - Decreto componente especializado 2020.odt"

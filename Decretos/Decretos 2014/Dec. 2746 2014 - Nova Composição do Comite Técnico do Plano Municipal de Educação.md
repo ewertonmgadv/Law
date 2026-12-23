@@ -3,6 +3,7 @@ titulo: "Dec. 2746 2014 - Nova Composição do Comite Técnico do Plano Municipa
 tipo: "Decreto"
 numero: "2746"
 ano: 2014
+data: "2014-09-18"
 ementa: "Dispõe sobre a nomeação do Comitê Técnico e equipe responsável pela avaliação do Plano Municipal de Educação, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2746/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2746 2014 - Nova Composição do Comite Técnico do Plano Municipal de Educação.doc"

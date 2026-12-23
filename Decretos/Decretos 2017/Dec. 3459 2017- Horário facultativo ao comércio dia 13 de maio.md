@@ -3,6 +3,7 @@ titulo: "Dec. 3459 2017- Horário facultativo ao comércio dia 13 de maio"
 tipo: "Decreto"
 numero: "3459"
 ano: 2017
+data: "2017-05-12"
 ementa: "Dispõe sobre o horário de funcionamento dos comércios no Município de Lucas do Rio Verde-MT no dia 13 de maio de 2017, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3459/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3459 2017- Horário facultativo ao comércio dia 13 de maio.doc"

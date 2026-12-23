@@ -3,6 +3,7 @@ titulo: "Dec. 7086 2024 - Repasse do CMDCA-FMDCA ALEL R$ 64.000,00"
 tipo: "Decreto"
 numero: "7086"
 ano: 2024
+data: "2024-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7086/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7086 2024 - Repasse do CMDCA-FMDCA ALEL R$ 64.000,00.doc"
 formato_original: "doc"

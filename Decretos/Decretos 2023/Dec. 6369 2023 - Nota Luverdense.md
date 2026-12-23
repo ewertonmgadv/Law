@@ -3,6 +3,7 @@ titulo: "Dec. 6369 2023 - Nota Luverdense"
 tipo: "Decreto"
 numero: "6369"
 ano: 2023
+data: "2023-06-19"
 ementa: "Regulamenta a Lei nº 3.531, de 06 de junho de 2023, que autoriza o Executivo Municipal a promover a Campanha de incentivo à solicitação de Nota Fiscal de Prestação de Serviços denominada \"Campanha da Nota Luverdense\" e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6369/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6369 2023 - Nota Luverdense.doc"

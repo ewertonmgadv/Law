@@ -3,6 +3,7 @@ titulo: "Dec. 6664 2024 - Salário Mínimo 2024"
 tipo: "Decreto"
 numero: "6664"
 ano: 2024
+data: "2024-01-17"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2024, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6664/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6664 2024 - Salário Mínimo 2024.doc"

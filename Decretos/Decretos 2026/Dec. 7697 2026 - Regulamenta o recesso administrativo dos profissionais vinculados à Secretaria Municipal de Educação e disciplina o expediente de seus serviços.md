@@ -3,6 +3,7 @@ titulo: "Dec. 7697 2026 - Regulamenta o recesso administrativo dos profissionais
 tipo: "Decreto"
 numero: "7697"
 ano: 2026
+data: "2026-11-30"
 ementa: "Regulamenta o recesso administrativo dos profissionais vinculados à Secretaria Municipal de Educação e disciplina o expediente de seus serviços."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7697/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7697 2026 - Regulamenta o recesso administrativo dos profissionais vinculados à Secretaria Municipal de Educação e disciplina o expediente de seus serviços.docx"

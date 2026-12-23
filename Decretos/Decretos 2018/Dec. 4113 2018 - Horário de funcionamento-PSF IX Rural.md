@@ -3,6 +3,7 @@ titulo: "Dec. 4113 2018 - Horário de funcionamento-PSF IX Rural"
 tipo: "Decreto"
 numero: "4113"
 ano: 2018
+data: "2018-10-26"
 ementa: "Dispõe sobre o horário de expediente da equipe volante do PSF IX-Rural do Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4113/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4113 2018 - Horário de funcionamento-PSF IX Rural.doc"

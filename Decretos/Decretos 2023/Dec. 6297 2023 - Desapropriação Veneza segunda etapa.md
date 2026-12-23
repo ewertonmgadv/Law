@@ -3,6 +3,7 @@ titulo: "Dec. 6297 2023 - Desapropriação Veneza segunda etapa"
 tipo: "Decreto"
 numero: "6297"
 ano: 2023
+data: "2023-04-11"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, os imóveis constantes do anexo único do presente em cumprimento ao previsto na Lei Municipal 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6297/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6297 2023 - Desapropriação Veneza segunda etapa.doc"

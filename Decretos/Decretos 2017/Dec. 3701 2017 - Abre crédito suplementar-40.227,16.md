@@ -3,6 +3,7 @@ titulo: "Dec. 3701 2017 - Abre crédito suplementar-40.227,16"
 tipo: "Decreto"
 numero: "3701"
 ano: 2017
+data: "2017-11-24"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3701/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3701 2017 - Abre crédito suplementar-40.227,16.doc"

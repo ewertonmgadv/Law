@@ -3,6 +3,7 @@ titulo: "Dec. 3803 2018 - (Prorroga Concurso 01 2015)"
 tipo: "Decreto"
 numero: "3803"
 ano: 2018
+data: "2018-02-20"
 ementa: "Prorroga o prazo de validade do Concurso Público referente ao Edital nº 01/2015, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3803/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3803 2018 - (Prorroga Concurso 01 2015).doc"

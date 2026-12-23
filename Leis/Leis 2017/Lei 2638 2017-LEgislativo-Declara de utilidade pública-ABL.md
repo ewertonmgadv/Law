@@ -3,6 +3,7 @@ titulo: "Lei 2638 2017-LEgislativo-Declara de utilidade pública-ABL"
 tipo: "Lei Ordinária"
 numero: "2638"
 ano: 2017
+data: "2017-04-11"
 ementa: "Declara de utilidade pública a Associação Batista Luverdense - A.B.L de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2638/l"
 arquivo_original: "Leis/Leis 2017/Lei 2638 2017-LEgislativo-Declara de utilidade pública-ABL.doc"

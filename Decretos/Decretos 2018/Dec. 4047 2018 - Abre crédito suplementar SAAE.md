@@ -3,6 +3,7 @@ titulo: "Dec. 4047 2018 - Abre crédito suplementar SAAE"
 tipo: "Decreto"
 numero: "4047"
 ano: 2018
+data: "2018-08-31"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4047/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4047 2018 - Abre crédito suplementar SAAE.doc"

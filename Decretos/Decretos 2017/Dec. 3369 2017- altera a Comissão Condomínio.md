@@ -3,6 +3,7 @@ titulo: "Dec. 3369 2017- altera a Comissão Condomínio"
 tipo: "Decreto"
 numero: "3369"
 ano: 2017
+data: "2017-01-03"
 ementa: "Altera a composição da Comissão de análise e aprovação de empreendimentos de unidades multifamiliares acima de 05 unidades e para empreendimentos condominiais edilícios."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3369/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3369 2017- altera a Comissão Condomínio.doc"

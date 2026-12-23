@@ -3,6 +3,7 @@ titulo: "Dec. 5246 2020 - Abre crédito suplementar - 2.946.352,00 EXCESSO LEI 3
 tipo: "Decreto"
 numero: "5246"
 ano: 2020
+data: "2020-12-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5246/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5246 2020 - Abre crédito suplementar - 2.946.352,00 EXCESSO LEI 3119-2020.doc"

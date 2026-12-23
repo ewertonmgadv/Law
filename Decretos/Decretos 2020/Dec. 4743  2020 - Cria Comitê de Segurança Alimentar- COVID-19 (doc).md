@@ -3,6 +3,7 @@ titulo: "Dec. 4743  2020 - Cria Comitê de Segurança Alimentar- COVID-19"
 tipo: "Decreto"
 numero: "4743"
 ano: 2020
+data: "2020-04-16"
 ementa: "Cria o Comitê de Segurança Alimentar em virtude da Pandemia do Novo Coronavírus (COVID-19), e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4743/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4743  2020 - Cria Comitê de Segurança Alimentar- COVID-19.doc"

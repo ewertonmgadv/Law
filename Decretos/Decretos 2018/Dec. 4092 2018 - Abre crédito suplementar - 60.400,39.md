@@ -3,6 +3,7 @@ titulo: "Dec. 4092 2018 - Abre crédito suplementar - 60.400,39"
 tipo: "Decreto"
 numero: "4092"
 ano: 2018
+data: "2018-10-08"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4092/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4092 2018 - Abre crédito suplementar - 60.400,39.doc"

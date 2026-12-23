@@ -3,6 +3,7 @@ titulo: "LEI N. 2303.2014 (Cria o Fundo Municipal Anti Drogas)"
 tipo: "Lei Ordinária"
 numero: "2303"
 ano: 2014
+data: "2014-07-11"
 ementa: "Cria o Fundo Municipal de Políticas Sobre Drogas e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2303/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2303.2014 (Cria o Fundo Municipal Anti Drogas).docx"

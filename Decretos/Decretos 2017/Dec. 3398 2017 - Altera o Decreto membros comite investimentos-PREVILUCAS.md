@@ -3,6 +3,7 @@ titulo: "Dec. 3398 2017 - Altera o Decreto membros comite investimentos-PREVILUC
 tipo: "Decreto"
 numero: "3398"
 ano: 2017
+data: "2017-02-16"
 ementa: "Altera o art. 2º do Decreto n. 3.147 de 24 de junho de 2016, que nomeia membros do Comitê de Investimentos do Instituto da Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3398/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3398 2017 - Altera o Decreto membros comite investimentos-PREVILUCAS.doc"

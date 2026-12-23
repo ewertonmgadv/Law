@@ -3,6 +3,7 @@ titulo: "Dec. 6119 2022 - Cria a Escola Professora Joice Martinelli Munhak"
 tipo: "Decreto"
 numero: "6119"
 ano: 2022
+data: "2022-10-26"
 ementa: "Cria a Escola Municipal de Ensino Fundamental “Professora Joice Martinelli Munhak” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6119/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6119 2022 - Cria a Escola Professora Joice Martinelli Munhak.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4610 2020 - Plantão Funerárias 2020"
 tipo: "Decreto"
 numero: "4610"
 ano: 2020
+data: "2020-01-08"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 03 de janeiro de 2020 a 03 de janeiro de 2021, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4610/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4610 2020 - Plantão Funerárias 2020.doc"

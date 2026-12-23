@@ -3,6 +3,7 @@ titulo: "LEI N. 2306.2014 (LDO 2015)"
 tipo: "Lei Ordinária"
 numero: "2306"
 ano: 2014
+data: "2014-07-31"
 ementa: "Dispõe sobre as diretrizes para a elaboração da lei orçamentária para o exercício de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2306/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2306.2014 (LDO 2015).doc"

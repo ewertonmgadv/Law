@@ -3,6 +3,7 @@ titulo: "Dec. 3420 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3420"
 ano: 2017
+data: "2017-03-23"
 ementa: "Abre no orçamento vigente crédito adicional suplementar e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3420/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3420 2017 - Abre crédito suplementar.doc"

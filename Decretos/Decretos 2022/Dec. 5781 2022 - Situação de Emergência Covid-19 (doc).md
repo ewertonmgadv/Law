@@ -3,6 +3,7 @@ titulo: "Dec. 5781 2022 - Situação de Emergência Covid-19"
 tipo: "Decreto"
 numero: "5781"
 ano: 2022
+data: "2022-01-25"
 ementa: "Declara Situação de Emergência em Saúde Públicano Município de Lucas do Rio Verde, em decorrência da pandemia de COVID-19 (Novo Coronavírus) e surtos de síndrome gripal, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5781/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5781 2022 - Situação de Emergência Covid-19.doc"

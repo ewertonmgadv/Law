@@ -3,6 +3,7 @@ titulo: "Dec. 4334 2019 -Conselho Municipal de Defesa do Consumidor-CONDECON"
 tipo: "Decreto"
 numero: "4334"
 ano: 2019
+data: "2019-05-14"
 ementa: "Nomeia membros para compor o Conselho Municipal de Defesa do Consumidor - CONDECON, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4334/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4334 2019 -Conselho Municipal de Defesa do Consumidor-CONDECON.doc"

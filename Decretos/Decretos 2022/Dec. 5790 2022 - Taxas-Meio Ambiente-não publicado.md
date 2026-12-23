@@ -3,6 +3,7 @@ titulo: "Dec. 5790 2022 - Taxas-Meio Ambiente-não publicado"
 tipo: "Decreto"
 numero: "5790"
 ano: 2022
+data: "2022-01-31"
 ementa: "Regulamenta os procedimentos cobrança das taxas de licenciamento ambiental, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5790/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5790 2022 - Taxas-Meio Ambiente-não publicado.doc"

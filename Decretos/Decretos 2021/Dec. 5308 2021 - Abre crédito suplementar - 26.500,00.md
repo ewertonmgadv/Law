@@ -3,6 +3,7 @@ titulo: "Dec. 5308 2021 - Abre crédito suplementar - 26.500,00"
 tipo: "Decreto"
 numero: "5308"
 ano: 2021
+data: "2021-02-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5308/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5308 2021 - Abre crédito suplementar - 26.500,00.doc"

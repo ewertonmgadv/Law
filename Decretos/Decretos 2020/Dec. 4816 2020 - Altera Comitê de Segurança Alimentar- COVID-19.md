@@ -3,6 +3,7 @@ titulo: "Dec. 4816 2020 - Altera Comitê de Segurança Alimentar- COVID-19"
 tipo: "Decreto"
 numero: "4816"
 ano: 2020
+data: "2020-06-02"
 ementa: "Nomeia novos membros para compor o Comitê de Segurança Alimentar, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4816/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4816 2020 - Altera Comitê de Segurança Alimentar- COVID-19.doc"

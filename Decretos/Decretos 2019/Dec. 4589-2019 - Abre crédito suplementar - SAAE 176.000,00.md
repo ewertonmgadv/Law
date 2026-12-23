@@ -3,6 +3,7 @@ titulo: "Dec. 4589-2019 - Abre crédito suplementar - SAAE 176.000,00"
 tipo: "Decreto"
 numero: "4589"
 ano: 2019
+data: "2019-12-13"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4589/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4589-2019 - Abre crédito suplementar - SAAE 176.000,00.doc"

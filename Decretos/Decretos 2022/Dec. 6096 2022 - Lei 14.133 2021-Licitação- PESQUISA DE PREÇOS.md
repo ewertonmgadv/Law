@@ -3,6 +3,7 @@ titulo: "Dec. 6096 2022 - Lei 14.133 2021-Licitação- PESQUISA DE PREÇOS"
 tipo: "Decreto"
 numero: "6096"
 ano: 2022
+data: "2022-10-13"
 ementa: "Dispõe sobre os procedimentos administrativos básicos para a realização de pesquisa de preços para aquisição de bens e contratação de serviços em geral no âmbito da Administração Pública Direta e Indireta do Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6096/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6096 2022 - Lei 14.133 2021-Licitação- PESQUISA DE PREÇOS.doc"

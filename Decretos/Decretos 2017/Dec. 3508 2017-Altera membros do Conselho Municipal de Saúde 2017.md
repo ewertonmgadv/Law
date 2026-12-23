@@ -3,6 +3,7 @@ titulo: "Dec. 3508 2017-Altera membros do Conselho Municipal de Saúde 2017"
 tipo: "Decreto"
 numero: "3508"
 ano: 2017
+data: "2017-06-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3508/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3508 2017-Altera membros do Conselho Municipal de Saúde 2017.doc"
 formato_original: "doc"

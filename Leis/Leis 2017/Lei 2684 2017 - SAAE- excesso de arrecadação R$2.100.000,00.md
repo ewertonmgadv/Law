@@ -3,6 +3,7 @@ titulo: "Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00"
 tipo: "Lei Ordinária"
 numero: "2684"
 ano: 2017
+data: "2017-09-05"
 ementa: "Altera a Lei n. 2.159/2013 (PPA exercício 2014/2017), a Lei n. 2.597/2016 (LDO exercício de 2017) e alterações e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2684/l"
 arquivo_original: "Leis/Leis 2017/Lei 2684 2017 - SAAE- excesso de arrecadação R$2.100.000,00.doc"

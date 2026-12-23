@@ -3,6 +3,7 @@ titulo: "Dec. 6762 2024 - Altera membros do Conselho de Meio Ambiente"
 tipo: "Decreto"
 numero: "6762"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6762/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6762 2024 - Altera membros do Conselho de Meio Ambiente.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7205 2025 - Convoca a 6ª Conferência de Direitos da Pessoa Idosa
 tipo: "Decreto"
 numero: "7205"
 ano: 2025
+data: "2025-05-02"
 ementa: "Dispõe sobre a convocação da 6ª Conferência Municipal dos Direitos da Pessoa Idosa."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7205/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7205 2025 - Convoca a 6ª Conferência de Direitos da Pessoa Idosa.doc"

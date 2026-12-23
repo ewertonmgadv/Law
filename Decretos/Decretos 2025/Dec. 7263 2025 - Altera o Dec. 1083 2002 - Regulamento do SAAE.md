@@ -3,6 +3,7 @@ titulo: "Dec. 7263 2025 - Altera o Dec. 1083 2002 - Regulamento do SAAE"
 tipo: "Decreto"
 numero: "7263"
 ano: 2025
+data: "2025-07-17"
 ementa: "Altera redação e acrescenta dispositivos ao Regulamento do SAAE - Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT, aprovado pelo Decreto nº 1.083, de 17 de junho de 2002."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7263/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7263 2025 - Altera o Dec. 1083 2002 - Regulamento do SAAE.doc"

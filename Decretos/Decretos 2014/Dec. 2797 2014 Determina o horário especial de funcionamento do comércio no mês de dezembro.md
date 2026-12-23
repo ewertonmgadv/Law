@@ -3,6 +3,7 @@ titulo: "Dec. 2797 2014 Determina o horário especial de funcionamento do comér
 tipo: "Decreto"
 numero: "2797"
 ano: 2014
+data: "2014-12-03"
 ementa: "Determina o horário especial de funcionamento do comércio no mês de dezembro de 2014."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2797/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2797 2014 Determina o horário especial de funcionamento do comércio no mês de dezembro.doc"

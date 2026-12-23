@@ -3,6 +3,7 @@ titulo: "Dec. 7038 2024 - REFIS"
 tipo: "Decreto"
 numero: "7038"
 ano: 2024
+data: "2024-11-01"
 ementa: "Regulamenta a Lei Complementar n° 272/2024, que “*Institui o* *REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT,* e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7038/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7038 2024 - REFIS.doc"

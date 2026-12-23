@@ -3,6 +3,7 @@ titulo: "Dec. 3295 2016- horário de funcionamento especial-Black Friday"
 tipo: "Decreto"
 numero: "3295"
 ano: 2016
+data: "2016-11-09"
 ementa: "Autoriza horário especial de funcionamento do Comércio no dia 25 de novembro de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3295/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3295 2016- horário de funcionamento especial-Black Friday.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4487 2019 - Cria Comissão Intersetorial Municipal"
 tipo: "Decreto"
 numero: "4487"
 ano: 2019
+data: "2019-09-27"
 ementa: "Cria a Comissão Intersetorial Municipal para Organização dos Trabalhos de Avaliação e Atualização do Plano Decenal Municipal de Atendimento Socioeducativo."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4487/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4487 2019 - Cria Comissão Intersetorial Municipal.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6954 2024 -Recomposição CACS FUNDEB 2023-2026"
 tipo: "Decreto"
 numero: "6954"
 ano: 2024
+data: "2024-08-13"
 ementa: "Institui o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS - FUNDEB, para a Gestão 2023/2026 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6954/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6954 2024 -Recomposição CACS FUNDEB 2023-2026.doc"

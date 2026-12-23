@@ -3,6 +3,7 @@ titulo: "Dec. 7094 2024 -SAAE Abre crédito suplementar 20.197,20"
 tipo: "Decreto"
 numero: "7094"
 ano: 2024
+data: "2024-12-16"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7094/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7094 2024 -SAAE Abre crédito suplementar 20.197,20.doc"

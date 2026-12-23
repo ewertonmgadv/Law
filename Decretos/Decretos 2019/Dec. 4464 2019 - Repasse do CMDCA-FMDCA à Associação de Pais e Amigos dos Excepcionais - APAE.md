@@ -3,6 +3,7 @@ titulo: "Dec. 4464 2019 - Repasse do CMDCA-FMDCA à Associação de Pais e Amigo
 tipo: "Decreto"
 numero: "4464"
 ano: 2019
+data: "2019-09-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4464/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4464 2019 - Repasse do CMDCA-FMDCA à Associação de Pais e Amigos dos Excepcionais - APAE.doc"
 formato_original: "doc"

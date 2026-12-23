@@ -3,6 +3,7 @@ titulo: "Dec. 7629 2026 - Dispõe sobre a exigência de comprovação da regular
 tipo: "Decreto"
 numero: "7629"
 ano: 2026
+data: "2026-09-16"
 ementa: "Dispõe sobre a exigência de comprovação da regularidade no Cadastro de Prestadores de Serviços Turísticos – CADASTUR para concessão e renovação do Alvará de Localização e Funcionamento das atividades que especifica, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7629/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7629 2026 - Dispõe sobre a exigência de comprovação da regularidade no Cadastro de Prestadores de Serviços Turísticos – CADASTUR.docx"

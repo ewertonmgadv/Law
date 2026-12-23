@@ -3,6 +3,7 @@ titulo: "LEI N. 2353.2014 (03.11) Proj. 112 2014 (Substitutivo Plantão SAAE)"
 tipo: "Lei Ordinária"
 numero: "2353"
 ano: 2014
+data: "2014-11-04"
 ementa: "Cria o Regime de Plantão Presencial e o Regime de Plantão Emergencial da Autarquia Municipal de Serviço Autônomo de Água e Esgoto - SAAE."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2353/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2353.2014 (03.11) Proj. 112 2014 (Substitutivo Plantão SAAE).doc"

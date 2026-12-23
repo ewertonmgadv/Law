@@ -3,6 +3,7 @@ titulo: "Dec. 6137 2022 - Atribuição de turmas - Área Monitoria"
 tipo: "Decreto"
 numero: "6137"
 ano: 2022
+data: "2022-11-04"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional Área Monitoria, efetivos e/ou removidos, atribuição de turma (s) e jornada de trabalho das Instituições Educacionais da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6137/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6137 2022 - Atribuição de turmas - Área Monitoria.docx"

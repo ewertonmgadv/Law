@@ -3,6 +3,7 @@ titulo: "LEI N. 2297.2014 (Crédito Suplementar de R$ 4.709.616,00 Financeiro)"
 tipo: "Lei Ordinária"
 numero: "2297"
 ano: 2014
+data: "2014-07-08"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014 e alterações e abre Crédito Suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2297/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2297.2014 (Crédito Suplementar de R$ 4.709.616,00 Financeiro).doc"

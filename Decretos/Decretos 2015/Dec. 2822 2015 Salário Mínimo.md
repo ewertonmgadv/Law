@@ -3,6 +3,7 @@ titulo: "Dec. 2822 2015 Salário Mínimo"
 tipo: "Decreto"
 numero: "2822"
 ano: 2015
+data: "2015-01-14"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2822/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2822 2015 Salário Mínimo.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2356.2014 (03.11) Proj. 125 2014 (Associação Quatá repasse vi
 tipo: "Lei Ordinária"
 numero: "2356"
 ano: 2014
+data: "2014-11-04"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação Luverdense de Chacareiros do Projeto Quatá para concessão de auxílio financeiro no valor de R$ 65.000,00 (sessenta e cinco mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2356/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2356.2014 (03.11) Proj. 125 2014 (Associação Quatá repasse via convênio de R$ 65.000,00).doc"

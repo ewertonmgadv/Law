@@ -3,6 +3,7 @@ titulo: "Dec. 6027 2022 - licença saúde"
 tipo: "Decreto"
 numero: "6027"
 ano: 2022
+data: "2022-08-25"
 ementa: "Regulamenta a entrega de documentos referente a concessão de licença para tratamento de saúde do servidor, licença para o tratamento de saúde de pessoa da família do servidor, flexibilização de jornada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6027/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6027 2022 - licença saúde.doc"

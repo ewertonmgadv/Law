@@ -3,6 +3,7 @@ titulo: "LEI N. 2495 2015 - AUTÓGRAFO DE LEI N. 116.2015 (02.12) - Proj. 104 20
 tipo: "Lei Ordinária"
 numero: "2495"
 ano: 2015
+data: "2015-12-02"
 ementa: "Autoriza o Poder Executivo Municipal a efetuar a isenção de IPTU como premiação no Concurso de Melhores Ornamentações Natalinas do ano 2015."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2495/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2495 2015 - AUTÓGRAFO DE LEI N. 116.2015 (02.12) - Proj. 104 2015 ornamentação natalina.doc"

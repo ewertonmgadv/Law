@@ -3,6 +3,7 @@ titulo: "Dec. 6282 2023 - Aprova o Loteamento Industrial VI"
 tipo: "Decreto"
 numero: "6282"
 ano: 2023
+data: "2023-03-23"
 ementa: "Aprova O Loteamento Urbano Denominado \"Loteamento Industrial VI – Espaço Do Empreendedor\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6282/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6282 2023 - Aprova o Loteamento Industrial VI.doc"

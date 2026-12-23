@@ -3,6 +3,7 @@ titulo: "Dec. 6799 2024 - Altera a Ementa de Decretos de Suplementação"
 tipo: "Decreto"
 numero: "6799"
 ano: 2024
+data: "2024-04-19"
 ementa: "Altera a ementa dos Decretos que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6799/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6799 2024 - Altera a Ementa de Decretos de Suplementação.doc"

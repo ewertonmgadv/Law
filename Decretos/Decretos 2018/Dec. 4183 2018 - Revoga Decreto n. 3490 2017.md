@@ -3,6 +3,7 @@ titulo: "Dec. 4183 2018 - Revoga Decreto n. 3490 2017"
 tipo: "Decreto"
 numero: "4183"
 ano: 2018
+data: "2018-12-17"
 ementa: "Revoga o Decreto 3.490 de 12 de junho de 2017."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4183/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4183 2018 - Revoga Decreto n. 3490 2017.doc"

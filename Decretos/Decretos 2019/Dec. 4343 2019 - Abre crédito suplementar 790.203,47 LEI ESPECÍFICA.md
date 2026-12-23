@@ -3,6 +3,7 @@ titulo: "Dec. 4343 2019 - Abre crédito suplementar 790.203,47 LEI ESPECÍFICA"
 tipo: "Decreto"
 numero: "4343"
 ano: 2019
+data: "2019-05-21"
 ementa: "Abre crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4343/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4343 2019 - Abre crédito suplementar 790.203,47 LEI ESPECÍFICA.doc"

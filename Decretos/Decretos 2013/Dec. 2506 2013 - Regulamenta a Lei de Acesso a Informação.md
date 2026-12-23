@@ -3,6 +3,7 @@ titulo: "Dec. 2506 2013 - Regulamenta a Lei de Acesso a Informação"
 tipo: "Decreto"
 numero: "2506"
 ano: 2013
+data: "2013-06-05"
 ementa: "Regulamenta o acesso a informações prevista no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal e na Lei Municipal nº 2.124/2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2506/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2506 2013 - Regulamenta a Lei de Acesso a Informação.doc"

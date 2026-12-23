@@ -3,6 +3,7 @@ titulo: "Dec. 7646 2026 - Alt. Dec. 7416 2026 - Ponto Facultativo dia do Servido
 tipo: "Decreto"
 numero: "7646"
 ano: 2026
+data: "2026-10-02"
 ementa: "Altera o Decreto nº 7.416, de 05 de janeiro de 2026, que “Divulga os dias de feriados nacionais, estaduais, municipais e pontos facultativos no Município de Lucas do Rio Verde, do ano de 2026 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7646/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7646 2026 - Alt. Dec. 7416 2026 - Ponto Facultativo dia do Servidor para o Dia 30.docx"

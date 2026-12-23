@@ -3,6 +3,7 @@ titulo: "Dec. 7386 2025 - Nomeia Membros - Conselho Municipal de Assistência So
 tipo: "Decreto"
 numero: "7386"
 ano: 2025
+data: "2025-12-04"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social - CMAS, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7386/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7386 2025 - Nomeia Membros - Conselho Municipal de Assistência Social - CMAS 2025 2027.doc"

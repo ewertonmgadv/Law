@@ -3,6 +3,7 @@ titulo: "Dec. 3947 2018 - Ponto Facultativo-jogos da copa"
 tipo: "Decreto"
 numero: "3947"
 ano: 2018
+data: "2018-06-13"
 ementa: "Regulamenta o horário de funcionamento dos serviços públicos municipais em dias de jogos da Seleção Brasileira de Futebol durante a Copa do Mundo de 2018."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3947/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3947 2018 - Ponto Facultativo-jogos da copa.doc"

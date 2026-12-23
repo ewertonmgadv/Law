@@ -3,6 +3,7 @@ titulo: "Dec. 2711 2014- Altera Decreto 1615  2007 - Estagio Probatóriodoc"
 tipo: "Decreto"
 numero: "2711"
 ano: 2014
+data: "2014-08-01"
 ementa: "Altera e revoga dispositivos do Decreto n. Lei 1615 de 23 de março de 2007."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2711/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2711 2014- Altera Decreto 1615  2007 - Estagio Probatóriodoc.doc"

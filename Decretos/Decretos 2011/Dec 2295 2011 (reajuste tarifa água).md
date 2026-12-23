@@ -3,6 +3,7 @@ titulo: "Dec 2295 2011 (reajuste tarifa água)"
 tipo: "Decreto"
 numero: "2295"
 ano: 2011
+data: "2011-12-22"
 ementa: "Reajusta o valor da tarifa de água da Autarquia Municipal – SAAE - Serviço Autônomo de Água e Esgoto e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2295/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2295 2011 (reajuste tarifa água).doc"

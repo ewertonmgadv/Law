@@ -3,6 +3,7 @@ titulo: "Dec. 5345 2021 - Altera membros do Conselho Mun. de Habitação"
 tipo: "Decreto"
 numero: "5345"
 ano: 2021
+data: "2021-03-18"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5345/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5345 2021 - Altera membros do Conselho Mun. de Habitação.doc"

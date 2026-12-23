@@ -3,6 +3,7 @@ titulo: "Dec. 6344 2023 -Cria o Projeto Semear - Educação Socioemocional na Es
 tipo: "Decreto"
 numero: "6344"
 ano: 2023
+data: "2023-05-22"
 ementa: "Cria o Projeto Semear - Educação Socioemocional na Escola e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6344/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6344 2023 -Cria o Projeto Semear - Educação Socioemocional na Escola.doc"

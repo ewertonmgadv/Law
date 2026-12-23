@@ -3,6 +3,7 @@ titulo: "Dec. 6234 2023 - Prorroga concurso 01 2020"
 tipo: "Decreto"
 numero: "6234"
 ano: 2023
+data: "2023-01-30"
 ementa: "Prorroga o prazo de validade do Concurso Público referente ao Edital nº 01/2020, e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6234/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6234 2023 - Prorroga concurso 01 2020.doc"

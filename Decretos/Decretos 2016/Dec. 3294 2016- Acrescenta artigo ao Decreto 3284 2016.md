@@ -3,6 +3,7 @@ titulo: "Dec. 3294 2016- Acrescenta artigo ao Decreto 3284 2016"
 tipo: "Decreto"
 numero: "3294"
 ano: 2016
+data: "2016-11-09"
 ementa: "Acrescenta o artigo 2° A ao decreto n. 3.284 de 31 de outubro de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3294/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3294 2016- Acrescenta artigo ao Decreto 3284 2016.doc"

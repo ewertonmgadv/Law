@@ -3,6 +3,7 @@ titulo: "Dec. 4067 2018 - Abre crédito suplementar - 199.097,07"
 tipo: "Decreto"
 numero: "4067"
 ano: 2018
+data: "2018-09-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4067/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4067 2018 - Abre crédito suplementar - 199.097,07.doc"

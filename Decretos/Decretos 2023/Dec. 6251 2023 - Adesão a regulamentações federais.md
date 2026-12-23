@@ -3,6 +3,7 @@ titulo: "Dec. 6251 2023 - Adesão a regulamentações federais"
 tipo: "Decreto"
 numero: "6251"
 ano: 2023
+data: "2023-02-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6251/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6251 2023 - Adesão a regulamentações federais.doc"
 formato_original: "doc"

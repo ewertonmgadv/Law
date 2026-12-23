@@ -3,6 +3,7 @@ titulo: "Lei 2657 2017- (Suplementação Esgotamento sanitário e Construção d
 tipo: "Lei Ordinária"
 numero: "2657"
 ano: 2017
+data: "2017-07-03"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.566/2016 e alterações (LDO exercício de 2017) e abre Crédito Suplementar na Lei n. 2.599/2016 (Lei Orçamentária Anual para 2017) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2657/l"
 arquivo_original: "Leis/Leis 2017/Lei 2657 2017- (Suplementação Esgotamento sanitário e Construção de pontes).doc"

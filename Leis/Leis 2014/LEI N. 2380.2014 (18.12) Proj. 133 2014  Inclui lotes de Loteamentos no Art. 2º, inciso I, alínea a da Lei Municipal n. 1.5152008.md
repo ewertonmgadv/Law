@@ -3,6 +3,7 @@ titulo: "LEI N. 2380.2014 (18.12) Proj. 133 2014  Inclui lotes de Loteamentos no
 tipo: "Lei Ordinária"
 numero: "2380"
 ano: 2014
+data: "2014-12-18"
 ementa: "Inclui lotes de Loteamentos no Art. 2º, inciso I, alínea “a” da Lei Municipal n. 1.515/2008, que dispõe sobre a Planta Genérica de Valores do Município e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2380/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2380.2014 (18.12) Proj. 133 2014  Inclui lotes de Loteamentos no Art. 2º, inciso I, alínea a da Lei Municipal n. 1.5152008.docx"

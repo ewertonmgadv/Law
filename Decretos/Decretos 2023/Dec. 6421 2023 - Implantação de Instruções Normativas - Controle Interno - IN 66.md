@@ -3,6 +3,7 @@ titulo: "Dec. 6421 2023 - Implantação de Instruções Normativas - Controle In
 tipo: "Decreto"
 numero: "6421"
 ano: 2023
+data: "2023-07-21"
 ementa: "Dispõe sobre a aprovação de Instrução Normativa pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, referente a procedimentos do Serviço Autônomo de Água e Esgoto - SAAE, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6421/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6421 2023 - Implantação de Instruções Normativas - Controle Interno - IN 66.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3153 2021-Proj. 20 2021 - Projeto Social Viva Lucas"
 tipo: "Lei Ordinária"
 numero: "3153"
 ano: 2021
+data: "2021-03-30"
 ementa: "Autoriza a contratação temporária de pessoal para a realização do Projeto Social Viva Lucas, *altera a Lei n.2.725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 3.079/2020 e alterações (LDO exercício de 2021) e abre Crédito Suplementar na Lei n. 3.124/2020 (Lei Orçamentária Anual para 2021) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3153/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3153 2021-Proj. 20 2021 - Projeto Social Viva Lucas.doc"

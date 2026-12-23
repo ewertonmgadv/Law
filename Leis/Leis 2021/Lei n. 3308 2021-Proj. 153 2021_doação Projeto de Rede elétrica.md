@@ -3,6 +3,7 @@ titulo: "Lei n. 3308 2021-Proj. 153 2021_doação Projeto de Rede elétrica"
 tipo: "Lei Ordinária"
 numero: "3308"
 ano: 2021
+data: "2021-12-16"
 ementa: "Autoriza o Poder Executivo Municipal a receber em doação a título gratuito o Projeto de Rede Elétrica de parte do Loteamento Industrial V, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3308/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3308 2021-Proj. 153 2021_doação Projeto de Rede elétrica.doc"

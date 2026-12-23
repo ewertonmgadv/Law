@@ -3,6 +3,7 @@ titulo: "LEI N. 2256.2014 (Girotto Avenidas Parque das emas)"
 tipo: "Lei Ordinária"
 numero: "2256"
 ano: 2014
+data: "2014-04-24"
 ementa: "Altera a denominação das vias públicas urbanas, localizada no Bairro Parque das Emas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2256/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2256.2014 (Girotto Avenidas Parque das emas).docx"

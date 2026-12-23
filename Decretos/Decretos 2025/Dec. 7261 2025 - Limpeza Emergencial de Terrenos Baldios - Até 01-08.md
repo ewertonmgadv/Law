@@ -3,6 +3,7 @@ titulo: "Dec. 7261 2025 - Limpeza Emergencial de Terrenos Baldios - Até 01-08"
 tipo: "Decreto"
 numero: "7261"
 ano: 2025
+data: "2025-07-16"
 ementa: "Dispõe sobre a notificação emergencial para limpeza de lotes e terrenos baldios, bem como a desobstrução dos passeios públicos no Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7261/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7261 2025 - Limpeza Emergencial de Terrenos Baldios - Até 01-08.doc"

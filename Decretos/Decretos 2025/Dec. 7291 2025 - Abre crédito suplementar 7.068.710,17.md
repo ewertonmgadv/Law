@@ -3,6 +3,7 @@ titulo: "Dec. 7291 2025 - Abre crédito suplementar 7.068.710,17"
 tipo: "Decreto"
 numero: "7291"
 ano: 2025
+data: "2025-08-26"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7291/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7291 2025 - Abre crédito suplementar 7.068.710,17.doc"

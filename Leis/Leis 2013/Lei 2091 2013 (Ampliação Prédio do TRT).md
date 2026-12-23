@@ -3,6 +3,7 @@ titulo: "Lei 2091 2013 (Ampliação Prédio do TRT)"
 tipo: "Lei Ordinária"
 numero: "2091"
 ano: 2013
+data: "2013-02-19"
 ementa: "Altera a Lei n 2076/2012 (PPA exercício 2010/2013), a Lei n. 2077/2012 (LDO exercício de 2013) e abre Crédito Especial na Lei n. 2078/2012 (Lei Orçamentária Anual para 2013) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2091/l"
 arquivo_original: "Leis/Leis 2013/Lei 2091 2013 (Ampliação Prédio do TRT).doc"

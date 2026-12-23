@@ -3,6 +3,8 @@ titulo: "Lei 2608 2016- legislativo-institui semana da Reforma Protestante"
 tipo: "Lei Ordinária"
 numero: "2608"
 ano: 2016
+data: "2016-12-20"
+ementa: "Institui, no âmbito do município de Lucas do Rio Verde, a Semana da Reforma Protestante."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2608/l"
 arquivo_original: "Leis/Leis 2016/Lei 2608 2016- legislativo-institui semana da Reforma Protestante.doc"
 formato_original: "doc"

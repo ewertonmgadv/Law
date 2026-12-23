@@ -3,6 +3,7 @@ titulo: "LEI N. 2294.2014 (Meritocracia) (Alterado pela Lei nº 2397 2015)"
 tipo: "Lei Ordinária"
 numero: "2294"
 ano: 2014
+data: "2014-07-08"
 ementa: "Institui a Avaliação de Desempenho Individual – ADI, concede Bônus por Resultados aos servidores públicos da administração direta e indireta do Município de Lucas do Rio Verde e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2294/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2294.2014 (Meritocracia) (Alterado pela Lei nº 2397 2015).doc"

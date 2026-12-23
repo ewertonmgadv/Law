@@ -3,6 +3,7 @@ titulo: "Dec. 4236 2019 - Regulamenta o Processo Administrativo - Licitações e
 tipo: "Decreto"
 numero: "4236"
 ano: 2019
+data: "2019-02-05"
 ementa: "Regulamenta o Processo Administrativo e aplicação das sanções no contexto de Licitações e Contratos."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4236/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4236 2019 - Regulamenta o Processo Administrativo - Licitações e Contratos.docx"

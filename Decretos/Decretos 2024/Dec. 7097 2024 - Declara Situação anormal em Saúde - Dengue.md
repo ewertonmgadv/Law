@@ -3,6 +3,7 @@ titulo: "Dec. 7097 2024 - Declara Situação anormal em Saúde - Dengue"
 tipo: "Decreto"
 numero: "7097"
 ano: 2024
+data: "2024-12-19"
 ementa: "Declara situação anormal em saúde pública no município de Lucas do Rio Verde, em decorrência da infestação pelo mosquito aedes aegypti, regulamenta procedimentos de intervenção sanitária, estabelece medidas de limpeza e manutenção de imóveis e terrenos baldios, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7097/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7097 2024 - Declara Situação anormal em Saúde - Dengue.doc"

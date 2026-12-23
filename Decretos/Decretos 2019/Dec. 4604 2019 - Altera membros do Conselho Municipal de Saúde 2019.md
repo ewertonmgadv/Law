@@ -3,6 +3,7 @@ titulo: "Dec. 4604 2019 - Altera membros do Conselho Municipal de Saúde 2019"
 tipo: "Decreto"
 numero: "4604"
 ano: 2019
+data: "2019-12-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4604/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4604 2019 - Altera membros do Conselho Municipal de Saúde 2019.doc"
 formato_original: "doc"

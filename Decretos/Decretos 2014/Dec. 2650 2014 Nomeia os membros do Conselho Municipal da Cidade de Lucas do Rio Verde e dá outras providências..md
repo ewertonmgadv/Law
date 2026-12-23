@@ -3,6 +3,7 @@ titulo: "Dec. 2650 2014 Nomeia os membros do Conselho Municipal da Cidade de Luc
 tipo: "Decreto"
 numero: "2650"
 ano: 2014
+data: "2014-04-07"
 ementa: "Nomeia os membros do Conselho Municipal da Cidade de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2650/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2650 2014 Nomeia os membros do Conselho Municipal da Cidade de Lucas do Rio Verde e dá outras providências..doc"

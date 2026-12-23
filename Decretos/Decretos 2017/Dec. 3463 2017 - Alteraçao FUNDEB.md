@@ -3,6 +3,7 @@ titulo: "Dec. 3463 2017 - Alteraçao FUNDEB"
 tipo: "Decreto"
 numero: "3463"
 ano: 2017
+data: "2017-05-15"
 ementa: "Altera composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, reestruturado pela Lei Municipal n. 2.485/2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3463/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3463 2017 - Alteraçao FUNDEB.doc"

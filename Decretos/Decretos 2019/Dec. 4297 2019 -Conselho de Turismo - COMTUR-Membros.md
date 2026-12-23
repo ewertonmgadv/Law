@@ -3,6 +3,7 @@ titulo: "Dec. 4297 2019 -Conselho de Turismo - COMTUR-Membros"
 tipo: "Decreto"
 numero: "4297"
 ano: 2019
+data: "2019-04-05"
 ementa: "Nomeia membros para compor o Conselho Municipal de Turismo-COMTUR, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4297/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4297 2019 -Conselho de Turismo - COMTUR-Membros.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3461 2022-LEGIS-Autógrafo 147.2022 - proj. 43- Denomina campo d
 tipo: "Lei Ordinária"
 numero: "3461"
 ano: 2022
+data: "2022-12-14"
 ementa: "Denomina o campo de futebol, localizado no cruzamento da Avenida Ângelo Antônio Dal'Allba com Avenida Chapada, com o nome: Campo de Futebol Odinei Reginatto \"Perdiz\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3461/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3461 2022-LEGIS-Autógrafo 147.2022 - proj. 43- Denomina campo de futebol.doc"

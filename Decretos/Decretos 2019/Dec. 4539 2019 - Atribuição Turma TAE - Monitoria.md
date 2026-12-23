@@ -3,6 +3,7 @@ titulo: "Dec. 4539 2019 - Atribuição Turma TAE - Monitoria"
 tipo: "Decreto"
 numero: "4539"
 ano: 2019
+data: "2019-11-11"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional – Área Monitoria, efetivos e/ou removidos, atribuição de turma (s) e jornada de trabalho das Instituições de Educação Infantil da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4539/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4539 2019 - Atribuição Turma TAE - Monitoria.doc"

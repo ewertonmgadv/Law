@@ -3,6 +3,7 @@ titulo: "Dec. 4847 2020 - Estabelece restrições temporárias de 22 a 28.06.202
 tipo: "Decreto"
 numero: "4847"
 ano: 2020
+data: "2020-06-19"
 ementa: "Estabelece restrições temporárias durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4847/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4847 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19.doc"

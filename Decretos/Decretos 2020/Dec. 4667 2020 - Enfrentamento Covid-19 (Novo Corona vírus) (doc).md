@@ -3,6 +3,7 @@ titulo: "Dec. 4667 2020 - Enfrentamento Covid-19 (Novo Corona vírus)"
 tipo: "Decreto"
 numero: "4667"
 ano: 2020
+data: "2020-03-17"
 ementa: "Dispõe sobre a adoção, no âmbito da administração pública direta e indireta do município de Lucas do Rio Verde-MT, de medidas temporárias e emergenciais de prevenção de contágio pelo Coronavírus (Covid-19), institui o comitê de enfrentamento ao Novo Coronavírus, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4667/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4667 2020 - Enfrentamento Covid-19 (Novo Corona vírus).doc"

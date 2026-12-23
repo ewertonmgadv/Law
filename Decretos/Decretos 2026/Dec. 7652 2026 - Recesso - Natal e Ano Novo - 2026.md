@@ -3,6 +3,7 @@ titulo: "Dec. 7652 2026 - Recesso - Natal e Ano Novo - 2026"
 tipo: "Decreto"
 numero: "7652"
 ano: 2026
+data: "2026-10-07"
 ementa: "Dispõe sobre o expediente nos órgãos e entidades da Administração Pública Municipal, direta e autárquica, no período de 21 de dezembro de 2026 a 08 de janeiro de 2027, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7652/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7652 2026 - Recesso - Natal e Ano Novo - 2026.docx"

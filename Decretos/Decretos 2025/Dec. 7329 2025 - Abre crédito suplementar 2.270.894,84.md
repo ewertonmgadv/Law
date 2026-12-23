@@ -3,6 +3,7 @@ titulo: "Dec. 7329 2025 - Abre crédito suplementar 2.270.894,84"
 tipo: "Decreto"
 numero: "7329"
 ano: 2025
+data: "2025-10-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7329/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7329 2025 - Abre crédito suplementar 2.270.894,84.doc"

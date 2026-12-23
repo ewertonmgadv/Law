@@ -3,6 +3,7 @@ titulo: "Dec. 4686  2020 - Altera Decreto 4667 2020-COVID 19-cria comitê"
 tipo: "Decreto"
 numero: "4686"
 ano: 2020
+data: "2020-03-25"
 ementa: "Altera e acrescenta dispositivos ao Decreto n. 4.667 de 17 de março de 2020, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4686/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4686  2020 - Altera Decreto 4667 2020-COVID 19-cria comitê.doc"

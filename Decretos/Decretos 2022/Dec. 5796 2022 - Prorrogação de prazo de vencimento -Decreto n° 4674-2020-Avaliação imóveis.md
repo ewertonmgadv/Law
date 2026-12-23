@@ -3,6 +3,7 @@ titulo: "Dec. 5796 2022 - Prorrogação de prazo de vencimento -Decreto n° 4674
 tipo: "Decreto"
 numero: "5796"
 ano: 2022
+data: "2022-02-04"
 ementa: "Prorroga o prazo de vigência do Decreto Municipal n. 4.674/2020 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5796/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5796 2022 - Prorrogação de prazo de vencimento -Decreto n° 4674-2020-Avaliação imóveis.doc"

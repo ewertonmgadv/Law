@@ -3,6 +3,7 @@ titulo: "Dec. 3588 2017 - Abre crédito suplementar-SAAE 28.08"
 tipo: "Decreto"
 numero: "3588"
 ano: 2017
+data: "2017-08-28"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3588/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3588 2017 - Abre crédito suplementar-SAAE 28.08.doc"

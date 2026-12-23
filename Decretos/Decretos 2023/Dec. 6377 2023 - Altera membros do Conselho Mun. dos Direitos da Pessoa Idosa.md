@@ -3,6 +3,7 @@ titulo: "Dec. 6377 2023 - Altera membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "6377"
 ano: 2023
+data: "2023-06-21"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa Idosa, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6377/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6377 2023 - Altera membros do Conselho Mun. dos Direitos da Pessoa Idosa.doc"

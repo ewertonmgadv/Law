@@ -3,6 +3,7 @@ titulo: "Lei n. 3065 2020 - Proj. 32 2020-Autógrafo 45- (Suplementação Tarsil
 tipo: "Lei Ordinária"
 numero: "3065"
 ano: 2020
+data: "2020-06-23"
 ementa: "Altera a Lei nº 2725/2017 e alterações (PPA exercício 2018/2021), a Lei nº 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei nº 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3065/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3065 2020 - Proj. 32 2020-Autógrafo 45- (Suplementação Tarsila do Amaral).doc"

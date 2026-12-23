@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 00000 2016-Dispõe sobre a Suspensão dos serviços SMIO SELC"
 tipo: "Decreto"
-numero: "0"
+numero: "3000"
 ano: 2016
+data: "2016-12-23"
 ementa: "Dispõe sobre a suspensão dos serviços da Secretaria Municipal de Infraestrutura e Obras e da Secretaria Municipal de Esportes e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/0/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3000/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 00000 2016-Dispõe sobre a Suspensão dos serviços SMIO SELC.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "0"
 ---
 # Dec. 00000 2016-Dispõe sobre a Suspensão dos serviços SMIO SELC
 

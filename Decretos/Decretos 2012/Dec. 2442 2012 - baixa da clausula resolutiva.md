@@ -3,6 +3,7 @@ titulo: "Dec. 2442 2012 - baixa da clausula resolutiva"
 tipo: "Decreto"
 numero: "2442"
 ano: 2012
+data: "2012-12-14"
 ementa: "Autoriza a baixa da Condição Resolutiva constante à margem da seguinte matrícula do Setor Industrial e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2442/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2442 2012 - baixa da clausula resolutiva.doc"

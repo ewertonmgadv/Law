@@ -3,6 +3,7 @@ titulo: "Dec. 7627 2026 - Nomeia os membros da Junta Administrativa de Recursos 
 tipo: "Decreto"
 numero: "7627"
 ano: 2026
+data: "2026-09-14"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações – JARI do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7627/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7627 2026 - Nomeia os membros da Junta Administrativa de Recursos de Infrações –JARI.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6666 2024 - Cronograma Desembolso 2024"
 tipo: "Decreto"
 numero: "6666"
 ano: 2024
+data: "2024-01-17"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2024, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6666/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6666 2024 - Cronograma Desembolso 2024.doc"

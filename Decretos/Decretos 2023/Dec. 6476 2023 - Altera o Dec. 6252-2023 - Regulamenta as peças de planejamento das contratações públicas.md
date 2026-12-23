@@ -3,6 +3,7 @@ titulo: "Dec. 6476 2023 - Altera o Dec. 6252-2023 - Regulamenta as peças de pla
 tipo: "Decreto"
 numero: "6476"
 ano: 2023
+data: "2023-08-31"
 ementa: "Altera o Decreto nº 6.252, de 14 de fevereiro de 2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6476/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6476 2023 - Altera o Dec. 6252-2023 - Regulamenta as peças de planejamento das contratações públicas.doc"

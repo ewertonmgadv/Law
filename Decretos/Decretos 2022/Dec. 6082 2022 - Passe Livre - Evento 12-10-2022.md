@@ -3,6 +3,7 @@ titulo: "Dec. 6082 2022 - Passe Livre - Evento 12-10-2022"
 tipo: "Decreto"
 numero: "6082"
 ano: 2022
+data: "2022-10-06"
 ementa: "Dispõe sobre a disponibilização excepcional do Passe Livre aos estudantes no dia 12 de outubro de 2022, para participação no evento “SUNSET KIT’S”, a ser realizado no Parque de Exposições Roberto Munaretto e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6082/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6082 2022 - Passe Livre - Evento 12-10-2022.doc"

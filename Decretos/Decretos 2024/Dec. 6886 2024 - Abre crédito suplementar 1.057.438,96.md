@@ -3,6 +3,7 @@ titulo: "Dec. 6886 2024 - Abre crédito suplementar 1.057.438,96"
 tipo: "Decreto"
 numero: "6886"
 ano: 2024
+data: "2024-06-25"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6886/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6886 2024 - Abre crédito suplementar 1.057.438,96.doc"

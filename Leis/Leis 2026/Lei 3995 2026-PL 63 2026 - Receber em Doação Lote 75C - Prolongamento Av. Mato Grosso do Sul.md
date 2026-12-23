@@ -3,6 +3,7 @@ titulo: "Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento
 tipo: "Lei Ordinária"
 numero: "3995"
 ano: 2026
+data: "2026-09-23"
 ementa: "Autoriza o Poder Executivo Municipal a receber em doação a título gratuito, desafetar da Classe de Bens Dominiais e afetar para a Classe de Bens de Uso Comum do Povo o imóvel denominado “Lote 75C” da Quadra 2D, para fins de prolongamento e regularização de via pública."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3995/l"
 arquivo_original: "Leis/Leis 2026/Lei 3995 2026-PL 63 2026 - Receber em Doação Lote 75C - Prolongamento Av. Mato Grosso do Sul.docx"

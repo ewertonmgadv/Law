@@ -3,6 +3,7 @@ titulo: "LEI N. 2268.2014 (extingue a licença prêmio em pecúnia)"
 tipo: "Lei Ordinária"
 numero: "2268"
 ano: 2014
+data: "2014-05-15"
 ementa: "Altera o § 7º do artigo 86 da Lei n. 1514/2008 que dispõe sobre a reestruturação do Estatuto e o Plano de Cargos, Carreira e Vencimentos dos Profissionais da Educação Básica do Sistema Público do Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2268/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2268.2014 (extingue a licença prêmio em pecúnia).doc"

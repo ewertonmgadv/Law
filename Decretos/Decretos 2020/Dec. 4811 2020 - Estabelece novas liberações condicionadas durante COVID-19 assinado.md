@@ -3,6 +3,8 @@ titulo: "Dec. 4811 2020 - Estabelece novas liberações condicionadas durante CO
 tipo: "Decreto"
 numero: "4811"
 ano: 2020
+data: "2020-05-29"
+ementa: "Estabelece novas condicionadas para a Rede Particular de Ensino durante a pandemia do Novo Coronavírus (COVID-19) e dá outras"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4811/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4811 2020 - Estabelece novas liberações condicionadas durante COVID-19 assinado.pdf"
 formato_original: "pdf"

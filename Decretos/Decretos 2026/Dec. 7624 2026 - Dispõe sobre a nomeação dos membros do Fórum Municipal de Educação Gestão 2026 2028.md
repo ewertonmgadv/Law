@@ -3,6 +3,7 @@ titulo: "Dec. 7624 2026 - Dispõe sobre a nomeação dos membros do Fórum Munic
 tipo: "Decreto"
 numero: "7624"
 ano: 2026
+data: "2026-09-10"
 ementa: "Dispõe sobre a nomeação dos membros do Fórum Municipal de Educação Gestão 2026/2028 para, acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7624/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7624 2026 - Dispõe sobre a nomeação dos membros do Fórum Municipal de Educação Gestão 2026 2028.docx"

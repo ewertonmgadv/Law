@@ -3,6 +3,7 @@ titulo: "Dec. 5842 2022 - Reequadramento GCM"
 tipo: "Decreto"
 numero: "5842"
 ano: 2022
+data: "2022-03-18"
 ementa: "Regulamenta os artigos 67 e 68, da Lei Complementar nº 222, de 16 de março de 2022 que cria a Guarda Civil Municipal e dispõe sobre a organização, estatuto e plano de carreira e regulamenta sua atuação no Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5842/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5842 2022 - Reequadramento GCM.doc"

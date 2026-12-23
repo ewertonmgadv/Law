@@ -3,6 +3,7 @@ titulo: "Lei 3851 2025-LEGIS-36 2025 -jackson-Utilidade-Publica-Associação os-
 tipo: "Lei Ordinária"
 numero: "3851"
 ano: 2025
+data: "2025-07-15"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3851/l"
 arquivo_original: "Leis/Leis 2025/Lei 3851 2025-LEGIS-36 2025 -jackson-Utilidade-Publica-Associação os-Amigos-das-Criancas.doc"
 formato_original: "doc"

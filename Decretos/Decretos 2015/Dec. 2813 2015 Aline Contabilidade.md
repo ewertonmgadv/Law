@@ -3,6 +3,7 @@ titulo: "Dec. 2813 2015 Aline Contabilidade"
 tipo: "Decreto"
 numero: "2813"
 ano: 2015
+data: "2015-01-02"
 ementa: "Aprova o orçamento do Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - PREVILUCAS para o exercício de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2813/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2813 2015 Aline Contabilidade.doc"

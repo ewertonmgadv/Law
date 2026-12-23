@@ -3,6 +3,7 @@ titulo: "Dec. 3962 2018 - abre crédito suplementar SAAE"
 tipo: "Decreto"
 numero: "3962"
 ano: 2018
+data: "2018-06-26"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3962/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3962 2018 - abre crédito suplementar SAAE.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5843 2022 - Suspensão Programa Grama Legal"
 tipo: "Decreto"
 numero: "5843"
 ano: 2022
+data: "2022-03-18"
 ementa: "Dispõe sobre a suspensão do programa GRAMA LEGAL pelo período de 01 de março à 30 de setembro de 2022, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5843/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5843 2022 - Suspensão Programa Grama Legal.doc"

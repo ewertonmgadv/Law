@@ -3,6 +3,7 @@ titulo: "Dec. 6515 2023 - Nomeia membros do Conselho Municipal de Desenvolviment
 tipo: "Decreto"
 numero: "6515"
 ano: 2023
+data: "2023-09-28"
 ementa: "Nomeia membros para compor o Conselho Municipal de Desenvolvimento Rural Sustentável - CMDRS e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6515/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6515 2023 - Nomeia membros do Conselho Municipal de Desenvolvimento Rural Sustentável - CMDRS.doc"

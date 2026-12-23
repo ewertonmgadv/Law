@@ -3,6 +3,7 @@ titulo: "Dec. 6011 2022 - Luto Oficial servidora Erica Fernanda"
 tipo: "Decreto"
 numero: "6011"
 ano: 2022
+data: "2022-08-08"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6011/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6011 2022 - Luto Oficial servidora Erica Fernanda.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4083 2018 (Nomeia Conselho Curador e Fiscal - Previlucas)"
 tipo: "Decreto"
 numero: "4083"
 ano: 2018
+data: "2018-10-01"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Curador e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4083/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4083 2018 (Nomeia Conselho Curador e Fiscal - Previlucas).doc"

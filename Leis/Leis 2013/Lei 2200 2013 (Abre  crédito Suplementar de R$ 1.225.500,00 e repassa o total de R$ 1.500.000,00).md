@@ -3,6 +3,7 @@ titulo: "Lei 2200 2013 (Abre  crédito Suplementar de R$ 1.225.500,00 e repassa 
 tipo: "Lei Ordinária"
 numero: "2200"
 ano: 2013
+data: "2013-12-19"
 ementa: "Autoriza o Poder Executivo Municipal a firmar convênio com a Fundação Luverdense de Saúde – Hospital São Lucas, no valor de R$ 1.500.000,00 (um milhão e quinhentos mil reais) e altera a Lei n. 2076/2012 (PPA exercício 2010-2013), a Lei n. 2077/2012 (LDO exercício de 2013) e alterações e abre crédito suplementar na Lei n. 2078/2012 (Lei Orçamentária Anual para 2013) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2200/l"
 arquivo_original: "Leis/Leis 2013/Lei 2200 2013 (Abre  crédito Suplementar de R$ 1.225.500,00 e repassa o total de R$ 1.500.000,00).doc"

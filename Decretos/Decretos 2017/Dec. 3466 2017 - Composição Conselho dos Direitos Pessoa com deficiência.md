@@ -3,6 +3,7 @@ titulo: "Dec. 3466 2017 - Composição Conselho dos Direitos Pessoa com deficiê
 tipo: "Decreto"
 numero: "3466"
 ano: 2017
+data: "2017-05-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3466/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3466 2017 - Composição Conselho dos Direitos Pessoa com deficiência.doc"
 formato_original: "doc"

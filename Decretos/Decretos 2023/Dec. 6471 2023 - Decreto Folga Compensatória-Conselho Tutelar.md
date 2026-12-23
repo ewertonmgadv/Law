@@ -3,6 +3,7 @@ titulo: "Dec. 6471 2023 - Decreto Folga Compensatória-Conselho Tutelar"
 tipo: "Decreto"
 numero: "6471"
 ano: 2023
+data: "2023-08-29"
 ementa: "Regulamenta a folga compensatória de servidor público da Administração Direta e Indireta do Poder Executivo Municipal em virtude do dia de serviços prestados por servidor na Eleição do Conselho Tutelar, a ser realizado em 1º de outubro de 2023, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6471/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6471 2023 - Decreto Folga Compensatória-Conselho Tutelar.doc"

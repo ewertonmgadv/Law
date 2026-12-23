@@ -3,6 +3,7 @@ titulo: "Dec. 3930 2018 - Repasse do CMDCA-FIA à APAE"
 tipo: "Decreto"
 numero: "3930"
 ano: 2018
+data: "2018-05-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3930/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3930 2018 - Repasse do CMDCA-FIA à APAE.doc"
 formato_original: "doc"

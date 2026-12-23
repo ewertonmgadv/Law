@@ -3,6 +3,7 @@ titulo: "Dec. 6758 2024 - Nomeia membros do Conselho Municipal de Desenvolviment
 tipo: "Decreto"
 numero: "6758"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia membros para compor o Conselho Municipal de Desenvolvimento Rural Sustentável - CMDRS e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6758/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6758 2024 - Nomeia membros do Conselho Municipal de Desenvolvimento Rural Sustentável - CMDRS.doc"

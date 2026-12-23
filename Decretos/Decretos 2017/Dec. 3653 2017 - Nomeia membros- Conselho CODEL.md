@@ -3,6 +3,7 @@ titulo: "Dec. 3653 2017 - Nomeia membros- Conselho CODEL"
 tipo: "Decreto"
 numero: "3653"
 ano: 2017
+data: "2017-10-16"
 ementa: "Nomeia nova composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3653/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3653 2017 - Nomeia membros- Conselho CODEL.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2517 2013 - Loteamento Fujii III"
 tipo: "Decreto"
 numero: "2517"
 ano: 2013
+data: "2013-07-04"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jaime Seiti Fujii III”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2517/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2517 2013 - Loteamento Fujii III.doc"

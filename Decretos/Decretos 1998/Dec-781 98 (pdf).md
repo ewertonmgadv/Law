@@ -3,7 +3,7 @@ titulo: "Dec-781 98"
 tipo: "Decreto"
 numero: "781"
 ano: 1998
-ementa: "Dispõe sobre o sistema de avaliação de"
+ementa: "Dispõe sobre o sistema de avaliação de que trata os Art. 23, 24 e 31 da Lei 016/97 de 03 de abril de 1997, Art. 29 e 30 do Regime Jurídico Único de Lei 04/90 de 03 de dezembro de 1990 e art. 24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1998/781/d"
 arquivo_original: "Decretos/Decretos 1998/Dec-781 98.pdf"
 formato_original: "pdf"

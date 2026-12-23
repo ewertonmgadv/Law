@@ -3,6 +3,7 @@ titulo: "Dec. 6680 2024 - Altera o decreto 6248-2023"
 tipo: "Decreto"
 numero: "6680"
 ano: 2024
+data: "2024-02-02"
 ementa: "Altera dispositivos do Decreto nº 6.248, de 13 de fevereiro de 2023, que “Regulamenta no âmbito do Município de Lucas do Rio Verde – MT o Sistema de Registro de Preços previsto no art. 82 a 86 da Lei Federal nº 14.133 de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6680/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6680 2024 - Altera o decreto 6248-2023.doc"

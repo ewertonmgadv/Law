@@ -3,6 +3,7 @@ titulo: "Dec. 6393 2023 - Nomeia novos membros para o Conselho da Municipal de C
 tipo: "Decreto"
 numero: "6393"
 ano: 2023
+data: "2023-06-29"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Cidade, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6393/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6393 2023 - Nomeia novos membros para o Conselho da Municipal de Cidade.doc"

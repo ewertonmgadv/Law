@@ -3,6 +3,7 @@ titulo: "Dec. 7126 2025 - Prorroga Concurso nº 01 2022"
 tipo: "Decreto"
 numero: "7126"
 ano: 2025
+data: "2025-01-20"
 ementa: "Prorroga o prazo de validade do Concurso Público referente ao Edital nº 001/2022, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7126/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7126 2025 - Prorroga Concurso nº 01 2022.doc"

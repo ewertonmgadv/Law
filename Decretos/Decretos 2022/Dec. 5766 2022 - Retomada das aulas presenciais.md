@@ -3,6 +3,7 @@ titulo: "Dec. 5766 2022 - Retomada das aulas presenciais"
 tipo: "Decreto"
 numero: "5766"
 ano: 2022
+data: "2022-01-04"
 ementa: "Dispõe sobre a retomada das aulas presenciais no Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5766/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5766 2022 - Retomada das aulas presenciais.doc"

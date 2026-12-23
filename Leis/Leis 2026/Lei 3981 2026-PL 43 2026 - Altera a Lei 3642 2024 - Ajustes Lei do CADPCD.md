@@ -3,6 +3,7 @@ titulo: "Lei 3981 2026-PL 43 2026 - Altera a Lei 3642 2024 - Ajustes Lei do CADP
 tipo: "Lei Ordinária"
 numero: "3981"
 ano: 2026
+data: "2026-08-18"
 ementa: "Altera dispositivos da Lei nº 3.642, de 22 de janeiro de 2024, que “Dispõe sobre a autorização para criação do cadastro municipal de identificação das pessoas com deficiência de qualquer natureza e mobilidades reduzidas, no Município de Lucas do Rio verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3981/l"
 arquivo_original: "Leis/Leis 2026/Lei 3981 2026-PL 43 2026 - Altera a Lei 3642 2024 - Ajustes Lei do CADPCD.docx"

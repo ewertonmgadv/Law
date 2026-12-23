@@ -3,6 +3,7 @@ titulo: "Dec. 7638 2026 - Revoga o Decreto nº 6.235, de 31 de janeiro de 2023."
 tipo: "Decreto"
 numero: "7638"
 ano: 2026
+data: "2026-09-24"
 ementa: "Revoga o Decreto nº 6.235, de 31 de janeiro de 2023."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7638/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7638 2026 - Revoga o Decreto nº 6.235, de 31 de janeiro de 2023..docx"

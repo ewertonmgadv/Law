@@ -3,6 +3,7 @@ titulo: "Lei n. 3041 2020 - Autógrafo de Lei n. 19 2020 - Proj. 12 2019 - Assoc
 tipo: "Lei Ordinária"
 numero: "3041"
 ano: 2020
+data: "2020-03-16"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Associação Luverdense de Natação-ALNA para concessão de auxílio financeiro no valor de R$ 70.000,00 (setenta mil reais) e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3041/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3041 2020 - Autógrafo de Lei n. 19 2020 - Proj. 12 2019 - Associação Luverdense de Natação-ALNA-2020.doc"

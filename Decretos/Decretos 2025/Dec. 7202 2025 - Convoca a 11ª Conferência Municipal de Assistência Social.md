@@ -3,6 +3,7 @@ titulo: "Dec. 7202 2025 - Convoca a 11ª Conferência Municipal de Assistência 
 tipo: "Decreto"
 numero: "7202"
 ano: 2025
+data: "2025-04-30"
 ementa: "Dispõe sobre a convocação da 11ª Conferência Municipal de Assistência Social de Lucas do Rio Verde de 2025."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7202/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7202 2025 - Convoca a 11ª Conferência Municipal de Assistência Social.doc"

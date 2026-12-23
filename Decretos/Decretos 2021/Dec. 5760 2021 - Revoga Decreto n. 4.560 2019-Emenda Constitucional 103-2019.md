@@ -3,6 +3,7 @@ titulo: "Dec. 5760 2021 - Revoga Decreto n. 4.560 2019-Emenda Constitucional 103
 tipo: "Decreto"
 numero: "5760"
 ano: 2021
+data: "2021-12-28"
 ementa: "Revoga o Decreto n. 4.560/2019 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5760/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5760 2021 - Revoga Decreto n. 4.560 2019-Emenda Constitucional 103-2019.doc"

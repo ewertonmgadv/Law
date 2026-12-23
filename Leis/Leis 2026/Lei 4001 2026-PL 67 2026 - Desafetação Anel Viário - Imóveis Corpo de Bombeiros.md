@@ -3,6 +3,7 @@ titulo: "Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo 
 tipo: "Lei Ordinária"
 numero: "4001"
 ano: 2026
+data: "2026-10-01"
 ementa: "Autoriza o Poder Executivo Municipal a desafetar da classe dos bens de uso comum do povo para a classe dos bens dominiais, a afetar para classe dos bens de uso comum do povo e unificar os imóveis do bairro Tessele Junior e do loteamento Luiz Carlos Tessele Junior, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4001/l"
 arquivo_original: "Leis/Leis 2026/Lei 4001 2026-PL 67 2026 - Desafetação Anel Viário - Imóveis Corpo de Bombeiros.docx"

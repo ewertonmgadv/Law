@@ -3,6 +3,7 @@ titulo: "Lei 2545 2016 Callai - Altera a Lei n. 1394.2007 de Utilidade Pública"
 tipo: "Lei Ordinária"
 numero: "2545"
 ano: 2016
+data: "2016-04-19"
 ementa: "Altera o artigo 1º da Lei n. 1394/2007, que dispõem sobre critérios para a declaração de Utilidade Pública a Entidades e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2545/l"
 arquivo_original: "Leis/Leis 2016/Lei 2545 2016 Callai - Altera a Lei n. 1394.2007 de Utilidade Pública.doc"

@@ -1,8 +1,11 @@
 ---
 titulo: "Dec des Luiz Binotti"
 tipo: "Decreto"
+numero: "1515"
+ano: 2006
 data: "2006-05-30"
 ementa: "Declara de utilidade pública para fins de desapropriação o imóvel que especifica para fins de expansão do setor industrial existente e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/1515/d"
 arquivo_original: "Decretos/Decretos 2006/Dec des Luiz Binotti.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

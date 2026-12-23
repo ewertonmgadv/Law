@@ -3,6 +3,7 @@ titulo: "Dec. 3427 2017 - Atestados médicos atualizado 2017"
 tipo: "Decreto"
 numero: "3427"
 ano: 2017
+data: "2017-03-30"
 ementa: "Regulamenta a apresentação de documentos referente a concessão de Licença para Tratamento de Saúde do Servidor e Licença para o Tratamento de Saúde de Pessoa da família do Servidor e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3427/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3427 2017 - Atestados médicos atualizado 2017.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2426 2012 - Repasse do CMDCA à APAE, Instituto Padre João Peter"
 tipo: "Decreto"
 numero: "2426"
 ano: 2012
+data: "2012-11-27"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2426/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2426 2012 - Repasse do CMDCA à APAE, Instituto Padre João Peter.doc"
 formato_original: "doc"

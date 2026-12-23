@@ -3,6 +3,7 @@ titulo: "Dec. 4245 2019 - Nomeia membros do Conselho Municipal de Educação-CME
 tipo: "Decreto"
 numero: "4245"
 ano: 2019
+data: "2019-02-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4245/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4245 2019 - Nomeia membros do Conselho Municipal de Educação-CME.doc"
 formato_original: "doc"

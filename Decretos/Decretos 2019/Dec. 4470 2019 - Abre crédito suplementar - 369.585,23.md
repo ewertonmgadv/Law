@@ -3,6 +3,7 @@ titulo: "Dec. 4470 2019 - Abre crédito suplementar - 369.585,23"
 tipo: "Decreto"
 numero: "4470"
 ano: 2019
+data: "2019-09-17"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4470/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4470 2019 - Abre crédito suplementar - 369.585,23.doc"

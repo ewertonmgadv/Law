@@ -3,6 +3,7 @@ titulo: "Lei 3514 2023-LEGIS-Aut n 50 -proj. 9.2023 - Rua Luciano Belo-Fujii VII
 tipo: "Lei Ordinária"
 numero: "3514"
 ano: 2023
+data: "2023-05-10"
 ementa: "Denomina de Rua LUCIANO BELO, via pública localizada no Loteamento Jaime SeitiFujii VII, no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3514/l"
 arquivo_original: "Leis/Leis 2023/Lei 3514 2023-LEGIS-Aut n 50 -proj. 9.2023 - Rua Luciano Belo-Fujii VII.doc"

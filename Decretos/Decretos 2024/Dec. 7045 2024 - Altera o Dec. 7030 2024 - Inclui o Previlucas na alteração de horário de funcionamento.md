@@ -3,6 +3,7 @@ titulo: "Dec. 7045 2024 - Altera o Dec. 7030 2024 - Inclui o Previlucas na alter
 tipo: "Decreto"
 numero: "7045"
 ano: 2024
+data: "2024-11-07"
 ementa: "Altera dispositivos do Decreto nº 7.030, de 23 de outubro de 2024."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7045/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7045 2024 - Altera o Dec. 7030 2024 - Inclui o Previlucas na alteração de horário de funcionamento.doc"

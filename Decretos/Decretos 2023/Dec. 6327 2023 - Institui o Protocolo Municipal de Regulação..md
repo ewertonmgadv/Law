@@ -3,6 +3,7 @@ titulo: "Dec. 6327 2023 - Institui o Protocolo Municipal de Regulação."
 tipo: "Decreto"
 numero: "6327"
 ano: 2023
+data: "2023-05-05"
 ementa: "Institui o protocolo de regulação do acesso a rede de atenção especializada ambulatorial, conforme especifica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6327/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6327 2023 - Institui o Protocolo Municipal de Regulação..doc"

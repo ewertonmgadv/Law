@@ -3,6 +3,7 @@ titulo: "Dec. 5738 2021 - Abre crédito suplementar - 2.162.609,00 SUPLEM ESPEC"
 tipo: "Decreto"
 numero: "5738"
 ano: 2021
+data: "2021-12-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5738/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5738 2021 - Abre crédito suplementar - 2.162.609,00 SUPLEM ESPEC.doc"

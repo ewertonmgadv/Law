@@ -3,6 +3,7 @@ titulo: "Dec. 3540 2017 - Nova Composição Membros Conselho Assistência Social
 tipo: "Decreto"
 numero: "3540"
 ano: 2017
+data: "2017-07-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3540/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3540 2017 - Nova Composição Membros Conselho Assistência Social.doc"
 formato_original: "doc"

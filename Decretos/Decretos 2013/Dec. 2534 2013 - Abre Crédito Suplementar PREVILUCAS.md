@@ -3,6 +3,7 @@ titulo: "Dec. 2534 2013 - Abre Crédito Suplementar PREVILUCAS"
 tipo: "Decreto"
 numero: "2534"
 ano: 2013
+data: "2013-08-13"
 ementa: "Abre Crédito Suplementar e da outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2534/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2534 2013 - Abre Crédito Suplementar PREVILUCAS.doc"

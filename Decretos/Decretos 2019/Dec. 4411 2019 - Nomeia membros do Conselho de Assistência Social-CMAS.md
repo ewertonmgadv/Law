@@ -3,6 +3,7 @@ titulo: "Dec. 4411 2019 - Nomeia membros do Conselho de Assistência Social-CMAS
 tipo: "Decreto"
 numero: "4411"
 ano: 2019
+data: "2019-07-24"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4411/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4411 2019 - Nomeia membros do Conselho de Assistência Social-CMAS.doc"

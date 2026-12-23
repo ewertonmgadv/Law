@@ -3,6 +3,7 @@ titulo: "Dec. 2804 2014 Desapropriação BRF"
 tipo: "Decreto"
 numero: "2804"
 ano: 2014
+data: "2014-12-11"
 ementa: "Declara de utilidade pública, para fins de desapropriação, o imóvel que especifica para implantação de plano de urbanização destinado a programa habitacional e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2804/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2804 2014 Desapropriação BRF.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4030 2018 - Altera a Comissão de Urbanismo"
 tipo: "Decreto"
 numero: "4030"
 ano: 2018
+data: "2018-08-15"
 ementa: "Altera a Composição da Comissão Municipal de Urbanismo, instituída pela Lei Complementar n. 52, de 11 de dezembro de 2007, edá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4030/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4030 2018 - Altera a Comissão de Urbanismo.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2828 2015 luto"
 tipo: "Decreto"
 numero: "2828"
 ano: 2015
+data: "2015-02-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2828/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2828 2015 luto.doc"
 formato_original: "doc"

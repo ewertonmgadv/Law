@@ -3,6 +3,7 @@ titulo: "Lei 1996 2011 (cooperlucas )"
 tipo: "Lei Ordinária"
 numero: "1996"
 ano: 2011
+data: "2011-12-15"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar termo de acordo amigável de desapropriação."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1996/l"
 arquivo_original: "Leis/Leis 2011/Lei 1996 2011 (cooperlucas ).doc"

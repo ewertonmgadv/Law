@@ -3,6 +3,7 @@ titulo: "Dec. 5371 2021 - Horário funcionamento feriado pascoa"
 tipo: "Decreto"
 numero: "5371"
 ano: 2021
+data: "2021-04-01"
 ementa: "Dispõe sobre o horário de funcionamento de mercados, supermercados, mercearias e restaurantes para o domingo e feriados da Páscoa de 2021."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5371/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5371 2021 - Horário funcionamento feriado pascoa.doc"

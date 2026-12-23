@@ -3,6 +3,7 @@ titulo: "Dec. 6340 2023 -Cria a Comissão EIV"
 tipo: "Decreto"
 numero: "6340"
 ano: 2023
+data: "2023-05-19"
 ementa: "Dispõe sobre a criação da Comissão Técnica Muldisciplinar de análise de Estudo de Impacto de Vizinhança e Relatório de Impacto de Trânsito, no âmbito do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6340/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6340 2023 -Cria a Comissão EIV.doc"

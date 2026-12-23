@@ -1,13 +1,15 @@
 ---
 titulo: "Dec. 7428 2026 - Luto - Adriano Luiz da Silva"
 tipo: "Decreto"
-numero: "7428"
+numero: "7429"
 ano: 2026
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7428/d"
+data: "2026-01-16"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7429/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7428 2026 - Luto - Adriano Luiz da Silva.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "7428"
 ---
 # Dec. 7428 2026 - Luto - Adriano Luiz da Silva
 

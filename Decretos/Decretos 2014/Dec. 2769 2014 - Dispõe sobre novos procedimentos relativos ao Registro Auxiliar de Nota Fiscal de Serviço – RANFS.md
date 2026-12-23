@@ -3,6 +3,7 @@ titulo: "Dec. 2769 2014 - Dispõe sobre novos procedimentos relativos ao Registr
 tipo: "Decreto"
 numero: "2769"
 ano: 2014
+data: "2014-10-22"
 ementa: "Dispõe sobre novos procedimentos relativos ao Registro Auxiliar de Nota Fiscal de Serviço – RANFS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2769/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2769 2014 - Dispõe sobre novos procedimentos relativos ao Registro Auxiliar de Nota Fiscal de Serviço – RANFS.doc"

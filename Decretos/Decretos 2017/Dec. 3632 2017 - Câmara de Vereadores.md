@@ -3,6 +3,7 @@ titulo: "Dec. 3632 2017 - Câmara de Vereadores"
 tipo: "Decreto"
 numero: "3632"
 ano: 2017
+data: "2017-09-26"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3632/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3632 2017 - Câmara de Vereadores.doc"

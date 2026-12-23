@@ -3,6 +3,7 @@ titulo: "Dec. 7166 2025 - Abre crédito suplementar 630.513,82"
 tipo: "Decreto"
 numero: "7166"
 ano: 2025
+data: "2025-03-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7166/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7166 2025 - Abre crédito suplementar 630.513,82.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3423 2017 - Cria Ponto Livre Táxi-Atacadão"
 tipo: "Decreto"
 numero: "3423"
 ano: 2017
+data: "2017-03-28"
 ementa: "Cria “Ponto Livre de Mototáxi e Táxi” na Avenida Universitária nas proximidades do Hiper Mercado Atacadão e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3423/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3423 2017 - Cria Ponto Livre Táxi-Atacadão.doc"

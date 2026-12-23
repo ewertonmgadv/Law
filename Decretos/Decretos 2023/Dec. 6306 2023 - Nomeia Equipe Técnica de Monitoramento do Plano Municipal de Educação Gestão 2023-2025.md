@@ -3,6 +3,7 @@ titulo: "Dec. 6306 2023 - Nomeia Equipe Técnica de Monitoramento do Plano Munic
 tipo: "Decreto"
 numero: "6306"
 ano: 2023
+data: "2023-04-14"
 ementa: "Nomeia a Equipe Técnica de Monitoramento do Plano Municipal de Educação 2015/2025 de Lucas do Rio Verde e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6306/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6306 2023 - Nomeia Equipe Técnica de Monitoramento do Plano Municipal de Educação Gestão 2023-2025.doc"

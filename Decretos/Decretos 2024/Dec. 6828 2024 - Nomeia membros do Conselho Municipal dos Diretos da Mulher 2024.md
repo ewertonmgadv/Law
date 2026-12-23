@@ -3,6 +3,7 @@ titulo: "Dec. 6828 2024 - Nomeia membros do Conselho Municipal dos Diretos da Mu
 tipo: "Decreto"
 numero: "6828"
 ano: 2024
+data: "2024-05-14"
 ementa: "Nomeia membros para compor o Conselho Municipal dos Direitos da Mulher, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6828/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6828 2024 - Nomeia membros do Conselho Municipal dos Diretos da Mulher 2024.doc"

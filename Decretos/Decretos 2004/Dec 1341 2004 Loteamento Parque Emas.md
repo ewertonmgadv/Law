@@ -4,6 +4,7 @@ tipo: "Decreto"
 numero: "1341"
 ano: 2004
 data: "2004-12-16"
+ementa: "Aprova, com ressalvas, o Loteamento denominado “*LOTEAMENTO PARQUE DAS EMAS*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2004/1341/d"
 arquivo_original: "Decretos/Decretos 2004/Dec 1341 2004 Loteamento Parque Emas.doc"
 formato_original: "doc"

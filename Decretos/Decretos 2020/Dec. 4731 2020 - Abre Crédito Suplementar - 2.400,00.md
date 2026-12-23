@@ -3,6 +3,7 @@ titulo: "Dec. 4731 2020 - Abre Crédito Suplementar - 2.400,00"
 tipo: "Decreto"
 numero: "4731"
 ano: 2020
+data: "2020-04-08"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4731/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4731 2020 - Abre Crédito Suplementar - 2.400,00.doc"

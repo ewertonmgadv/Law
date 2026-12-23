@@ -3,6 +3,7 @@ titulo: "LEI N. 2430 2015 - AUTÓGRAFO DE LEI N. 51.2015 (18.05) Proj. 21 2015 Z
 tipo: "Lei Ordinária"
 numero: "2430"
 ano: 2015
+data: "2015-05-21"
 ementa: "Declara como Zona Habitacional de Interesse Social – ZHIS, com área de 19,2370ha, matrícula 25.442, folha 01F, do Cartório de Registro de Imóveis de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2430/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2430 2015 - AUTÓGRAFO DE LEI N. 51.2015 (18.05) Proj. 21 2015 ZHIS.doc"

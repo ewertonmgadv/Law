@@ -3,6 +3,7 @@ titulo: "Dec. 7427 2026 - Regulamenta a Extensão de Jornada Professores"
 tipo: "Decreto"
 numero: "7427"
 ano: 2026
+data: "2026-01-16"
 ementa: "Regulamenta a extensão temporária da carga horária para professores da Rede Pública Municipal de Ensino de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7427/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7427 2026 - Regulamenta a Extensão de Jornada Professores.docx"

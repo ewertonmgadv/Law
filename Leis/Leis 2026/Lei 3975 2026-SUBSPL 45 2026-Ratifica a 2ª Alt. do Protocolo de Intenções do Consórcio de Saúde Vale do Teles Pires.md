@@ -3,6 +3,7 @@ titulo: "Lei 3975 2026-SUBSPL 45 2026-Ratifica a 2ª Alt. do Protocolo de Inten�
 tipo: "Lei Ordinária"
 numero: "3975"
 ano: 2026
+data: "2026-07-14"
 ementa: "Ratifica a Segunda Alteração do Protocolo de Intenções do Consórcio Público de Saúde do Vale do Teles Pires e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3975/l"
 arquivo_original: "Leis/Leis 2026/Lei 3975 2026-SUBSPL 45 2026-Ratifica a 2ª Alt. do Protocolo de Intenções do Consórcio de Saúde Vale do Teles Pires.docx"

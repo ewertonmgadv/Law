@@ -3,6 +3,7 @@ titulo: "Dec. 6771 2024 - Nomeia Membros do Forum Municipal de Educação - FME"
 tipo: "Decreto"
 numero: "6771"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia membros para composição do Fórum Municipal de Educação Gestão 2023/2025 para acompanhamento, execução e avaliação do Plano Municipal de Educação do Município de Lucas do Rio Verde e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6771/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6771 2024 - Nomeia Membros do Forum Municipal de Educação - FME.doc"

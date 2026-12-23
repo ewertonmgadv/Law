@@ -3,6 +3,7 @@ titulo: "Dec. 2653 2014-Nomeia os membros do CMDA"
 tipo: "Decreto"
 numero: "2653"
 ano: 2014
+data: "2014-04-09"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2653/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2653 2014-Nomeia os membros do CMDA.doc"
 formato_original: "doc"

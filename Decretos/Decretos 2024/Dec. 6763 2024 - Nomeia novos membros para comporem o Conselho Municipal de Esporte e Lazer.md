@@ -3,6 +3,7 @@ titulo: "Dec. 6763 2024 - Nomeia novos membros para comporem o Conselho Municipa
 tipo: "Decreto"
 numero: "6763"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT - CMEL, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6763/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6763 2024 - Nomeia novos membros para comporem o Conselho Municipal de Esporte e Lazer.doc"

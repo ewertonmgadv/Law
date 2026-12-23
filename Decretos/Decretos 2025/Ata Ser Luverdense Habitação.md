@@ -1,6 +1,7 @@
 ---
 titulo: "Ata Ser Luverdense Habitação"
 tipo: "Decreto"
+ano: 2023
 arquivo_original: "Decretos/Decretos 2025/Ata Ser Luverdense Habitação.pdf"
 formato_original: "pdf"
 paginas: 4

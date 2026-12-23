@@ -3,7 +3,7 @@ titulo: "EMENDA A LEI ORGÂNICA N. 08.2011"
 tipo: "Lei Orgânica"
 numero: "8"
 ano: 2011
-ementa: "Altera dispositivo da Lei Orgânica Municipal, e dá"
+ementa: "Altera dispositivo da Lei Orgânica Municipal, e dá outras providências."
 arquivo_original: "Leis/Lei Orgânica/Emenda Lei Orgânica scaneadas/EMENDA A LEI ORGÂNICA N. 08.2011.pdf"
 formato_original: "pdf"
 paginas: 1

@@ -3,6 +3,7 @@ titulo: "Dec. 2310 2012 - PREVILUCAS adiantamento"
 tipo: "Decreto"
 numero: "2310"
 ano: 2012
+data: "2012-01-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2310/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2310 2012 - PREVILUCAS adiantamento.doc"
 formato_original: "doc"

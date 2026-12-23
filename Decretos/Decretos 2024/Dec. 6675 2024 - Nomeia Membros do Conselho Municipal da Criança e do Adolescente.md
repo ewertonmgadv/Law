@@ -3,6 +3,7 @@ titulo: "Dec. 6675 2024 - Nomeia Membros do Conselho Municipal da Criança e do 
 tipo: "Decreto"
 numero: "6675"
 ano: 2024
+data: "2024-01-29"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6675/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6675 2024 - Nomeia Membros do Conselho Municipal da Criança e do Adolescente.doc"

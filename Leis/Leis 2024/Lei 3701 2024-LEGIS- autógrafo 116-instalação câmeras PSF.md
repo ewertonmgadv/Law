@@ -3,6 +3,7 @@ titulo: "Lei 3701 2024-LEGIS- autógrafo 116-instalação câmeras PSF"
 tipo: "Lei Ordinária"
 numero: "3701"
 ano: 2024
+data: "2024-06-27"
 ementa: "Dispõe sobre a instalação de câmeras de segurança e monitoramento nas Unidades Básicas de Saúde (UBS), Posto de Saúde de Família (PSF) e Hospital no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3701/l"
 arquivo_original: "Leis/Leis 2024/Lei 3701 2024-LEGIS- autógrafo 116-instalação câmeras PSF.doc"

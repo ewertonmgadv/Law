@@ -3,6 +3,7 @@ titulo: "Dec. 6387 2023 - Altera membros do Conselho Munipal de Política sobre 
 tipo: "Decreto"
 numero: "6387"
 ano: 2023
+data: "2023-06-28"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Políticas sobre Drogas, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6387/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6387 2023 - Altera membros do Conselho Munipal de Política sobre Drogas.doc"

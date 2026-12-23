@@ -3,6 +3,7 @@ titulo: "Lei 3982 2026-LEGIS-Aut. 62 2026 - Utilidade Pública Associação Luve
 tipo: "Lei Ordinária"
 numero: "3982"
 ano: 2026
+data: "2026-08-26"
 ementa: "Declara de Utilidade Pública a Associação Luverdense de Badminton - A.L.B e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3982/l"
 arquivo_original: "Leis/Leis 2026/Lei 3982 2026-LEGIS-Aut. 62 2026 - Utilidade Pública Associação Luverdense de Badminton.docx"

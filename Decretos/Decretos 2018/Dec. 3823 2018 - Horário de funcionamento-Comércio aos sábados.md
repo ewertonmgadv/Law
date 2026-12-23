@@ -3,6 +3,7 @@ titulo: "Dec. 3823 2018 - Horário de funcionamento-Comércio aos sábados"
 tipo: "Decreto"
 numero: "3823"
 ano: 2018
+data: "2018-03-06"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT em vésperas de feriados e datas comemorativas no ano de 2018, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3823/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3823 2018 - Horário de funcionamento-Comércio aos sábados.doc"

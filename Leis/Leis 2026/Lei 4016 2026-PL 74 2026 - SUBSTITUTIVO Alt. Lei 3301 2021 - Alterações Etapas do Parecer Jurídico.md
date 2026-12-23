@@ -3,6 +3,7 @@ titulo: "Lei 4016 2026-PL 74 2026 - SUBSTITUTIVO Alt. Lei 3301 2021 - Alteraçõ
 tipo: "Lei Ordinária"
 numero: "4016"
 ano: 2026
+data: "2026-11-05"
 ementa: "Altera a Lei nº 3.301, de 13 de dezembro de 2021, que “Regulamenta o Processo Administrativo Disciplinar e a Sindicância investigativa previstos no Estatuto dos Servidores Públicos do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4016/l"
 arquivo_original: "Leis/Leis 2026/Lei 4016 2026-PL 74 2026 - SUBSTITUTIVO Alt. Lei 3301 2021 - Alterações Etapas do Parecer Jurídico.docx"

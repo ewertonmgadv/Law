@@ -3,6 +3,7 @@ titulo: "Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura A
 tipo: "Lei Ordinária"
 numero: "2524"
 ano: 2016
+data: "2016-03-17"
 ementa: "Declara de utilidade pública a Associação de Cultura Aplausos de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2524/l"
 arquivo_original: "Leis/Leis 2016/Lei 2524 2016 Declara de Utilidade Pública a Associação de Cultura Aplausos.doc"

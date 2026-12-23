@@ -3,6 +3,7 @@ titulo: "Dec. 6429 2023 - Isenção na construção de calçadas no bairro Jardi
 tipo: "Decreto"
 numero: "6429"
 ano: 2023
+data: "2023-07-28"
 ementa: "Acrescenta dispositivo ao Decreto nº 5.995, de 2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6429/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6429 2023 - Isenção na construção de calçadas no bairro Jardim das Palmeiras.doc"

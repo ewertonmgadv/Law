@@ -3,6 +3,7 @@ titulo: "Dec. 2983 2015 Reajuste tarifa água-SAAE"
 tipo: "Decreto"
 numero: "2983"
 ano: 2015
+data: "2015-12-30"
 ementa: "Reajusta o valor da tarifa de água da Autarquia Municipal – SAAE - Serviço Autônomo de Água e Esgoto e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2983/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2983 2015 Reajuste tarifa água-SAAE.doc"

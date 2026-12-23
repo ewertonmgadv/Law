@@ -3,6 +3,7 @@ titulo: "Dec. 7654 2026 -Dispõe sobre a fixação de prazo para que os estabele
 tipo: "Decreto"
 numero: "7654"
 ano: 2026
+data: "2026-10-08"
 ementa: "Dispõe sobre o prazo para regularização dos estabelecimentos agroindustriais de produtos de origem animal registrados no Programa Selo de Origem Municipal perante serviço oficial de inspeção sanitária competente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7654/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7654 2026 -Dispõe sobre a fixação de prazo para que os estabelecimentos agroindustriais de produtos de origem animal registrados no Programa Selo de Origem do Município.docx"

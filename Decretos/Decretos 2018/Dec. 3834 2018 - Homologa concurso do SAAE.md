@@ -3,6 +3,7 @@ titulo: "Dec. 3834 2018 - Homologa concurso do SAAE"
 tipo: "Decreto"
 numero: "3834"
 ano: 2018
+data: "2018-03-13"
 ementa: "Homologa o Resultado do Concurso Público n. 01/2017 da Autarquia Municipal, Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3834/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3834 2018 - Homologa concurso do SAAE.doc"

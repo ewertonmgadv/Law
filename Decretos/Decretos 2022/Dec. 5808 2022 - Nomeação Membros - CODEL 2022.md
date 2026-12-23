@@ -3,6 +3,7 @@ titulo: "Dec. 5808 2022 - Nomeação Membros - CODEL 2022"
 tipo: "Decreto"
 numero: "5808"
 ano: 2022
+data: "2022-02-14"
 ementa: "Nomeia a composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5808/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5808 2022 - Nomeação Membros - CODEL 2022.doc"

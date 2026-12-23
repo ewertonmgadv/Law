@@ -3,6 +3,7 @@ titulo: "Dec. 6091 2022 - Agentes de Contratação-Nova Lei de licitação"
 tipo: "Decreto"
 numero: "6091"
 ano: 2022
+data: "2022-10-11"
 ementa: "Regulamenta a atuação do agente de contratação e da equipe de apoio, o funcionamento da comissão de contratação e a atuação de fiscais e gestores de contratos, nas áreas de que trata a Lei Nacional nº 14.133 de 01 de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6091/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6091 2022 - Agentes de Contratação-Nova Lei de licitação.doc"

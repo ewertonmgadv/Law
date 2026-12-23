@@ -3,6 +3,7 @@ titulo: "Dec. 7340 2025 - Aprova o loteamento Fujii VIII"
 tipo: "Decreto"
 numero: "7340"
 ano: 2025
+data: "2025-10-15"
 ementa: "Aprova o loteamento urbano denominado “Jaime Seiti Fujii VIII”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7340/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7340 2025 - Aprova o loteamento Fujii VIII.doc"

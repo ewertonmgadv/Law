@@ -3,6 +3,7 @@ titulo: "Dec. 7211 2025 - Desapropriação Veneza -Quadra 173 Lote 05"
 tipo: "Decreto"
 numero: "7211"
 ano: 2025
+data: "2025-05-07"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7211/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7211 2025 - Desapropriação Veneza -Quadra 173 Lote 05.doc"

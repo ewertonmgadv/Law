@@ -3,6 +3,7 @@ titulo: "Dec. 2362 2012 - Repasse do CMDCA à APAE (continuidade)"
 tipo: "Decreto"
 numero: "2362"
 ano: 2012
+data: "2012-05-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2362/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2362 2012 - Repasse do CMDCA à APAE (continuidade).doc"
 formato_original: "doc"

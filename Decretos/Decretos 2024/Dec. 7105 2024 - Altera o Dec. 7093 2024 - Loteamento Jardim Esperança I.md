@@ -3,6 +3,7 @@ titulo: "Dec. 7105 2024 - Altera o Dec. 7093 2024 - Loteamento Jardim Esperança
 tipo: "Decreto"
 numero: "7105"
 ano: 2024
+data: "2024-12-30"
 ementa: "Altera o Decreto nº 7.093, de 2024, que “Aprova o loteamento urbano denominado Jardim Esperança I”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7105/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7105 2024 - Altera o Dec. 7093 2024 - Loteamento Jardim Esperança I.doc"

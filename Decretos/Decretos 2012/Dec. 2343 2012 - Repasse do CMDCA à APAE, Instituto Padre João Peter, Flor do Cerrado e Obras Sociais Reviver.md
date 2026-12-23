@@ -3,6 +3,7 @@ titulo: "Dec. 2343 2012 - Repasse do CMDCA à APAE, Instituto Padre João Peter,
 tipo: "Decreto"
 numero: "2343"
 ano: 2012
+data: "2012-04-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2343/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2343 2012 - Repasse do CMDCA à APAE, Instituto Padre João Peter, Flor do Cerrado e Obras Sociais Reviver.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4828 2020 - Nomeia membros do Conselho do FETHAB"
 tipo: "Decreto"
 numero: "4828"
 ano: 2020
+data: "2020-06-09"
 ementa: "Nomeia os membros do Conselho do Fundo de Transportes e Habitação-FETHAB e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4828/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4828 2020 - Nomeia membros do Conselho do FETHAB.doc"

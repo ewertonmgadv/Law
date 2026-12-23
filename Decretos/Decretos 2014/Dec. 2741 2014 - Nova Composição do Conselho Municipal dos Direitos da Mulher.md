@@ -3,6 +3,7 @@ titulo: "Dec. 2741 2014 - Nova Composição do Conselho Municipal dos Direitos d
 tipo: "Decreto"
 numero: "2741"
 ano: 2014
+data: "2014-09-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2741/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2741 2014 - Nova Composição do Conselho Municipal dos Direitos da Mulher.doc"
 formato_original: "doc"

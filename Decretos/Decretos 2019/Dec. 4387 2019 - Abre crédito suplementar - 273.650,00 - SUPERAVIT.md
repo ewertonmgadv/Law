@@ -3,6 +3,7 @@ titulo: "Dec. 4387 2019 - Abre crédito suplementar - 273.650,00 - SUPERAVIT"
 tipo: "Decreto"
 numero: "4387"
 ano: 2019
+data: "2019-07-08"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4387/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4387 2019 - Abre crédito suplementar - 273.650,00 - SUPERAVIT.doc"

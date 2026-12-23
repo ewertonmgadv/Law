@@ -3,6 +3,7 @@ titulo: "Dec. 7439 2026 - Plantão das Casas Funerárias"
 tipo: "Decreto"
 numero: "7439"
 ano: 2026
+data: "2026-01-28"
 ementa: "Dispõe sobre o funcionamento dos Plantões das Casas Funerárias no Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7439/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7439 2026 - Plantão das Casas Funerárias.docx"

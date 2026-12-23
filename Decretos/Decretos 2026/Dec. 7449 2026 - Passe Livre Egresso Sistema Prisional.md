@@ -3,6 +3,7 @@ titulo: "Dec. 7449 2026 - Passe Livre Egresso Sistema Prisional"
 tipo: "Decreto"
 numero: "7449"
 ano: 2026
+data: "2026-02-12"
 ementa: "Dispõe sobre a concessão de passe livre no transporte coletivo municipal aos egressos do sistema prisional e os inscritos e atendidos pelo Escritório Social no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7449/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7449 2026 - Passe Livre Egresso Sistema Prisional.docx"

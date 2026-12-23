@@ -3,6 +3,7 @@ titulo: "LEI N. 2291.2014 (Alteração na Lei n. 1796.2009 do mototaxi)"
 tipo: "Lei Ordinária"
 numero: "2291"
 ano: 2014
+data: "2014-07-02"
 ementa: "Altera dispositivo da Lei n. 1796/2009, que Dispõe sobre o serviço de Moto-Táxi no município de Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2291/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2291.2014 (Alteração na Lei n. 1796.2009 do mototaxi).doc"

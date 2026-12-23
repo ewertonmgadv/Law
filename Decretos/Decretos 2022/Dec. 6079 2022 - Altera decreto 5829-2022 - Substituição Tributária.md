@@ -3,6 +3,7 @@ titulo: "Dec. 6079 2022 - Altera decreto 5829-2022 - Substituição Tributária"
 tipo: "Decreto"
 numero: "6079"
 ano: 2022
+data: "2022-10-05"
 ementa: "Altera o Anexo Único do Decreto n. 5.829/2022 que “Regulamenta a responsabilidade tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6079/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6079 2022 - Altera decreto 5829-2022 - Substituição Tributária.doc"

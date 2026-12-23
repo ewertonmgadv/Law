@@ -3,6 +3,7 @@ titulo: "Lei 2685  2017 - AUVERDE-auxílio Universitários"
 tipo: "Lei Ordinária"
 numero: "2685"
 ano: 2017
+data: "2017-09-05"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com Associação dos Universitários de Lucas do Rio Verde (AUVERDE) para concessão de auxílio financeiro no valor de R$25.000,00 (vinte e cinco mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2685/l"
 arquivo_original: "Leis/Leis 2017/Lei 2685  2017 - AUVERDE-auxílio Universitários.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2404 2012 - Novos Membros Conselho Habitação"
 tipo: "Decreto"
 numero: "2404"
 ano: 2012
+data: "2012-09-25"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2404/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2404 2012 - Novos Membros Conselho Habitação.doc"

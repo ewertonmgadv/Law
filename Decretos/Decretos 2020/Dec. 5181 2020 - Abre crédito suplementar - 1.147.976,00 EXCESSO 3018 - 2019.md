@@ -3,6 +3,7 @@ titulo: "Dec. 5181 2020 - Abre crédito suplementar - 1.147.976,00 EXCESSO 3018 
 tipo: "Decreto"
 numero: "5181"
 ano: 2020
+data: "2020-12-07"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5181/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5181 2020 - Abre crédito suplementar - 1.147.976,00 EXCESSO 3018 - 2019.doc"

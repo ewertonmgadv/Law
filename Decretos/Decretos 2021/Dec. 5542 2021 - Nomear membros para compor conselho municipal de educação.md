@@ -3,6 +3,7 @@ titulo: "Dec. 5542 2021 - Nomear membros para compor conselho municipal de educa
 tipo: "Decreto"
 numero: "5542"
 ano: 2021
+data: "2021-07-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5542/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5542 2021 - Nomear membros para compor conselho municipal de educação.doc"
 formato_original: "doc"

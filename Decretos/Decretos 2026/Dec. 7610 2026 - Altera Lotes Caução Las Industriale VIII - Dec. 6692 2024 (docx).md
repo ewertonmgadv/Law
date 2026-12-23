@@ -3,6 +3,7 @@ titulo: "Dec. 7610 2026 - Altera Lotes Caução Las Industriale VIII - Dec. 6692
 tipo: "Decreto"
 numero: "7610"
 ano: 2026
+data: "2026-08-25"
 ementa: "Altera o inciso I da Cláusula Terceira do Termo de Compromisso, Anexo Único do Decreto nº 6.692, de 22 de fevereiro de 2024, que “Aprova o loteamento urbano denominado \"Las Industriale VIII\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7610/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7610 2026 - Altera Lotes Caução Las Industriale VIII - Dec. 6692 2024.docx"

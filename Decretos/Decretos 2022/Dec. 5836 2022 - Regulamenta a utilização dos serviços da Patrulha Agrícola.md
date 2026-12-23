@@ -3,6 +3,7 @@ titulo: "Dec. 5836 2022 - Regulamenta a utilização dos serviços da Patrulha A
 tipo: "Decreto"
 numero: "5836"
 ano: 2022
+data: "2022-03-15"
 ementa: "Dispõe sobre normas e procedimentos para utilização dos serviços da Patrulha Agrícola Mecanizada no âmbito do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5836/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5836 2022 - Regulamenta a utilização dos serviços da Patrulha Agrícola.doc"

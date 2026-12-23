@@ -3,6 +3,7 @@ titulo: "LEI N. 2253.2014 (Denomina Ruas Veneza V)"
 tipo: "Lei Ordinária"
 numero: "2253"
 ano: 2014
+data: "2014-04-16"
 ementa: "Altera a denominação das vias públicas urbanas, localizada no Loteamento Veneza V no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2253/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2253.2014 (Denomina Ruas Veneza V).docx"

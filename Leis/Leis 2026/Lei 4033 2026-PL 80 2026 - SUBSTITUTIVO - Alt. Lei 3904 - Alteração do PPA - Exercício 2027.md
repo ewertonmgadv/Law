@@ -3,6 +3,7 @@ titulo: "Lei 4033 2026-PL 80 2026 - SUBSTITUTIVO - Alt. Lei 3904 - Alteração d
 tipo: "Lei Ordinária"
 numero: "4033"
 ano: 2026
+data: "2026-12-17"
 ementa: "Altera a Lei nº 3.904, de 08 de dezembro de 2025 (PPA exercício 2026/2029), referente ao exercício de 2027, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4033/l"
 arquivo_original: "Leis/Leis 2026/Lei 4033 2026-PL 80 2026 - SUBSTITUTIVO - Alt. Lei 3904 - Alteração do PPA - Exercício 2027.docx"

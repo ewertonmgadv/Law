@@ -3,6 +3,7 @@ titulo: "Dec. 5856 2022 - Prorrogação de prazo de vencimento Campanha de IPTU 
 tipo: "Decreto"
 numero: "5856"
 ano: 2022
+data: "2022-03-31"
 ementa: "Prorroga o prazo para pagamento da cota única e parcelamento do Imposto Territorial Urbano-IPTU, referente ao exercício de 2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5856/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5856 2022 - Prorrogação de prazo de vencimento Campanha de IPTU 2022.doc"

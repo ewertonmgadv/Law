@@ -3,6 +3,7 @@ titulo: "Dec. 7161 2025 - Altera Membros - CODEL 2025"
 tipo: "Decreto"
 numero: "7161"
 ano: 2025
+data: "2025-03-10"
 ementa: "Nomeia membros para compor o Conselho Municipal de* *Desenvolvimento Econômico de Lucas do Rio Verde - CODEL, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7161/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7161 2025 - Altera Membros - CODEL 2025.doc"

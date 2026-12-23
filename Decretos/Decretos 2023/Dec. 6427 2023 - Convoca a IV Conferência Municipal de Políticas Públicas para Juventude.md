@@ -3,6 +3,7 @@ titulo: "Dec. 6427 2023 - Convoca a IV Conferência Municipal de Políticas Púb
 tipo: "Decreto"
 numero: "6427"
 ano: 2023
+data: "2023-07-26"
 ementa: "Convoca a IV Conferência Municipal de Políticas Públicas para Juventude do Município de Lucas do Rio Verde MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6427/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6427 2023 - Convoca a IV Conferência Municipal de Políticas Públicas para Juventude.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7122 2025 - Nomeia Gabinete de Gestão Integrada Municipal - GGI-M
 tipo: "Decreto"
 numero: "7122"
 ano: 2025
+data: "2025-01-16"
 ementa: "Nomeia os membros do Gabinete de Gestão Integrada Municipal - GGI-M e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7122/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7122 2025 - Nomeia Gabinete de Gestão Integrada Municipal - GGI-M.doc"

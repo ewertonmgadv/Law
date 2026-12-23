@@ -3,6 +3,7 @@ titulo: "Dec. 3342 2016 - Aprova o loteamento Reserva das Araras"
 tipo: "Decreto"
 numero: "3342"
 ano: 2016
+data: "2016-12-19"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Reserva das Araras”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3342/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3342 2016 - Aprova o loteamento Reserva das Araras.doc"

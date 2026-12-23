@@ -3,6 +3,7 @@ titulo: "Dec. 3289 2016- Artêmio Câmara"
 tipo: "Decreto"
 numero: "3289"
 ano: 2016
+data: "2016-11-07"
 ementa: "Abre Crédito Suplementar e da outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3289/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3289 2016- Artêmio Câmara.doc"

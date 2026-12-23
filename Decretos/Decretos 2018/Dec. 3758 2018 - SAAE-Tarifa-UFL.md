@@ -3,6 +3,7 @@ titulo: "Dec. 3758 2018 - SAAE-Tarifa-UFL"
 tipo: "Decreto"
 numero: "3758"
 ano: 2018
+data: "2018-01-02"
 ementa: "Altera a forma de cobrança da tarifa de água da Autarquia Municipal – SAAE - Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3758/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3758 2018 - SAAE-Tarifa-UFL.doc"

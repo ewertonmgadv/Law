@@ -3,6 +3,7 @@ titulo: "Lei n. 3064 2020 - Autógrafo de Lei N. 41- Proj. 09 2020 -LEG. brinque
 tipo: "Lei Ordinária"
 numero: "3064"
 ano: 2020
+data: "2020-06-22"
 ementa: "Dispõe sobre implantação, normatização, regulamentação e funcionamento de Brinquedotecas no Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3064/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3064 2020 - Autógrafo de Lei N. 41- Proj. 09 2020 -LEG. brinquedoteca.doc"

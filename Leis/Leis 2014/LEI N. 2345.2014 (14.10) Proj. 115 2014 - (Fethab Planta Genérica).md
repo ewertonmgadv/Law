@@ -3,6 +3,7 @@ titulo: "LEI N. 2345.2014 (14.10) Proj. 115 2014 - (Fethab Planta Genérica)"
 tipo: "Lei Ordinária"
 numero: "2345"
 ano: 2014
+data: "2014-10-14"
 ementa: "Altera as quadras 21 a 26 do setor n. 16, da Tabela I, do Anexo I, da Lei n. 2.196, de 09 de dezembro de 2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2345/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2345.2014 (14.10) Proj. 115 2014 - (Fethab Planta Genérica).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3856 2018 - Abre crédito Suplementar-R$11.363,64"
 tipo: "Decreto"
 numero: "3856"
 ano: 2018
+data: "2018-04-02"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3856/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3856 2018 - Abre crédito Suplementar-R$11.363,64.doc"

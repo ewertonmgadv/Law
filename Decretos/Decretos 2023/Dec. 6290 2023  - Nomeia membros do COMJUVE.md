@@ -3,6 +3,7 @@ titulo: "Dec. 6290 2023  - Nomeia membros do COMJUVE"
 tipo: "Decreto"
 numero: "6290"
 ano: 2023
+data: "2023-04-04"
 ementa: "Nomeia novos membros para compor Conselho Municipal de Políticas Públicas Para Juventude - COMJUVE de Lucas do Rio Verde – MT para Gestão 2021/2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6290/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6290 2023  - Nomeia membros do COMJUVE.doc"

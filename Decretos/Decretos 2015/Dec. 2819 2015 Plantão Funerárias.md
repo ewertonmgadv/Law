@@ -3,6 +3,7 @@ titulo: "Dec. 2819 2015 Plantão Funerárias"
 tipo: "Decreto"
 numero: "2819"
 ano: 2015
+data: "2015-01-09"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 01 de janeiro de 2015 a 31 de dezembro de 2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2819/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2819 2015 Plantão Funerárias.odt"

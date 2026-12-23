@@ -3,6 +3,7 @@ titulo: "LEI N. 2491 2015 -  AUTÓGRAFO DE LEI N. 113.2015 (30.11) Proj. 99 2015
 tipo: "Lei Ordinária"
 numero: "2491"
 ano: 2015
+data: "2015-12-02"
 ementa: "Acrescenta dispositivo na Lei n. 2.478/2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2491/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2491 2015 -  AUTÓGRAFO DE LEI N. 113.2015 (30.11) Proj. 99 2015 - Acrescenta Dispositivo à Lei 2.478.2015 - Cesta de Natal.doc"

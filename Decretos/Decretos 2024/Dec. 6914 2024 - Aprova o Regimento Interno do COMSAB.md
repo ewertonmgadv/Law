@@ -3,6 +3,7 @@ titulo: "Dec. 6914 2024 - Aprova o Regimento Interno do COMSAB"
 tipo: "Decreto"
 numero: "6914"
 ano: 2024
+data: "2024-07-10"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Saneamento Básico."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6914/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6914 2024 - Aprova o Regimento Interno do COMSAB.doc"

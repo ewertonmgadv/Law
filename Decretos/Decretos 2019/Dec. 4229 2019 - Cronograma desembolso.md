@@ -3,6 +3,7 @@ titulo: "Dec. 4229 2019 - Cronograma desembolso"
 tipo: "Decreto"
 numero: "4229"
 ano: 2019
+data: "2019-01-30"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2019, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4229/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4229 2019 - Cronograma desembolso.doc"

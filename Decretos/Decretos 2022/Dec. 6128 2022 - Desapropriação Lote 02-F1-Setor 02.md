@@ -3,6 +3,7 @@ titulo: "Dec. 6128 2022 - Desapropriação Lote 02-F1-Setor 02"
 tipo: "Decreto"
 numero: "6128"
 ano: 2022
+data: "2022-10-31"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural Lote 02-F1 do Setor 02, para fins de implantação do Complexo Turístico Oeste."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6128/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6128 2022 - Desapropriação Lote 02-F1-Setor 02.doc"

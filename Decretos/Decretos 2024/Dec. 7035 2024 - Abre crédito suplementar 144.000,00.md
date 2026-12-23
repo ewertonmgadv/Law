@@ -3,6 +3,7 @@ titulo: "Dec. 7035 2024 - Abre crédito suplementar 144.000,00"
 tipo: "Decreto"
 numero: "7035"
 ano: 2024
+data: "2024-10-29"
 ementa: "Abre Crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7035/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7035 2024 - Abre crédito suplementar 144.000,00.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2197 2013 (ponte e caixa d agua abri crédito suplementar de R$ 160
 tipo: "Lei Ordinária"
 numero: "2197"
 ano: 2013
+data: "2013-12-11"
 ementa: "Autoriza o Poder Executivo Municipal a construir uma caixa d'água e uma ponte sobre o Córrego Quatá para atender ao Assentamento do Quatá, que contempla 30(trinta) famílias de agricultores com produção de hortifrutigranjeiros, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2197/l"
 arquivo_original: "Leis/Leis 2013/Lei 2197 2013 (ponte e caixa d agua abri crédito suplementar de R$ 160.000,00).doc"

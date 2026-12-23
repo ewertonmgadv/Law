@@ -3,6 +3,7 @@ titulo: "Lei 3853 2025-LEGIS-73_2025_Proj_31_2025_Empresa amiga dos animais"
 tipo: "Lei Ordinária"
 numero: "3853"
 ano: 2025
+data: "2025-07-21"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3853/l"
 arquivo_original: "Leis/Leis 2025/Lei 3853 2025-LEGIS-73_2025_Proj_31_2025_Empresa amiga dos animais.doc"
 formato_original: "doc"

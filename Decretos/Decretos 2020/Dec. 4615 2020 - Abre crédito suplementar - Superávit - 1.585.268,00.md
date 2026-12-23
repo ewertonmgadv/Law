@@ -3,6 +3,7 @@ titulo: "Dec. 4615 2020 - Abre crédito suplementar - Superávit - 1.585.268,00"
 tipo: "Decreto"
 numero: "4615"
 ano: 2020
+data: "2020-01-21"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4615/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4615 2020 - Abre crédito suplementar - Superávit - 1.585.268,00.doc"

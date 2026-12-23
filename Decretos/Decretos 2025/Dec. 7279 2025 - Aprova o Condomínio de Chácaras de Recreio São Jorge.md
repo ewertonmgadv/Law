@@ -3,6 +3,7 @@ titulo: "Dec. 7279 2025 - Aprova o Condomínio de Chácaras de Recreio São Jorg
 tipo: "Decreto"
 numero: "7279"
 ano: 2025
+data: "2025-08-13"
 ementa: "Aprova o Condomínio de Lotes de Chácaras de Recreio denominado “Condomínio São Jorge”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7279/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7279 2025 - Aprova o Condomínio de Chácaras de Recreio São Jorge.doc"

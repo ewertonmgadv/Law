@@ -3,6 +3,7 @@ titulo: "Dec. 7349 2025 - Atualiza a Tarifa de Água - SAAE"
 tipo: "Decreto"
 numero: "7349"
 ano: 2025
+data: "2025-10-27"
 ementa: "Reajusta o valor da Tarifa de Água e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7349/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7349 2025 - Atualiza a Tarifa de Água - SAAE.doc"

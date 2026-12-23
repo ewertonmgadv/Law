@@ -3,6 +3,7 @@ titulo: "Dec. 3414  2017 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "3414"
 ano: 2017
+data: "2017-03-14"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Cultura, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3414/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3414  2017 - Nomeação membros Conselho Cultura.doc"

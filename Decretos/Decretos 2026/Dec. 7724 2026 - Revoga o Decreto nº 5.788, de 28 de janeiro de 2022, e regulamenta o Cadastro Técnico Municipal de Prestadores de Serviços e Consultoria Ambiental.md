@@ -3,7 +3,8 @@ titulo: "Dec. 7724 2026 - Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, 
 tipo: "Decreto"
 numero: "7724"
 ano: 2026
-ementa: "Revoga o Decreto nº 5.788, de 28 de janeiro"
+data: "2026-12-18"
+ementa: "Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e estabelecendo Consultoria"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7724/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7724 2026 - Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental.pdf"
 formato_original: "pdf"

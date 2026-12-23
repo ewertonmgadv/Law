@@ -3,6 +3,7 @@ titulo: "Dec. 7523 2026 - Desapropriação Lote 09 Quadra 179 - Nelito Andreis"
 tipo: "Decreto"
 numero: "7523"
 ano: 2026
+data: "2026-05-05"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7523/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7523 2026 - Desapropriação Lote 09 Quadra 179 - Nelito Andreis.docx"

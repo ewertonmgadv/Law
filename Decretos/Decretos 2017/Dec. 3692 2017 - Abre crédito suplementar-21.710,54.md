@@ -3,6 +3,7 @@ titulo: "Dec. 3692 2017 - Abre crédito suplementar-21.710,54"
 tipo: "Decreto"
 numero: "3692"
 ano: 2017
+data: "2017-11-16"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3692/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3692 2017 - Abre crédito suplementar-21.710,54.doc"

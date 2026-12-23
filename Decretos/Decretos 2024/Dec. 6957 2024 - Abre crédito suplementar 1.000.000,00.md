@@ -3,6 +3,7 @@ titulo: "Dec. 6957 2024 - Abre crédito suplementar 1.000.000,00"
 tipo: "Decreto"
 numero: "6957"
 ano: 2024
+data: "2024-08-15"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6957/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6957 2024 - Abre crédito suplementar 1.000.000,00.doc"

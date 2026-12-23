@@ -3,6 +3,7 @@ titulo: "Dec. 5940 2022 - EQUIPE TECNICA DE MONITORAMENTO PLANO MUNICIPAL DE EDU
 tipo: "Decreto"
 numero: "5940"
 ano: 2022
+data: "2022-06-07"
 ementa: "Nomeia Equipe técnica de monitoramento do Plano Municipal de Educação do município de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5940/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5940 2022 - EQUIPE TECNICA DE MONITORAMENTO PLANO MUNICIPAL DE EDUCAÇÃO.doc"

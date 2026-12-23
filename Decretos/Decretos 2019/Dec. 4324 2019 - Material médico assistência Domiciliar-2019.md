@@ -3,6 +3,7 @@ titulo: "Dec. 4324 2019 - Material médico assistência Domiciliar-2019"
 tipo: "Decreto"
 numero: "4324"
 ano: 2019
+data: "2019-05-08"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4324/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4324 2019 - Material médico assistência Domiciliar-2019.odt"

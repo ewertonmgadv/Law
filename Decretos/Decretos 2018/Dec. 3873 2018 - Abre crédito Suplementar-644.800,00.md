@@ -3,6 +3,7 @@ titulo: "Dec. 3873 2018 - Abre crédito Suplementar-644.800,00"
 tipo: "Decreto"
 numero: "3873"
 ano: 2018
+data: "2018-04-11"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3873/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3873 2018 - Abre crédito Suplementar-644.800,00.doc"

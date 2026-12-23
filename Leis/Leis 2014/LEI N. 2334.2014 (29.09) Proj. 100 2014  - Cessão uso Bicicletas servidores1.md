@@ -3,6 +3,7 @@ titulo: "LEI N. 2334.2014 (29.09) Proj. 100 2014  - Cessão uso Bicicletas servi
 tipo: "Lei Ordinária"
 numero: "2334"
 ano: 2014
+data: "2014-09-30"
 ementa: "Autoriza o Poder Executivo Municipal a ceder o uso de bem móvel (bicicleta), a título gratuito, aos servidores públicos municipais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2334/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2334.2014 (29.09) Proj. 100 2014  - Cessão uso Bicicletas servidores1.doc"

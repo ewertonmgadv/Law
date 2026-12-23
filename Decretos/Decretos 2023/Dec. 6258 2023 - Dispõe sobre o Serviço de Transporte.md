@@ -3,6 +3,7 @@ titulo: "Dec. 6258 2023 - Dispõe sobre o Serviço de Transporte"
 tipo: "Decreto"
 numero: "6258"
 ano: 2023
+data: "2023-02-17"
 ementa: "Dispõe sobre o uso do sistema viário urbano e a regulamentação do Serviço de Transporte Remunerado Privado Individual de Passageiros com o Uso de Plataformas Eletrônicas de Transporte no Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6258/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6258 2023 - Dispõe sobre o Serviço de Transporte.doc"

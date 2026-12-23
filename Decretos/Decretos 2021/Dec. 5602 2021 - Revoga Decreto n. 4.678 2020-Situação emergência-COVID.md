@@ -3,6 +3,7 @@ titulo: "Dec. 5602 2021 - Revoga Decreto n. 4.678 2020-Situação emergência-CO
 tipo: "Decreto"
 numero: "5602"
 ano: 2021
+data: "2021-09-30"
 ementa: "Revoga o Decreto n. 4.678/2020 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5602/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5602 2021 - Revoga Decreto n. 4.678 2020-Situação emergência-COVID.doc"

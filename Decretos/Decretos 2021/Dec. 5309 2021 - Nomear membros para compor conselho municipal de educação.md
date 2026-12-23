@@ -3,6 +3,7 @@ titulo: "Dec. 5309 2021 - Nomear membros para compor conselho municipal de educa
 tipo: "Decreto"
 numero: "5309"
 ano: 2021
+data: "2021-02-22"
 ementa: "Nomeia os membros do Conselho Municipal de Educação para Gestão 2021/2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5309/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5309 2021 - Nomear membros para compor conselho municipal de educação.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3974 2018 - Carteira identidade Funcional Guarda Municipal"
 tipo: "Decreto"
 numero: "3974"
 ano: 2018
+data: "2018-07-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3974/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3974 2018 - Carteira identidade Funcional Guarda Municipal.doc"
 formato_original: "doc"

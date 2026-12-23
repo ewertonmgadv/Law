@@ -3,6 +3,7 @@ titulo: "Dec. 6209 2023 - Cronograma desembolso"
 tipo: "Decreto"
 numero: "6209"
 ano: 2023
+data: "2023-01-04"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2023, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6209/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6209 2023 - Cronograma desembolso.doc"

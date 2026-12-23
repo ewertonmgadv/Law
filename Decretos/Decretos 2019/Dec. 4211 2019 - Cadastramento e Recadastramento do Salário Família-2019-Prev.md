@@ -3,6 +3,7 @@ titulo: "Dec. 4211 2019 - Cadastramento e Recadastramento do Salário Família-2
 tipo: "Decreto"
 numero: "4211"
 ano: 2019
+data: "2019-01-17"
 ementa: "Convoca os servidores municipais a realizarem o cadastramento e/ou recadastramento de seus dependentes beneficiários do salário família junto ao Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde – MT - PREVILUCAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4211/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4211 2019 - Cadastramento e Recadastramento do Salário Família-2019-Prev.doc"

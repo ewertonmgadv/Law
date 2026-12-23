@@ -3,6 +3,7 @@ titulo: "Dec. 6106 2022 - Decreto Folga Compensatória-Recesso fim de ano"
 tipo: "Decreto"
 numero: "6106"
 ano: 2022
+data: "2022-10-19"
 ementa: "Regulamenta a folga compensatória de servidor público da Administração Direta e Indireta do Poder Executivo Municipal em virtude dos Recesso de Final de Ano e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6106/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6106 2022 - Decreto Folga Compensatória-Recesso fim de ano.doc"

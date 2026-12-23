@@ -3,6 +3,7 @@ titulo: "Dec. 7375 2025 - Nomeia Membros da Comissão de Avaliação Imobiliári
 tipo: "Decreto"
 numero: "7375"
 ano: 2025
+data: "2025-11-19"
 ementa: "Nomeia membros para compor a Comissão Municipal de Avaliação Imobiliária."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7375/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7375 2025 - Nomeia Membros da Comissão de Avaliação Imobiliária 2025.doc"

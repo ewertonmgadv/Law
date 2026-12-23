@@ -3,6 +3,7 @@ titulo: "Dec. 3738 2017- Ponto Facultativo"
 tipo: "Decreto"
 numero: "3738"
 ano: 2017
+data: "2017-12-19"
 ementa: "Estabelece ponto facultativo para os servidores municipais da Administração Direta e Indireta do Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3738/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3738 2017- Ponto Facultativo.doc"

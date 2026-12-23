@@ -3,6 +3,7 @@ titulo: "Dec. 5619 2021 - Revoga Decreto n. 5.613 de 2021-ponto facultativo"
 tipo: "Decreto"
 numero: "5619"
 ano: 2021
+data: "2021-10-07"
 ementa: "Revoga o Decreto n. 5.613/2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5619/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5619 2021 - Revoga Decreto n. 5.613 de 2021-ponto facultativo.doc"

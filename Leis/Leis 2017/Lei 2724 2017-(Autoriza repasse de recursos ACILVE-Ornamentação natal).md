@@ -3,6 +3,7 @@ titulo: "Lei 2724 2017-(Autoriza repasse de recursos ACILVE-Ornamentação natal
 tipo: "Lei Ordinária"
 numero: "2724"
 ano: 2017
+data: "2017-12-12"
 ementa: "Autoriza o poder executivo municipal a celebrar convênio de repasse de recursos financeiros com à Associação Comercial e Empresarial de Lucas do Rio verde-ACILVE e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2724/l"
 arquivo_original: "Leis/Leis 2017/Lei 2724 2017-(Autoriza repasse de recursos ACILVE-Ornamentação natal).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3959 2018 - Abre crédito Suplementar-154.631,25"
 tipo: "Decreto"
 numero: "3959"
 ano: 2018
+data: "2018-06-25"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3959/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3959 2018 - Abre crédito Suplementar-154.631,25.doc"

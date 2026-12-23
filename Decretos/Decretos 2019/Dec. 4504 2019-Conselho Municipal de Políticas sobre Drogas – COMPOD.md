@@ -3,6 +3,7 @@ titulo: "Dec. 4504 2019-Conselho Municipal de Políticas sobre Drogas – COMPOD
 tipo: "Decreto"
 numero: "4504"
 ano: 2019
+data: "2019-10-14"
 ementa: "Nomeia membros para compor o Conselho Municipal de Políticas sobre Drogas – COMPOD, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4504/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4504 2019-Conselho Municipal de Políticas sobre Drogas – COMPOD.doc"

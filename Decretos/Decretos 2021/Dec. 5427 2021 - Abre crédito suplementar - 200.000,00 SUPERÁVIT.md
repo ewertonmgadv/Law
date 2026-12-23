@@ -3,6 +3,7 @@ titulo: "Dec. 5427 2021 - Abre crédito suplementar - 200.000,00 SUPERÁVIT"
 tipo: "Decreto"
 numero: "5427"
 ano: 2021
+data: "2021-05-12"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5427/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5427 2021 - Abre crédito suplementar - 200.000,00 SUPERÁVIT.doc"

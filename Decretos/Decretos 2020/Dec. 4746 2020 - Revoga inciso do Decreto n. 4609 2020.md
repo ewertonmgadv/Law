@@ -3,6 +3,7 @@ titulo: "Dec. 4746 2020 - Revoga inciso do Decreto n. 4609 2020"
 tipo: "Decreto"
 numero: "4746"
 ano: 2020
+data: "2020-04-17"
 ementa: "Revoga inciso do Decreto n. 4.609/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4746/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4746 2020 - Revoga inciso do Decreto n. 4609 2020.doc"

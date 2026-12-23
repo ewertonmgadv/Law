@@ -3,6 +3,7 @@ titulo: "LEI N. 2249.2014 (Cessão uso imóvel Flor do Cerrado)"
 tipo: "Lei Ordinária"
 numero: "2249"
 ano: 2014
+data: "2014-04-16"
 ementa: "Autoriza o Poder Executivo Municipal a ceder o uso de edificação localizada em imóvel urbano de propriedade deste Município, por prazo determinado, à Associação de Preservação da Cultura Matogrossense Flor do Cerrado e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2249/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2249.2014 (Cessão uso imóvel Flor do Cerrado).doc"

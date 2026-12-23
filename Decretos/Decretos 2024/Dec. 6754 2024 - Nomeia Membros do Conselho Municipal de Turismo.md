@@ -3,6 +3,7 @@ titulo: "Dec. 6754 2024 - Nomeia Membros do Conselho Municipal de Turismo"
 tipo: "Decreto"
 numero: "6754"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia membros para compor o Conselho Municipal de Turismo - COMTUR, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6754/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6754 2024 - Nomeia Membros do Conselho Municipal de Turismo.doc"

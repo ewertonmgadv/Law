@@ -3,6 +3,7 @@ titulo: "Dec. 5383 2021 - Abre crédito suplementar - 180.000,00"
 tipo: "Decreto"
 numero: "5383"
 ano: 2021
+data: "2021-04-07"
 ementa: "Abre Crédito Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5383/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5383 2021 - Abre crédito suplementar - 180.000,00.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2254.2014 (Altera  ruas dalmaso)"
 tipo: "Lei Ordinária"
 numero: "2254"
 ano: 2014
+data: "2014-04-16"
 ementa: "Altera a denominação das vias públicas urbanas, localizada no Loteamento Dalmaso no Município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2254/l"
 arquivo_original: "Leis/RUA/LEI N. 2254.2014 (Altera  ruas dalmaso).docx"

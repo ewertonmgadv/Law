@@ -3,6 +3,7 @@ titulo: "Lei 2526 2016 (suplementação R$ 3.072.000,00 Anulação dotação)"
 tipo: "Lei Ordinária"
 numero: "2526"
 ano: 2016
+data: "2016-03-22"
 ementa: "Altera a Lei n. 2.159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2.449/2015 e alterações (LDO exercício de 2016) e abre crédito suplementar na Lei n. 2.503/2015 (Lei Orçamentária Anual de 2016) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2526/l"
 arquivo_original: "Leis/Leis 2016/Lei 2526 2016 (suplementação R$ 3.072.000,00 Anulação dotação).doc"

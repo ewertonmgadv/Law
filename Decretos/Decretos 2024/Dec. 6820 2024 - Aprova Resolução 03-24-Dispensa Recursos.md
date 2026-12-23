@@ -3,6 +3,7 @@ titulo: "Dec. 6820 2024 - Aprova Resolução 03-24-Dispensa Recursos"
 tipo: "Decreto"
 numero: "6820"
 ano: 2024
+data: "2024-05-08"
 ementa: "Aprova a Resolução nº 03/2024 da procuradoria geral do município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6820/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6820 2024 - Aprova Resolução 03-24-Dispensa Recursos.doc"

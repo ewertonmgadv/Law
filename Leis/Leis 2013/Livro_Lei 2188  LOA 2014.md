@@ -1,7 +1,11 @@
 ---
 titulo: "Livro_Lei 2188  LOA 2014"
 tipo: "Lei Ordinária"
-ementa: "Estima a Receita e fixa a Despesa do"
+numero: "2188"
+ano: 2013
+data: "2013-11-21"
+ementa: "Estima a Receita e fixa a Despesa do Município de Lucas do Rio Verde, Estado de Mato Grosso, para o Exercício Financeiro de 2014 e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2188/l"
 arquivo_original: "Leis/Leis 2013/Livro_Lei 2188  LOA 2014.pdf"
 formato_original: "pdf"
 paginas: 255

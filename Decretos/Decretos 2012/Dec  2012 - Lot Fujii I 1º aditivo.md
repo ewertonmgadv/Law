@@ -1,14 +1,16 @@
 ---
 titulo: "Dec  2012 - Lot Fujii I 1º aditivo"
 tipo: "Decreto"
-numero: "2012"
+numero: "2383"
 ano: 2012
+data: "2012-07-16"
 ementa: "Altera a cláusula terceira do Termo de Compromisso de Caução, anexo único do Decreto 2.290, de 14 de dezembro de 2011."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2012/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2383/d"
 arquivo_original: "Decretos/Decretos 2012/Dec  2012 - Lot Fujii I 1º aditivo.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2012"
 ---
 # Dec  2012 - Lot Fujii I 1º aditivo
 

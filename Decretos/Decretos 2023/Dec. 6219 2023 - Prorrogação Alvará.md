@@ -3,6 +3,7 @@ titulo: "Dec. 6219 2023 - Prorrogação Alvará"
 tipo: "Decreto"
 numero: "6219"
 ano: 2023
+data: "2023-01-20"
 ementa: "Dispõe sobre a prorrogação do prazo de validade dos alvarás de funcionamento no âmbito do Município de Lucas do Rio Verde-MT, como medida temporária e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6219/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6219 2023 - Prorrogação Alvará.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7085 2024 - Funcionamento Comércio Dezembro"
 tipo: "Decreto"
 numero: "7085"
 ano: 2024
+data: "2024-12-10"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT no mês de dezembro de 2024 considerando as datas comemorativas de fim de ano, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7085/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7085 2024 - Funcionamento Comércio Dezembro.doc"

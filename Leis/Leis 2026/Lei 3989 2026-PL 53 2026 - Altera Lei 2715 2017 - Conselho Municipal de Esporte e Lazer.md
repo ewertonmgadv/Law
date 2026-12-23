@@ -3,6 +3,7 @@ titulo: "Lei 3989 2026-PL 53 2026 - Altera Lei 2715 2017 - Conselho Municipal de
 tipo: "Lei Ordinária"
 numero: "3989"
 ano: 2026
+data: "2026-09-11"
 ementa: "Altera a Lei nº 2.715, de 27 de outubro de 2017, que “Dispõe sobre a criação do Conselho Municipal de Esporte e Lazer - CMEL e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3989/l"
 arquivo_original: "Leis/Leis 2026/Lei 3989 2026-PL 53 2026 - Altera Lei 2715 2017 - Conselho Municipal de Esporte e Lazer.docx"

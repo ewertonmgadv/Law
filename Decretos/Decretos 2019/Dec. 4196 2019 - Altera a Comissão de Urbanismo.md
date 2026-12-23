@@ -3,6 +3,7 @@ titulo: "Dec. 4196 2019 - Altera a Comissão de Urbanismo"
 tipo: "Decreto"
 numero: "4196"
 ano: 2019
+data: "2019-01-16"
 ementa: "Altera a Composição da Comissão Municipal de Urbanismo, instituída pela Lei Complementar n. 52, de 11 de dezembro de 2007, edá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4196/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4196 2019 - Altera a Comissão de Urbanismo.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3991 2018 - decreto-regulamenta folga-eleitoral"
 tipo: "Decreto"
 numero: "3991"
 ano: 2018
+data: "2018-07-12"
 ementa: "Regulamenta a folga compensatória de servidor público da Administração Direta e Indireta do Poder Executivo Municipal em virtude de dia de serviço prestado à Justiça Eleitoral."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3991/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3991 2018 - decreto-regulamenta folga-eleitoral.doc"

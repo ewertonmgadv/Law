@@ -3,6 +3,7 @@ titulo: "Lei 2605 2016-Pedro Gois Ut. Pública Igreja"
 tipo: "Lei Ordinária"
 numero: "2605"
 ano: 2016
+data: "2016-12-13"
 ementa: "Declara de utilidade pública a Igreja Cristã Evangélica em Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2605/l"
 arquivo_original: "Leis/Leis 2016/Lei 2605 2016-Pedro Gois Ut. Pública Igreja.doc"

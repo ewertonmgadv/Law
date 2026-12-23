@@ -3,6 +3,7 @@ titulo: "Dec. 4350 2019 - Altera horário de atendimento do PSF XV-Jaime Seiti F
 tipo: "Decreto"
 numero: "4350"
 ano: 2019
+data: "2019-05-31"
 ementa: "Dispõe sobre o horário de atendimento do PSF XV-Jaime Seiti Fuji e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4350/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4350 2019 - Altera horário de atendimento do PSF XV-Jaime Seiti Fuji.doc"

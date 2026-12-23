@@ -3,6 +3,7 @@ titulo: "Dec. 3381 2017 - Previlucas Reajuste Benefícios 2017"
 tipo: "Decreto"
 numero: "3381"
 ano: 2017
+data: "2017-01-17"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3381/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3381 2017 - Previlucas Reajuste Benefícios 2017.doc"

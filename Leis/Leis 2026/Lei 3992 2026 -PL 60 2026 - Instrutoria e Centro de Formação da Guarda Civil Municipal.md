@@ -3,6 +3,7 @@ titulo: "Lei 3992 2026 -PL 60 2026 - Instrutoria e Centro de Formação da Guard
 tipo: "Lei Ordinária"
 numero: "3992"
 ano: 2026
+data: "2026-09-23"
 ementa: "Dispõe sobre a atividade de instrutoria e formação continuada no âmbito da Guarda Civil Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3992/l"
 arquivo_original: "Leis/Leis 2026/Lei 3992 2026 -PL 60 2026 - Instrutoria e Centro de Formação da Guarda Civil Municipal.docx"

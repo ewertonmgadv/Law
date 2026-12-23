@@ -3,6 +3,7 @@ titulo: "LEI N. 2351.2014 (29.10) Proj. 99 2014 (LEI DO REPASSE 2014)2"
 tipo: "Lei Ordinária"
 numero: "2351"
 ano: 2014
+data: "2014-10-29"
 ementa: "Dispõe sobre os critérios e as formas de transferência e de prestação de contas dos recursos destinados às Unidades Escolares da Rede Municipal de Ensino e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2351/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2351.2014 (29.10) Proj. 99 2014 (LEI DO REPASSE 2014)2.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6851 2024 - Cria a Comissão de Implantação do Protocolo de Aten
 tipo: "Decreto"
 numero: "6851"
 ano: 2024
+data: "2024-05-29"
 ementa: "Institui a Comissão de Implantação do Protocolo de Atendimento à Mulher em Situação de Violência, vinculada à Secretaria Municipal de Assistência Social e Habitação do Município de Lucas do Rio Verde e dá outras providências correlatas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6851/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6851 2024 - Cria a Comissão de Implantação do Protocolo de Atendimento à Mulher em Situação de Violência.doc"

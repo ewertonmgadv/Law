@@ -3,6 +3,7 @@ titulo: "Dec. 3811 2018 - Abre crédito Suplementar-R$39.500,00"
 tipo: "Decreto"
 numero: "3811"
 ano: 2018
+data: "2018-02-26"
 ementa: "Abre crédito especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3811/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3811 2018 - Abre crédito Suplementar-R$39.500,00.doc"

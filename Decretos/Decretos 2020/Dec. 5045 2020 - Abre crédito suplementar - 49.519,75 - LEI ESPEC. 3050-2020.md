@@ -3,6 +3,7 @@ titulo: "Dec. 5045 2020 - Abre crédito suplementar - 49.519,75 - LEI ESPEC. 305
 tipo: "Decreto"
 numero: "5045"
 ano: 2020
+data: "2020-09-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5045/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5045 2020 - Abre crédito suplementar - 49.519,75 - LEI ESPEC. 3050-2020.doc"

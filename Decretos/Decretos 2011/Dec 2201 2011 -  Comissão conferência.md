@@ -3,6 +3,7 @@ titulo: "Dec 2201 2011 -  Comissão conferência"
 tipo: "Decreto"
 numero: "2201"
 ano: 2011
+data: "2011-04-01"
 ementa: "Dispõe sobre a convocação da “IV Conferência Municipal de Saúde”* *de Lucas do Rio Verde/MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2201/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2201 2011 -  Comissão conferência.doc"

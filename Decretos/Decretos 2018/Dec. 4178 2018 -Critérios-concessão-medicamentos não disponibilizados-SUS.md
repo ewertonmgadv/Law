@@ -3,6 +3,7 @@ titulo: "Dec. 4178 2018 -Critérios-concessão-medicamentos não disponibilizado
 tipo: "Decreto"
 numero: "4178"
 ano: 2018
+data: "2018-12-13"
 ementa: "Estabelece critérios para a concessão de medicamentos não disponibilizados através da Rede SUS aos munícipes de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4178/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4178 2018 -Critérios-concessão-medicamentos não disponibilizados-SUS.doc"

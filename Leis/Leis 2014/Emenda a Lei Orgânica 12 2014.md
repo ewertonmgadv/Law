@@ -3,7 +3,7 @@ titulo: "Emenda a Lei Orgânica 12 2014"
 tipo: "Lei Orgânica"
 numero: "12"
 ano: 2014
-ementa: "Altera dispositivos da Lei Orgânica Municipal e dá"
+ementa: "Altera dispositivos da Lei Orgânica Municipal e dá outras providências."
 arquivo_original: "Leis/Leis 2014/Emenda a Lei Orgânica 12 2014.pdf"
 formato_original: "pdf"
 paginas: 1

@@ -3,6 +3,7 @@ titulo: "Dec. 3630 2017 - Programa para Concessão de Descontos e Benefícios a 
 tipo: "Decreto"
 numero: "3630"
 ano: 2017
+data: "2017-09-26"
 ementa: "Dispõe sobre a instituição do Programa para Concessão de Descontos e Benefícios a Servidores Públicos Municipais."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3630/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3630 2017 - Programa para Concessão de Descontos e Benefícios a Servidores.doc"

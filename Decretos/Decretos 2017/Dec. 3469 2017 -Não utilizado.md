@@ -3,6 +3,7 @@ titulo: "Dec. 3469 2017 -Não utilizado"
 tipo: "Decreto"
 numero: "3469"
 ano: 2017
+data: "2017-05-18"
 ementa: "Regulamenta a Responsabilidade Tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3469/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3469 2017 -Não utilizado.doc"

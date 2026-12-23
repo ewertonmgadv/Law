@@ -3,6 +3,7 @@ titulo: "Dec. 6467 2023 - Nomeia Comitê Gestor PCF"
 tipo: "Decreto"
 numero: "6467"
 ano: 2023
+data: "2023-08-28"
 ementa: "Acrescenta representatividade e nomeia novos membros para compor o Comitê Gestor Municipal de Politicas Públicas para a Primeira Infancia/Programa Criança Feliz, vinculado à Secretaria Municipal de Assistência Social, do Municipio de Lucas do Rio Verde e dá outras providências correlatas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6467/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6467 2023 - Nomeia Comitê Gestor PCF.doc"

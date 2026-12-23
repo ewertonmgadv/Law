@@ -3,6 +3,7 @@ titulo: "Lei n. 3069 2020 - Autógrafo de Lei N. 51 - Proj. 40 2020 - Cessão de
 tipo: "Lei Ordinária"
 numero: "3069"
 ano: 2020
+data: "2020-07-01"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Cessão de Uso com a Secretaria de Estado de Educação, Esporte e Lazer-SEDUC/MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3069/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3069 2020 - Autógrafo de Lei N. 51 - Proj. 40 2020 - Cessão de uso de container_SEDUC Escola Militar.doc"

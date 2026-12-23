@@ -3,6 +3,7 @@ titulo: "LEI N. 2289.2014 (Institui em LRV o Dia do Gari promulgada pela câmara
 tipo: "Lei Ordinária"
 numero: "2289"
 ano: 2014
+data: "2014-06-17"
 ementa: "Institui no âmbito do Município de Lucas do Rio Verde o “Dia do Gari”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2289/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2289.2014 (Institui em LRV o Dia do Gari promulgada pela câmara).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3703 2017- Assistência domiciliar 2017 (Reparado)"
 tipo: "Decreto"
 numero: "3703"
 ano: 2017
+data: "2017-11-27"
 ementa: "Institui o Elenco de Material médico-hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3703/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3703 2017- Assistência domiciliar 2017 (Reparado).doc"

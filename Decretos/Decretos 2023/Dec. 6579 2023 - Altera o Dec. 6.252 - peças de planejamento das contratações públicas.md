@@ -3,6 +3,7 @@ titulo: "Dec. 6579 2023 - Altera o Dec. 6.252 - peças de planejamento das contr
 tipo: "Decreto"
 numero: "6579"
 ano: 2023
+data: "2023-11-14"
 ementa: "Altera o Decreto nº 6.252/2023 que “Regulamenta as peças de planejamento das contratações públicas realizadas com base na Lei Federal nº 14.133 de 1º de abril de 2021 e dá outras providências” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6579/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6579 2023 - Altera o Dec. 6.252 - peças de planejamento das contratações públicas.doc"

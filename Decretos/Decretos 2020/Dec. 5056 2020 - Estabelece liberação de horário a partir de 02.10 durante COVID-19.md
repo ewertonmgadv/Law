@@ -3,6 +3,7 @@ titulo: "Dec. 5056 2020 - Estabelece liberação de horário a partir de 02.10 d
 tipo: "Decreto"
 numero: "5056"
 ano: 2020
+data: "2020-10-02"
 ementa: "Estabelece o retorno de atividades que especifica a partir de 02 de outubro de 2020 durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5056/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5056 2020 - Estabelece liberação de horário a partir de 02.10 durante COVID-19.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6110 2022 - Recesso de Atendimento ao Público-fim de ano"
 tipo: "Decreto"
 numero: "6110"
 ano: 2022
+data: "2022-10-24"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6110/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6110 2022 - Recesso de Atendimento ao Público-fim de ano.doc"

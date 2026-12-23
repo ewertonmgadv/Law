@@ -3,6 +3,7 @@ titulo: "Dec. 6359 2023 - Decreto Emplaca Lucas"
 tipo: "Decreto"
 numero: "6359"
 ano: 2023
+data: "2023-06-06"
 ementa: "Regulamenta a Lei nº 3.485, de 28 de março de 2023, que autoriza poder Executivo Municipal a promover a Campanha de Incentivo ao Primeiro Emplacamento e transferência de veículos de outros municípios para o Município de Lucas do Rio Verde-MT, denominada \"Campanha Emplaca Lucas\", e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6359/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6359 2023 - Decreto Emplaca Lucas.doc"

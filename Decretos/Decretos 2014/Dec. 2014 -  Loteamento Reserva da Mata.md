@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. 2014 -  Loteamento Reserva da Mata"
 tipo: "Decreto"
-numero: "2014"
+numero: "2651"
 ano: 2014
+data: "2014-04-07"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Reserva da Mata”."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2014/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2651/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2014 -  Loteamento Reserva da Mata.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2014"
 ---
 # Dec. 2014 -  Loteamento Reserva da Mata
 

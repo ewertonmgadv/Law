@@ -3,6 +3,7 @@ titulo: "Dec. 2665 2014 -  Loteamento Vida Nova II"
 tipo: "Decreto"
 numero: "2665"
 ano: 2014
+data: "2014-05-15"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Vida Nova II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2665/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2665 2014 -  Loteamento Vida Nova II.doc"

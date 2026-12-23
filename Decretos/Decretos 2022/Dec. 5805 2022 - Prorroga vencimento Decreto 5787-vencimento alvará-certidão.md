@@ -3,6 +3,7 @@ titulo: "Dec. 5805 2022 - Prorroga vencimento Decreto 5787-vencimento alvará-ce
 tipo: "Decreto"
 numero: "5805"
 ano: 2022
+data: "2022-02-11"
 ementa: "Prorroga o prazo de vigência do Decreto Municipal n. 5.787/2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5805/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5805 2022 - Prorroga vencimento Decreto 5787-vencimento alvará-certidão.doc"

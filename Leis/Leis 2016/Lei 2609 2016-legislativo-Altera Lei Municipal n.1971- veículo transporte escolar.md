@@ -3,6 +3,7 @@ titulo: "Lei 2609 2016-legislativo-Altera Lei Municipal n.1971- veículo transpo
 tipo: "Lei Ordinária"
 numero: "2609"
 ano: 2016
+data: "2016-12-20"
 ementa: "Altera a Lei Municipal n. 1971, de 22 de setembro de 2011."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2609/l"
 arquivo_original: "Leis/Leis 2016/Lei 2609 2016-legislativo-Altera Lei Municipal n.1971- veículo transporte escolar.doc"

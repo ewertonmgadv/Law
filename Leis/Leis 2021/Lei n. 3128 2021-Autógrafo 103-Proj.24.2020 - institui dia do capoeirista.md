@@ -3,6 +3,7 @@ titulo: "Lei n. 3128 2021-Autógrafo 103-Proj.24.2020 - institui dia do capoeiri
 tipo: "Lei Ordinária"
 numero: "3128"
 ano: 2021
+data: "2021-01-12"
 ementa: "Institui o Dia Municipal do Capoeirista no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3128/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3128 2021-Autógrafo 103-Proj.24.2020 - institui dia do capoeirista.doc"

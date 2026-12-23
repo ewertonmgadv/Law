@@ -3,6 +3,7 @@ titulo: "Dec 1725 2007 - Loteamento Tessele Junior alteração"
 tipo: "Decreto"
 numero: "1725"
 ano: 2007
+data: "2007-12-17"
 ementa: "Altera o Decreto nº 1.694 de 10 de outubro de 2007, e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1725/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1725 2007 - Loteamento Tessele Junior alteração.doc"

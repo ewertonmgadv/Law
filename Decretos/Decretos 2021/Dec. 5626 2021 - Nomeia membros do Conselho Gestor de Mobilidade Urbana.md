@@ -3,6 +3,7 @@ titulo: "Dec. 5626 2021 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "5626"
 ano: 2021
+data: "2021-10-08"
 ementa: "Nomeia os membros do Conselho Gestor da Mobilidade Urbana de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5626/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5626 2021 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

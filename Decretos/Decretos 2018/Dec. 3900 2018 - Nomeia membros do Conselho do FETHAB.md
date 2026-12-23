@@ -3,6 +3,7 @@ titulo: "Dec. 3900 2018 - Nomeia membros do Conselho do FETHAB"
 tipo: "Decreto"
 numero: "3900"
 ano: 2018
+data: "2018-05-08"
 ementa: "Nomeia os membros do Conselho do Fundo de Transportes e Habitação-FETHAB e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3900/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3900 2018 - Nomeia membros do Conselho do FETHAB.doc"

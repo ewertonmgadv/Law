@@ -3,6 +3,7 @@ titulo: "Dec. 6348 2023 - Nomeia Membros do Conselho Municipal de Defesa do Cons
 tipo: "Decreto"
 numero: "6348"
 ano: 2023
+data: "2023-05-25"
 ementa: "Nomeia membros para compor o Conselho Municipal de Defesa do Consumidor - CONDECON, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6348/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6348 2023 - Nomeia Membros do Conselho Municipal de Defesa do Consumidor CONDECON.doc"

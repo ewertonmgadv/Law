@@ -3,6 +3,7 @@ titulo: "Dec. 3545 2017 - Repasse do CMDCA-Associação é Possível ser Feliz"
 tipo: "Decreto"
 numero: "3545"
 ano: 2017
+data: "2017-07-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3545/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3545 2017 - Repasse do CMDCA-Associação é Possível ser Feliz.doc"
 formato_original: "doc"

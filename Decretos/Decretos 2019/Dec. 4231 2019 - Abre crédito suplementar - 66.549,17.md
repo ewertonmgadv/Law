@@ -3,6 +3,7 @@ titulo: "Dec. 4231 2019 - Abre crédito suplementar - 66.549,17"
 tipo: "Decreto"
 numero: "4231"
 ano: 2019
+data: "2019-01-31"
 ementa: "Abre crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4231/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4231 2019 - Abre crédito suplementar - 66.549,17.DOC"

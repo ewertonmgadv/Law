@@ -3,6 +3,7 @@ titulo: "Dec. 7326 2025 - Altera o Dec. 5836 2022 - Patrulha Agrícola Mecanizad
 tipo: "Decreto"
 numero: "7326"
 ano: 2025
+data: "2025-10-03"
 ementa: "Altera a redação do Decreto nº 5.836, de 15 de março de 2022, que “Dispõe sobre normas e procedimentos para utilização dos serviços da Patrulha Agrícola Mecanizada no âmbito do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7326/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7326 2025 - Altera o Dec. 5836 2022 - Patrulha Agrícola Mecanizada.doc"

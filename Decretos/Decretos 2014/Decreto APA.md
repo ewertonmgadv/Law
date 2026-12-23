@@ -1,7 +1,7 @@
 ---
 titulo: "Decreto APA"
 tipo: "Decreto"
-ementa: "Dispõe sobre a criação e delimitação da Área de Proteção Ambiental do Córrego Lucas no Município de Lucas do Rio Verde e dá outras providências"
+ementa: "Dispõe sobre a criação e delimitação da Área de Proteção Ambiental do Córrego Lucas no Município de Lucas do Rio Verde e dá outras providências O Prefeito do Município de Lucas do Rio Verde, no uso de suas atribuições legais e,"
 arquivo_original: "Decretos/Decretos 2014/Decreto APA.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

@@ -3,6 +3,7 @@ titulo: "Dec. 3752 2017 - Nomeação Conselho Municipal de Esporte-CMEL"
 tipo: "Decreto"
 numero: "3752"
 ano: 2017
+data: "2017-12-22"
 ementa: "Nomeia membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT- CMEL, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3752/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3752 2017 - Nomeação Conselho Municipal de Esporte-CMEL.doc"

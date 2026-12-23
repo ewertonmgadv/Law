@@ -3,6 +3,7 @@ titulo: "Dec. 6756 2024 - Altera o Decreto 5895 2022 - Altera membros do CODEL"
 tipo: "Decreto"
 numero: "6756"
 ano: 2024
+data: "2024-04-04"
 ementa: "Altera o Decreto nº 5.895, de 04 de maio de 2022, que “Nomeia a composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde-CODEL e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6756/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6756 2024 - Altera o Decreto 5895 2022 - Altera membros do CODEL.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4876 2020 - Abre crédito suplementar - 1.132.420,06 - LEI ESPEC. 
 tipo: "Decreto"
 numero: "4876"
 ano: 2020
+data: "2020-07-02"
 ementa: "Abre crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4876/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4876 2020 - Abre crédito suplementar - 1.132.420,06 - LEI ESPEC. 3072-2020.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5168 2020 - Abre crédito suplementar - 616.250,00 LEI ESPECÍFICA
 tipo: "Decreto"
 numero: "5168"
 ano: 2020
+data: "2020-12-01"
 ementa: "Abre crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5168/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5168 2020 - Abre crédito suplementar - 616.250,00 LEI ESPECÍFICA 3110 - 2020.doc"

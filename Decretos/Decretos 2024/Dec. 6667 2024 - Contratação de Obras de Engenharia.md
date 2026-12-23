@@ -3,6 +3,7 @@ titulo: "Dec. 6667 2024 - Contratação de Obras de Engenharia"
 tipo: "Decreto"
 numero: "6667"
 ano: 2024
+data: "2024-01-18"
 ementa: "Dispõe sobre a contratação de obras e serviços de engenharia no âmbito da Administração Pública Municipal Direta, Autárquica e Fundacional, nos termos da Lei federal nº 14.133, de 2021, e estabelece outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6667/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6667 2024 - Contratação de Obras de Engenharia.doc"

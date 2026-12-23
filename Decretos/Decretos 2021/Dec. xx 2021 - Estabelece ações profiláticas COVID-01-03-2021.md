@@ -1,14 +1,16 @@
 ---
 titulo: "Dec. xx 2021 - Estabelece ações profiláticas COVID-01-03-2021"
 tipo: "Decreto"
-numero: "1"
-ano: 2003
+numero: "5327"
+ano: 2021
+data: "2021-03-01"
 ementa: "Estabelece ações durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2003/1/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5327/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. xx 2021 - Estabelece ações profiláticas COVID-01-03-2021.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "1"
 ---
 # Dec. xx 2021 - Estabelece ações profiláticas COVID-01-03-2021
 

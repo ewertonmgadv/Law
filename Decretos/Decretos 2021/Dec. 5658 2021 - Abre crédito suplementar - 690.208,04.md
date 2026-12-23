@@ -3,6 +3,7 @@ titulo: "Dec. 5658 2021 - Abre crédito suplementar - 690.208,04"
 tipo: "Decreto"
 numero: "5658"
 ano: 2021
+data: "2021-11-04"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5658/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5658 2021 - Abre crédito suplementar - 690.208,04.doc"

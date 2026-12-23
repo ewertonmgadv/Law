@@ -3,6 +3,7 @@ titulo: "Dec. 6770 2024 - Revoga o Decreto nº 5395, de 15 de abril de 2021 - Co
 tipo: "Decreto"
 numero: "6770"
 ano: 2024
+data: "2024-04-04"
 ementa: "Revoga o Decreto nº 5.395, de 15 de abril de 2021 que “Nomeia membros para compor o Conselho Municipal de Agricultura, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6770/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6770 2024 - Revoga o Decreto nº 5395, de 15 de abril de 2021 - Conselho de Agricultura.doc"

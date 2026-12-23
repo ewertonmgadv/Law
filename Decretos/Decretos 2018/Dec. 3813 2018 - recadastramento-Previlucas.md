@@ -3,6 +3,7 @@ titulo: "Dec. 3813 2018 - recadastramento-Previlucas"
 tipo: "Decreto"
 numero: "3813"
 ano: 2018
+data: "2018-02-27"
 ementa: "Dispõe sobre o Recadastramento dos servidores inativos e pensionistas que recebem benefício previdenciário de aposentadoria e/ou pensão no Município de Lucas do Rio Verde, os quais são vinculados ao Previlucas - Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3813/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3813 2018 - recadastramento-Previlucas.doc"

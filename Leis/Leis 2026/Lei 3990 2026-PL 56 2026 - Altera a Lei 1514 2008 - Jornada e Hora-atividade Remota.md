@@ -3,6 +3,7 @@ titulo: "Lei 3990 2026-PL 56 2026 - Altera a Lei 1514 2008 - Jornada e Hora-ativ
 tipo: "Lei Ordinária"
 numero: "3990"
 ano: 2026
+data: "2026-09-11"
 ementa: "Altera dispositivos da Lei nº 1.514, de 17 de janeiro de 2008, que “Dispõe sobre a reestruturação do Estatuto e o Plano de Cargos, Carreira e Vencimentos dos profissionais da educação básica do sistema público do Município de Lucas do Rio Verde-MT” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3990/l"
 arquivo_original: "Leis/Leis 2026/Lei 3990 2026-PL 56 2026 - Altera a Lei 1514 2008 - Jornada e Hora-atividade Remota.docx"

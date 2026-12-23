@@ -3,6 +3,7 @@ titulo: "Dec. 6703 2024 - Regulamenta o Credenciamento"
 tipo: "Decreto"
 numero: "6703"
 ano: 2024
+data: "2024-02-29"
 ementa: "Regulamenta no âmbito do Município de Lucas do Rio Verde – MT o procedimento auxiliar de credenciamento para a contratação de bens e serviços, no âmbito da administração pública municipal direta, autárquica e fundacional, previsto art. 79 da Lei Federal nº 14.133, de 1º de abril de 2021."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6703/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6703 2024 - Regulamenta o Credenciamento.doc"

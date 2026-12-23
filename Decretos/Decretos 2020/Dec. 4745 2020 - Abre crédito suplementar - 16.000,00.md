@@ -3,6 +3,7 @@ titulo: "Dec. 4745 2020 - Abre crédito suplementar - 16.000,00"
 tipo: "Decreto"
 numero: "4745"
 ano: 2020
+data: "2020-04-16"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4745/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4745 2020 - Abre crédito suplementar - 16.000,00.doc"

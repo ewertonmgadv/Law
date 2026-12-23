@@ -3,6 +3,7 @@ titulo: "Dec. 6227 2023 - Luto Oficial Ex Vereador Vilmar Parisotto"
 tipo: "Decreto"
 numero: "6227"
 ano: 2023
+data: "2023-01-27"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6227/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6227 2023 - Luto Oficial Ex Vereador Vilmar Parisotto.doc"
 formato_original: "doc"

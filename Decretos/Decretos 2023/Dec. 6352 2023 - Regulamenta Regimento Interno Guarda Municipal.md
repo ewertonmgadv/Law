@@ -3,6 +3,7 @@ titulo: "Dec. 6352 2023 - Regulamenta Regimento Interno Guarda Municipal"
 tipo: "Decreto"
 numero: "6352"
 ano: 2023
+data: "2023-05-29"
 ementa: "Institui o Regimento Interno da Comissão de Promoção da Guarda Civil Municipal, os critérios e as condições para a promoção na carreira de Guarda Civil Municipal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6352/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6352 2023 - Regulamenta Regimento Interno Guarda Municipal.doc"

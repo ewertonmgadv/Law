@@ -3,6 +3,7 @@ titulo: "Lei 2664 2017 (convênio Grupo da Terceira Idade Alegria de Viver)"
 tipo: "Lei Ordinária"
 numero: "2664"
 ano: 2017
+data: "2017-07-11"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com o Grupo da Terceira Idade Alegria de Viver de Lucas do Rio Verde-MT para concessão de auxílio financeiro no valor de R$ 12.600,00 (doze mil e seiscentos reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2664/l"
 arquivo_original: "Leis/Leis 2017/Lei 2664 2017 (convênio Grupo da Terceira Idade Alegria de Viver).doc"

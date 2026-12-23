@@ -3,6 +3,7 @@ titulo: "Dec. 7442 2026 - Regulamenta a Quebra de Vínculo Usuário-Profissional
 tipo: "Decreto"
 numero: "7442"
 ano: 2026
+data: "2026-02-02"
 ementa: "Regulamenta a Quebra de Vínculo entre profissional de saúde e usuário no âmbito da Rede Municipal de Saúde de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7442/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7442 2026 - Regulamenta a Quebra de Vínculo Usuário-Profissional Saúde.docx"

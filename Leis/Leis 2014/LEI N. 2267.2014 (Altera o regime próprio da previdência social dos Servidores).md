@@ -3,6 +3,7 @@ titulo: "LEI N. 2267.2014 (Altera o regime próprio da previdência social dos S
 tipo: "Lei Ordinária"
 numero: "2267"
 ano: 2014
+data: "2014-05-15"
 ementa: "Altera dispositivos da Lei n. 2.134/2013, a qual dispõe sobre a reestruturação do regime próprio da previdência social dos Servidores do Município de Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2267/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2267.2014 (Altera o regime próprio da previdência social dos Servidores).docx"

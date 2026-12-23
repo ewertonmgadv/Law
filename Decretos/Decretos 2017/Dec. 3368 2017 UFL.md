@@ -3,6 +3,7 @@ titulo: "Dec. 3368 2017 UFL"
 tipo: "Decreto"
 numero: "3368"
 ano: 2017
+data: "2017-01-02"
 ementa: "Reajusta o valor da UFL e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3368/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3368 2017 UFL.doc"

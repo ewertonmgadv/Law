@@ -3,6 +3,8 @@ titulo: "Dec. 6915 2024 - Cria a Câmara Municipal Intersetorial de Segurança A
 tipo: "Decreto"
 numero: "6915"
 ano: 2024
+data: "2024-07-11"
+ementa: "Cria, no âmbito do Sistema Nacional de Segurança Alimentar e Nutricional a Câmara Municipal Intersetorial de Segurança Alimentar e Nutricional de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6915/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6915 2024 - Cria a Câmara Municipal Intersetorial de Segurança Alimentar e Nutricional - CAISAN.doc"
 formato_original: "doc"

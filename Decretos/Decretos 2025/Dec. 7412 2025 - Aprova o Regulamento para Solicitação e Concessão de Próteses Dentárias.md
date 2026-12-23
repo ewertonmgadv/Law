@@ -3,6 +3,7 @@ titulo: "Dec. 7412 2025 - Aprova o Regulamento para Solicitação e Concessão d
 tipo: "Decreto"
 numero: "7412"
 ano: 2025
+data: "2025-12-29"
 ementa: "Aprova o Regulamento para Solicitação e Concessão de Reabilitação Protética no Âmbito Municipal do SUS de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7412/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7412 2025 - Aprova o Regulamento para Solicitação e Concessão de Próteses Dentárias.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6240 2023 - Altera o Dec. 5422 2021 -Programa Lucas Forte de Novo-
 tipo: "Decreto"
 numero: "6240"
 ano: 2023
+data: "2023-02-02"
 ementa: "Altera a redação do Decreto nº 5.422, de 10 de maio de 2021 que “Regulamenta o Programa Lucas Forte de Novo e dá outras Providências\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6240/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6240 2023 - Altera o Dec. 5422 2021 -Programa Lucas Forte de Novo-.doc"

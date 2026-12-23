@@ -3,6 +3,7 @@ titulo: "Dec. 3766 2018 - Abre crédito sumplementar- 546.873,00"
 tipo: "Decreto"
 numero: "3766"
 ano: 2018
+data: "2018-01-09"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3766/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3766 2018 - Abre crédito sumplementar- 546.873,00.doc"

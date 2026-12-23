@@ -3,6 +3,7 @@ titulo: "Dec. 7322 2025 - Regulamenta o Recesso do Meio do Ano Letivo - Sec. de 
 tipo: "Decreto"
 numero: "7322"
 ano: 2025
+data: "2025-10-01"
 ementa: "Estabelece o recesso escolar no meio do ano letivo, conforme calendário escolar da rede pública municipal de ensino, com férias escolares para professores e escala de trabalho para os profissionais da educação."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7322/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7322 2025 - Regulamenta o Recesso do Meio do Ano Letivo - Sec. de Educação.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3617 2023-LEGIS-Aut n 151-Proj. 42-Altera lei 1346 2006-Nasce uma c
 tipo: "Lei Ordinária"
 numero: "3617"
 ano: 2023
+data: "2023-12-11"
 ementa: "Altera e acrescenta os dispositivos da Lei Nº 1.346, de 01 de dezembro de 2006, que dispõe sobre o “Projeto Nasce uma criança, nasce uma árvore”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3617/l"
 arquivo_original: "Leis/Leis 2023/Lei 3617 2023-LEGIS-Aut n 151-Proj. 42-Altera lei 1346 2006-Nasce uma criança nasce uma árvore.doc"

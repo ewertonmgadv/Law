@@ -3,6 +3,7 @@ titulo: "Dec. 5333 2021 - Conselho Municipal de Meio Ambiente - CMMA"
 tipo: "Decreto"
 numero: "5333"
 ano: 2021
+data: "2021-03-08"
 ementa: "Nomeia membros para compor o Conselho Municipal de Meio Ambiente - CMMA, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5333/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5333 2021 - Conselho Municipal de Meio Ambiente - CMMA.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2711 2017 - Cesta de Natal"
 tipo: "Lei Ordinária"
 numero: "2711"
 ano: 2017
+data: "2017-10-27"
 ementa: "Autoriza o Poder Executivo Municipal a conceder aos Servidores Públicos da Administração Municipal, cestas de Natal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2711/l"
 arquivo_original: "Leis/Leis 2017/Lei 2711 2017 - Cesta de Natal.doc"

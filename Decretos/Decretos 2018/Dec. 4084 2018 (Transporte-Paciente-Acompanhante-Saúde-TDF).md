@@ -3,6 +3,7 @@ titulo: "Dec. 4084 2018 (Transporte-Paciente-Acompanhante-Saúde-TDF)"
 tipo: "Decreto"
 numero: "4084"
 ano: 2018
+data: "2018-10-02"
 ementa: "Aprova o Regulamento que estabelece critérios para o transporte de pacientes em Tratamento Fora do Domicílio (TFD) e seus acompanhantes, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4084/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4084 2018 (Transporte-Paciente-Acompanhante-Saúde-TDF).doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2234.2014 (Denomina Bairro Pioneiro)"
 tipo: "Lei Ordinária"
 numero: "2234"
 ano: 2014
+data: "2014-03-13"
 ementa: "Denomina Bairro Pioneiro e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2234/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2234.2014 (Denomina Bairro Pioneiro).docx"

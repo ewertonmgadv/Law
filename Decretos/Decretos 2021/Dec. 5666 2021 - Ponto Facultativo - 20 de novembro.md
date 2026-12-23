@@ -3,6 +3,7 @@ titulo: "Dec. 5666 2021 - Ponto Facultativo - 20 de novembro"
 tipo: "Decreto"
 numero: "5666"
 ano: 2021
+data: "2021-11-10"
 ementa: "Estabelece ponto facultativo para o dia 20 de novembro de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5666/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5666 2021 - Ponto Facultativo - 20 de novembro.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5599 2021 - Nomeia novos membros para composição do COMCITE"
 tipo: "Decreto"
 numero: "5599"
 ano: 2021
+data: "2021-09-29"
 ementa: "Nomeia novos membros para composição do Conselho Municipal de Ciência, Inovação e Tecnologia Educacional - COMCITE, do Município de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5599/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5599 2021 - Nomeia novos membros para composição do COMCITE.doc"

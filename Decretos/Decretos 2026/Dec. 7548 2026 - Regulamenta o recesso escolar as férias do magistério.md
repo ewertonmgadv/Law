@@ -3,6 +3,7 @@ titulo: "Dec. 7548 2026 - Regulamenta o recesso escolar as férias do magistéri
 tipo: "Decreto"
 numero: "7548"
 ano: 2026
+data: "2026-06-10"
 ementa: "Regulamenta o recesso escolar de meio de ano letivo, as férias do magistério e o regime de escala dos demais servidores da educação da Rede Pública Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7548/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7548 2026 - Regulamenta o recesso escolar as férias do magistério.docx"

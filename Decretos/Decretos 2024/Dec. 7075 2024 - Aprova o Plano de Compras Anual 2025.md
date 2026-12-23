@@ -3,6 +3,7 @@ titulo: "Dec. 7075 2024 - Aprova o Plano de Compras Anual 2025"
 tipo: "Decreto"
 numero: "7075"
 ano: 2024
+data: "2024-12-03"
 ementa: "Aprova o Plano de Contratações Anual referente ao ano de 2025, da Prefeitura Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7075/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7075 2024 - Aprova o Plano de Compras Anual 2025.doc"

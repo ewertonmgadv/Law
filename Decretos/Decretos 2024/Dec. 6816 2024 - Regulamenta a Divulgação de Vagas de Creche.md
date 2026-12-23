@@ -3,6 +3,7 @@ titulo: "Dec. 6816 2024 - Regulamenta a Divulgação de Vagas de Creche"
 tipo: "Decreto"
 numero: "6816"
 ano: 2024
+data: "2024-05-02"
 ementa: "Regulamenta a Lei nº 3.549, de 16 de agosto de 2023, para dispor da divulgação da lista de espera para vagas de creche."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6816/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6816 2024 - Regulamenta a Divulgação de Vagas de Creche.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2306 2012 - Previlucas Reajuste Benefícios"
 tipo: "Decreto"
 numero: "2306"
 ano: 2012
+data: "2012-01-23"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - PREVILUCAS, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2306/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2306 2012 - Previlucas Reajuste Benefícios.doc"

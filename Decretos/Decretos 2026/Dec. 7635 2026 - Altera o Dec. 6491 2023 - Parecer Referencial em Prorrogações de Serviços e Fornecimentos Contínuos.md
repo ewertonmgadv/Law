@@ -3,6 +3,7 @@ titulo: "Dec. 7635 2026 - Altera o Dec. 6491 2023 - Parecer Referencial em Prorr
 tipo: "Decreto"
 numero: "7635"
 ano: 2026
+data: "2026-09-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7635/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7635 2026 - Altera o Dec. 6491 2023 - Parecer Referencial em Prorrogações de Serviços e Fornecimentos Contínuos.docx"
 formato_original: "docx"

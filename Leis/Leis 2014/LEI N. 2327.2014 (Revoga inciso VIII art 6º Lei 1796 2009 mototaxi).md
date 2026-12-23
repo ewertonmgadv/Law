@@ -3,6 +3,7 @@ titulo: "LEI N. 2327.2014 (Revoga inciso VIII art 6º Lei 1796 2009 mototaxi)"
 tipo: "Lei Ordinária"
 numero: "2327"
 ano: 2014
+data: "2014-09-16"
 ementa: "Revoga o inciso VIII, do art. 6º, da Lei n. 1.796, de 30 de novembro de 2009."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2327/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2327.2014 (Revoga inciso VIII art 6º Lei 1796 2009 mototaxi).docx"

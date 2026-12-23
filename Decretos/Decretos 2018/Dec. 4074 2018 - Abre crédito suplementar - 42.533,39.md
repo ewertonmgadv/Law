@@ -3,6 +3,7 @@ titulo: "Dec. 4074 2018 - Abre crédito suplementar - 42.533,39"
 tipo: "Decreto"
 numero: "4074"
 ano: 2018
+data: "2018-09-25"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4074/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4074 2018 - Abre crédito suplementar - 42.533,39.doc"

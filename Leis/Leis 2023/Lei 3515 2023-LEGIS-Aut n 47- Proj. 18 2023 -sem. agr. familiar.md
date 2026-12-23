@@ -3,6 +3,7 @@ titulo: "Lei 3515 2023-LEGIS-Aut n 47- Proj. 18 2023 -sem. agr. familiar"
 tipo: "Lei Ordinária"
 numero: "3515"
 ano: 2023
+data: "2023-05-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3515/l"
 arquivo_original: "Leis/Leis 2023/Lei 3515 2023-LEGIS-Aut n 47- Proj. 18 2023 -sem. agr. familiar.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2541 2016 (Associação 30 novembro) - 22.230,00"
 tipo: "Lei Ordinária"
 numero: "2541"
 ano: 2016
+data: "2016-04-07"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação Trinta de Novembro para a concessão de auxílio financeiro no valor de R$ 22.230,00 (vinte e dois mil duzentos e trinta reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2541/l"
 arquivo_original: "Leis/Leis 2016/Lei 2541 2016 (Associação 30 novembro) - 22.230,00.doc"

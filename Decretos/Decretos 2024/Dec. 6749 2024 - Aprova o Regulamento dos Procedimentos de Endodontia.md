@@ -3,6 +3,7 @@ titulo: "Dec. 6749 2024 - Aprova o Regulamento dos Procedimentos de Endodontia"
 tipo: "Decreto"
 numero: "6749"
 ano: 2024
+data: "2024-04-02"
 ementa: "Estabelece critérios para a concessão de tratamento endodôntico aos munícipes de Lucas do Rio Verde - MT e aprova o Regulamento dos Procedimentos de Solicitação e Concessão de Tratamento Endodôntico por Credenciamento de Especialidade Odontológica."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6749/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6749 2024 - Aprova o Regulamento dos Procedimentos de Endodontia.doc"

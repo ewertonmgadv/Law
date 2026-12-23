@@ -3,6 +3,7 @@ titulo: "Dec. 6679 2024 - Prorrogação Alvará"
 tipo: "Decreto"
 numero: "6679"
 ano: 2024
+data: "2024-02-02"
 ementa: "Dispõe sobre a prorrogação do prazo de validade dos alvarás de funcionamento no âmbito do Município de Lucas do Rio Verde-MT, como medida temporária e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6679/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6679 2024 - Prorrogação Alvará.doc"

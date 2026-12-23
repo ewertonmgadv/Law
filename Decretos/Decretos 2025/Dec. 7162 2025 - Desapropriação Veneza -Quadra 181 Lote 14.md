@@ -3,6 +3,7 @@ titulo: "Dec. 7162 2025 - Desapropriação Veneza -Quadra 181 Lote 14"
 tipo: "Decreto"
 numero: "7162"
 ano: 2025
+data: "2025-03-11"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona em cumprimento ao previsto na Lei Municipal nº 3.430/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7162/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7162 2025 - Desapropriação Veneza -Quadra 181 Lote 14.doc"

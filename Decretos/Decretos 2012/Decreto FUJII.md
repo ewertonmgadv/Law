@@ -1,6 +1,11 @@
 ---
 titulo: "Decreto FUJII"
 tipo: "Decreto"
+numero: "2323"
+ano: 2012
+data: "2012-02-15"
+ementa: "Altera a terceira do Termo de Compromisso de Caução, anexo único do Decreto 2.291, de 14 de dezembro de 2011."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2323/d"
 arquivo_original: "Decretos/Decretos 2012/Decreto FUJII.pdf"
 formato_original: "pdf"
 paginas: 8

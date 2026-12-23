@@ -3,6 +3,7 @@ titulo: "Dec. 5829 2022 - Substituição Tributária 2"
 tipo: "Decreto"
 numero: "5829"
 ano: 2022
+data: "2022-03-09"
 ementa: "Regulamenta a responsabilidade tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5829/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5829 2022 - Substituição Tributária 2.doc"

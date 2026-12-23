@@ -3,6 +3,7 @@ titulo: "Dec. 5509 2021 - Dispõe sobre a convocação IX Conferência"
 tipo: "Decreto"
 numero: "5509"
 ano: 2021
+data: "2021-07-20"
 ementa: "Dispõe sobre a convocação da IX Conferência Municipal de Assistência Social, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5509/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5509 2021 - Dispõe sobre a convocação IX Conferência.doc"

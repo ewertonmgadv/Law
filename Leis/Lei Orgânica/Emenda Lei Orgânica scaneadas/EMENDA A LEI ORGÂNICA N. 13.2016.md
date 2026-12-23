@@ -3,7 +3,7 @@ titulo: "EMENDA A LEI ORGÂNICA N. 13.2016"
 tipo: "Lei Orgânica"
 numero: "13"
 ano: 2016
-ementa: "Altera dispositivos da Lei Orgânica Municipal e dá"
+ementa: "Altera dispositivos da Lei Orgânica Municipal e dá outras providências."
 arquivo_original: "Leis/Lei Orgânica/Emenda Lei Orgânica scaneadas/EMENDA A LEI ORGÂNICA N. 13.2016.pdf"
 formato_original: "pdf"
 paginas: 1

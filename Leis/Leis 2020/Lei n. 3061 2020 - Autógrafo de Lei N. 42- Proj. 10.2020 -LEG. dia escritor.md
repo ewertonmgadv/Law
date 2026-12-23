@@ -3,6 +3,7 @@ titulo: "Lei n. 3061 2020 - Autógrafo de Lei N. 42- Proj. 10.2020 -LEG. dia esc
 tipo: "Lei Ordinária"
 numero: "3061"
 ano: 2020
+data: "2020-06-10"
 ementa: "Institui o Dia Municipal do Escritor e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3061/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3061 2020 - Autógrafo de Lei N. 42- Proj. 10.2020 -LEG. dia escritor.doc"

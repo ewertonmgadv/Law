@@ -3,6 +3,7 @@ titulo: "Dec. 6142 2022 - Ponto Facultativo -23-12-30-12-fim de ano"
 tipo: "Decreto"
 numero: "6142"
 ano: 2022
+data: "2022-11-07"
 ementa: "Estabelece ponto facultativo no âmbito da Administração Pública Direta e Indireta nos dias que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6142/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6142 2022 - Ponto Facultativo -23-12-30-12-fim de ano.doc"

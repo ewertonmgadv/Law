@@ -3,6 +3,7 @@ titulo: "Dec. 7613 2026 - Institui a Política de Alfabetização"
 tipo: "Decreto"
 numero: "7613"
 ano: 2026
+data: "2026-08-31"
 ementa: "Institui a Política Municipal de Alfabetização no Município de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7613/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7613 2026 - Institui a Política de Alfabetização.docx"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3058 2020 - Autógrafo de Lei N. 34.2020 - Proj. 47 2019 -Dia de
 tipo: "Lei Ordinária"
 numero: "3058"
 ano: 2020
+data: "2020-05-20"
 ementa: "Institui o Dia Municipal de Combate ao Feminicídio no Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3058/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3058 2020 - Autógrafo de Lei N. 34.2020 - Proj. 47 2019 -Dia de combate ao feminicidio.doc"

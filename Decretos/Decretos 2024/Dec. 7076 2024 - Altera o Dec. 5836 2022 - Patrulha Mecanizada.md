@@ -3,6 +3,7 @@ titulo: "Dec. 7076 2024 - Altera o Dec. 5836 2022 - Patrulha Mecanizada"
 tipo: "Decreto"
 numero: "7076"
 ano: 2024
+data: "2024-12-03"
 ementa: "Altera o Decreto nº 5.836, de 15 de março de 2022, que “Dispõe sobre normas e procedimentos para utilização dos serviços da Patrulha Agrícola Mecanizada no âmbito do Município de Lucas do Rio Verde, e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7076/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7076 2024 - Altera o Dec. 5836 2022 - Patrulha Mecanizada.doc"

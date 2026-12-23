@@ -1,13 +1,15 @@
 ---
 titulo: "Dec. 2018 - Conselho Municipal de Educação-nova composição"
 tipo: "Decreto"
-numero: "2018"
+numero: "3997"
 ano: 2018
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/2018/d"
+data: "2018-07-16"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3997/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 2018 - Conselho Municipal de Educação-nova composição.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2018"
 ---
 # Dec. 2018 - Conselho Municipal de Educação-nova composição
 

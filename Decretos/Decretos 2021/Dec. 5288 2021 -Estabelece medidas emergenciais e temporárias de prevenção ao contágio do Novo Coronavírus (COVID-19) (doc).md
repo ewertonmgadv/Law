@@ -3,6 +3,7 @@ titulo: "Dec. 5288 2021 -Estabelece medidas emergenciais e temporárias de preve
 tipo: "Decreto"
 numero: "5288"
 ano: 2021
+data: "2021-02-01"
 ementa: "Estabelece medidas emergenciais e temporárias de prevenção ao contágio do Novo Coronavírus (COVID-19) no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5288/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5288 2021 -Estabelece medidas emergenciais e temporárias de prevenção ao contágio do Novo Coronavírus (COVID-19).doc"

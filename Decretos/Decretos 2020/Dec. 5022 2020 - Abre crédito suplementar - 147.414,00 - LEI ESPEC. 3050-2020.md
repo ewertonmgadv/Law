@@ -3,6 +3,7 @@ titulo: "Dec. 5022 2020 - Abre crédito suplementar - 147.414,00 - LEI ESPEC. 30
 tipo: "Decreto"
 numero: "5022"
 ano: 2020
+data: "2020-09-15"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5022/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5022 2020 - Abre crédito suplementar - 147.414,00 - LEI ESPEC. 3050-2020.doc"

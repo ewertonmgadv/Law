@@ -3,6 +3,7 @@ titulo: "Dec. 4185 2018 - Abre crédito suplementar - SAAE 60.000"
 tipo: "Decreto"
 numero: "4185"
 ano: 2018
+data: "2018-12-17"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4185/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4185 2018 - Abre crédito suplementar - SAAE 60.000.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3068 2020 - Autógrafo de Lei N. 54 - Proj. 47 2020 - (Termo de 
 tipo: "Lei Ordinária"
 numero: "3068"
 ano: 2020
+data: "2020-07-01"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Associação Recreativa, Esportiva e Cultural São Cristóvão para concessão de auxílio financeiro no valor de R$ 72.000,00 (setenta e dois mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3068/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3068 2020 - Autógrafo de Lei N. 54 - Proj. 47 2020 - (Termo de Fomento São Cristóvão 2019).doc"

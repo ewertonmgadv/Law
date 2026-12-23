@@ -3,6 +3,7 @@ titulo: "Dec. 6002 2022 - Abre crédito suplementar - 779.121,97"
 tipo: "Decreto"
 numero: "6002"
 ano: 2022
+data: "2022-07-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6002/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6002 2022 - Abre crédito suplementar - 779.121,97.doc"

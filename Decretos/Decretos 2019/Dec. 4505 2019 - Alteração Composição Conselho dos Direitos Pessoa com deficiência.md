@@ -3,6 +3,7 @@ titulo: "Dec. 4505 2019 - Alteração Composição Conselho dos Direitos Pessoa 
 tipo: "Decreto"
 numero: "4505"
 ano: 2019
+data: "2019-10-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4505/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4505 2019 - Alteração Composição Conselho dos Direitos Pessoa com deficiência.doc"
 formato_original: "doc"

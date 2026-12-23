@@ -3,6 +3,7 @@ titulo: "Dec. 2664 2014- Altera membros do Comitê de Investimentos da Previluca
 tipo: "Decreto"
 numero: "2664"
 ano: 2014
+data: "2014-05-05"
 ementa: "Altera a composição do “Comitê de Investimentos do Instituto de Previdência Social dos Servidores Públicos do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2664/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2664 2014- Altera membros do Comitê de Investimentos da Previlucas.docx"

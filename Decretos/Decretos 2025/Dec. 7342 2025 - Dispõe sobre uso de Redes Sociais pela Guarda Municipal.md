@@ -3,6 +3,7 @@ titulo: "Dec. 7342 2025 - Dispõe sobre uso de Redes Sociais pela Guarda Municip
 tipo: "Decreto"
 numero: "7342"
 ano: 2025
+data: "2025-10-17"
 ementa: "Dispõe sobre o uso de redes sociais pelos integrantes da Guarda Civil Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7342/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7342 2025 - Dispõe sobre uso de Redes Sociais pela Guarda Municipal.doc"

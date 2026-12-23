@@ -3,6 +3,7 @@ titulo: "Dec. 6781 2024 - Regulamenta o Reenquadramento ACS e ACE"
 tipo: "Decreto"
 numero: "6781"
 ano: 2024
+data: "2024-04-09"
 ementa: "Regulamenta o art. 34-A da Lei Complementar nº 224, de 07 de abril de 2022 e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6781/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6781 2024 - Regulamenta o Reenquadramento ACS e ACE.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento G
 tipo: "Lei Ordinária"
 numero: "2163"
 ano: 2013
+data: "2013-09-30"
 ementa: "Altera a Lei n. 2076/2012 (PPA exercício 2010/2013) e a Lei n. 2077/2012 (LDO exercício de 2013), e abre Crédito Especial na Lei n. 2078/2012 (Lei Orçamentária Anual para 2013) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2163/l"
 arquivo_original: "Leis/Leis 2013/Lei 2163 2013 (Crédito Suplementar R$ 3.250.000,00 para o Orçamento Geral do Executivo).doc"

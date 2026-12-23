@@ -3,6 +3,7 @@ titulo: "Dec. 5977 2022 - Oficinas de Veiculos Automotores Passíveis de Licenci
 tipo: "Decreto"
 numero: "5977"
 ano: 2022
+data: "2022-07-08"
 ementa: "Institui que as atividades que envolvam oficinas de veículos automotores são passiveis de licenciamento."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5977/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5977 2022 - Oficinas de Veiculos Automotores Passíveis de Licenciamento.doc"

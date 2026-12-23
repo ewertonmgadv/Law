@@ -3,6 +3,7 @@ titulo: "Lei 2158 2013 - (Cria o Conselho Municipal do Polo de Apoio Presencial 
 tipo: "Lei Ordinária"
 numero: "2158"
 ano: 2013
+data: "2013-09-26"
 ementa: "Dispõe sobre a criação do Conselho do Polo Universitário de Apoio Presencial da Universidade Aberta do Brasil - UAB, no âmbito do Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2158/l"
 arquivo_original: "Leis/Leis 2013/Lei 2158 2013 - (Cria o Conselho Municipal do Polo de Apoio Presencial - UAB)-2.doc"

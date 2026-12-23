@@ -3,6 +3,7 @@ titulo: "Dec. 7586 2026 - Regulamenta o Procedimento para Vacinação nas Escola
 tipo: "Decreto"
 numero: "7586"
 ano: 2026
+data: "2026-07-22"
 ementa: "Regulamenta o procedimento para vacinação nas Escolas para os alunos da Educação Infantil e do Ensino Fundamental das escolas públicas e privadas do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7586/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7586 2026 - Regulamenta o Procedimento para Vacinação nas Escolas.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6129 2022 - Desapropriação Lote 03-A6-Setor 02"
 tipo: "Decreto"
 numero: "6129"
 ano: 2022
+data: "2022-10-31"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural Lote 03-A6 do Setor 02, para fins de implantação do Complexo Turístico Oeste."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6129/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6129 2022 - Desapropriação Lote 03-A6-Setor 02.doc"

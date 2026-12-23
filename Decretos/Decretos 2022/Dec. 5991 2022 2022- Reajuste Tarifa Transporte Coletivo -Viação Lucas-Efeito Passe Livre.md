@@ -3,6 +3,7 @@ titulo: "Dec. 5991 2022 2022- Reajuste Tarifa Transporte Coletivo -Viação Luca
 tipo: "Decreto"
 numero: "5991"
 ano: 2022
+data: "2022-07-19"
 ementa: "Reajusta a Tarifa de Transporte Coletivo Público de Passageiros."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5991/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5991 2022 2022- Reajuste Tarifa Transporte Coletivo -Viação Lucas-Efeito Passe Livre.doc"

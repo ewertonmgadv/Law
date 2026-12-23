@@ -3,6 +3,7 @@ titulo: "Dec. 6109 2022-Transporte Gratuito eleição"
 tipo: "Decreto"
 numero: "6109"
 ano: 2022
+data: "2022-10-24"
 ementa: "Dispõe sobre a suspensão da cobrança da tarifa pública aos usuários do serviço de transporte público coletivo para o dia da eleição no Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6109/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6109 2022-Transporte Gratuito eleição.doc"

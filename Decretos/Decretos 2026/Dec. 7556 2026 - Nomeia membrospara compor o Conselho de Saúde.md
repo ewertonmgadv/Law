@@ -3,6 +3,7 @@ titulo: "Dec. 7556 2026 - Nomeia membrospara compor o Conselho de Saúde"
 tipo: "Decreto"
 numero: "7556"
 ano: 2026
+data: "2026-06-24"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Saúde, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7556/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7556 2026 - Nomeia membrospara compor o Conselho de Saúde.docx"

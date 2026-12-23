@@ -3,6 +3,7 @@ titulo: "Lei 3996 2026-PL 64 2026 - Doação Terra - Associação Passos que Evo
 tipo: "Lei Ordinária"
 numero: "3996"
 ano: 2026
+data: "2026-09-23"
 ementa: "Autoriza o Poder Executivo a doar 2.000 m³ (dois mil metros cúbicos) de terra à Associação Passos que Evoluem e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3996/l"
 arquivo_original: "Leis/Leis 2026/Lei 3996 2026-PL 64 2026 - Doação Terra - Associação Passos que Evoluem.docx"

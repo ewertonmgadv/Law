@@ -3,6 +3,7 @@ titulo: "Dec. 5268 2021 - Revoga o inciso IV do art. 3°-Decreto 5258-2021-COVID
 tipo: "Decreto"
 numero: "5268"
 ano: 2021
+data: "2021-01-15"
 ementa: "Revoga dispositivo do Decreto n. 5.258/2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5268/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5268 2021 - Revoga o inciso IV do art. 3°-Decreto 5258-2021-COVID.doc"

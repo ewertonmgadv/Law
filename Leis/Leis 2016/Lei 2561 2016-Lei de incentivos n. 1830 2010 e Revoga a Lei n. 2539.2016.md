@@ -3,6 +3,7 @@ titulo: "Lei 2561 2016-Lei de incentivos n. 1830 2010 e Revoga a Lei n. 2539.201
 tipo: "Lei Ordinária"
 numero: "2561"
 ano: 2016
+data: "2016-06-30"
 ementa: "Altera dispositivos da Lei n. 1.830 de 05 de abril de 2010 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2561/l"
 arquivo_original: "Leis/Leis 2016/Lei 2561 2016-Lei de incentivos n. 1830 2010 e Revoga a Lei n. 2539.2016.doc"

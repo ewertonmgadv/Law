@@ -3,6 +3,7 @@ titulo: "Dec. 3563 2017 - Repasse do CMDCA-Instituto Padre João Peter"
 tipo: "Decreto"
 numero: "3563"
 ano: 2017
+data: "2017-08-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3563/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3563 2017 - Repasse do CMDCA-Instituto Padre João Peter.doc"
 formato_original: "doc"

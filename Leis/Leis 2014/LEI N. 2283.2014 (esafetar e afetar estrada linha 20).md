@@ -3,6 +3,7 @@ titulo: "LEI N. 2283.2014 (esafetar e afetar estrada linha 20)"
 tipo: "Lei Ordinária"
 numero: "2283"
 ano: 2014
+data: "2014-06-17"
 ementa: "Autoriza o Poder Executivo Municipal a desafetar e afetar imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2283/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2283.2014 (esafetar e afetar estrada linha 20).doc"

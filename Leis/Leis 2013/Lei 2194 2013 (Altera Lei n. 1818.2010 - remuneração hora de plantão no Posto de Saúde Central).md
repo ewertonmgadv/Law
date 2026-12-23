@@ -3,6 +3,7 @@ titulo: "Lei 2194 2013 (Altera Lei n. 1818.2010 - remuneração hora de plantão
 tipo: "Lei Ordinária"
 numero: "2194"
 ano: 2013
+data: "2013-12-09"
 ementa: "Altera a redação dos incisos I ao IV do parágrafo único do artigo 4º da Lei 1.818, de 1º de março de 2010 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2194/l"
 arquivo_original: "Leis/Leis 2013/Lei 2194 2013 (Altera Lei n. 1818.2010 - remuneração hora de plantão no Posto de Saúde Central).doc"

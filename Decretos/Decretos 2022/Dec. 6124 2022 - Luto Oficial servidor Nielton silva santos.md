@@ -3,6 +3,7 @@ titulo: "Dec. 6124 2022 - Luto Oficial servidor Nielton silva santos"
 tipo: "Decreto"
 numero: "6124"
 ano: 2022
+data: "2022-10-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6124/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6124 2022 - Luto Oficial servidor Nielton silva santos.doc"
 formato_original: "doc"

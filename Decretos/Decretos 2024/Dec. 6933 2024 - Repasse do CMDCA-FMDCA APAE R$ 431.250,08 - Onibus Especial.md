@@ -3,6 +3,7 @@ titulo: "Dec. 6933 2024 - Repasse do CMDCA-FMDCA APAE R$ 431.250,08 - Onibus Esp
 tipo: "Decreto"
 numero: "6933"
 ano: 2024
+data: "2024-07-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6933/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6933 2024 - Repasse do CMDCA-FMDCA APAE R$ 431.250,08 - Onibus Especial.doc"
 formato_original: "doc"

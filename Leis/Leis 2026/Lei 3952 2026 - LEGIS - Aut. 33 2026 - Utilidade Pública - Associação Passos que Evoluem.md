@@ -3,6 +3,7 @@ titulo: "Lei 3952 2026 - LEGIS - Aut. 33 2026 - Utilidade Pública - Associaçã
 tipo: "Lei Ordinária"
 numero: "3952"
 ano: 2026
+data: "2026-05-20"
 ementa: "Declara de utilidade pública a Associação Passos que Evoluem de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3952/l"
 arquivo_original: "Leis/Leis 2026/Lei 3952 2026 - LEGIS - Aut. 33 2026 - Utilidade Pública - Associação Passos que Evoluem.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 5198 2020 - Nomeia membros do Conselho de Assistência Social-CMAS
 tipo: "Decreto"
 numero: "5198"
 ano: 2020
+data: "2020-12-10"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5198/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5198 2020 - Nomeia membros do Conselho de Assistência Social-CMAS.doc"

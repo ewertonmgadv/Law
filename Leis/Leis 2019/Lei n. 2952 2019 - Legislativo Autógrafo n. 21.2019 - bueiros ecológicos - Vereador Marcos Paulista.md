@@ -3,6 +3,7 @@ titulo: "Lei n. 2952 2019 - Legislativo Autógrafo n. 21.2019 - bueiros ecológi
 tipo: "Lei Ordinária"
 numero: "2952"
 ano: 2019
+data: "2019-06-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2952/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2952 2019 - Legislativo Autógrafo n. 21.2019 - bueiros ecológicos - Vereador Marcos Paulista.doc"
 formato_original: "doc"

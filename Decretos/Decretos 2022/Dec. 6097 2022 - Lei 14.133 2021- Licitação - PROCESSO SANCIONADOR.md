@@ -3,6 +3,7 @@ titulo: "Dec. 6097 2022 - Lei 14.133 2021- Licitação - PROCESSO SANCIONADOR"
 tipo: "Decreto"
 numero: "6097"
 ano: 2022
+data: "2022-10-13"
 ementa: "Regulamenta a aplicação de sanções administrativas previstas pela Lei nº 14.133 de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6097/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6097 2022 - Lei 14.133 2021- Licitação - PROCESSO SANCIONADOR.doc"

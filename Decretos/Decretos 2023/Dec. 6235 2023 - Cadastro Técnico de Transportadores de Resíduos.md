@@ -3,6 +3,7 @@ titulo: "Dec. 6235 2023 - Cadastro Técnico de Transportadores de Resíduos"
 tipo: "Decreto"
 numero: "6235"
 ano: 2023
+data: "2023-01-31"
 ementa: "Dispõe sobre o Cadastro Técnico Municipal de Prestadores de Serviço de Transporte de Resíduos de Construção Civil Classes A B e C, Podas e Volumosos e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6235/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6235 2023 - Cadastro Técnico de Transportadores de Resíduos.doc"

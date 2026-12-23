@@ -3,6 +3,7 @@ titulo: "Dec. 2460 2013 Loteamento Bandeirantes IV"
 tipo: "Decreto"
 numero: "2460"
 ano: 2013
+data: "2013-02-07"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Bandeirantes IV”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2460/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2460 2013 Loteamento Bandeirantes IV.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2153 2013 (Doação Lote ao SENAI  e SESI)"
 tipo: "Lei Ordinária"
 numero: "2153"
 ano: 2013
+data: "2013-09-11"
 ementa: "Autoriza o Poder Executivo a doar imóveis que menciona ao Serviço Nacional de Aprendizagem Industrial – SENAI - MT e ao Serviço Social da Indústria - SESI - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2153/l"
 arquivo_original: "Leis/Leis 2013/Lei 2153 2013 (Doação Lote ao SENAI  e SESI).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5798 2022 - Avaliação de bens imóveis públicos"
 tipo: "Decreto"
 numero: "5798"
 ano: 2022
+data: "2022-02-04"
 ementa: "Estabelece novos critérios para avaliação de bens imóveis públicos e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5798/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5798 2022 - Avaliação de bens imóveis públicos.doc"

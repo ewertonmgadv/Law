@@ -3,6 +3,7 @@ titulo: "Dec. 5436 2021 - MACRORREGIÕES-Programas de saúde"
 tipo: "Decreto"
 numero: "5436"
 ano: 2021
+data: "2021-05-26"
 ementa: "Determina as macrorregiões de abrangência dos Programas de Saúde da Família e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5436/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5436 2021 - MACRORREGIÕES-Programas de saúde.doc"

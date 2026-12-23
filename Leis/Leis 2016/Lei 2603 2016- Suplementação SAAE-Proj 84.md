@@ -3,6 +3,7 @@ titulo: "Lei 2603 2016- Suplementação SAAE-Proj 84"
 tipo: "Lei Ordinária"
 numero: "2603"
 ano: 2016
+data: "2016-12-08"
 ementa: "Altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2449/2015 (LDO exercício de 2016) e alterações e abre Crédito Suplementar na Lei n. 2503/2015 (Lei Orçamentária Anual para 2016) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2603/l"
 arquivo_original: "Leis/Leis 2016/Lei 2603 2016- Suplementação SAAE-Proj 84.doc"

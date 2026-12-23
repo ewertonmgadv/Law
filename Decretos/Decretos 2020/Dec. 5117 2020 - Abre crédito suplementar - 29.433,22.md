@@ -3,6 +3,7 @@ titulo: "Dec. 5117 2020 - Abre crédito suplementar - 29.433,22"
 tipo: "Decreto"
 numero: "5117"
 ano: 2020
+data: "2020-11-09"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5117/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5117 2020 - Abre crédito suplementar - 29.433,22.doc"

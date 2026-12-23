@@ -3,6 +3,7 @@ titulo: "Dec. 7653 2026 - Institui a Câmara de Prevenção e Resolução de Con
 tipo: "Decreto"
 numero: "7653"
 ano: 2026
+data: "2026-10-07"
 ementa: "Institui a Câmara de Prevenção e Resolução Administrativa de Conflitos da Regularização Fundiária Urbana do Núcleo Urbano Informal Consolidado Colina Verde – CPRAC/Colina Verde, e estabelece normas para seu funcionamento."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7653/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7653 2026 - Institui a Câmara de Prevenção e Resolução de Conflitos do REURB Colina Verde - Macucos.docx"

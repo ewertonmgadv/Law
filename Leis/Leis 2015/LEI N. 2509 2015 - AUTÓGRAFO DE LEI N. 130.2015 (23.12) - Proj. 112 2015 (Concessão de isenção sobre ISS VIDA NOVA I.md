@@ -3,6 +3,7 @@ titulo: "LEI N. 2509 2015 - AUTÓGRAFO DE LEI N. 130.2015 (23.12) - Proj. 112 20
 tipo: "Lei Ordinária"
 numero: "2509"
 ano: 2015
+data: "2015-12-23"
 ementa: "Dispõe sobre a concessão de isenção sobre o Imposto Sobre Serviços de Qualquer Natureza-ISSQN para todos os prestadores de serviços de edificação e execução de infraestrutura realizados através do Programa Minha Casa, Minha Vida, enquadrados na faixa 01 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2509/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2509 2015 - AUTÓGRAFO DE LEI N. 130.2015 (23.12) - Proj. 112 2015 (Concessão de isenção sobre ISS VIDA NOVA I.doc"

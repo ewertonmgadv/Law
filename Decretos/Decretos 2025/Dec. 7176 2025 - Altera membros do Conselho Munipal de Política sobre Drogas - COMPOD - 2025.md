@@ -3,6 +3,7 @@ titulo: "Dec. 7176 2025 - Altera membros do Conselho Munipal de Política sobre 
 tipo: "Decreto"
 numero: "7176"
 ano: 2025
+data: "2025-04-01"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7176/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7176 2025 - Altera membros do Conselho Munipal de Política sobre Drogas - COMPOD - 2025.doc"

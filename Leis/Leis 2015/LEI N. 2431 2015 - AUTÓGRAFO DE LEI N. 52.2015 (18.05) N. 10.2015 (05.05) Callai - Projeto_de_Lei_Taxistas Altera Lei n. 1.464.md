@@ -3,6 +3,7 @@ titulo: "LEI N. 2431 2015 - AUTÓGRAFO DE LEI N. 52.2015 (18.05) N. 10.2015 (05.
 tipo: "Lei Ordinária"
 numero: "2431"
 ano: 2015
+data: "2015-05-21"
 ementa: "Altera dispositivos da Lei n. 1464/2007, que disciplina o serviço de passageiros em veículos de aluguel (táxi)."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2431/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2431 2015 - AUTÓGRAFO DE LEI N. 52.2015 (18.05) N. 10.2015 (05.05) Callai - Projeto_de_Lei_Taxistas Altera Lei n. 1.464.doc"

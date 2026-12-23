@@ -3,6 +3,7 @@ titulo: "Dec. 4181 2018 - Critérios-Concessão-Exames-não disponibilizados-SUS
 tipo: "Decreto"
 numero: "4181"
 ano: 2018
+data: "2018-12-14"
 ementa: "Estabelece critérios para a concessão de exames não disponibilizados através da Rede SUS aos munícipes de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4181/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4181 2018 - Critérios-Concessão-Exames-não disponibilizados-SUS.doc"

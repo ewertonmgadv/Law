@@ -3,6 +3,7 @@ titulo: "Dec. 7406 2025 - Nomeia membros do Conselho Mun. dos Direitos da Crian�
 tipo: "Decreto"
 numero: "7406"
 ano: 2025
+data: "2025-12-22"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7406/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7406 2025 - Nomeia membros do Conselho Mun. dos Direitos da Criança e do Adolescente - CMDCA 2025-2027.doc"

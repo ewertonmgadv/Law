@@ -3,6 +3,7 @@ titulo: "Dec. 5779 2022 - Reajuste Benefícios 2022"
 tipo: "Decreto"
 numero: "5779"
 ano: 2022
+data: "2022-01-21"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde/MT - PREVILUCAS, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5779/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5779 2022 - Reajuste Benefícios 2022.doc"

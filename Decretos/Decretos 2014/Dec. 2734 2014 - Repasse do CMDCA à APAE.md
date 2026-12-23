@@ -3,6 +3,7 @@ titulo: "Dec. 2734 2014 - Repasse do CMDCA à APAE"
 tipo: "Decreto"
 numero: "2734"
 ano: 2014
+data: "2014-09-04"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2734/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2734 2014 - Repasse do CMDCA à APAE.doc"
 formato_original: "doc"

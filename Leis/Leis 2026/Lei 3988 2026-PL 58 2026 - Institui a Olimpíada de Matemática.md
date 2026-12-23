@@ -3,6 +3,7 @@ titulo: "Lei 3988 2026-PL 58 2026 - Institui a Olimpíada de Matemática"
 tipo: "Lei Ordinária"
 numero: "3988"
 ano: 2026
+data: "2026-09-11"
 ementa: "Institui o Programa Municipal de Incentivo à Aprendizagem Matemática no âmbito da Rede Municipal de Ensino de Lucas do Rio Verde, estabelece a Olimpíada Municipal de Matemática como uma de suas ações estruturantes e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3988/l"
 arquivo_original: "Leis/Leis 2026/Lei 3988 2026-PL 58 2026 - Institui a Olimpíada de Matemática.docx"

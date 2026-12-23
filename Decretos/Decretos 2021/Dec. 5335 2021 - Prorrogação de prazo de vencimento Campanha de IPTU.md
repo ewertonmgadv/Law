@@ -3,6 +3,7 @@ titulo: "Dec. 5335 2021 - Prorrogação de prazo de vencimento Campanha de IPTU"
 tipo: "Decreto"
 numero: "5335"
 ano: 2021
+data: "2021-03-10"
 ementa: "Prorroga o prazo para pagamento da cota única e parcelamento do Imposto Territorial Urbano-IPTU, referente ao exercício de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5335/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5335 2021 - Prorrogação de prazo de vencimento Campanha de IPTU.doc"

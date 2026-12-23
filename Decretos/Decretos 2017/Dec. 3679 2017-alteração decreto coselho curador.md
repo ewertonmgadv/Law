@@ -3,6 +3,7 @@ titulo: "Dec. 3679 2017-alteração decreto coselho curador"
 tipo: "Decreto"
 numero: "3679"
 ano: 2017
+data: "2017-11-01"
 ementa: "Dispõe sobre alteração da composição dos membros do Conselho Curador do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3679/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3679 2017-alteração decreto coselho curador.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2748 2014 - Nomeação CODEL"
 tipo: "Decreto"
 numero: "2748"
 ano: 2014
+data: "2014-09-24"
 ementa: "Nomeia nova composição para o Conselho de Desenvolvimento Econômico de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2748/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2748 2014 - Nomeação CODEL.doc"

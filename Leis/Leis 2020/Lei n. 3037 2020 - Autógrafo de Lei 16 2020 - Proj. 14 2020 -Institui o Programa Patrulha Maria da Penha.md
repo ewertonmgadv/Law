@@ -3,6 +3,7 @@ titulo: "Lei n. 3037 2020 - Autógrafo de Lei 16 2020 - Proj. 14 2020 -Institui 
 tipo: "Lei Ordinária"
 numero: "3037"
 ano: 2020
+data: "2020-03-13"
 ementa: "Autoriza o Chefe do Poder Executivo a instituir o Programa Patrulha Maria da Penha no Município de Lucas do Rio Verde-MT e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3037/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3037 2020 - Autógrafo de Lei 16 2020 - Proj. 14 2020 -Institui o Programa Patrulha Maria da Penha.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7446 2026 - Altera o Dec. 7139 2025 - Altera o Termo de Compromiss
 tipo: "Decreto"
 numero: "7446"
 ano: 2026
+data: "2026-02-06"
 ementa: "Altera o Anexo II, do Decreto nº 7.139, de 05 de fevereiro de 2025, que “Aprova o Condomínio de Lotes denominado ‘Condomínio de Lotes Residencial Arvoredo’”, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7446/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7446 2026 - Altera o Dec. 7139 2025 - Altera o Termo de Compromisso - Condomínio Residencial Arvoredo.docx"

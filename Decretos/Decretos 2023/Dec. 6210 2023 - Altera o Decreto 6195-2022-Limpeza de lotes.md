@@ -3,6 +3,7 @@ titulo: "Dec. 6210 2023 - Altera o Decreto 6195-2022-Limpeza de lotes"
 tipo: "Decreto"
 numero: "6210"
 ano: 2023
+data: "2023-01-03"
 ementa: "Altera dispositivo do Decreto nº 6.195/2022 que “Dispõe sobre a notificação emergencial para limpeza de lotes e terrenos baldios, bem como a desobstrução dos passeios públicos no Município de Lucas do Rio Verde-MT, e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6210/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6210 2023 - Altera o Decreto 6195-2022-Limpeza de lotes.doc"

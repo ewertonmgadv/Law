@@ -3,6 +3,7 @@ titulo: "Dec. 3424 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3424"
 ano: 2017
+data: "2017-03-28"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3424/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3424 2017 - Abre crédito suplementar.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3408 2017 - readequação JARI"
 tipo: "Decreto"
 numero: "3408"
 ano: 2017
+data: "2017-03-02"
 ementa: "Regulamenta a Junta Administrativa de Recursos de Infrações-JARI e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3408/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3408 2017 - readequação JARI.doc"

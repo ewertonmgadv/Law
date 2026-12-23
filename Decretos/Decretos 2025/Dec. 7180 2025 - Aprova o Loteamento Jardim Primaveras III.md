@@ -3,6 +3,7 @@ titulo: "Dec. 7180 2025 - Aprova o Loteamento Jardim Primaveras III"
 tipo: "Decreto"
 numero: "7180"
 ano: 2025
+data: "2025-04-01"
 ementa: "Aprova o Loteamento Urbano denominado “Jardim Primaveras III”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7180/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7180 2025 - Aprova o Loteamento Jardim Primaveras III.doc"

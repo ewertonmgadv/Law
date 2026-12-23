@@ -3,6 +3,7 @@ titulo: "Dec. 6526 2023 - Dispõe sobre a notificação emergencial para limpeza
 tipo: "Decreto"
 numero: "6526"
 ano: 2023
+data: "2023-10-06"
 ementa: "Dispõe sobre a notificação emergencial para limpeza de lotes e terrenos baldios, bem como a desobstrução dos passeios públicos no Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6526/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6526 2023 - Dispõe sobre a notificação emergencial para limpeza de lotes.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2368.2014 (Doação corola)"
 tipo: "Lei Ordinária"
 numero: "2368"
 ano: 2014
+data: "2014-12-09"
 ementa: "Dispõe sobre a doação do veículo Toyota/Corolla XEI 20 Flex, placa NUB 0404, com inscrição no patrimônio da Câmara Municipal sob n. 1053 ao Poder Executivo Municipal de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2368/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2368.2014 (Doação corola).doc"

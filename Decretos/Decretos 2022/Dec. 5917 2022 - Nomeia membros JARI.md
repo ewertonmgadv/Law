@@ -3,6 +3,7 @@ titulo: "Dec. 5917 2022 - Nomeia membros JARI"
 tipo: "Decreto"
 numero: "5917"
 ano: 2022
+data: "2022-05-16"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações-JARI e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5917/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5917 2022 - Nomeia membros JARI.doc"

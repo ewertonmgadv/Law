@@ -3,6 +3,7 @@ titulo: "Dec. 7373 2025 - Regulamenta a Emissão de Atestados e Declarações M�
 tipo: "Decreto"
 numero: "7373"
 ano: 2025
+data: "2025-11-18"
 ementa: "Regulamenta os procedimentos administrativos relativos à emissão de atestados e declarações nas Unidades Públicas de Saúde do Município e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7373/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7373 2025 - Regulamenta a Emissão de Atestados e Declarações Médicas.doc"

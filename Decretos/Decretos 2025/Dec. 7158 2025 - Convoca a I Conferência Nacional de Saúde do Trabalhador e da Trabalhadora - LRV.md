@@ -3,6 +3,7 @@ titulo: "Dec. 7158 2025 - Convoca a I Conferência Nacional de Saúde do Trabalh
 tipo: "Decreto"
 numero: "7158"
 ano: 2025
+data: "2025-03-07"
 ementa: "Dispõe sobre a Convocação da 1ª Conferência Municipal de Saúde do Trabalhador e da Trabalhadora de Lucas do Rio Verde - MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7158/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7158 2025 - Convoca a I Conferência Nacional de Saúde do Trabalhador e da Trabalhadora - LRV.doc"

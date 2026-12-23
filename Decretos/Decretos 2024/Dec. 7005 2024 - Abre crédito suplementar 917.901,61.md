@@ -3,6 +3,7 @@ titulo: "Dec. 7005 2024 - Abre crédito suplementar 917.901,61"
 tipo: "Decreto"
 numero: "7005"
 ano: 2024
+data: "2024-10-03"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7005/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7005 2024 - Abre crédito suplementar 917.901,61.doc"

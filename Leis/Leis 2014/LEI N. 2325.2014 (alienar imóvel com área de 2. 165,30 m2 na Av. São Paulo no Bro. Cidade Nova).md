@@ -3,6 +3,7 @@ titulo: "LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São
 tipo: "Lei Ordinária"
 numero: "2325"
 ano: 2014
+data: "2014-09-16"
 ementa: "Autoriza o Município de Lucas do Rio Verde a alienar imóvel e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2325/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2325.2014 (alienar imóvel com área de 2. 165,30 m2 na Av. São Paulo no Bro. Cidade Nova).doc"

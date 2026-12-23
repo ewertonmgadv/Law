@@ -3,6 +3,7 @@ titulo: "Dec. 3929 2018 - Repasse do CMDCA-FIA à ALN"
 tipo: "Decreto"
 numero: "3929"
 ano: 2018
+data: "2018-05-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3929/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3929 2018 - Repasse do CMDCA-FIA à ALN.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7245 2025 - Férias 15 Dias dos Professores"
 tipo: "Decreto"
 numero: "7245"
 ano: 2025
+data: "2025-07-04"
 ementa: "Dispõe sobre o gozo de quinze dias de férias para professores efetivos e contratados que integram o quadro de pessoal da Secretaria Municipal de Educação do Município de Lucas do Rio Verde-MT, exercício 2025."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7245/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7245 2025 - Férias 15 Dias dos Professores.doc"

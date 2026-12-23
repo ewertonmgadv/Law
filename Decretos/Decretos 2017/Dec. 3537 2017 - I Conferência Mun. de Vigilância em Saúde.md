@@ -3,6 +3,7 @@ titulo: "Dec. 3537 2017 - I Conferência Mun. de Vigilância em Saúde"
 tipo: "Decreto"
 numero: "3537"
 ano: 2017
+data: "2017-07-21"
 ementa: "Dispõe sobre a convocação da 1ª Conferência Municipal de Vigilância em Saúde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3537/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3537 2017 - I Conferência Mun. de Vigilância em Saúde.doc"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3072 2020 - Proj. 46 2020 (Suplementação excesso para repasse 
 tipo: "Lei Ordinária"
 numero: "3072"
 ano: 2020
+data: "2020-07-01"
 ementa: "Altera a Lei n° 2.725/2017 e alterações (PPA exercício 2018/2021), a Lei n° 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n° 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3072/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3072 2020 - Proj. 46 2020 (Suplementação excesso para repasse de auxilio financeiro à HSL e recursos para enfrentamento COVID-19, Saúde e Assistência Social).doc"

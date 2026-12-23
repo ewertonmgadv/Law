@@ -3,6 +3,7 @@ titulo: "Dec. 3293 2016- Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3293"
 ano: 2016
+data: "2016-11-08"
 ementa: "Abre Crédito Suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3293/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3293 2016- Abre crédito suplementar.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2540 2016 - Cleusa - controle de natalidade de animais"
 tipo: "Lei Ordinária"
 numero: "2540"
 ano: 2016
+data: "2016-04-04"
 ementa: "Institui a Política Municipal do Controle de Natalidade de Cães e Gatos e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2540/l"
 arquivo_original: "Leis/Leis 2016/Lei 2540 2016 - Cleusa - controle de natalidade de animais.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7493 2026 - Tomba como Patrimônio Histórico a Festa São Cristó
 tipo: "Decreto"
 numero: "7493"
 ano: 2026
+data: "2026-04-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7493/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7493 2026 - Tomba como Patrimônio Histórico a Festa São Cristóvão.docx"
 formato_original: "docx"

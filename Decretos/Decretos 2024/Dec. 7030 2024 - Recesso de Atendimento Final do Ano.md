@@ -3,6 +3,7 @@ titulo: "Dec. 7030 2024 - Recesso de Atendimento Final do Ano"
 tipo: "Decreto"
 numero: "7030"
 ano: 2024
+data: "2024-10-23"
 ementa: "Dispõe sobre o expediente nos órgãos e entidades da Administração Pública Municipal, direta e autárquica, no período de 23 de dezembro de 2024 a 03 de janeiro de 2025, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7030/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7030 2024 - Recesso de Atendimento Final do Ano.doc"

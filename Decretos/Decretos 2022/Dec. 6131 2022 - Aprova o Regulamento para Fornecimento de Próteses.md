@@ -3,6 +3,7 @@ titulo: "Dec. 6131 2022 - Aprova o Regulamento para Fornecimento de Próteses"
 tipo: "Decreto"
 numero: "6131"
 ano: 2022
+data: "2022-11-01"
 ementa: "Aprova o Regulamento para Solicitação e Concessão de Reabilitação Protética no Âmbito Municipal do SUS de Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6131/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6131 2022 - Aprova o Regulamento para Fornecimento de Próteses.doc"

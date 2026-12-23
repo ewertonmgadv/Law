@@ -3,6 +3,7 @@ titulo: "Dec. 3761 2018 - Divulga feriados nacional-estadual e pontos facultativ
 tipo: "Decreto"
 numero: "3761"
 ano: 2018
+data: "2018-01-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3761/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3761 2018 - Divulga feriados nacional-estadual e pontos facultativos.doc"
 formato_original: "doc"

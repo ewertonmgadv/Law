@@ -3,6 +3,7 @@ titulo: "Dec. 4338 2019 - Abre crédito suplementar - 138.345,00"
 tipo: "Decreto"
 numero: "4338"
 ano: 2019
+data: "2019-05-16"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4338/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4338 2019 - Abre crédito suplementar - 138.345,00.doc"

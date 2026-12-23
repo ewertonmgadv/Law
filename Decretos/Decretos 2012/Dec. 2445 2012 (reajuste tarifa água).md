@@ -3,6 +3,7 @@ titulo: "Dec. 2445 2012 (reajuste tarifa água)"
 tipo: "Decreto"
 numero: "2445"
 ano: 2012
+data: "2012-12-20"
 ementa: "Reajusta o valor da tarifa de água da Autarquia Municipal – SAAE - Serviço Autônomo de Água e Esgoto e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2445/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2445 2012 (reajuste tarifa água).doc"

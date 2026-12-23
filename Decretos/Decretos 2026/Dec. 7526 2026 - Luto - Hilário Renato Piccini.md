@@ -3,6 +3,7 @@ titulo: "Dec. 7526 2026 - Luto - Hilário Renato Piccini"
 tipo: "Decreto"
 numero: "7526"
 ano: 2026
+data: "2026-05-08"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7526/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7526 2026 - Luto - Hilário Renato Piccini.docx"
 formato_original: "docx"

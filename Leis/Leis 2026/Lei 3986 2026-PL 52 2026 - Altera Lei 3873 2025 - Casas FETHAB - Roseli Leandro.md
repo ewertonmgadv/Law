@@ -3,6 +3,7 @@ titulo: "Lei 3986 2026-PL 52 2026 - Altera Lei 3873 2025 - Casas FETHAB - Roseli
 tipo: "Lei Ordinária"
 numero: "3986"
 ano: 2026
+data: "2026-09-11"
 ementa: "Acrescenta dispositivo à Lei nº 3.873, de 24 de setembro de 2025, que “Autoriza o Poder Executivo a alienar imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3986/l"
 arquivo_original: "Leis/Leis 2026/Lei 3986 2026-PL 52 2026 - Altera Lei 3873 2025 - Casas FETHAB - Roseli Leandro.docx"

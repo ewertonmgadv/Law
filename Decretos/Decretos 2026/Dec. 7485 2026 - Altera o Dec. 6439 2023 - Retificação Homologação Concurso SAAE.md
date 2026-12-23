@@ -3,6 +3,7 @@ titulo: "Dec. 7485 2026 - Altera o Dec. 6439 2023 - Retificação Homologação 
 tipo: "Decreto"
 numero: "7485"
 ano: 2026
+data: "2026-03-27"
 ementa: "Altera o Anexo Único do Decreto nº 6.439, de 03 de agosto de 2023, que “Homologa o Resultado Final do Concurso Público nº 01/2023 do SAAE - Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde / MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7485/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7485 2026 - Altera o Dec. 6439 2023 - Retificação Homologação Concurso SAAE.docx"

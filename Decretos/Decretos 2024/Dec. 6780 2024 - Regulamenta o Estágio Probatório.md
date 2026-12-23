@@ -3,6 +3,7 @@ titulo: "Dec. 6780 2024 - Regulamenta o Estágio Probatório"
 tipo: "Decreto"
 numero: "6780"
 ano: 2024
+data: "2024-04-08"
 ementa: "Regulamenta o Sistema de Avaliação Especial de Desempenho de Estágio Probatório dos servidores públicos municipais de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6780/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6780 2024 - Regulamenta o Estágio Probatório.doc"

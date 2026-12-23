@@ -3,6 +3,7 @@ titulo: "Dec. 2777 2014- Decreto Ouvidoria SUS"
 tipo: "Decreto"
 numero: "2777"
 ano: 2014
+data: "2014-11-03"
 ementa: "Dispõe sobre a criação da Ouvidoria de Gestão do Sistema Único de Saúde – SUS no âmbito Municipal, define competências, nomeia ouvidores e dá ouras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2777/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2777 2014- Decreto Ouvidoria SUS.doc"

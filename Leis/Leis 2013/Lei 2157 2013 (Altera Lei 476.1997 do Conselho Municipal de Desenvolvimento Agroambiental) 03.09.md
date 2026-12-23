@@ -3,6 +3,7 @@ titulo: "Lei 2157 2013 (Altera Lei 476.1997 do Conselho Municipal de Desenvolvim
 tipo: "Lei Ordinária"
 numero: "2157"
 ano: 2013
+data: "2013-09-26"
 ementa: "Altera dispositivos do art. 6 da Lei n. 496/1997, que cria o Conselho Municipal de Desenvolvimento Agroambiental - CMDA e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2157/l"
 arquivo_original: "Leis/Leis 2013/Lei 2157 2013 (Altera Lei 476.1997 do Conselho Municipal de Desenvolvimento Agroambiental) 03.09.doc"

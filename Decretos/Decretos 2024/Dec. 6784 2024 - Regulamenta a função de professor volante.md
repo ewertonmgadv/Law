@@ -3,6 +3,8 @@ titulo: "Dec. 6784 2024 - Regulamenta a função de professor volante"
 tipo: "Decreto"
 numero: "6784"
 ano: 2024
+data: "2024-04-09"
+ementa: "Regulamentação da Função de Professor Volante no Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6784/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6784 2024 - Regulamenta a função de professor volante.doc"
 formato_original: "doc"

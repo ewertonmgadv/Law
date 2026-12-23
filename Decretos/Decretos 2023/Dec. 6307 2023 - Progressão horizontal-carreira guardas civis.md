@@ -3,6 +3,7 @@ titulo: "Dec. 6307 2023 - Progressão horizontal-carreira guardas civis"
 tipo: "Decreto"
 numero: "6307"
 ano: 2023
+data: "2023-04-18"
 ementa: "Regulamenta a Progressão Horizontal na carreira dos Guardas Civis do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6307/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6307 2023 - Progressão horizontal-carreira guardas civis.doc"

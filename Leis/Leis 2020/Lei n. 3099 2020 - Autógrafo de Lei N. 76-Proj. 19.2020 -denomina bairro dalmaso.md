@@ -3,7 +3,8 @@ titulo: "Lei n. 3099 2020 - Autógrafo de Lei N. 76-Proj. 19.2020 -denomina bair
 tipo: "Lei Ordinária"
 numero: "3099"
 ano: 2020
-ementa: "Denomina de* *BAIRRO DALMASO* *a área de terras urbanas localizadas em Lucas do Rio Verde - MT e dá outras Providências"
+data: "2020-09-28"
+ementa: "Denomina de* *BAIRRO DALMASO* *a área de terras urbanas localizadas em Lucas do Rio Verde - MT e dá outras Providências O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faz saber que a Câmara Municipal aprovou e ele sanciona e promulga a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3099/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3099 2020 - Autógrafo de Lei N. 76-Proj. 19.2020 -denomina bairro dalmaso.doc"
 formato_original: "doc"

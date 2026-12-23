@@ -3,6 +3,7 @@ titulo: "Dec. 5164 2020 - Abre crédito suplementar - LEI ESPECÍFICA 3110 - 202
 tipo: "Decreto"
 numero: "5164"
 ano: 2020
+data: "2020-11-30"
 ementa: "Abre crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5164/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5164 2020 - Abre crédito suplementar - LEI ESPECÍFICA 3110 - 2020.doc"

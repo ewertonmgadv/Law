@@ -3,6 +3,7 @@ titulo: "Dec. 5553 2021 - Nomear Conselho Curador e Fiscal - 2021 2023"
 tipo: "Decreto"
 numero: "5553"
 ano: 2021
+data: "2021-08-31"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Curador e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5553/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5553 2021 - Nomear Conselho Curador e Fiscal - 2021 2023.doc"

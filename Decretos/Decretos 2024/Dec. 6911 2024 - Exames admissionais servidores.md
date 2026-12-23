@@ -3,6 +3,7 @@ titulo: "Dec. 6911 2024 - Exames admissionais servidores"
 tipo: "Decreto"
 numero: "6911"
 ano: 2024
+data: "2024-07-09"
 ementa: "Estabelece normas relativas ao Exame Médico Admissional ou de Ingresso no Serviço Público Municipal, assim como para posse em cargo de provimento efetivo decorrentes de Concurso Público em vigor, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6911/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6911 2024 - Exames admissionais servidores.doc"

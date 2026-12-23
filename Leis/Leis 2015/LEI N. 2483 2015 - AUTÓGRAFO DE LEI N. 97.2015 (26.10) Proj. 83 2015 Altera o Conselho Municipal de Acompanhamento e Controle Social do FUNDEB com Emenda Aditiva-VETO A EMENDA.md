@@ -3,6 +3,7 @@ titulo: "LEI N. 2483 2015 - AUTÓGRAFO DE LEI N. 97.2015 (26.10) Proj. 83 2015 A
 tipo: "Lei Ordinária"
 numero: "2483"
 ano: 2015
+data: "2015-11-17"
 ementa: "Altera a Lei n. 1386/2007, que dispõe sobre a criação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Conselho do FUNDEB."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2483/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2483 2015 - AUTÓGRAFO DE LEI N. 97.2015 (26.10) Proj. 83 2015 Altera o Conselho Municipal de Acompanhamento e Controle Social do FUNDEB com Emenda Aditiva-VETO A EMENDA.doc"

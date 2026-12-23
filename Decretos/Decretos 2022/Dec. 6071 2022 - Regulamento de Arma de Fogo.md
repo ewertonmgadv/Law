@@ -3,6 +3,7 @@ titulo: "Dec. 6071 2022 - Regulamento de Arma de Fogo"
 tipo: "Decreto"
 numero: "6071"
 ano: 2022
+data: "2022-09-28"
 ementa: "Aprova o Regulamento de Porte e Posse de Arma de Fogo da Guarda Civil Municipal de Lucas do Rio Verde - MT*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6071/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6071 2022 - Regulamento de Arma de Fogo.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4641 2020 - Regulamenta o Sistema de Registro de Preços"
 tipo: "Decreto"
 numero: "4641"
 ano: 2020
+data: "2020-02-19"
 ementa: "Regulamenta no âmbito do Município de Lucas do Rio Verde – MT o Sistema de Registro de Preços previsto no art. 15 da Lei Federal nº 8.666 de 21 de junho de 1993 e art. 11 da Lei Federal nº 10.520 de 17 de julho de 2002 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4641/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4641 2020 - Regulamenta o Sistema de Registro de Preços.doc"

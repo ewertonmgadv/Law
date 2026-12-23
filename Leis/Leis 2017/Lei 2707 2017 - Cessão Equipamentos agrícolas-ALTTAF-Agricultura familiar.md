@@ -3,6 +3,7 @@ titulo: "Lei 2707 2017 - Cessão Equipamentos agrícolas-ALTTAF-Agricultura fami
 tipo: "Lei Ordinária"
 numero: "2707"
 ano: 2017
+data: "2017-10-25"
 ementa: "Autoriza o Poder Executivo Municipal a ceder o uso a título gratuito de equipamentos agrícolas, à Associação Luverdense das Trabalhadoras e Trabalhadores na Agricultura Familiar-ALTTAF, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2707/l"
 arquivo_original: "Leis/Leis 2017/Lei 2707 2017 - Cessão Equipamentos agrícolas-ALTTAF-Agricultura familiar.doc"

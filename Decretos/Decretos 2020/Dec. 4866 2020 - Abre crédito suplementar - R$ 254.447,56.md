@@ -3,6 +3,7 @@ titulo: "Dec. 4866 2020 - Abre crédito suplementar - R$ 254.447,56"
 tipo: "Decreto"
 numero: "4866"
 ano: 2020
+data: "2020-06-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4866/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4866 2020 - Abre crédito suplementar - R$ 254.447,56.doc"

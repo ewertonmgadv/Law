@@ -3,6 +3,7 @@ titulo: "Lei 3997 2026-LEGIS-Aut. 72 2026 - Política Permanente - Transtorno do
 tipo: "Lei Ordinária"
 numero: "3997"
 ano: 2026
+data: "2026-09-23"
 ementa: "Institui a Política Municipal Permanente de Atendimento Multidisciplinar às Pessoas com Transtorno do Espectro Autista (TEA) no Município de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3997/l"
 arquivo_original: "Leis/Leis 2026/Lei 3997 2026-LEGIS-Aut. 72 2026 - Política Permanente - Transtorno do Espectro Autista.docx"

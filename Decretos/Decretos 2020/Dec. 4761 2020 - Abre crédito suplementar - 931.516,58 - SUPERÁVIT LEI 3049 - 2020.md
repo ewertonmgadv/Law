@@ -3,6 +3,7 @@ titulo: "Dec. 4761 2020 - Abre crédito suplementar - 931.516,58 - SUPERÁVIT LE
 tipo: "Decreto"
 numero: "4761"
 ano: 2020
+data: "2020-04-27"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4761/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4761 2020 - Abre crédito suplementar - 931.516,58 - SUPERÁVIT LEI 3049 - 2020.DOC"

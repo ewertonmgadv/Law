@@ -3,6 +3,7 @@ titulo: "Dec. 3254 2016 - Aprova o loteamento Jardim Amazônia IV"
 tipo: "Decreto"
 numero: "3254"
 ano: 2016
+data: "2016-10-03"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jardim Amazônia IV”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3254/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3254 2016 - Aprova o loteamento Jardim Amazônia IV.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6571 2023 - Decreto Folga Compensatória-Recesso fim de ano"
 tipo: "Decreto"
 numero: "6571"
 ano: 2023
+data: "2023-11-09"
 ementa: "Regulamenta a folga compensatória de servidor público da Administração Direta e Indireta do Poder Executivo Municipal em virtude dos Recesso de Final de Ano e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6571/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6571 2023 - Decreto Folga Compensatória-Recesso fim de ano.doc"

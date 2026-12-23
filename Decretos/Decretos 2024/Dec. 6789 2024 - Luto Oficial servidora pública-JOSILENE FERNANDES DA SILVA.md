@@ -3,6 +3,7 @@ titulo: "Dec. 6789 2024 - Luto Oficial servidora pública-JOSILENE FERNANDES DA 
 tipo: "Decreto"
 numero: "6789"
 ano: 2024
+data: "2024-04-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6789/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6789 2024 - Luto Oficial servidora pública-JOSILENE FERNANDES DA SILVA.doc"
 formato_original: "doc"

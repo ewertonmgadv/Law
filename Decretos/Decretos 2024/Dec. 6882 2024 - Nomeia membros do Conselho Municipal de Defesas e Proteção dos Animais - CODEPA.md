@@ -3,6 +3,7 @@ titulo: "Dec. 6882 2024 - Nomeia membros do Conselho Municipal de Defesas e Prot
 tipo: "Decreto"
 numero: "6882"
 ano: 2024
+data: "2024-06-24"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Defesa e Proteção dos Animais – CODEPA, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6882/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6882 2024 - Nomeia membros do Conselho Municipal de Defesas e Proteção dos Animais - CODEPA.doc"

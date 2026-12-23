@@ -3,6 +3,7 @@ titulo: "Dec. 2386 2012 - Abre Crédito Suplementar e dá outras providências"
 tipo: "Decreto"
 numero: "2386"
 ano: 2012
+data: "2012-08-01"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2386/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2386 2012 - Abre Crédito Suplementar e dá outras providências.doc"

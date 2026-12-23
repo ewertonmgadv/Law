@@ -2,9 +2,10 @@
 titulo: "Dec. 7382 2025 - Abre crédito suplementar 7.742.780,61"
 tipo: "Decreto"
 numero: "7382"
-ano: 2025
+ano: 2024
+data: "2024-12-01"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7382/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7382/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7382 2025 - Abre crédito suplementar 7.742.780,61.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

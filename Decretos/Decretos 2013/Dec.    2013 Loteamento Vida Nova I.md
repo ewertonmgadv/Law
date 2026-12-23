@@ -1,14 +1,16 @@
 ---
 titulo: "Dec.    2013 Loteamento Vida Nova I"
 tipo: "Decreto"
-numero: "2013"
+numero: "2595"
 ano: 2013
+data: "2013-12-18"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Vida Nova I”."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2013/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2595/d"
 arquivo_original: "Decretos/Decretos 2013/Dec.    2013 Loteamento Vida Nova I.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "2013"
 ---
 # Dec.    2013 Loteamento Vida Nova I
 

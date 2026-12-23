@@ -3,6 +3,7 @@ titulo: "Dec. 2378 2012 - Repasse do CMDCA à APAE"
 tipo: "Decreto"
 numero: "2378"
 ano: 2012
+data: "2012-07-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2378/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2378 2012 - Repasse do CMDCA à APAE.doc"
 formato_original: "doc"

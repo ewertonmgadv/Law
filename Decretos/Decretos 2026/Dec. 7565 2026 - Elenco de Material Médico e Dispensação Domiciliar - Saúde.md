@@ -3,6 +3,7 @@ titulo: "Dec. 7565 2026 - Elenco de Material Médico e Dispensação Domiciliar 
 tipo: "Decreto"
 numero: "7565"
 ano: 2026
+data: "2026-07-02"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7565/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7565 2026 - Elenco de Material Médico e Dispensação Domiciliar - Saúde.docx"

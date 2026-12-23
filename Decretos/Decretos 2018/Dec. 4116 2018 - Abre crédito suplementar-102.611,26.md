@@ -3,6 +3,7 @@ titulo: "Dec. 4116 2018 - Abre crédito suplementar-102.611,26"
 tipo: "Decreto"
 numero: "4116"
 ano: 2018
+data: "2018-10-26"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4116/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4116 2018 - Abre crédito suplementar-102.611,26.doc"

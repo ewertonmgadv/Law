@@ -3,6 +3,7 @@ titulo: "Lei n. 3063 2020 - Autógrafo de Lei N. 38.2020 - Proj. 113 2019 - Alte
 tipo: "Lei Ordinária"
 numero: "3063"
 ano: 2020
+data: "2020-06-15"
 ementa: "Altera redação de dispositivos da Lei nº 2.939, de 28 de maio de 2019, que dispõe sobre a Tarifa Social de Água e Esgoto no âmbito da Autarquia Municipal SAAE - Serviço Autônomo de água, esgoto, de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3063/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3063 2020 - Autógrafo de Lei N. 38.2020 - Proj. 113 2019 - Alteração da Lei 2.939-2019 - Tarifa Social_com emendas.doc"

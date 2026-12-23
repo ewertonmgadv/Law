@@ -3,6 +3,7 @@ titulo: "Dec. 6301 2023 - Carteira de Identidade Funcional da Guarda Civil Munic
 tipo: "Decreto"
 numero: "6301"
 ano: 2023
+data: "2023-04-13"
 ementa: "Dispõe sobre a criação e normatização da Carteira de Identidade Funcional (CIF) da Guarda Civil Municipal de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6301/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6301 2023 - Carteira de Identidade Funcional da Guarda Civil Municipal.doc"

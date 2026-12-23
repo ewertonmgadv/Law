@@ -3,6 +3,7 @@ titulo: "Dec. 5631 2021 - Altera Decreto n. 3991 2018 - Folga Eleitoral"
 tipo: "Decreto"
 numero: "5631"
 ano: 2021
+data: "2021-10-14"
 ementa: "Altera dispositivos do Decreto n. 3.991/2018 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5631/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5631 2021 - Altera Decreto n. 3991 2018 - Folga Eleitoral.doc"

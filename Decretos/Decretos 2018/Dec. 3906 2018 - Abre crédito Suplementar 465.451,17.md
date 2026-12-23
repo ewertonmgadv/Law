@@ -3,6 +3,7 @@ titulo: "Dec. 3906 2018 - Abre crédito Suplementar 465.451,17"
 tipo: "Decreto"
 numero: "3906"
 ano: 2018
+data: "2018-05-09"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3906/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3906 2018 - Abre crédito Suplementar 465.451,17.doc"

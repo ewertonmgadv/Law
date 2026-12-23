@@ -3,6 +3,7 @@ titulo: "Dec. 7209-A 2025 - Desapropriação - LOTE 36B - SETOR 13 - Lucas do Ri
 tipo: "Decreto"
 numero: "7209"
 ano: 2025
+data: "2025-05-06"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural que menciona, para fins de implantação de Programa Habitacional."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7209/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7209-A 2025 - Desapropriação - LOTE 36B - SETOR 13 - Lucas do Rio Verde-MT.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7170 2025 - Conversão de Multa em Serviço"
 tipo: "Decreto"
 numero: "7170"
 ano: 2025
+data: "2025-03-24"
 ementa: "Regulamenta o procedimento de conversão de multa ambiental em prestação de serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, nos termos da Lei Complementar nº 44, 12 de dezembro de 2006 que \"Dispõe sobre a política de proteção ambiental do município de Lucas do Rio Verde, e dá outras providências\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7170/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7170 2025 - Conversão de Multa em Serviço.doc"

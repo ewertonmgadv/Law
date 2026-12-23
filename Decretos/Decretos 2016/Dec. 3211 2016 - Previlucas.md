@@ -3,6 +3,7 @@ titulo: "Dec. 3211 2016 - Previlucas"
 tipo: "Decreto"
 numero: "3211"
 ano: 2016
+data: "2016-08-25"
 ementa: "Abre Crédito Suplementar e Dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3211/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3211 2016 - Previlucas.doc"

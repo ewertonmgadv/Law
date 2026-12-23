@@ -3,6 +3,7 @@ titulo: "Dec. 2811 2015 UFL"
 tipo: "Decreto"
 numero: "2811"
 ano: 2015
+data: "2015-01-02"
 ementa: "Reajusta o valor da UFL e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2811/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2811 2015 UFL.doc"

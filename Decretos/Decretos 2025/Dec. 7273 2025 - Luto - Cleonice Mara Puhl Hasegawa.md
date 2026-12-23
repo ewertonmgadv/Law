@@ -3,6 +3,7 @@ titulo: "Dec. 7273 2025 - Luto - Cleonice Mara Puhl Hasegawa"
 tipo: "Decreto"
 numero: "7273"
 ano: 2025
+data: "2025-08-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7273/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7273 2025 - Luto - Cleonice Mara Puhl Hasegawa.doc"
 formato_original: "doc"

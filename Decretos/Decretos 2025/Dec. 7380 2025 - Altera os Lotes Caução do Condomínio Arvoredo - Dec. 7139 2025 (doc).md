@@ -3,6 +3,7 @@ titulo: "Dec. 7380 2025 - Altera os Lotes Caução do Condomínio Arvoredo - Dec
 tipo: "Decreto"
 numero: "7380"
 ano: 2025
+data: "2025-11-27"
 ementa: "Altera o Anexo II do Termo de Compromisso constante no Anexo II do Decreto nº 7.139, de 05 de fevereiro de 2025, que “Aprova o Condomínio de Lotes denominado ‘Condomínio de Lotes Residencial Arvoredo’”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7380/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7380 2025 - Altera os Lotes Caução do Condomínio Arvoredo - Dec. 7139 2025.doc"

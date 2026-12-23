@@ -3,6 +3,7 @@ titulo: "Dec. 2733 2014 - Repasse do CMDCA à Flor do Cerrado"
 tipo: "Decreto"
 numero: "2733"
 ano: 2014
+data: "2014-09-04"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2733/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2733 2014 - Repasse do CMDCA à Flor do Cerrado.doc"
 formato_original: "doc"

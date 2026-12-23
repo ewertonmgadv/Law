@@ -3,6 +3,7 @@ titulo: "Lei 2195 2013 (Nota Luverdense)"
 tipo: "Lei Ordinária"
 numero: "2195"
 ano: 2013
+data: "2013-12-09"
 ementa: "Autoriza o Poder Executivo Municipal a criar incentivos em favor de tomadores de serviços receptores de Notas Fiscais de Serviços Eletrônicas emitidas por prestadores de serviços estabelecidos neste Município e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2195/l"
 arquivo_original: "Leis/Leis 2013/Lei 2195 2013 (Nota Luverdense).doc"

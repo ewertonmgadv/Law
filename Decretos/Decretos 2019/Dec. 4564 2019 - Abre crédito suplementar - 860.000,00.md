@@ -3,6 +3,7 @@ titulo: "Dec. 4564 2019 - Abre crédito suplementar - 860.000,00"
 tipo: "Decreto"
 numero: "4564"
 ano: 2019
+data: "2019-11-26"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4564/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4564 2019 - Abre crédito suplementar - 860.000,00.doc"

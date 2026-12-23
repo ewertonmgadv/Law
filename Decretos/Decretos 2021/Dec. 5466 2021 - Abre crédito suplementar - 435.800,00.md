@@ -3,6 +3,7 @@ titulo: "Dec. 5466 2021 - Abre crédito suplementar - 435.800,00"
 tipo: "Decreto"
 numero: "5466"
 ano: 2021
+data: "2021-06-22"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5466/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5466 2021 - Abre crédito suplementar - 435.800,00.doc"

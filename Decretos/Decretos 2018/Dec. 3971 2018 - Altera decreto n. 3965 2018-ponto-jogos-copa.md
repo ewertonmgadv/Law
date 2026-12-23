@@ -3,6 +3,7 @@ titulo: "Dec. 3971 2018 - Altera decreto n. 3965 2018-ponto-jogos-copa"
 tipo: "Decreto"
 numero: "3971"
 ano: 2018
+data: "2018-07-03"
 ementa: "Altera os artigos 2° e 3° e acrescenta dispositivos ao Decreto n. 3.965/2018 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3971/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3971 2018 - Altera decreto n. 3965 2018-ponto-jogos-copa.doc"

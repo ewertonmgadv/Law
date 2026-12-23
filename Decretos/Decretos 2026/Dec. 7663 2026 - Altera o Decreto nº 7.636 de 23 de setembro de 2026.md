@@ -3,6 +3,7 @@ titulo: "Dec. 7663 2026 - Altera o Decreto nº 7.636 de 23 de setembro de 2026"
 tipo: "Decreto"
 numero: "7663"
 ano: 2026
+data: "2026-10-19"
 ementa: "Altera o Decreto nº 7.636, de 23 de setembro de 2026, que regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7663/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7663 2026 - Altera o Decreto nº 7.636 de 23 de setembro de 2026.docx"

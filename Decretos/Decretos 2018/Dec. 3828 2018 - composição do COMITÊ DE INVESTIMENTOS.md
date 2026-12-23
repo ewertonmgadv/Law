@@ -3,6 +3,7 @@ titulo: "Dec. 3828 2018 - composição do COMITÊ DE INVESTIMENTOS"
 tipo: "Decreto"
 numero: "3828"
 ano: 2018
+data: "2018-03-07"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3828/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3828 2018 - composição do COMITÊ DE INVESTIMENTOS.doc"

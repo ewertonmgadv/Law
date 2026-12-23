@@ -3,6 +3,7 @@ titulo: "Dec. 7164 2025 - Altera o Dec. 7149 2025 - Desconto alvará 5%"
 tipo: "Decreto"
 numero: "7164"
 ano: 2025
+data: "2025-03-11"
 ementa: "Altera o Decreto nº 7.149, de 19 de fevereiro de 2025 que “Dispõe sobre a concessão de desconto para pagamento antecipado da taxa de licença para localização e funcionamento de estabelecimentos de produção, comércio, indústria e prestação de serviço e da taxa de verificação de funcionamento regular - Alvará e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7164/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7164 2025 - Altera o Dec. 7149 2025 - Desconto alvará 5%.doc"

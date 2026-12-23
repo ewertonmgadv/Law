@@ -3,6 +3,7 @@ titulo: "Dec. 7447 2026 - Homologaçao Concurso 001 2025"
 tipo: "Decreto"
 numero: "7447"
 ano: 2026
+data: "2026-02-11"
 ementa: "Homologa o Resultado Final do Concurso Público nº 01/2025."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7447/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7447 2026 - Homologaçao Concurso 001 2025.docx"

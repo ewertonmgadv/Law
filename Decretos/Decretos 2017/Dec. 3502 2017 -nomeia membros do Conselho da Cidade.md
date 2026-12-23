@@ -3,6 +3,7 @@ titulo: "Dec. 3502 2017 -nomeia membros do Conselho da Cidade"
 tipo: "Decreto"
 numero: "3502"
 ano: 2017
+data: "2017-06-22"
 ementa: "Nomeia os membros do Conselho Municipal da Cidade de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3502/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3502 2017 -nomeia membros do Conselho da Cidade.doc"

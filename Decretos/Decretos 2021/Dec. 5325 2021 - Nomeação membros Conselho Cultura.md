@@ -3,6 +3,7 @@ titulo: "Dec. 5325 2021 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "5325"
 ano: 2021
+data: "2021-02-25"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Cultura, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5325/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5325 2021 - Nomeação membros Conselho Cultura.doc"

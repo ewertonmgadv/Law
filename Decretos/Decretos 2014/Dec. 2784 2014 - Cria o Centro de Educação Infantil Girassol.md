@@ -3,6 +3,7 @@ titulo: "Dec. 2784 2014 - Cria o Centro de Educação Infantil Girassol"
 tipo: "Decreto"
 numero: "2784"
 ano: 2014
+data: "2014-11-06"
 ementa: "Cria o Centro de Educação Infantil “Girassol”e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2784/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2784 2014 - Cria o Centro de Educação Infantil Girassol.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 4182 2018 - Nomeia membros JARI"
 tipo: "Decreto"
 numero: "4182"
 ano: 2018
+data: "2018-12-17"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações-JARI e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4182/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4182 2018 - Nomeia membros JARI.doc"

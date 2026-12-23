@@ -3,6 +3,7 @@ titulo: "Dec. 5334 2021 -Nomeia os membros do Conselho Municipal de Agricultura"
 tipo: "Decreto"
 numero: "5334"
 ano: 2021
+data: "2021-03-08"
 ementa: "Nomeia membros para compor o Conselho Municipal de Agricultura, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5334/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5334 2021 -Nomeia os membros do Conselho Municipal de Agricultura.doc"

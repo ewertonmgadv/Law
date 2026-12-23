@@ -3,6 +3,7 @@ titulo: "Dec. 7617 2026 - Nomeia membros para compor o Conselho Municipal de Con
 tipo: "Decreto"
 numero: "7617"
 ano: 2026
+data: "2026-09-02"
 ementa: "Nomeia membros para compor o Conselho Municipal de Contribuintes, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7617/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7617 2026 - Nomeia membros para compor o Conselho Municipal de Contribuintes.docx"

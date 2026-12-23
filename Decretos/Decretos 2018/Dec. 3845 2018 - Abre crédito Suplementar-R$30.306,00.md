@@ -3,6 +3,7 @@ titulo: "Dec. 3845 2018 - Abre crédito Suplementar-R$30.306,00"
 tipo: "Decreto"
 numero: "3845"
 ano: 2018
+data: "2018-03-19"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3845/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3845 2018 - Abre crédito Suplementar-R$30.306,00.doc"

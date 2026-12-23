@@ -3,6 +3,7 @@ titulo: "Dec. 4609 2020 - Divulga feriados nacionais, estaduais, municipais e po
 tipo: "Decreto"
 numero: "4609"
 ano: 2020
+data: "2020-01-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4609/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4609 2020 - Divulga feriados nacionais, estaduais, municipais e pontos facultativos.doc"
 formato_original: "doc"

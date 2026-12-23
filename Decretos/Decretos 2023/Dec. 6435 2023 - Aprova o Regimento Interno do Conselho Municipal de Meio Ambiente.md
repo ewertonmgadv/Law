@@ -3,6 +3,7 @@ titulo: "Dec. 6435 2023 - Aprova o Regimento Interno do Conselho Municipal de Me
 tipo: "Decreto"
 numero: "6435"
 ano: 2023
+data: "2023-08-01"
 ementa: "Aprova o Regimento Interno do Conselho Municipal de Meio Ambiente - CMMA e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6435/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6435 2023 - Aprova o Regimento Interno do Conselho Municipal de Meio Ambiente.doc"

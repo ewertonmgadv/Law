@@ -3,6 +3,7 @@ titulo: "LEI N. 2326.2014 (ceja e saae)"
 tipo: "Lei Ordinária"
 numero: "2326"
 ano: 2014
+data: "2014-09-16"
 ementa: "Autoriza o Poder Executivo Municipal desafetar da classe dos bens dominiais e afetar para classe dos bens de uso comum do povo e a alienar, através de concorrência pública, os imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2326/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2326.2014 (ceja e saae).doc"

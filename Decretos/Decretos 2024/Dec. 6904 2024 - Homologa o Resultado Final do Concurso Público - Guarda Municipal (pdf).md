@@ -3,7 +3,8 @@ titulo: "Dec. 6904 2024 - Homologa o Resultado Final do Concurso Público - Guar
 tipo: "Decreto"
 numero: "6904"
 ano: 2024
-ementa: "Homologa o Resultado Final do Concurso"
+data: "2024-07-03"
+ementa: "Homologa o Resultado Final do Concurso Público nº 01/2023 - GCM."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6904/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6904 2024 - Homologa o Resultado Final do Concurso Público - Guarda Municipal.pdf"
 formato_original: "pdf"

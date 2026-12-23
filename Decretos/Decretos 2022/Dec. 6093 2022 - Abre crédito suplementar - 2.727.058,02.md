@@ -3,6 +3,7 @@ titulo: "Dec. 6093 2022 - Abre crédito suplementar - 2.727.058,02"
 tipo: "Decreto"
 numero: "6093"
 ano: 2022
+data: "2022-10-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6093/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6093 2022 - Abre crédito suplementar - 2.727.058,02.doc"

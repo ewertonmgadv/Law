@@ -3,6 +3,7 @@ titulo: "Dec. 3379 2017 - Previlucas- recadastramento dependentes"
 tipo: "Decreto"
 numero: "3379"
 ano: 2017
+data: "2017-01-17"
 ementa: "Convoca os servidores municipais a realizarem o cadastramento e/ou recadastramento de seus dependentes beneficiários do salário família junto ao Instituo Municipal de Previdência Social dos Servidores de Lucas do Rio Verde – MT - PREVILUCAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3379/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3379 2017 - Previlucas- recadastramento dependentes.doc"

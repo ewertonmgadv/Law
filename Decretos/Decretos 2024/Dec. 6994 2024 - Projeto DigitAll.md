@@ -3,6 +3,7 @@ titulo: "Dec. 6994 2024 - Projeto DigitAll"
 tipo: "Decreto"
 numero: "6994"
 ano: 2024
+data: "2024-09-20"
 ementa: "Institui o Projeto DigitAll, no âmbito da Administração Pública do Município da Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6994/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6994 2024 - Projeto DigitAll.doc"

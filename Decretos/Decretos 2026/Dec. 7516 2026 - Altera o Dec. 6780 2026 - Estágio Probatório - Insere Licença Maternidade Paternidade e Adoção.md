@@ -3,6 +3,7 @@ titulo: "Dec. 7516 2026 - Altera o Dec. 6780 2026 - Estágio Probatório - Inser
 tipo: "Decreto"
 numero: "7516"
 ano: 2026
+data: "2026-04-28"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7516/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7516 2026 - Altera o Dec. 6780 2026 - Estágio Probatório - Insere Licença Maternidade Paternidade e Adoção.docx"
 formato_original: "docx"

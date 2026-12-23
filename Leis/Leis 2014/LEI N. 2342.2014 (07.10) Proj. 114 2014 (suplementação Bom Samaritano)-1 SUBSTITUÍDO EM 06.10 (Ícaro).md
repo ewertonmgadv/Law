@@ -3,6 +3,7 @@ titulo: "LEI N. 2342.2014 (07.10) Proj. 114 2014 (suplementação Bom Samaritano
 tipo: "Lei Ordinária"
 numero: "2342"
 ano: 2014
+data: "2014-10-08"
 ementa: "Autoriza o Poder Executivo a firmar convênio para repassar o valor para ampliação e reforma na sede da Acolhida Bom Samaritano e altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014) e alterações e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual de 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2342/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2342.2014 (07.10) Proj. 114 2014 (suplementação Bom Samaritano)-1 SUBSTITUÍDO EM 06.10 (Ícaro).doc"

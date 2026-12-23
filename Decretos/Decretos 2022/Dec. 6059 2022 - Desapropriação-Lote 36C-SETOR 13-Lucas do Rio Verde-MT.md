@@ -3,6 +3,7 @@ titulo: "Dec. 6059 2022 - Desapropriação-Lote 36C-SETOR 13-Lucas do Rio Verde-
 tipo: "Decreto"
 numero: "6059"
 ano: 2022
+data: "2022-09-22"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural que menciona, para fins de implantação de Programa Habitacional."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6059/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6059 2022 - Desapropriação-Lote 36C-SETOR 13-Lucas do Rio Verde-MT.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4222 2019 - Nomeia membros do Conselho do FETHAB"
 tipo: "Decreto"
 numero: "4222"
 ano: 2019
+data: "2019-01-23"
 ementa: "Nomeia os membros do Conselho do Fundo de Transportes e Habitação-FETHAB e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4222/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4222 2019 - Nomeia membros do Conselho do FETHAB.doc"

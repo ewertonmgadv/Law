@@ -3,6 +3,7 @@ titulo: "Dec. 3558 2017 - Conselho de Contribuintes"
 tipo: "Decreto"
 numero: "3558"
 ano: 2017
+data: "2017-08-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3558/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3558 2017 - Conselho de Contribuintes.doc"
 formato_original: "doc"

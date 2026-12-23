@@ -3,6 +3,7 @@ titulo: "Dec. 5264 2021 - Nomeia membros JARI"
 tipo: "Decreto"
 numero: "5264"
 ano: 2021
+data: "2021-01-14"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações-JARI e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5264/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5264 2021 - Nomeia membros JARI.doc"

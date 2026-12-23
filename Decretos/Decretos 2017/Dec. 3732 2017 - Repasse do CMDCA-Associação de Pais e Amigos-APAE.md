@@ -3,6 +3,7 @@ titulo: "Dec. 3732 2017 - Repasse do CMDCA-Associação de Pais e Amigos-APAE"
 tipo: "Decreto"
 numero: "3732"
 ano: 2017
+data: "2017-12-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3732/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3732 2017 - Repasse do CMDCA-Associação de Pais e Amigos-APAE.doc"
 formato_original: "doc"

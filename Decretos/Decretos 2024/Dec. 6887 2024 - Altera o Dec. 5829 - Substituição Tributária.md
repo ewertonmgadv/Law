@@ -3,6 +3,7 @@ titulo: "Dec. 6887 2024 - Altera o Dec. 5829 - Substituição Tributária"
 tipo: "Decreto"
 numero: "6887"
 ano: 2024
+data: "2024-06-25"
 ementa: "Altera o Anexo Único do Decreto n. 5.829/2022 que “Regulamenta a responsabilidade tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6887/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6887 2024 - Altera o Dec. 5829 - Substituição Tributária.doc"

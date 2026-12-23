@@ -3,6 +3,7 @@ titulo: "Lei 2170 2013 (Conselho das Cidades) (Alterada pela Lei n. 2493 2015)"
 tipo: "Lei Ordinária"
 numero: "2170"
 ano: 2013
+data: "2013-10-08"
 ementa: "Dispõe sobre a estruturação, competências e composição do Conselho Municipal da Cidade de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2170/l"
 arquivo_original: "Leis/Leis 2013/Lei 2170 2013 (Conselho das Cidades) (Alterada pela Lei n. 2493 2015).docx"

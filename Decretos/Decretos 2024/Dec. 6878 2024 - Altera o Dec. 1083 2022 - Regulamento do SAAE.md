@@ -3,6 +3,7 @@ titulo: "Dec. 6878 2024 - Altera o Dec. 1083 2022 - Regulamento do SAAE"
 tipo: "Decreto"
 numero: "6878"
 ano: 2024
+data: "2024-06-24"
 ementa: "Acrescenta dispositivo ao Regulamento do SAAE - Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT, aprovado pelo Decreto municipal nº 1.083, de 2002."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6878/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6878 2024 - Altera o Dec. 1083 2022 - Regulamento do SAAE.doc"

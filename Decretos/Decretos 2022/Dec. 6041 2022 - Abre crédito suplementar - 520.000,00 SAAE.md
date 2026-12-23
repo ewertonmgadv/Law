@@ -3,6 +3,7 @@ titulo: "Dec. 6041 2022 - Abre crédito suplementar - 520.000,00 SAAE"
 tipo: "Decreto"
 numero: "6041"
 ano: 2022
+data: "2022-09-06"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6041/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6041 2022 - Abre crédito suplementar - 520.000,00 SAAE.doc"

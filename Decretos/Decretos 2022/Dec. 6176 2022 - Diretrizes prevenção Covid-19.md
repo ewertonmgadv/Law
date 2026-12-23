@@ -3,6 +3,7 @@ titulo: "Dec. 6176 2022 - Diretrizes prevenção Covid-19"
 tipo: "Decreto"
 numero: "6176"
 ano: 2022
+data: "2022-12-06"
 ementa: "Estabelece novos regramentos em relação às diretrizes a serem adotadas para prevenção da disseminação da Covid-19 no âmbito do Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6176/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6176 2022 - Diretrizes prevenção Covid-19.doc"

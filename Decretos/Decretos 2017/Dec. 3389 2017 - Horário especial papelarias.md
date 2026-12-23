@@ -3,6 +3,7 @@ titulo: "Dec. 3389 2017 - Horário especial papelarias"
 tipo: "Decreto"
 numero: "3389"
 ano: 2017
+data: "2017-01-20"
 ementa: "Determina o horário especial de funcionamento para Papelarias no dia 28 de janeiro de 2017."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3389/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3389 2017 - Horário especial papelarias.doc"

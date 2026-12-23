@@ -3,6 +3,7 @@ titulo: "LEI N. 2223.2014 (Auxílio financeiro de R$ 520.000,00 à APAE)"
 tipo: "Lei Ordinária"
 numero: "2223"
 ano: 2014
+data: "2014-03-05"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação dos Pais e Amigos dos Excepcionais – APAE para concessão de auxílio financeiro no valor de R$ 520.000,00 (quinhentos e vinte mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2223/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2223.2014 (Auxílio financeiro de R$ 520.000,00 à APAE).doc"

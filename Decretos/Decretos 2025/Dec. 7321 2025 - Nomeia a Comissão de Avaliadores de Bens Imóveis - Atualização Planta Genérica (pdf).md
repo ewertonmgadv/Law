@@ -3,7 +3,8 @@ titulo: "Dec. 7321 2025 - Nomeia a Comissão de Avaliadores de Bens Imóveis - A
 tipo: "Decreto"
 numero: "7321"
 ano: 2025
-ementa: "Nomeia Comissão de Avaliadores de Bens"
+data: "2025-09-30"
+ementa: "Nomeia Comissão de Avaliadores de Bens Imóveis para a atualização da Planta Genérica de Valores, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7321/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7321 2025 - Nomeia a Comissão de Avaliadores de Bens Imóveis - Atualização Planta Genérica.pdf"
 formato_original: "pdf"

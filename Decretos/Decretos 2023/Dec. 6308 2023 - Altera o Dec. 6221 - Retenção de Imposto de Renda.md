@@ -3,6 +3,7 @@ titulo: "Dec. 6308 2023 - Altera o Dec. 6221 - Retenção de Imposto de Renda"
 tipo: "Decreto"
 numero: "6308"
 ano: 2023
+data: "2023-04-18"
 ementa: "Altera o Decreto nº 6.221, de 24 de janeiro de 2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6308/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6308 2023 - Altera o Dec. 6221 - Retenção de Imposto de Renda.doc"

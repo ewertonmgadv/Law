@@ -3,6 +3,7 @@ titulo: "Dec. 7645 2026 - Dispõe sobre a nomeação dos membros do Conselho Mun
 tipo: "Decreto"
 numero: "7645"
 ano: 2026
+data: "2026-10-02"
 ementa: "Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS-FUNDEB, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7645/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7645 2026 - Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Val.docx"

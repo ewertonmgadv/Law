@@ -3,6 +3,7 @@ titulo: "Dec. 5196 2020 - Abre crédito suplementar - 50.000,00 LEI ESPECÍFICA 
 tipo: "Decreto"
 numero: "5196"
 ano: 2020
+data: "2020-12-10"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5196/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5196 2020 - Abre crédito suplementar - 50.000,00 LEI ESPECÍFICA 3114 - 2020.doc"

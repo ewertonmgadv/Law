@@ -3,6 +3,7 @@ titulo: "Dec. 3536 2017 - Horário Comércio Arena Cultural"
 tipo: "Decreto"
 numero: "3536"
 ano: 2017
+data: "2017-07-21"
 ementa: "Determina o horário especial de funcionamento do comércio no dia 29 de julho de 2017."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3536/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3536 2017 - Horário Comércio Arena Cultural.doc"

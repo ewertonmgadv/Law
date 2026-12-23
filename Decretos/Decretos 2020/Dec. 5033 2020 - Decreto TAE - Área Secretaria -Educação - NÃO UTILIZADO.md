@@ -3,6 +3,7 @@ titulo: "Dec. 5033 2020 - Decreto TAE - Área Secretaria -Educação - NÃO UTIL
 tipo: "Decreto"
 numero: "5033"
 ano: 2020
+data: "2020-09-18"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados para Designar Função Gratificada de Secretário Escolar a profissionais efetivos do cargo Técnico Administrativo Educacional - Área Secretaria para assinarem como responsáveis pela escrituração escolar nas Instituições da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5033/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5033 2020 - Decreto TAE - Área Secretaria -Educação - NÃO UTILIZADO.doc"

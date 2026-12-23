@@ -3,6 +3,7 @@ titulo: "LEI N. 2266.2014 (Contratação Temporária  - Vida Nova)"
 tipo: "Lei Ordinária"
 numero: "2266"
 ano: 2014
+data: "2014-05-06"
 ementa: "Autoriza a contratação temporária de pessoal para a realização do Projeto Social Vida Nova e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2266/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2266.2014 (Contratação Temporária  - Vida Nova).doc"

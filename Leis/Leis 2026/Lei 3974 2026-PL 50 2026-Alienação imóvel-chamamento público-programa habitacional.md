@@ -3,6 +3,7 @@ titulo: "Lei 3974 2026-PL 50 2026-Alienação imóvel-chamamento público-progra
 tipo: "Lei Ordinária"
 numero: "3974"
 ano: 2026
+data: "2026-07-14"
 ementa: "Autoriza o Chefe do Poder Executivo Municipal de Lucas do Rio Verde-MT a firmar instrumento e alienar, em favor da empresa vencedora do Chamamento Público, imóveis localizados nos bairros Parque das Emas e Bandeirantes destinados à implantação de empreendimentos habitacionais verticais vinculados aos programas Minha Casa, Minha Vida, Ser Família Habitação e Ser Luverdense Habitação, e dá outras pr"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3974/l"
 arquivo_original: "Leis/Leis 2026/Lei 3974 2026-PL 50 2026-Alienação imóvel-chamamento público-programa habitacional.docx"

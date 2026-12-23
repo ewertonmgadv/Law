@@ -3,6 +3,7 @@ titulo: "Dec. 6362 2023 - Nomeação - Conselheiros - CULTURA"
 tipo: "Decreto"
 numero: "6362"
 ano: 2023
+data: "2023-06-12"
 ementa: "Nomeia membros para compor o Conselho Municipal de Políticas Culturais - C.M.P.C. e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6362/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6362 2023 - Nomeação - Conselheiros - CULTURA.doc"

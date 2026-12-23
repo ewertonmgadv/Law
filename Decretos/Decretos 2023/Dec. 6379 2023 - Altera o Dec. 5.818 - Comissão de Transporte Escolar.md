@@ -3,6 +3,7 @@ titulo: "Dec. 6379 2023 - Altera o Dec. 5.818 - Comissão de Transporte Escolar"
 tipo: "Decreto"
 numero: "6379"
 ano: 2023
+data: "2023-06-21"
 ementa: "Altera o Decreto nº 5.818, de 23 de fevereiro de 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6379/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6379 2023 - Altera o Dec. 5.818 - Comissão de Transporte Escolar.doc"

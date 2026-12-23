@@ -3,6 +3,7 @@ titulo: "Dec. 4399 2019 - Abre crédito suplementar - 221.000,00"
 tipo: "Decreto"
 numero: "4399"
 ano: 2019
+data: "2019-07-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4399/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4399 2019 - Abre crédito suplementar - 221.000,00.doc"

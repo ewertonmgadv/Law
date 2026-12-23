@@ -3,6 +3,7 @@ titulo: "Dec. 7415 2026 - UFL 2026 - R$ 22,83"
 tipo: "Decreto"
 numero: "7415"
 ano: 2026
+data: "2026-01-02"
 ementa: "Atualiza o valor da Unidade Fiscal de Lucas (UFL) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7415/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7415 2026 - UFL 2026 - R$ 22,83.docx"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2369.2014 Proj. 134 2014 (Permuta serviços de Manutenção de e
 tipo: "Lei Ordinária"
 numero: "2369"
 ano: 2014
+data: "2014-12-09"
 ementa: "Autoriza o Poder Executivo Municipal a permutar serviços de manutenção de estradas vicinais, com o fornecimento de cascalho, para uso em obras públicas e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2369/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2369.2014 Proj. 134 2014 (Permuta serviços de Manutenção de estradas vicinais).doc"

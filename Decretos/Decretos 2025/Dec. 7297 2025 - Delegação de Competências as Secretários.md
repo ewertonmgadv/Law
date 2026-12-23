@@ -3,6 +3,7 @@ titulo: "Dec. 7297 2025 - Delegação de Competências as Secretários"
 tipo: "Decreto"
 numero: "7297"
 ano: 2025
+data: "2025-09-04"
 ementa: "Delega competência aos(a) Secretários(a) Municipais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7297/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7297 2025 - Delegação de Competências as Secretários.doc"

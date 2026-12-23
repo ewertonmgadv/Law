@@ -3,6 +3,7 @@ titulo: "Dec. 6304 2023 - Comissão Permanente de Avaliação, Desfazimento e Ba
 tipo: "Decreto"
 numero: "6304"
 ano: 2023
+data: "2023-04-14"
 ementa: "Dispõe sobre a instituição da Comissão Permanente de Avaliação, Desfazimento e Baixa de Bens para avaliação dos bens considerados inservíveis do Município de Lucas do Rio Verde"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6304/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6304 2023 - Comissão Permanente de Avaliação, Desfazimento e Baixa de Bens.doc"

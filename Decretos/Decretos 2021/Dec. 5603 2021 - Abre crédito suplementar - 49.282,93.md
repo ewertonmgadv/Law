@@ -3,6 +3,7 @@ titulo: "Dec. 5603 2021 - Abre crédito suplementar - 49.282,93"
 tipo: "Decreto"
 numero: "5603"
 ano: 2021
+data: "2021-09-30"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5603/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5603 2021 - Abre crédito suplementar - 49.282,93.doc"

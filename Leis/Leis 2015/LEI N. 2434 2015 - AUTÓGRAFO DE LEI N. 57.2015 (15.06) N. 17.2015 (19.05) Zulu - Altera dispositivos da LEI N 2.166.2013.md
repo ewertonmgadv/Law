@@ -3,6 +3,7 @@ titulo: "LEI N. 2434 2015 - AUTÓGRAFO DE LEI N. 57.2015 (15.06) N. 17.2015 (19.
 tipo: "Lei Ordinária"
 numero: "2434"
 ano: 2015
+data: "2015-06-17"
 ementa: "Altera dispositivos da Lei n. 2.166/2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2434/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2434 2015 - AUTÓGRAFO DE LEI N. 57.2015 (15.06) N. 17.2015 (19.05) Zulu - Altera dispositivos da LEI N 2.166.2013.doc"

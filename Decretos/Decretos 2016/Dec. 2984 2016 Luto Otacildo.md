@@ -3,6 +3,7 @@ titulo: "Dec. 2984 2016 Luto Otacildo"
 tipo: "Decreto"
 numero: "2984"
 ano: 2016
+data: "2016-01-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/2984/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 2984 2016 Luto Otacildo.doc"
 formato_original: "doc"

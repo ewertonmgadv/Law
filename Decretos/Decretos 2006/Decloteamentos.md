@@ -1,7 +1,10 @@
 ---
 titulo: "Decloteamentos"
 tipo: "Decreto"
+numero: "1557"
+ano: 2006
 data: "2006-10-02"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/1557/d"
 arquivo_original: "Decretos/Decretos 2006/Decloteamentos.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

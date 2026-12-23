@@ -3,6 +3,7 @@ titulo: "Dec 2143 2010 - regulamento lei ISS"
 tipo: "Decreto"
 numero: "2143"
 ano: 2010
+data: "2010-10-27"
 ementa: "Regulamenta o artigo 128, inciso XXI, da Lei Complementar 46, de 28 de dezembro de 2006 edá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2143/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2143 2010 - regulamento lei ISS.doc"

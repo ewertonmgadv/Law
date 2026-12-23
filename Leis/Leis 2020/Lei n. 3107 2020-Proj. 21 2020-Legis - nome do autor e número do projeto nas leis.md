@@ -3,6 +3,7 @@ titulo: "Lei n. 3107 2020-Proj. 21 2020-Legis - nome do autor e número do proje
 tipo: "Lei Ordinária"
 numero: "3107"
 ano: 2020
+data: "2020-10-14"
 ementa: "Determina a inserção do Nome do Autor e do Número do Projeto de Lei no rodapé da respectiva Lei."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3107/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3107 2020-Proj. 21 2020-Legis - nome do autor e número do projeto nas leis.doc"

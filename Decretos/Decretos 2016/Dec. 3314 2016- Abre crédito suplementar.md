@@ -3,6 +3,7 @@ titulo: "Dec. 3314 2016- Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3314"
 ano: 2016
+data: "2016-11-28"
 ementa: "Abre Crédito Suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3314/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3314 2016- Abre crédito suplementar.doc"

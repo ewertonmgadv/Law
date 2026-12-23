@@ -3,6 +3,7 @@ titulo: "Dec. 7688 2026 - Nomeia novos membros para compor o Conselho Municipal 
 tipo: "Decreto"
 numero: "7688"
 ano: 2026
+data: "2026-11-18"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7688/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7688 2026 - Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente.docx"

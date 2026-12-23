@@ -3,6 +3,7 @@ titulo: "Dec. 4160 2018-Conselho Alimentação Escolar-CAE GESTÃO 2018-2022"
 tipo: "Decreto"
 numero: "4160"
 ano: 2018
+data: "2018-11-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4160/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4160 2018-Conselho Alimentação Escolar-CAE GESTÃO 2018-2022.doc"
 formato_original: "doc"

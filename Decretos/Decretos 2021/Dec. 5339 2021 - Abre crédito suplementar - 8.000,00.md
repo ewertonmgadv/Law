@@ -3,6 +3,7 @@ titulo: "Dec. 5339 2021 - Abre crédito suplementar - 8.000,00"
 tipo: "Decreto"
 numero: "5339"
 ano: 2021
+data: "2021-03-12"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5339/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5339 2021 - Abre crédito suplementar - 8.000,00.doc"

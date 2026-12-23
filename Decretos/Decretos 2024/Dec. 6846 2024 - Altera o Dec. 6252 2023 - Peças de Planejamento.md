@@ -3,6 +3,7 @@ titulo: "Dec. 6846 2024 - Altera o Dec. 6252 2023 - Peças de Planejamento"
 tipo: "Decreto"
 numero: "6846"
 ano: 2024
+data: "2024-05-24"
 ementa: "Altera dispositivos do Decreto nº 6.252, de 14 de fevereiro de 2023, que “Regulamenta as peças de planejamento das contratações públicas realizadas com base na Lei Federal nº 14.133 de 1º de abril de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6846/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6846 2024 - Altera o Dec. 6252 2023 - Peças de Planejamento.doc"

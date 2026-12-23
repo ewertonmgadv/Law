@@ -3,6 +3,7 @@ titulo: "Dec. 2817 2015 Aline Contabilidade"
 tipo: "Decreto"
 numero: "2817"
 ano: 2015
+data: "2015-01-06"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2817/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2817 2015 Aline Contabilidade.doc"

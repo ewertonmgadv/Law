@@ -3,6 +3,7 @@ titulo: "Dec. 7647 2026 - Dispõe sobre a nomeação dos membros para compor o C
 tipo: "Decreto"
 numero: "7647"
 ano: 2026
+data: "2026-10-02"
 ementa: "Dispõe sobre a nomeação dos membros para compor o Conselho Municipal de Promoção da Igualdade Racial - COMPIR, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7647/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7647 2026 - Dispõe sobre a nomeação dos membros para compor o Conselho Municipal de Promoção da Igualdade Racial - COMPIR.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 4137 2018 - Repasse do CMDCA-FIA à Associação Terapêutica"
 tipo: "Decreto"
 numero: "4137"
 ano: 2018
+data: "2018-11-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4137/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4137 2018 - Repasse do CMDCA-FIA à Associação Terapêutica.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5336 2021 - Abre crédito suplementar - 227.312,50"
 tipo: "Decreto"
 numero: "5336"
 ano: 2021
+data: "2021-03-10"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5336/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5336 2021 - Abre crédito suplementar - 227.312,50.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2943 2015 Determina o horário especial de funcionamento dos merca
 tipo: "Decreto"
 numero: "2943"
 ano: 2015
+data: "2015-10-26"
 ementa: "Determina o horário especial de funcionamento dos supermercados do dia 20 de outubro de 2015 ao dia 21 de fevereiro de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2943/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2943 2015 Determina o horário especial de funcionamento dos mercados.doc"

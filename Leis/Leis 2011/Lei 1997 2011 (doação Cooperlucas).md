@@ -3,6 +3,7 @@ titulo: "Lei 1997 2011 (doação Cooperlucas)"
 tipo: "Lei Ordinária"
 numero: "1997"
 ano: 2011
+data: "2011-12-15"
 ementa: "Autoriza o Chefe do Poder Executivo Municipal a doar imóvel urbano a Associação dos Funcionários da Cooperlucas e Cooalve- Asfulco e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1997/l"
 arquivo_original: "Leis/Leis 2011/Lei 1997 2011 (doação Cooperlucas).doc"

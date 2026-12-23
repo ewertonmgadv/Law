@@ -3,6 +3,7 @@ titulo: "Dec 2286 2011 Recesso"
 tipo: "Decreto"
 numero: "2286"
 ano: 2011
+data: "2011-12-01"
 ementa: "Dispõe sobre o funcionamento interno e atendimento ao público da Prefeitura Municipal entre os dias 19/12/2011 a 13/01/2012, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2286/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2286 2011 Recesso.doc"

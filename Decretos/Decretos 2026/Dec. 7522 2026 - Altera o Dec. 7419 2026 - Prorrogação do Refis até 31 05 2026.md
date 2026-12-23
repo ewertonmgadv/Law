@@ -3,6 +3,7 @@ titulo: "Dec. 7522 2026 - Altera o Dec. 7419 2026 - Prorrogação do Refis até 
 tipo: "Decreto"
 numero: "7522"
 ano: 2026
+data: "2026-05-04"
 ementa: "Altera dispositivos do Decreto nº 7.419, de 08 de janeiro de 2026, que “Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7522/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7522 2026 - Altera o Dec. 7419 2026 - Prorrogação do Refis até 31 05 2026.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 7570 2026 - Altera o Dec. 7117 2025 - Desapropriação Chácara Pe
 tipo: "Decreto"
 numero: "7570"
 ano: 2026
+data: "2026-07-07"
 ementa: "Altera o Decreto nº 7.117, de 14 de janeiro de 2025, que “Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7570/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7570 2026 - Altera o Dec. 7117 2025 - Desapropriação Chácara Perlin.docx"

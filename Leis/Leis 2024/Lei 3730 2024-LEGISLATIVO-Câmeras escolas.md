@@ -3,6 +3,7 @@ titulo: "Lei 3730 2024-LEGISLATIVO-Câmeras escolas"
 tipo: "Lei Ordinária"
 numero: "3730"
 ano: 2024
+data: "2024-08-30"
 ementa: "Autoriza o Poder Executivo a instalar câmeras de segurança em áreas comuns dos estabelecimentos de ensino, no município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3730/l"
 arquivo_original: "Leis/Leis 2024/Lei 3730 2024-LEGISLATIVO-Câmeras escolas.doc"

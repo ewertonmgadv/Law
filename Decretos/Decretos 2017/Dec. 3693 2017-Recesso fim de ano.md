@@ -3,6 +3,7 @@ titulo: "Dec. 3693 2017-Recesso fim de ano"
 tipo: "Decreto"
 numero: "3693"
 ano: 2017
+data: "2017-11-16"
 ementa: "Dispõe sobre o atendimento ao público da Prefeitura Municipal de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3693/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3693 2017-Recesso fim de ano.doc"

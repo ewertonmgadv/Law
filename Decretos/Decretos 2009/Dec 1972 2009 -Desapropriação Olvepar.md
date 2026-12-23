@@ -3,6 +3,7 @@ titulo: "Dec 1972 2009 -Desapropriação Olvepar"
 tipo: "Decreto"
 numero: "1972"
 ano: 2009
+data: "2009-09-02"
 ementa: "Declara de utilidade pública para fins de desapropriação o imóvel que especifica para fins de alargamento da Avenida da Produção e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1972/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1972 2009 -Desapropriação Olvepar.doc"

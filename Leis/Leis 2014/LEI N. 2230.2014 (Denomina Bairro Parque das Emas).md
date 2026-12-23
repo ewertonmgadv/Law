@@ -3,6 +3,7 @@ titulo: "LEI N. 2230.2014 (Denomina Bairro Parque das Emas)"
 tipo: "Lei Ordinária"
 numero: "2230"
 ano: 2014
+data: "2014-03-13"
 ementa: "Denomina Bairro Parque das Emas e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2230/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2230.2014 (Denomina Bairro Parque das Emas).docx"

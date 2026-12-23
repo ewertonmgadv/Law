@@ -3,6 +3,7 @@ titulo: "Lei 3820 2025-LEGIS-Proj_21_2025-Dia do pioneiro_autoria_plenario "
 tipo: "Lei Ordinária"
 numero: "3820"
 ano: 2025
+data: "2025-05-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3820/l"
 arquivo_original: "Leis/Leis 2025/Lei 3820 2025-LEGIS-Proj_21_2025-Dia do pioneiro_autoria_plenario .doc"
 formato_original: "doc"

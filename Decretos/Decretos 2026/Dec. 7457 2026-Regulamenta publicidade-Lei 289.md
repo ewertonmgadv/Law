@@ -3,6 +3,7 @@ titulo: "Dec. 7457 2026-Regulamenta publicidade-Lei 289"
 tipo: "Decreto"
 numero: "7457"
 ano: 2026
+data: "2026-02-23"
 ementa: "Regulamenta os arts. 140 a 142 da Lei Complementar nº 289/2025 (Código Tributário Municipal), quanto à instalação, licenciamento, manutenção e fiscalização de engenhos publicitários no Município de Lucas do Rio Verde/MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7457/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7457 2026-Regulamenta publicidade-Lei 289.docx"

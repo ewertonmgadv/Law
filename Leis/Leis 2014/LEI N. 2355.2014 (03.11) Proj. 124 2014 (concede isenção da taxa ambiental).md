@@ -3,6 +3,7 @@ titulo: "LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambi
 tipo: "Lei Ordinária"
 numero: "2355"
 ano: 2014
+data: "2014-11-04"
 ementa: "Dispõe sobre a concessão de isenção da taxa de licenciamento ambiental, dos serviços de registro de estabelecimento industrial e do registro de rotulagem junto ao Serviço de Inspeção Municipal, dos empreendimentos desenvolvidos pelos agricultores familiares e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2355/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2355.2014 (03.11) Proj. 124 2014 (concede isenção da taxa ambiental).doc"

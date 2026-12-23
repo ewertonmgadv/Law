@@ -3,6 +3,7 @@ titulo: "Dec. 3765 2018 - Regulamenta o uso de Armas não letais-Guarda Municipa
 tipo: "Decreto"
 numero: "3765"
 ano: 2018
+data: "2018-01-03"
 ementa: "Dispõe sobre o regulamento do uso de armas não letais pela Guarda Municipal de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3765/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3765 2018 - Regulamenta o uso de Armas não letais-Guarda Municipal.doc"

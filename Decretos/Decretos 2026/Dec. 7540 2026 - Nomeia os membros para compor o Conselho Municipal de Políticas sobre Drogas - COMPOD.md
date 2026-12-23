@@ -3,6 +3,7 @@ titulo: "Dec. 7540 2026 - Nomeia os membros para compor o Conselho Municipal de 
 tipo: "Decreto"
 numero: "7540"
 ano: 2026
+data: "2026-05-27"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7540/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7540 2026 - Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD.docx"

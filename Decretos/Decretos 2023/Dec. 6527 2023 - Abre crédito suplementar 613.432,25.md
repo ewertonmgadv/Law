@@ -3,6 +3,7 @@ titulo: "Dec. 6527 2023 - Abre crédito suplementar 613.432,25"
 tipo: "Decreto"
 numero: "6527"
 ano: 2023
+data: "2023-10-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6527/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6527 2023 - Abre crédito suplementar 613.432,25.doc"

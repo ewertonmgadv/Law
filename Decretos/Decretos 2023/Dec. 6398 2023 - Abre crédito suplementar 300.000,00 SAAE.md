@@ -3,6 +3,7 @@ titulo: "Dec. 6398 2023 - Abre crédito suplementar 300.000,00 SAAE"
 tipo: "Decreto"
 numero: "6398"
 ano: 2023
+data: "2023-07-04"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6398/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6398 2023 - Abre crédito suplementar 300.000,00 SAAE.doc"

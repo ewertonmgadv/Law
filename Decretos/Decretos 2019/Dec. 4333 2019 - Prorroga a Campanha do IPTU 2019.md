@@ -3,6 +3,7 @@ titulo: "Dec. 4333 2019 - Prorroga a Campanha do IPTU 2019"
 tipo: "Decreto"
 numero: "4333"
 ano: 2019
+data: "2019-05-14"
 ementa: "Prorroga o prazo para pagamento da cota única e da primeira parcela do Imposto Territorial Urbano-IPTU/2019, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4333/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4333 2019 - Prorroga a Campanha do IPTU 2019.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4045 2018 - abre crédito suplementar-183.295,36"
 tipo: "Decreto"
 numero: "4045"
 ano: 2018
+data: "2018-08-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4045/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4045 2018 - abre crédito suplementar-183.295,36.doc"

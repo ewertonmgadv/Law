@@ -3,6 +3,7 @@ titulo: "Dec. 4372 2019 - Altera Decreto n. 3.094 2016 - Institui a semana do be
 tipo: "Decreto"
 numero: "4372"
 ano: 2019
+data: "2019-06-24"
 ementa: "Altera dispositivo do Decreto n. 3.094, de 05 de maio de 2016 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4372/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4372 2019 - Altera Decreto n. 3.094 2016 - Institui a semana do bebe.doc"

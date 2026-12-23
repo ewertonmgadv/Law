@@ -3,6 +3,7 @@ titulo: "Dec. 6615 2023 - Nomeia Equipe Técnica de Monitoramento - Plano Munici
 tipo: "Decreto"
 numero: "6615"
 ano: 2023
+data: "2023-11-05"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6615/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6615 2023 - Nomeia Equipe Técnica de Monitoramento - Plano Municipal de Educação.doc"
 formato_original: "doc"

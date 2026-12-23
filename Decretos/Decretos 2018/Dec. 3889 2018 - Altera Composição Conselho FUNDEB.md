@@ -3,6 +3,7 @@ titulo: "Dec. 3889 2018 - Altera Composição Conselho FUNDEB"
 tipo: "Decreto"
 numero: "3889"
 ano: 2018
+data: "2018-04-23"
 ementa: "Altera composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, reestruturado pela Lei Municipal N. 2.485/2015, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3889/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3889 2018 - Altera Composição Conselho FUNDEB.doc"

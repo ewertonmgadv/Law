@@ -3,6 +3,7 @@ titulo: "Dec. 3714 2017 - Abre crédito suplementar-PREVILUCAS"
 tipo: "Decreto"
 numero: "3714"
 ano: 2017
+data: "2017-12-04"
 ementa: "Abre Crédito Suplementar e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3714/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3714 2017 - Abre crédito suplementar-PREVILUCAS.doc"

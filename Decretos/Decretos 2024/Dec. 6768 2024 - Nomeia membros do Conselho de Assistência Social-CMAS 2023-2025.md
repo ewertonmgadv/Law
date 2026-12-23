@@ -3,6 +3,7 @@ titulo: "Dec. 6768 2024 - Nomeia membros do Conselho de Assistência Social-CMAS
 tipo: "Decreto"
 numero: "6768"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6768/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6768 2024 - Nomeia membros do Conselho de Assistência Social-CMAS 2023-2025.doc"

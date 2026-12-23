@@ -3,6 +3,7 @@ titulo: "Dec. 6311 2023 - Componente Especializado"
 tipo: "Decreto"
 numero: "6311"
 ano: 2023
+data: "2023-04-18"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e/ou dispensação de medicações para o manejo dos pacientes com suspeita e/ou diagnóstico de COVID-19, da Farmácia de Alto Custo"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6311/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6311 2023 - Componente Especializado.doc"

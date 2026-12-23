@@ -3,6 +3,7 @@ titulo: "Dec. 6862 2024 - Luto Oficial servidor público-SEBASTIÃO ALVES NERES"
 tipo: "Decreto"
 numero: "6862"
 ano: 2024
+data: "2024-06-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6862/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6862 2024 - Luto Oficial servidor público-SEBASTIÃO ALVES NERES.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5408 2021 - Pontos de taxi"
 tipo: "Decreto"
 numero: "5408"
 ano: 2021
+data: "2021-04-28"
 ementa: "Fixa a lotação dos pontos de táxi do Município de Lucas do Rio Verde, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5408/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5408 2021 - Pontos de taxi.doc"

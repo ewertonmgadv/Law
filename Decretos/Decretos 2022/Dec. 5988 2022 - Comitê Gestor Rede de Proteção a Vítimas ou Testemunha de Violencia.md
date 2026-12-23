@@ -3,6 +3,7 @@ titulo: "Dec. 5988 2022 - Comitê Gestor Rede de Proteção a Vítimas ou Testem
 tipo: "Decreto"
 numero: "5988"
 ano: 2022
+data: "2022-07-18"
 ementa: "Institui o Comitê Municipal de Gestão Colegiada da Rede de Cuidado e de Proteção Social das Crianças e Adolescentes Vítimas ou Testemunhas de Violência no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5988/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5988 2022 - Comitê Gestor Rede de Proteção a Vítimas ou Testemunha de Violencia.doc"

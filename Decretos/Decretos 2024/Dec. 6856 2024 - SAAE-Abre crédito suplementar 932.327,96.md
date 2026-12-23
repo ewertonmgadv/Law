@@ -3,6 +3,7 @@ titulo: "Dec. 6856 2024 - SAAE-Abre crédito suplementar 932.327,96"
 tipo: "Decreto"
 numero: "6856"
 ano: 2024
+data: "2024-06-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6856/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6856 2024 - SAAE-Abre crédito suplementar 932.327,96.doc"

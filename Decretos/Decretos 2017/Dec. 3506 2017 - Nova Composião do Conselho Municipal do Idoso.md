@@ -3,6 +3,7 @@ titulo: "Dec. 3506 2017 - Nova Composião do Conselho Municipal do Idoso"
 tipo: "Decreto"
 numero: "3506"
 ano: 2017
+data: "2017-06-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3506/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3506 2017 - Nova Composião do Conselho Municipal do Idoso.doc"
 formato_original: "doc"

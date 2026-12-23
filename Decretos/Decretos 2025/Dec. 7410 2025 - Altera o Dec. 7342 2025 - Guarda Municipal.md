@@ -3,6 +3,7 @@ titulo: "Dec. 7410 2025 - Altera o Dec. 7342 2025 - Guarda Municipal"
 tipo: "Decreto"
 numero: "7410"
 ano: 2025
+data: "2025-12-23"
 ementa: "Altera a redação do Decreto nº 7.342, de 17 de outubro de 2025, que “Dispõe sobre o uso de redes sociais pelos integrantes da Guarda Civil Municipal de Lucas do Rio Verde e dá outras providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7410/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7410 2025 - Altera o Dec. 7342 2025 - Guarda Municipal.doc"

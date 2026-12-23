@@ -3,6 +3,7 @@ titulo: "Dec. 4586 2019 - Abre crédito suplementar - 900.009,65"
 tipo: "Decreto"
 numero: "4586"
 ano: 2019
+data: "2019-12-12"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4586/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4586 2019 - Abre crédito suplementar - 900.009,65.doc"

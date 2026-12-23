@@ -3,6 +3,7 @@ titulo: "Dec. 3624 2017 - Nomeia membros JARI"
 tipo: "Decreto"
 numero: "3624"
 ano: 2017
+data: "2017-09-19"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações-JARI e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3624/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3624 2017 - Nomeia membros JARI.doc"

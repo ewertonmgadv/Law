@@ -3,6 +3,7 @@ titulo: "LEI N. 2231.2014 (Denomina Bairro Parque dos Buritis)"
 tipo: "Lei Ordinária"
 numero: "2231"
 ano: 2014
+data: "2014-03-13"
 ementa: "Denomina Bairro Parque dos Buritis e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2231/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2231.2014 (Denomina Bairro Parque dos Buritis).docx"

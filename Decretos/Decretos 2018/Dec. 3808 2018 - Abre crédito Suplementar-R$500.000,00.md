@@ -3,6 +3,7 @@ titulo: "Dec. 3808 2018 - Abre crédito Suplementar-R$500.000,00"
 tipo: "Decreto"
 numero: "3808"
 ano: 2018
+data: "2018-02-23"
 ementa: "Abre crédito especial e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3808/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3808 2018 - Abre crédito Suplementar-R$500.000,00.doc"

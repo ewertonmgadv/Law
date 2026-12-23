@@ -3,6 +3,7 @@ titulo: "LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Be
 tipo: "Lei Ordinária"
 numero: "2336"
 ano: 2014
+data: "2014-09-30"
 ementa: "Dispõe sobre a doação do veículo Volkswagen VW Kombi, placa JZT 7505, ano de fabricação 2004 e ano de modelo 2004, à Organização Não Governamental Amigos do Bem e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2336/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2336.2014 (29.09) Proj. 102 2014 doação kombi ONG Amigos do Bem.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6661 2024 - Decreto Comitê de Imunização SUS"
 tipo: "Decreto"
 numero: "6661"
 ano: 2024
+data: "2024-01-16"
 ementa: "Institui o Comitê Municipal de Imunização no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6661/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6661 2024 - Decreto Comitê de Imunização SUS.doc"

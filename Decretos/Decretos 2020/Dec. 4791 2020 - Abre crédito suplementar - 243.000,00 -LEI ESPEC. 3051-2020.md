@@ -3,6 +3,7 @@ titulo: "Dec. 4791 2020 - Abre crédito suplementar - 243.000,00 -LEI ESPEC. 305
 tipo: "Decreto"
 numero: "4791"
 ano: 2020
+data: "2020-05-18"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4791/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4791 2020 - Abre crédito suplementar - 243.000,00 -LEI ESPEC. 3051-2020.doc"

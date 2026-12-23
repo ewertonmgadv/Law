@@ -3,7 +3,8 @@ titulo: "LEI N. 2269.2014 (Auxílio Financeiro construção Associação Linha 5
 tipo: "Lei Ordinária"
 numero: "2269"
 ano: 2014
-ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação dos Beneficiários da Agroestrada Setor B-2 Lucas do Rio Verde - MT, no valor de R$ 1.785.990,00(hum milhão setecentos e oitenta e cinco mil e novecentos e noventa reais) e dá outras providências.* (Redação dada pela Lei Municipal n. 2310 de 13 de agosto de 2014)"
+data: "2014-05-15"
+ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação dos Beneficiários da Agroestrada Setor B-2 Lucas do Rio Verde - MT, no valor de R$ 1.785.990,00(hum milhão setecentos e oitenta e cinco mil e novecentos e noventa reais) e dá outras providências.* (Redação dada pela Lei Municipal n. 2310 de 13 de agosto de 2014) O Prefeito em Exercício do Município de Lucas do Rio Verde, Estad"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2269/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2269.2014 (Auxílio Financeiro construção Associação Linha 5) (Alt. pela Lei 2310 2014).doc"
 formato_original: "doc"

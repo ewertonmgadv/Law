@@ -3,6 +3,7 @@ titulo: "Dec. 6746 2024 - Decreto Avaliação do Gestor e Coordenador Escolar"
 tipo: "Decreto"
 numero: "6746"
 ano: 2024
+data: "2024-04-01"
 ementa: "Regulamenta a Lei ordinária nº 3.566, de 22 de agosto de 2023, para dispor da avaliação e da destituição de cargo de Gestor Escolar e do Coordenador Pedagógico."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6746/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6746 2024 - Decreto Avaliação do Gestor e Coordenador Escolar.doc"

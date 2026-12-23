@@ -3,6 +3,7 @@ titulo: "Dec. 2897 2015 Aprova o loteamento urbano denominado “Loteamento Urba
 tipo: "Decreto"
 numero: "2897"
 ano: 2015
+data: "2015-07-14"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Cidade Nova II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2897/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2897 2015 Aprova o loteamento urbano denominado “Loteamento Urbano Cidade Nova II”..doc"

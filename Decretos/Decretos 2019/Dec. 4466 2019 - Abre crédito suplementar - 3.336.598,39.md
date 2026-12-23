@@ -3,6 +3,7 @@ titulo: "Dec. 4466 2019 - Abre crédito suplementar - 3.336.598,39"
 tipo: "Decreto"
 numero: "4466"
 ano: 2019
+data: "2019-09-12"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4466/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4466 2019 - Abre crédito suplementar - 3.336.598,39.doc"

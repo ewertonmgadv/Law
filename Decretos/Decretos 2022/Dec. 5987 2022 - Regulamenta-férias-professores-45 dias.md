@@ -3,6 +3,7 @@ titulo: "Dec. 5987 2022 - Regulamenta-férias-professores-45 dias"
 tipo: "Decreto"
 numero: "5987"
 ano: 2022
+data: "2022-07-15"
 ementa: "Dispõe sobre o gozo de quinze dias de férias para professores efetivos e contratados que integram o quadro de pessoal da Secretaria Municipal de Educação do Município de Lucas do Rio Verde-MT, exercício 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5987/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5987 2022 - Regulamenta-férias-professores-45 dias.doc"

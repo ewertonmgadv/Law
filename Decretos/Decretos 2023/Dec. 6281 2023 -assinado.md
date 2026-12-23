@@ -3,6 +3,7 @@ titulo: "Dec. 6281 2023 -assinado"
 tipo: "Decreto"
 numero: "6281"
 ano: 2023
+data: "2023-03-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6281/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6281 2023 -assinado.pdf"
 formato_original: "pdf"

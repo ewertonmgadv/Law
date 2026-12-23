@@ -3,6 +3,7 @@ titulo: "Dec. 6776 2024 - Revoga o Decreto nº 5607 2021 - Conselho Comunitário
 tipo: "Decreto"
 numero: "6776"
 ano: 2024
+data: "2024-04-04"
 ementa: "Revoga o Decreto nº 5.607, de 01 de outubro de 2021, que “Nomeia novos membros para composição do Conselho Municipal de Ciência, Inovação e Tecnologia Educacional - COMCITE, do Município de Lucas do Rio Verde e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6776/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6776 2024 - Revoga o Decreto nº 5607 2021 - Conselho Comunitário de Segurança.doc"

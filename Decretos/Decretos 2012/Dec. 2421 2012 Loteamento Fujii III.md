@@ -3,6 +3,7 @@ titulo: "Dec. 2421 2012 Loteamento Fujii III"
 tipo: "Decreto"
 numero: "2421"
 ano: 2012
+data: "2012-11-01"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Jaime Seiti Fujii III”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2421/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2421 2012 Loteamento Fujii III.doc"

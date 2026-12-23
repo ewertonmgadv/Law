@@ -3,6 +3,7 @@ titulo: "LEI N. 2343.2014 (14.10) Proj. 107 2014 (Abre Crédito Especial R$ 150.
 tipo: "Lei Ordinária"
 numero: "2343"
 ano: 2014
+data: "2014-10-14"
 ementa: "Altera a Lei n. 2305/2014 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014) e alterações e abre crédito especial na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2343/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2343.2014 (14.10) Proj. 107 2014 (Abre Crédito Especial R$ 150.000,00 para Ampliação do centro detenção provisória).doc"

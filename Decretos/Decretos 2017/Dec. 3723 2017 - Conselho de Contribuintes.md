@@ -3,6 +3,7 @@ titulo: "Dec. 3723 2017 - Conselho de Contribuintes"
 tipo: "Decreto"
 numero: "3723"
 ano: 2017
+data: "2017-12-08"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3723/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3723 2017 - Conselho de Contribuintes.doc"
 formato_original: "doc"

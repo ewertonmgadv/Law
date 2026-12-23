@@ -3,6 +3,7 @@ titulo: "Dec. 5643 2021 - Altera a Comissão de Urbanismo"
 tipo: "Decreto"
 numero: "5643"
 ano: 2021
+data: "2021-10-21"
 ementa: "Altera a Composição da Comissão Municipal de Urbanismo, instituída pela Lei Complementar n. 52, de 11 de dezembro de 2007, edá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5643/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5643 2021 - Altera a Comissão de Urbanismo.doc"

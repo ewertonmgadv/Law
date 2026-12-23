@@ -3,6 +3,7 @@ titulo: "Dec. 7113 2025 - Refis Débitos até 2024"
 tipo: "Decreto"
 numero: "7113"
 ano: 2025
+data: "2025-01-08"
 ementa: "Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7113/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7113 2025 - Refis Débitos até 2024.doc"

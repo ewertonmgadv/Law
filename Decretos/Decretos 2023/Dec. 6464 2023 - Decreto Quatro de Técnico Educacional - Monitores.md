@@ -3,6 +3,7 @@ titulo: "Dec. 6464 2023 - Decreto Quatro de Técnico Educacional - Monitores"
 tipo: "Decreto"
 numero: "6464"
 ano: 2023
+data: "2023-08-24"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional Área Monitoria, efetivos e/ou removidos, atribuição de turma (s) e jornada de trabalho das Instituições Educacionais da Rede Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6464/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6464 2023 - Decreto Quatro de Técnico Educacional - Monitores.docx"

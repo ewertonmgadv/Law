@@ -3,6 +3,7 @@ titulo: "Dec. 6655 2024 - Feriados e Pontos Facultativos 2024"
 tipo: "Decreto"
 numero: "6655"
 ano: 2024
+data: "2024-01-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6655/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6655 2024 - Feriados e Pontos Facultativos 2024.docx"
 formato_original: "docx"

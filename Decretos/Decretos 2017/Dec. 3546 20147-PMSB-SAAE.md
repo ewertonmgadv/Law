@@ -3,6 +3,7 @@ titulo: "Dec. 3546 20147-PMSB-SAAE"
 tipo: "Decreto"
 numero: "3546"
 ano: 2017
+data: "2017-07-25"
 ementa: "Designa o comitê de Coordenação e o Comitê Executivo para coordenação, discussão, avaliação, aprovação e execução das atividades necessárias à elaboração do Plano Municipal de Saneamento Básico, conforme o Termo Aditivo de Execução Descentralizada no 04/2014 celebrado entre a Fundação Nacional de Saúde e Universidade Federal de Mato Grosso, assinado e publicado no Diário Oficial da União."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3546/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3546 20147-PMSB-SAAE.doc"

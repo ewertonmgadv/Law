@@ -3,6 +3,7 @@ titulo: "Dec. 2770 2014 Altera a composição dos membros do Conselho Fiscal do 
 tipo: "Decreto"
 numero: "2770"
 ano: 2014
+data: "2014-10-22"
 ementa: "Altera a composição dos membros do Conselho Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde, nomeados pelos Decretos n° 2546/2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2770/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2770 2014 Altera a composição dos membros do Conselho Fiscal do PREVILUCAS.doc"

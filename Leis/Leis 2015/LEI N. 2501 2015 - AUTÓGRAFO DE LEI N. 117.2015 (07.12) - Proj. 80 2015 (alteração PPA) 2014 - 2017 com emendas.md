@@ -3,6 +3,7 @@ titulo: "LEI N. 2501 2015 - AUTÓGRAFO DE LEI N. 117.2015 (07.12) - Proj. 80 201
 tipo: "Lei Ordinária"
 numero: "2501"
 ano: 2015
+data: "2015-12-15"
 ementa: "Altera a Lei Municipal n. 2448/2015 (PPA exercício 2014/2017) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2501/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2501 2015 - AUTÓGRAFO DE LEI N. 117.2015 (07.12) - Proj. 80 2015 (alteração PPA) 2014 - 2017 com emendas.doc"

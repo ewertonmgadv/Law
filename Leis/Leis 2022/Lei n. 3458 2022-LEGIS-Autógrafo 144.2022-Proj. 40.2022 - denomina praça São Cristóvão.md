@@ -3,6 +3,7 @@ titulo: "Lei n. 3458 2022-LEGIS-Autógrafo 144.2022-Proj. 40.2022 - denomina pra
 tipo: "Lei Ordinária"
 numero: "3458"
 ano: 2022
+data: "2022-12-14"
 ementa: "Altera Art. 1° da Lei Nº 3.422, de 19 de outubro de 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3458/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3458 2022-LEGIS-Autógrafo 144.2022-Proj. 40.2022 - denomina praça São Cristóvão.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6337 2023 - Decreto Salário Mínimo 2023"
 tipo: "Decreto"
 numero: "6337"
 ano: 2023
+data: "2023-05-16"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6337/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6337 2023 - Decreto Salário Mínimo 2023.doc"

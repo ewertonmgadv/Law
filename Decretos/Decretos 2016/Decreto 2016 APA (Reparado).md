@@ -1,16 +1,18 @@
 ---
 titulo: "Decreto 2016 APA (Reparado)"
 tipo: "Decreto"
-numero: "2016"
+numero: "3099"
 ano: 2016
-ementa: "Dispõe sobre a criação e delimitação da Área de Proteção Ambiental do Córrego Lucas no Município de Lucas do Rio Verde e dá outras providências"
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/2016/d"
+data: "2016-05-09"
+ementa: "Dispõe sobre a criação e delimitação da Área de Proteção Ambiental do Córrego Lucas no Município de Lucas do Rio Verde e dá outras providências O Prefeito do Município de Lucas do Rio Verde, no uso de suas atribuições legais e, Considerando os benefícios proporcionados pela quantidade de área verde por habitante no Município, na qualidade de vida da população; Considerando as disposições do artigo"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3099/d"
 arquivo_original: "Decretos/Decretos 2016/Decreto 2016 APA (Reparado).doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
 imagens: 1
 pasta_imagens: "Decretos/Decretos 2016/Decreto 2016 APA (Reparado) - imagens"
+numero_nome_arquivo: "2016"
 ---
 # Decreto 2016 APA (Reparado)
 

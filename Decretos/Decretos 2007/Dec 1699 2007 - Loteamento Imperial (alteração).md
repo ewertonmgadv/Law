@@ -3,6 +3,7 @@ titulo: "Dec 1699 2007 - Loteamento Imperial (alteração)"
 tipo: "Decreto"
 numero: "1699"
 ano: 2007
+data: "2007-10-17"
 ementa: "Altera o Decreto nº 1691 de 08 de outubro de 2007, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1699/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1699 2007 - Loteamento Imperial (alteração).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3918 2018 -Conselho de Turismo-COMTUR-Membros"
 tipo: "Decreto"
 numero: "3918"
 ano: 2018
+data: "2018-05-18"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3918/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3918 2018 -Conselho de Turismo-COMTUR-Membros.doc"
 formato_original: "doc"

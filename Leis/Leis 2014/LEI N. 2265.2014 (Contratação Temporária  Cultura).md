@@ -3,6 +3,7 @@ titulo: "LEI N. 2265.2014 (Contratação Temporária  Cultura)"
 tipo: "Lei Ordinária"
 numero: "2265"
 ano: 2014
+data: "2014-05-06"
 ementa: "Autoriza a contratação temporária de pessoal para a realização do Projeto Cultural e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2265/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2265.2014 (Contratação Temporária  Cultura).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7009 2024 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "7009"
 ano: 2024
+data: "2024-10-04"
 ementa: "Nomeia novos membros para comporem o Conselho Gestor da Mobilidade Urbana e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7009/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7009 2024 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

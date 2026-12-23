@@ -3,6 +3,7 @@ titulo: "Dec. 3638 2017 -Limitação de Despesas"
 tipo: "Decreto"
 numero: "3638"
 ano: 2017
+data: "2017-10-02"
 ementa: "Dispõe sobre a limitação de despesas do orçamento municipal 2017, constantes da Lei Municipal de n. 2.599, de 28 de novembro de 2016, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3638/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3638 2017 -Limitação de Despesas.doc"

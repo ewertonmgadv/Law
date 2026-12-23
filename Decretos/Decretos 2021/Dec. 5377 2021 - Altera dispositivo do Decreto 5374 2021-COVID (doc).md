@@ -3,6 +3,7 @@ titulo: "Dec. 5377 2021 - Altera dispositivo do Decreto 5374 2021-COVID"
 tipo: "Decreto"
 numero: "5377"
 ano: 2021
+data: "2021-04-07"
 ementa: "Altera dispositivos do Decreto n. 5.374/2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5377/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5377 2021 - Altera dispositivo do Decreto 5374 2021-COVID.doc"

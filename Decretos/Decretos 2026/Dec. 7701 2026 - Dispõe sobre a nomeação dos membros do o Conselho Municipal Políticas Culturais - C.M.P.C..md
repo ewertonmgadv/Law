@@ -3,6 +3,7 @@ titulo: "Dec. 7701 2026 - Dispõe sobre a nomeação dos membros do o Conselho M
 tipo: "Decreto"
 numero: "7701"
 ano: 2026
+data: "2026-12-03"
 ementa: "Dispõe sobre a nomeação dos membros do o Conselho Municipal Políticas Culturais - C.M.P.C. e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7701/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7701 2026 - Dispõe sobre a nomeação dos membros do o Conselho Municipal Políticas Culturais - C.M.P.C..docx"

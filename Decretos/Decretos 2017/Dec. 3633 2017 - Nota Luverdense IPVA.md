@@ -3,6 +3,7 @@ titulo: "Dec. 3633 2017 - Nota Luverdense IPVA"
 tipo: "Decreto"
 numero: "3633"
 ano: 2017
+data: "2017-09-27"
 ementa: "Regulamenta a Lei n. 2.680, de 31 de agosto de 2017, que autoriza o Executivo Municipal a promover a Campanha de Incentivo à solicitação de nota fiscal de prestação de serviços denominada “Campanha da Nota Luverdense” e a Campanha de Incentivo ao Primeiro Emplacamento e Transferência de Veículos de outros Municípios para o Município de Lucas do Rio Verde-MT denominada “Campanha do IPVA Luverdense”"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3633/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3633 2017 - Nota Luverdense IPVA.doc"

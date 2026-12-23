@@ -3,6 +3,7 @@ titulo: "Dec. 5653 2021 - Suspende prazo concurso-SAAE"
 tipo: "Decreto"
 numero: "5653"
 ano: 2021
+data: "2021-11-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5653/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5653 2021 - Suspende prazo concurso-SAAE.doc"
 formato_original: "doc"

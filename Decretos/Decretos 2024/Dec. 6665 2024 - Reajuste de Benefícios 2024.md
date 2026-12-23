@@ -3,6 +3,7 @@ titulo: "Dec. 6665 2024 - Reajuste de Benefícios 2024"
 tipo: "Decreto"
 numero: "6665"
 ano: 2024
+data: "2024-01-17"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde/MT - PREVILUCAS, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6665/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6665 2024 - Reajuste de Benefícios 2024.doc"

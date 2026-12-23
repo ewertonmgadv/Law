@@ -3,6 +3,7 @@ titulo: "Dec. 7429 2026 - Luto - Miriam Helena de Campos"
 tipo: "Decreto"
 numero: "7429"
 ano: 2026
+data: "2026-01-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7429/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7429 2026 - Luto - Miriam Helena de Campos.docx"
 formato_original: "docx"

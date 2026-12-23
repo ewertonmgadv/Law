@@ -3,6 +3,7 @@ titulo: "Dec. 5293 2021 - Grupo de Estudo Previdência Complementar"
 tipo: "Decreto"
 numero: "5293"
 ano: 2021
+data: "2021-02-04"
 ementa: "Nomeia membros para compor o grupo de estudo para análise e implementação da previdência complementar dos servidores públicos municipais de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5293/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5293 2021 - Grupo de Estudo Previdência Complementar.doc"

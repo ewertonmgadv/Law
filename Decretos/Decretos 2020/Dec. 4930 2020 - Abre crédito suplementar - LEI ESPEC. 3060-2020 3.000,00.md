@@ -3,6 +3,7 @@ titulo: "Dec. 4930 2020 - Abre crédito suplementar - LEI ESPEC. 3060-2020 3.000
 tipo: "Decreto"
 numero: "4930"
 ano: 2020
+data: "2020-07-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4930/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4930 2020 - Abre crédito suplementar - LEI ESPEC. 3060-2020 3.000,00.doc"

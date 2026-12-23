@@ -3,6 +3,7 @@ titulo: "Dec. 6659 2024 - Aprova o Plano de Compras Anual 2024"
 tipo: "Decreto"
 numero: "6659"
 ano: 2024
+data: "2024-01-12"
 ementa: "Aprova o Plano de Contratações Anual da Prefeitura Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6659/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6659 2024 - Aprova o Plano de Compras Anual 2024.doc"

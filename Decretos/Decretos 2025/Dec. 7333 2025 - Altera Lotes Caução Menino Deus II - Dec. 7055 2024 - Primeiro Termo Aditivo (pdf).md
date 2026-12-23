@@ -3,7 +3,8 @@ titulo: "Dec. 7333 2025 - Altera Lotes Caução Menino Deus II - Dec. 7055 2024 
 tipo: "Decreto"
 numero: "7333"
 ano: 2025
-ementa: "Altera a Cláusula Terceira do Termo de"
+data: "2025-10-09"
+ementa: "Altera a Cláusula Terceira do Termo de Compromisso, Anexo Único do Decreto nº 7.055, de 18 de novembro de 2024, que Aprova o Loteamento Urbano ‘Menino Deus II’”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7333/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7333 2025 - Altera Lotes Caução Menino Deus II - Dec. 7055 2024 - Primeiro Termo Aditivo.pdf"
 formato_original: "pdf"

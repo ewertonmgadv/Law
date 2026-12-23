@@ -3,6 +3,7 @@ titulo: "Dec. 4044 2018 - Conferência Municipal da Cultura 2018"
 tipo: "Decreto"
 numero: "4044"
 ano: 2018
+data: "2018-08-29"
 ementa: "Convoca a II Conferência Municipal de Cultura e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4044/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4044 2018 - Conferência Municipal da Cultura 2018.doc"

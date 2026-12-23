@@ -3,6 +3,7 @@ titulo: "Dec. 3976 2018 - abre crédito suplementar-975.000,00"
 tipo: "Decreto"
 numero: "3976"
 ano: 2018
+data: "2018-07-03"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3976/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3976 2018 - abre crédito suplementar-975.000,00.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3891 2018 - Abre crédito Suplementar-102.500,00"
 tipo: "Decreto"
 numero: "3891"
 ano: 2018
+data: "2018-04-25"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3891/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3891 2018 - Abre crédito Suplementar-102.500,00.doc"

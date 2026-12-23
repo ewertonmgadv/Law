@@ -3,6 +3,7 @@ titulo: "Dec. 3751 2017 - Alteração CAE"
 tipo: "Decreto"
 numero: "3751"
 ano: 2017
+data: "2017-12-22"
 ementa: "Nomeia novos membros para compor o Conselho de Alimentação Escolar-CAE, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3751/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3751 2017 - Alteração CAE.doc"

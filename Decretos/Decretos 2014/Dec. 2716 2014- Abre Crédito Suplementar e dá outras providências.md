@@ -3,6 +3,7 @@ titulo: "Dec. 2716 2014- Abre Crédito Suplementar e dá outras providências"
 tipo: "Decreto"
 numero: "2716"
 ano: 2014
+data: "2014-08-08"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2716/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2716 2014- Abre Crédito Suplementar e dá outras providências.doc"

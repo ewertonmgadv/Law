@@ -3,6 +3,7 @@ titulo: "Dec. 2758 2014 - Nova Composião do Conselho Municipal do Idoso"
 tipo: "Decreto"
 numero: "2758"
 ano: 2014
+data: "2014-10-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2758/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2758 2014 - Nova Composião do Conselho Municipal do Idoso.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3945 2018 - Nota Fiscal Eletrônica"
 tipo: "Decreto"
 numero: "3945"
 ano: 2018
+data: "2018-06-11"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3945/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3945 2018 - Nota Fiscal Eletrônica.doc"
 formato_original: "doc"

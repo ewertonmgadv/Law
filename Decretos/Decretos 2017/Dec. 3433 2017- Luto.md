@@ -3,6 +3,7 @@ titulo: "Dec. 3433 2017- Luto"
 tipo: "Decreto"
 numero: "3433"
 ano: 2017
+data: "2017-04-06"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3433/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3433 2017- Luto.doc"
 formato_original: "doc"

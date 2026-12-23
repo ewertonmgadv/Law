@@ -3,6 +3,7 @@ titulo: "Lei 4005 2026-PL 73 2026 - Altera Lei 3524 2023 - Unidade de Atendiment
 tipo: "Lei Ordinária"
 numero: "4005"
 ano: 2026
+data: "2026-10-09"
 ementa: "Altera a Lei nº 3.524, de 31 de maio de 2023, que “Dispõe sobre contratações, por tempo determinado, de Profissionais para compor a equipe da Unidade de Suporte Intermediário de atendimento pré-hospitalar móvel para cumprimento das obrigações contidas no Termo de Cooperação Técnica firmado com a Secretaria de Estado de Segurança Pública através do Corpo de Bombeiros Militar - CBM/MT e dá outras pr"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4005/l"
 arquivo_original: "Leis/Leis 2026/Lei 4005 2026-PL 73 2026 - Altera Lei 3524 2023 - Unidade de Atendimento Pré Hospitalar - Corpo de Bombeiros.docx"

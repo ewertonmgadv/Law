@@ -3,6 +3,7 @@ titulo: "Dec. 4122 2018 - monitores escolares"
 tipo: "Decreto"
 numero: "4122"
 ano: 2018
+data: "2018-10-31"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de regime/ jornada de trabalho dos(as) monitores(as) da Rede Municipal de Educação, e demais providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4122/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4122 2018 - monitores escolares.docx"

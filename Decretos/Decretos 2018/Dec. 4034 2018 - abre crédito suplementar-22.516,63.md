@@ -3,6 +3,7 @@ titulo: "Dec. 4034 2018 - abre crédito suplementar-22.516,63"
 tipo: "Decreto"
 numero: "4034"
 ano: 2018
+data: "2018-08-20"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4034/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4034 2018 - abre crédito suplementar-22.516,63.doc"

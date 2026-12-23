@@ -3,6 +3,7 @@ titulo: "Dec. 3521 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3521"
 ano: 2017
+data: "2017-07-05"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3521/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3521 2017 - Abre crédito suplementar.doc"

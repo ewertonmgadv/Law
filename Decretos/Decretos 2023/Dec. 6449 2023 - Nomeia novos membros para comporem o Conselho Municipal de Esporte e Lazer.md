@@ -3,6 +3,7 @@ titulo: "Dec. 6449 2023 - Nomeia novos membros para comporem o Conselho Municipa
 tipo: "Decreto"
 numero: "6449"
 ano: 2023
+data: "2023-08-15"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Esporte e Lazer de Lucas do Rio Verde-MT - CMEL, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6449/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6449 2023 - Nomeia novos membros para comporem o Conselho Municipal de Esporte e Lazer.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7491 2026 - Regulamenta a Operacionalização do Fundo Municipal d
 tipo: "Decreto"
 numero: "7491"
 ano: 2026
+data: "2026-03-31"
 ementa: "Regulamenta o Fundo Municipal de Proteção e Defesa Civil – FUMPDEC, no âmbito do Município de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7491/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7491 2026 - Regulamenta a Operacionalização do Fundo Municipal de Proteção e Defesa Civil.docx"

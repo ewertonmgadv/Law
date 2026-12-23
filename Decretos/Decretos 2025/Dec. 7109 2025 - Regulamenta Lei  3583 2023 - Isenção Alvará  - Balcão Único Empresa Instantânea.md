@@ -3,6 +3,7 @@ titulo: "Dec. 7109 2025 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balc
 tipo: "Decreto"
 numero: "7109"
 ano: 2025
+data: "2025-01-07"
 ementa: "Regulamenta a Lei nº 3.583, de 20 de setembro de 2023, que “Dispõe sobre a isenção da Taxa de Alvará de Localização e Funcionamento para aberturas de empresas através do Balcão Único e dá outras providências”, dispõe sobre a classificação de atividades econômicas de Baixo Risco “A” e sobre os procedimentos de abertura automática de empresas denominado Balcão Único/Empresa Instantânea, e dá outras "
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7109/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7109 2025 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea.doc"

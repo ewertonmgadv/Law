@@ -3,6 +3,7 @@ titulo: "Dec. 4546 2019 - Repasse do CMDCA-FMDCA à Associação Luverdense de N
 tipo: "Decreto"
 numero: "4546"
 ano: 2019
+data: "2019-11-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4546/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4546 2019 - Repasse do CMDCA-FMDCA à Associação Luverdense de Natação.doc"
 formato_original: "doc"

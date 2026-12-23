@@ -3,6 +3,7 @@ titulo: "Dec. 6997 2024 - Autoriza a Transferência de Vagas de Taxi 11 e 12"
 tipo: "Decreto"
 numero: "6997"
 ano: 2024
+data: "2024-09-24"
 ementa: "Autoriza a transferência da Permissão de Uso das vagas nº 11 e 12 dos serviços de táxi no terminal rodoviário, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6997/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6997 2024 - Autoriza a Transferência de Vagas de Taxi 11 e 12.doc"

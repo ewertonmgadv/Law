@@ -3,6 +3,7 @@ titulo: "Dec. 7117 2025 - Declara Utilidade Pública - Perlin - Parque Oeste"
 tipo: "Decreto"
 numero: "7117"
 ano: 2025
+data: "2025-01-14"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7117/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7117 2025 - Declara Utilidade Pública - Perlin - Parque Oeste.doc"

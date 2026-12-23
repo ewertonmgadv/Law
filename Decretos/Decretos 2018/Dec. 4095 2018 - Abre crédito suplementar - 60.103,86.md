@@ -3,6 +3,7 @@ titulo: "Dec. 4095 2018 - Abre crédito suplementar - 60.103,86"
 tipo: "Decreto"
 numero: "4095"
 ano: 2018
+data: "2018-10-09"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4095/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4095 2018 - Abre crédito suplementar - 60.103,86.doc"

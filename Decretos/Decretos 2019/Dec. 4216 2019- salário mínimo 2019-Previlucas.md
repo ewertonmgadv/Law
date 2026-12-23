@@ -3,6 +3,7 @@ titulo: "Dec. 4216 2019- salário mínimo 2019-Previlucas"
 tipo: "Decreto"
 numero: "4216"
 ano: 2019
+data: "2019-01-18"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2019, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4216/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4216 2019- salário mínimo 2019-Previlucas.doc"

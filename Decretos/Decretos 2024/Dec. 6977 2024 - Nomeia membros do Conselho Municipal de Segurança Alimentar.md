@@ -3,6 +3,7 @@ titulo: "Dec. 6977 2024 - Nomeia membros do Conselho Municipal de Segurança Ali
 tipo: "Decreto"
 numero: "6977"
 ano: 2024
+data: "2024-09-05"
 ementa: "Nomeia membros do Conselho Municipal de Segurança Alimentar e Nutricional – COMSEA, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6977/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6977 2024 - Nomeia membros do Conselho Municipal de Segurança Alimentar.doc"

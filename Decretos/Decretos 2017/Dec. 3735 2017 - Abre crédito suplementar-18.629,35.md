@@ -3,6 +3,7 @@ titulo: "Dec. 3735 2017 - Abre crédito suplementar-18.629,35"
 tipo: "Decreto"
 numero: "3735"
 ano: 2017
+data: "2017-12-15"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3735/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3735 2017 - Abre crédito suplementar-18.629,35.doc"

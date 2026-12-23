@@ -3,6 +3,7 @@ titulo: "Dec. 3577 2017 - Alteração CAE"
 tipo: "Decreto"
 numero: "3577"
 ano: 2017
+data: "2017-08-17"
 ementa: "Nomeia novos membros para compor o Conselho de Alimentação Escolar – CAE e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3577/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3577 2017 - Alteração CAE.doc"

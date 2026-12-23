@@ -3,6 +3,7 @@ titulo: "Dec. 2570  2013 Horário ASSISTENTE SOCIAL"
 tipo: "Decreto"
 numero: "2570"
 ano: 2013
+data: "2013-10-30"
 ementa: "Dispõe sobre o horário de expediente de trabalho dos ocupantes do cargo de assistente social 30 horas semanais da Administração Pública Municipal Direta e Indireta, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2570/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2570  2013 Horário ASSISTENTE SOCIAL.doc"

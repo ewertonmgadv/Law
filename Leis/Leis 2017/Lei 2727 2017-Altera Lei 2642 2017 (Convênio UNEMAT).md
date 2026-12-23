@@ -3,6 +3,7 @@ titulo: "Lei 2727 2017-Altera Lei 2642 2017 (Convênio UNEMAT)"
 tipo: "Lei Ordinária"
 numero: "2727"
 ano: 2017
+data: "2017-12-15"
 ementa: "Altera dispositivos da Lei n. 2.642/2017 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2727/l"
 arquivo_original: "Leis/Leis 2017/Lei 2727 2017-Altera Lei 2642 2017 (Convênio UNEMAT).doc"

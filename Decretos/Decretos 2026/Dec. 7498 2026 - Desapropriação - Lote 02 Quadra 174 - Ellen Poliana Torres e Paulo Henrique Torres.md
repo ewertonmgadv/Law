@@ -3,6 +3,7 @@ titulo: "Dec. 7498 2026 - Desapropriação - Lote 02 Quadra 174 - Ellen Poliana 
 tipo: "Decreto"
 numero: "7498"
 ano: 2026
+data: "2026-04-07"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7498/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7498 2026 - Desapropriação - Lote 02 Quadra 174 - Ellen Poliana Torres e Paulo Henrique Torres.docx"

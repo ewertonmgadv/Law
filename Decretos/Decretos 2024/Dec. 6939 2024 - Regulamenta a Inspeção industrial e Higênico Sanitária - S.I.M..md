@@ -3,6 +3,7 @@ titulo: "Dec. 6939 2024 - Regulamenta a Inspeção industrial e Higênico Sanit�
 tipo: "Decreto"
 numero: "6939"
 ano: 2024
+data: "2024-07-30"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6939/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6939 2024 - Regulamenta a Inspeção industrial e Higênico Sanitária - S.I.M..doc"
 formato_original: "doc"

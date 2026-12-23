@@ -3,6 +3,7 @@ titulo: "LEI N. 2317.2014 (Alteração do Estatuto do Magistério Substitutivo)"
 tipo: "Lei Ordinária"
 numero: "2317"
 ano: 2014
+data: "2014-08-19"
 ementa: "Altera e Acrescenta dispositivos na Lei n. 1.514/2008 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2317/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2317.2014 (Alteração do Estatuto do Magistério Substitutivo).doc"

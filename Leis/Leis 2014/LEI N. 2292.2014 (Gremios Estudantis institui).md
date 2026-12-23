@@ -3,6 +3,7 @@ titulo: "LEI N. 2292.2014 (Gremios Estudantis institui)"
 tipo: "Lei Ordinária"
 numero: "2292"
 ano: 2014
+data: "2014-07-02"
 ementa: "Dispõe sobre a livre instituição dos grêmios estudantis nos estabelecimentos de ensino público e privado do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2292/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2292.2014 (Gremios Estudantis institui).docx"

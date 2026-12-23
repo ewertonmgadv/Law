@@ -3,6 +3,7 @@ titulo: "Dec. 7426 2026 - Reajuste Salário Mínimo PREVILUCAS"
 tipo: "Decreto"
 numero: "7426"
 ano: 2026
+data: "2026-01-13"
 ementa: "Dispõe sobre o valor do salário-mínimo vigente, a partir de 1º de janeiro de 2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7426/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7426 2026 - Reajuste Salário Mínimo PREVILUCAS.docx"

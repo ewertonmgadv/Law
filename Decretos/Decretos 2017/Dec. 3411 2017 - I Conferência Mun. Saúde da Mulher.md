@@ -3,6 +3,7 @@ titulo: "Dec. 3411 2017 - I Conferência Mun. Saúde da Mulher"
 tipo: "Decreto"
 numero: "3411"
 ano: 2017
+data: "2017-03-07"
 ementa: "Dispõe sobre a convocação da 1ª Conferência Municipal de Saúde das mulheres, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3411/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3411 2017 - I Conferência Mun. Saúde da Mulher.doc"

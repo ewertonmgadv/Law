@@ -3,6 +3,7 @@ titulo: "Dec. 5458 2021 - Dispõe sobre procedimentos em Processos Administrativ
 tipo: "Decreto"
 numero: "5458"
 ano: 2021
+data: "2021-06-16"
 ementa: "Dispõe sobre procedimentos em Processos Administrativos Disciplinares ou Sindicâncias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5458/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5458 2021 - Dispõe sobre procedimentos em Processos Administrativos Disciplinares ou Sindicâncias.doc"

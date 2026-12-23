@@ -3,6 +3,7 @@ titulo: "LEI N. 2459 2015 - AUTÓGRAFO DE LEI N. 82.2015 (24.08) Proj. 66  2015 
 tipo: "Lei Ordinária"
 numero: "2459"
 ano: 2015
+data: "2015-08-27"
 ementa: "Autoriza o Poder Executivo a ceder o uso 10ha (dez hectares) área rural de propriedade deste Município à Associação Filantrópica Luverdence de Esportes Motorizados e Afins e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2459/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2459 2015 - AUTÓGRAFO DE LEI N. 82.2015 (24.08) Proj. 66  2015 cessão área rural Veloparque .doc vera II 15.08.doc"

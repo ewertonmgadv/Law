@@ -3,6 +3,7 @@ titulo: "Dec. 5419 2021 - Horário comércio-dias das mães"
 tipo: "Decreto"
 numero: "5419"
 ano: 2021
+data: "2021-05-07"
 ementa: "Dispõe sobre o horário de funcionamento do comércio do Município de Lucas do Rio Verde-MT considerando o feriado do dia das Mães, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5419/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5419 2021 - Horário comércio-dias das mães.doc"

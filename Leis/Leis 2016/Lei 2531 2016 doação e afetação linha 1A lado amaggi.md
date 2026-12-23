@@ -3,6 +3,7 @@ titulo: "Lei 2531 2016 doação e afetação linha 1A lado amaggi"
 tipo: "Lei Ordinária"
 numero: "2531"
 ano: 2016
+data: "2016-03-30"
 ementa: "Autoriza o Poder Executivo Municipal a receber em doação a título gratuito e a desafetar da classe dos bens dominiais e afetar para a classe dos bens de uso comum do povo os imóveis que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2531/l"
 arquivo_original: "Leis/Leis 2016/Lei 2531 2016 doação e afetação linha 1A lado amaggi.doc"

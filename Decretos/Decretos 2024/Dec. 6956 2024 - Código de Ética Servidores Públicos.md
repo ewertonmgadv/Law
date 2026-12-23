@@ -3,6 +3,7 @@ titulo: "Dec. 6956 2024 - Código de Ética Servidores Públicos"
 tipo: "Decreto"
 numero: "6956"
 ano: 2024
+data: "2024-08-14"
 ementa: "Aprova o Código de Ética dos Servidores Públicos da Administração Pública Direta e Indireta lotados no âmbito do Poder Executivo municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6956/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6956 2024 - Código de Ética Servidores Públicos.doc"

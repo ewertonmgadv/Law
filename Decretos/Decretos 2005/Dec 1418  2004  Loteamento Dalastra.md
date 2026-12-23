@@ -2,10 +2,10 @@
 titulo: "Dec 1418  2004  Loteamento Dalastra"
 tipo: "Decreto"
 numero: "1418"
-ano: 2004
+ano: 2005
 data: "2005-07-25"
 ementa: "Aprova o Loteamento denominado *“LOTEAMENTO DALASTRA*“."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2004/1418/d"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2005/1418/d"
 arquivo_original: "Decretos/Decretos 2005/Dec 1418  2004  Loteamento Dalastra.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

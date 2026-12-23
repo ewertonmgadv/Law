@@ -3,6 +3,7 @@ titulo: "Dec. 5001 2020 - Altera a ementa e dispositivo do Decreto n. 4.846 2020
 tipo: "Decreto"
 numero: "5001"
 ano: 2020
+data: "2020-09-02"
 ementa: "Altera a ementa e dispositivo do Decreto n. 4.846/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5001/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5001 2020 - Altera a ementa e dispositivo do Decreto n. 4.846 2020.doc"

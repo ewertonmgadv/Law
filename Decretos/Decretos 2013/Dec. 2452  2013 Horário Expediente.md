@@ -3,6 +3,7 @@ titulo: "Dec. 2452  2013 Horário Expediente"
 tipo: "Decreto"
 numero: "2452"
 ano: 2013
+data: "2013-01-02"
 ementa: "Dispõe sobre o funcionamento interno e atendimento ao público da Prefeitura Municipal entre os dias 02/01/2013 a 05/01/2013, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2452/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2452  2013 Horário Expediente.doc"

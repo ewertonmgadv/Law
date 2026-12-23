@@ -3,6 +3,7 @@ titulo: "Dec. 5846 2022 - Altera Conselho Municipal de Educação - CAE"
 tipo: "Decreto"
 numero: "5846"
 ano: 2022
+data: "2022-03-21"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5846/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5846 2022 - Altera Conselho Municipal de Educação - CAE.doc"
 formato_original: "doc"

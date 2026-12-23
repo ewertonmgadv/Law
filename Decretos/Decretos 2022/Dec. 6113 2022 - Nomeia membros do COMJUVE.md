@@ -3,6 +3,7 @@ titulo: "Dec. 6113 2022 - Nomeia membros do COMJUVE"
 tipo: "Decreto"
 numero: "6113"
 ano: 2022
+data: "2022-10-24"
 ementa: "Nomeia novos membros para compor Conselho Municipal de Políticas Públicas Para Juventude - COMJUVE de Lucas do Rio Verde – MT para Gestão 2021/2023, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6113/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6113 2022 - Nomeia membros do COMJUVE.doc"

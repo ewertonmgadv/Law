@@ -3,6 +3,7 @@ titulo: "Dec. 4395 2019 - Institui a Malha Fiscal"
 tipo: "Decreto"
 numero: "4395"
 ano: 2019
+data: "2019-07-16"
 ementa: "Institui a Malha Fiscal e seus procedimentos no âmbito da Secretaria de Finanças de Lucas do Rio Verde/MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4395/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4395 2019 - Institui a Malha Fiscal.doc"

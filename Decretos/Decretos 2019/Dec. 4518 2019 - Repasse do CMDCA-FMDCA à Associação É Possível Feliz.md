@@ -3,6 +3,7 @@ titulo: "Dec. 4518 2019 - Repasse do CMDCA-FMDCA à Associação É Possível Fe
 tipo: "Decreto"
 numero: "4518"
 ano: 2019
+data: "2019-10-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4518/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4518 2019 - Repasse do CMDCA-FMDCA à Associação É Possível Feliz.doc"
 formato_original: "doc"

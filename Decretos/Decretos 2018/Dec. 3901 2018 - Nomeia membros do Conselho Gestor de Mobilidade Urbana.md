@@ -3,6 +3,7 @@ titulo: "Dec. 3901 2018 - Nomeia membros do Conselho Gestor de Mobilidade Urbana
 tipo: "Decreto"
 numero: "3901"
 ano: 2018
+data: "2018-05-08"
 ementa: "Nomeia os membros do Conselho Gestor da Mobilidade Urbana de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3901/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3901 2018 - Nomeia membros do Conselho Gestor de Mobilidade Urbana.doc"

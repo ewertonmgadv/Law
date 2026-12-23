@@ -3,6 +3,7 @@ titulo: "Dec. 7007 2024 - Limites para acordos entabulados pela Procuradoria"
 tipo: "Decreto"
 numero: "7007"
 ano: 2024
+data: "2024-10-04"
 ementa: "Dispõe sobre os limites para acordos judiciais e extrajudiciais a serem entabulados pela Procuradoria-Geral do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7007/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7007 2024 - Limites para acordos entabulados pela Procuradoria.doc"

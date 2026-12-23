@@ -3,6 +3,7 @@ titulo: "Dec. 3982 2018 - abre crédito suplementar-521.234,47"
 tipo: "Decreto"
 numero: "3982"
 ano: 2018
+data: "2018-07-05"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3982/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3982 2018 - abre crédito suplementar-521.234,47.doc"

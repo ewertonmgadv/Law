@@ -3,6 +3,7 @@ titulo: "Dec. 7200 2025 - Regulamenta o funcionamento da UPC"
 tipo: "Decreto"
 numero: "7200"
 ano: 2025
+data: "2025-04-29"
 ementa: "Regulamenta o funcionamento da Unidade Permanente de Castração de Cães e Gatos “Érica Fernanda de Jesus Fernandes” – UPC, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7200/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7200 2025 - Regulamenta o funcionamento da UPC.doc"

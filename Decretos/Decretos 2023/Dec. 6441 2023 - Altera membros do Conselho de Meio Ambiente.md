@@ -3,6 +3,7 @@ titulo: "Dec. 6441 2023 - Altera membros do Conselho de Meio Ambiente"
 tipo: "Decreto"
 numero: "6441"
 ano: 2023
+data: "2023-08-07"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6441/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6441 2023 - Altera membros do Conselho de Meio Ambiente.doc"

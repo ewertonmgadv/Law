@@ -3,6 +3,7 @@ titulo: "Dec. 5606 2021 - Revoga dispositivo do Decreto 1910 2009 - Gabinete de 
 tipo: "Decreto"
 numero: "5606"
 ano: 2021
+data: "2021-10-01"
 ementa: "Revoga dispositivos do Decreto n. 1.910/2009 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5606/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5606 2021 - Revoga dispositivo do Decreto 1910 2009 - Gabinete de Gestão Integrada.doc"

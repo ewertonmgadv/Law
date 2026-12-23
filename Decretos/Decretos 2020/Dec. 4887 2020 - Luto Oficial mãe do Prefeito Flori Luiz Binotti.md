@@ -3,6 +3,7 @@ titulo: "Dec. 4887 2020 - Luto Oficial mãe do Prefeito Flori Luiz Binotti"
 tipo: "Decreto"
 numero: "4887"
 ano: 2020
+data: "2020-07-08"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4887/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4887 2020 - Luto Oficial mãe do Prefeito Flori Luiz Binotti.doc"
 formato_original: "doc"

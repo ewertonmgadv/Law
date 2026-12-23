@@ -3,6 +3,7 @@ titulo: "Dec. 7249 2025 - Nomeia membros do Comitê de Investimento - PREVILUCAS
 tipo: "Decreto"
 numero: "7249"
 ano: 2025
+data: "2025-07-07"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7249/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7249 2025 - Nomeia membros do Comitê de Investimento - PREVILUCAS.doc"

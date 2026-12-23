@@ -3,6 +3,7 @@ titulo: "Lei 3488 2023-LEGIS-Aut n 27.2023- Proj. 05.2023 -Abril laranja-Lei 328
 tipo: "Lei Ordinária"
 numero: "3488"
 ano: 2023
+data: "2023-03-31"
 ementa: "Altera dispositivos na Lei nº 3.284, de 06 de dezembro de 2021 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3488/l"
 arquivo_original: "Leis/Leis 2023/Lei 3488 2023-LEGIS-Aut n 27.2023- Proj. 05.2023 -Abril laranja-Lei 3284 2021.doc"

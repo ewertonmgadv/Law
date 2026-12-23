@@ -3,6 +3,7 @@ titulo: "Dec. 6707 2024 - Altera Decreto nº 3150 2016 - Altera Horários Sec. d
 tipo: "Decreto"
 numero: "6707"
 ano: 2024
+data: "2024-03-04"
 ementa: "Altera dispositivo do Decreto nº 3.150, de 27 de junho de 2016, que regulamenta o Regime de Plantão da Fiscalização do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6707/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6707 2024 - Altera Decreto nº 3150 2016 - Altera Horários Sec. de Fazenda.doc"

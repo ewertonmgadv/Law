@@ -3,6 +3,7 @@ titulo: "Dec. 3503 2017- Nomeação do Conselho Municipal Antidrogas"
 tipo: "Decreto"
 numero: "3503"
 ano: 2017
+data: "2017-06-22"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3503/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3503 2017- Nomeação do Conselho Municipal Antidrogas.doc"
 formato_original: "doc"

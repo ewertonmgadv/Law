@@ -3,6 +3,7 @@ titulo: "Dec. 3370 2017- Altera a Comissão de Urbanismo"
 tipo: "Decreto"
 numero: "3370"
 ano: 2017
+data: "2017-01-03"
 ementa: "Altera a Composição da Comissão Municipal de Urbanismo, instituída pela Lei Complementar n. 52, de 11 de dezembro de 2007, edá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3370/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3370 2017- Altera a Comissão de Urbanismo.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3744 2024-LEGIS-Atendimento prioritário-oncológico-aut 99-Proj.25
 tipo: "Lei Ordinária"
 numero: "3744"
 ano: 2024
+data: "2024-12-10"
 ementa: "Institui o atendimento prioritário às pessoas em tratamento oncológico nos estabelecimentos que especifica no município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3744/l"
 arquivo_original: "Leis/Leis 2024/Lei 3744 2024-LEGIS-Atendimento prioritário-oncológico-aut 99-Proj.25.2024.doc"

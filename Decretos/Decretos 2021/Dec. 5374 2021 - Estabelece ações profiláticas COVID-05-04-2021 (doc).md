@@ -3,6 +3,7 @@ titulo: "Dec. 5374 2021 - Estabelece ações profiláticas COVID-05-04-2021"
 tipo: "Decreto"
 numero: "5374"
 ano: 2021
+data: "2021-04-05"
 ementa: "Consolida as ações de enfrentamento durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5374/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5374 2021 - Estabelece ações profiláticas COVID-05-04-2021.doc"

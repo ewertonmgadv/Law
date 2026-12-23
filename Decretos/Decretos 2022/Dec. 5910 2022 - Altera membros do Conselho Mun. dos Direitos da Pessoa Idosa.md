@@ -3,6 +3,7 @@ titulo: "Dec. 5910 2022 - Altera membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "5910"
 ano: 2022
+data: "2022-05-11"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa Idosa, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5910/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5910 2022 - Altera membros do Conselho Mun. dos Direitos da Pessoa Idosa.doc"

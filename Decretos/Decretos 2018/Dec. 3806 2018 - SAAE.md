@@ -3,6 +3,7 @@ titulo: "Dec. 3806 2018 - SAAE"
 tipo: "Decreto"
 numero: "3806"
 ano: 2018
+data: "2018-02-22"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3806/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3806 2018 - SAAE.doc"

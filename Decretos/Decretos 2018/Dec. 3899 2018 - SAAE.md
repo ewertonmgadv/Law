@@ -3,6 +3,7 @@ titulo: "Dec. 3899 2018 - SAAE"
 tipo: "Decreto"
 numero: "3899"
 ano: 2018
+data: "2018-05-07"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3899/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3899 2018 - SAAE.doc"

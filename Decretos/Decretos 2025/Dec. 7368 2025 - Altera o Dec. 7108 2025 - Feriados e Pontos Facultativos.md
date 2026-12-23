@@ -3,6 +3,7 @@ titulo: "Dec. 7368 2025 - Altera o Dec. 7108 2025 - Feriados e Pontos Facultativ
 tipo: "Decreto"
 numero: "7368"
 ano: 2025
+data: "2025-11-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7368/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7368 2025 - Altera o Dec. 7108 2025 - Feriados e Pontos Facultativos.doc"
 formato_original: "doc"

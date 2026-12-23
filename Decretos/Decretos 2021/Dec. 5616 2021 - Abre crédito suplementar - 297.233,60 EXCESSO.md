@@ -3,6 +3,7 @@ titulo: "Dec. 5616 2021 - Abre crédito suplementar - 297.233,60 EXCESSO"
 tipo: "Decreto"
 numero: "5616"
 ano: 2021
+data: "2021-10-06"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5616/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5616 2021 - Abre crédito suplementar - 297.233,60 EXCESSO.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7456 2026 - Regulamenta o Programa de Recuperação Fiscal - REFIS
 tipo: "Decreto"
 numero: "7456"
 ano: 2026
+data: "2026-02-19"
 ementa: "Regulamenta o Programa de Recuperação Fiscal - REFIS do Serviço Autônomo de Água e Esgoto de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7456/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7456 2026 - Regulamenta o Programa de Recuperação Fiscal - REFIS.docx"

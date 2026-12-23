@@ -3,6 +3,7 @@ titulo: "Dec. 6935 2024 - Luto Oficial  pioneira.pdf-assinado"
 tipo: "Decreto"
 numero: "6935"
 ano: 2024
+data: "2024-07-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6935/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6935 2024 - Luto Oficial  pioneira.pdf-assinado.pdf"
 formato_original: "pdf"

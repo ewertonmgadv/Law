@@ -4,6 +4,7 @@ tipo: "Decreto"
 numero: "1580"
 ano: 2006
 data: "2006-12-15"
+ementa: "Aprova, com ressalvas, o loteamento urbano denominado “*Loteamento Veneza IV*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/1580/d"
 arquivo_original: "Decretos/Decretos 2006/Dec 1580 2006 -Loteamento Veneza IV.doc"
 formato_original: "doc"

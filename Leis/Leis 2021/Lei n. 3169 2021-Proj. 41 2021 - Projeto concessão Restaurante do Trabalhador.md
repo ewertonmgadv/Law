@@ -3,6 +3,7 @@ titulo: "Lei n. 3169 2021-Proj. 41 2021 - Projeto concessão Restaurante do Trab
 tipo: "Lei Ordinária"
 numero: "3169"
 ano: 2021
+data: "2021-05-12"
 ementa: "Autoriza o poder executivo a outorgar a concessão não onerosa de uso do espaço público que define e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3169/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3169 2021-Proj. 41 2021 - Projeto concessão Restaurante do Trabalhador.doc"

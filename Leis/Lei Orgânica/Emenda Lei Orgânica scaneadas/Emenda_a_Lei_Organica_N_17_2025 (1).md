@@ -3,7 +3,7 @@ titulo: "Emenda_a_Lei_Organica_N_17_2025 (1)"
 tipo: "Lei Orgânica"
 numero: "17"
 ano: 2025
-ementa: "Altera dispositivos da Lei Orgânica"
+ementa: "Altera dispositivos da Lei Orgânica Municipal e dá outras providências."
 arquivo_original: "Leis/Lei Orgânica/Emenda Lei Orgânica scaneadas/Emenda_a_Lei_Organica_N_17_2025 (1).pdf"
 formato_original: "pdf"
 paginas: 1

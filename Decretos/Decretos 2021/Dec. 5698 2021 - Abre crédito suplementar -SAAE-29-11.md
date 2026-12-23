@@ -3,6 +3,7 @@ titulo: "Dec. 5698 2021 - Abre crédito suplementar -SAAE-29-11"
 tipo: "Decreto"
 numero: "5698"
 ano: 2021
+data: "2021-11-29"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5698/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5698 2021 - Abre crédito suplementar -SAAE-29-11.doc"

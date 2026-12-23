@@ -3,6 +3,7 @@ titulo: "Dec. 2825 2015 Aline Contabilidade - Aline - Abre Crédito Suplementar"
 tipo: "Decreto"
 numero: "2825"
 ano: 2015
+data: "2015-01-29"
 ementa: "Abre Crédito Suplementar e da outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2825/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2825 2015 Aline Contabilidade - Aline - Abre Crédito Suplementar.doc"

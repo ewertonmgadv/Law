@@ -3,6 +3,7 @@ titulo: "Dec. 4124 2018 - 3° Fórum Municipal de Esporte e Lazer"
 tipo: "Decreto"
 numero: "4124"
 ano: 2018
+data: "2018-10-31"
 ementa: "Dispõe sobre a convocação do 3º Fórum Municipal de Esporte e Lazer de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4124/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4124 2018 - 3° Fórum Municipal de Esporte e Lazer.doc"

@@ -3,6 +3,7 @@ titulo: "Dec 2200 2011 - Loteamento Itambiquara"
 tipo: "Decreto"
 numero: "2200"
 ano: 2011
+data: "2011-04-01"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Itambiquara”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2200/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2200 2011 - Loteamento Itambiquara.doc"

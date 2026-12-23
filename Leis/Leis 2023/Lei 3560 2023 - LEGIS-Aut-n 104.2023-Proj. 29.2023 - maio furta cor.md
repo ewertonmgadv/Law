@@ -3,6 +3,8 @@ titulo: "Lei 3560 2023 - LEGIS-Aut-n 104.2023-Proj. 29.2023 - maio furta cor"
 tipo: "Lei Ordinária"
 numero: "3560"
 ano: 2023
+data: "2023-08-16"
+ementa: "Institui, no âmbito do Município de Lucas do Rio Verde, o Mês Maio Furta-cor, dedicado às Ações de Conscientização, Incentivo ao Cuidado e Promoção da Saúde Mental Materna."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3560/l"
 arquivo_original: "Leis/Leis 2023/Lei 3560 2023 - LEGIS-Aut-n 104.2023-Proj. 29.2023 - maio furta cor.doc"
 formato_original: "doc"

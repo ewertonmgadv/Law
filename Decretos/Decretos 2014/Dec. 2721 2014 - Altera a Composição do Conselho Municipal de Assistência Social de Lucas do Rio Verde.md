@@ -3,6 +3,7 @@ titulo: "Dec. 2721 2014 - Altera a Composição do Conselho Municipal de Assist�
 tipo: "Decreto"
 numero: "2721"
 ano: 2014
+data: "2014-08-15"
 ementa: "Altera membros do Conselho Municipal de Assistência Social, nomeados pelo Decreto nº 2403 de 25 de setembro de 2012."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2721/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2721 2014 - Altera a Composição do Conselho Municipal de Assistência Social de Lucas do Rio Verde.doc"

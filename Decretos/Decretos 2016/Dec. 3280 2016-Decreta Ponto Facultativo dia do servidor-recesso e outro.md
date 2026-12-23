@@ -3,6 +3,7 @@ titulo: "Dec. 3280 2016-Decreta Ponto Facultativo dia do servidor-recesso e outr
 tipo: "Decreto"
 numero: "3280"
 ano: 2016
+data: "2016-10-26"
 ementa: "Dispõe sobre o funcionamento interno e atendimento ao público da Prefeitura Municipal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3280/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3280 2016-Decreta Ponto Facultativo dia do servidor-recesso e outro.doc"

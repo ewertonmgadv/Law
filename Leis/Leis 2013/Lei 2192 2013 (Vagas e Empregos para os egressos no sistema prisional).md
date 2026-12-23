@@ -3,6 +3,7 @@ titulo: "Lei 2192 2013 (Vagas e Empregos para os egressos no sistema prisional)"
 tipo: "Lei Ordinária"
 numero: "2192"
 ano: 2013
+data: "2013-12-04"
 ementa: "Dispõe sobre a reserva de vagas de empregos nas empresas para os egressos do sistema penitenciário em cumprimento de pena no regime semi-aberto e regime aberto e ado­lescentes em cumprimento de medida socioeducativa nas empresas prestadoras de serviço ao Município de Lucas do Rio Verde-MT, desde que residentes em Lucas do Rio Verde-MT, na forma que indica."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2192/l"
 arquivo_original: "Leis/Leis 2013/Lei 2192 2013 (Vagas e Empregos para os egressos no sistema prisional).doc"

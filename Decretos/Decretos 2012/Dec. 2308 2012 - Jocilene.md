@@ -3,6 +3,7 @@ titulo: "Dec. 2308 2012 - Jocilene"
 tipo: "Decreto"
 numero: "2308"
 ano: 2012
+data: "2012-01-23"
 ementa: "Abre Crédito Especial e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2308/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2308 2012 - Jocilene.doc"

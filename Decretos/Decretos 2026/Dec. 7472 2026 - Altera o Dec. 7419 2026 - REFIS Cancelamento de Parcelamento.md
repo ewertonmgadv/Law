@@ -3,6 +3,7 @@ titulo: "Dec. 7472 2026 - Altera o Dec. 7419 2026 - REFIS Cancelamento de Parcel
 tipo: "Decreto"
 numero: "7472"
 ano: 2026
+data: "2026-03-11"
 ementa: "Altera dispositivos do Decreto nº 7.419, de 08 de janeiro de 2026, que “Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7472/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7472 2026 - Altera o Dec. 7419 2026 - REFIS Cancelamento de Parcelamento.docx"

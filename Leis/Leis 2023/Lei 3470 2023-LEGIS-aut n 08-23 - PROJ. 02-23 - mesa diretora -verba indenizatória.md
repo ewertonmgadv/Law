@@ -3,6 +3,7 @@ titulo: "Lei 3470 2023-LEGIS-aut n 08-23 - PROJ. 02-23 - mesa diretora -verba in
 tipo: "Lei Ordinária"
 numero: "3470"
 ano: 2023
+data: "2023-02-22"
 ementa: "Altera a Lei nº 3.393, de 19 de agosto de 2022, que dispõe sobre a verba indenizatória pelo exercício da atividade parlamentar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3470/l"
 arquivo_original: "Leis/Leis 2023/Lei 3470 2023-LEGIS-aut n 08-23 - PROJ. 02-23 - mesa diretora -verba indenizatória.doc"

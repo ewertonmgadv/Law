@@ -3,6 +3,7 @@ titulo: "Dec. 5081 2020 - Recadastramento PREVILUCAS"
 tipo: "Decreto"
 numero: "5081"
 ano: 2020
+data: "2020-10-19"
 ementa: "Dispõe sobre o recadastramento dos servidores inativos e pensionistas que recebem benefício previdenciário de aposentadoria e/ou pensão pagos pelo PREVILUCAS - Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5081/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5081 2020 - Recadastramento PREVILUCAS.doc"

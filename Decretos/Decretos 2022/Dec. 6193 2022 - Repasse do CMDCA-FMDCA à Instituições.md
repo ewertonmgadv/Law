@@ -3,6 +3,7 @@ titulo: "Dec. 6193 2022 - Repasse do CMDCA-FMDCA à Instituições"
 tipo: "Decreto"
 numero: "6193"
 ano: 2022
+data: "2022-12-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6193/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6193 2022 - Repasse do CMDCA-FMDCA à Instituições.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5915 2022 - Material de uso domiciliar"
 tipo: "Decreto"
 numero: "5915"
 ano: 2022
+data: "2022-05-12"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5915/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5915 2022 - Material de uso domiciliar.doc"

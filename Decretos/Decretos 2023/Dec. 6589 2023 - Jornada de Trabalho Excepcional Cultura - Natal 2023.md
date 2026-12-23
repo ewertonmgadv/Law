@@ -3,6 +3,7 @@ titulo: "Dec. 6589 2023 - Jornada de Trabalho Excepcional Cultura - Natal 2023"
 tipo: "Decreto"
 numero: "6589"
 ano: 2023
+data: "2023-11-23"
 ementa: "Dispõe sobre a jornada de trabalho excepcional dos servidores da Secretaria Municipal de Cultura e Turismo no período que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6589/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6589 2023 - Jornada de Trabalho Excepcional Cultura - Natal 2023.doc"

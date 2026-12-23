@@ -3,6 +3,7 @@ titulo: "Dec. 7235 2025 - Altera membros do Conselho Mun. de Habitação 2024-20
 tipo: "Decreto"
 numero: "7235"
 ano: 2025
+data: "2025-06-12"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Habitação, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7235/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7235 2025 - Altera membros do Conselho Mun. de Habitação 2024-2026.doc"

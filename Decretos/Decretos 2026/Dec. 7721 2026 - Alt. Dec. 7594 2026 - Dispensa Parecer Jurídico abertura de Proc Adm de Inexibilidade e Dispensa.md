@@ -3,6 +3,7 @@ titulo: "Dec. 7721 2026 - Alt. Dec. 7594 2026 - Dispensa Parecer Jurídico abert
 tipo: "Decreto"
 numero: "7721"
 ano: 2026
+data: "2026-12-17"
 ementa: "Altera o Decreto nº 7.594, de 03 de agosto de 2026, que “Dispõe sobre a aplicação, no âmbito da Administração Pública Municipal de Lucas do Rio Verde, da Lei Federal nº 13.019, de 31 de julho de 2014, que estabelece o regime jurídico das parcerias com Organizações da Sociedade Civil."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7721/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7721 2026 - Alt. Dec. 7594 2026 - Dispensa Parecer Jurídico abertura de Proc Adm de Inexibilidade e Dispensa.docx"

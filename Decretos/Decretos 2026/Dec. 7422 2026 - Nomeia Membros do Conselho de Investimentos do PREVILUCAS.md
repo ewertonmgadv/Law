@@ -3,6 +3,7 @@ titulo: "Dec. 7422 2026 - Nomeia Membros do Conselho de Investimentos do PREVILU
 tipo: "Decreto"
 numero: "7422"
 ano: 2026
+data: "2026-01-12"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7422/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7422 2026 - Nomeia Membros do Conselho de Investimentos do PREVILUCAS.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 7132 2025 - Reajuste de Benefícios e Salário Mínimo - PREVILUCA
 tipo: "Decreto"
 numero: "7132"
 ano: 2025
+data: "2025-01-29"
 ementa: "Dispõe sobre o reajuste dos benefícios mantidos pelo Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde – MT, bem como dos benefícios estatutários mantidos pelo município, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7132/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7132 2025 - Reajuste de Benefícios e Salário Mínimo - PREVILUCAS.doc"

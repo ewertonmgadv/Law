@@ -3,6 +3,7 @@ titulo: "Dec. 5596 2021 - Abre crédito suplementar - 6.847.000,00 SUPLEM LEI ES
 tipo: "Decreto"
 numero: "5596"
 ano: 2021
+data: "2021-09-28"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5596/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5596 2021 - Abre crédito suplementar - 6.847.000,00 SUPLEM LEI ESPEC.doc"

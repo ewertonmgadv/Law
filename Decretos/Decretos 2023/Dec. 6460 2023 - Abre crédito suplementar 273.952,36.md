@@ -3,6 +3,7 @@ titulo: "Dec. 6460 2023 - Abre crédito suplementar 273.952,36"
 tipo: "Decreto"
 numero: "6460"
 ano: 2023
+data: "2023-08-23"
 ementa: "Abre Crédito Suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6460/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6460 2023 - Abre crédito suplementar 273.952,36.doc"

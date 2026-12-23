@@ -3,6 +3,7 @@ titulo: "Dec. 2850 2015 - Repasse do CMDCA à APAE"
 tipo: "Decreto"
 numero: "2850"
 ano: 2015
+data: "2015-03-19"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2850/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2850 2015 - Repasse do CMDCA à APAE.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2505 2015 - AUTÓGRAFO DE LEI N. 126.2015 (10.12) - N. 27.2015 (
 tipo: "Lei Ordinária"
 numero: "2505"
 ano: 2015
+data: "2015-12-15"
 ementa: "Dispõe sobre os procedimentos a serem tomados para a adoção de medidas de vigilância sanitária e epidemiológica sempre que se verificar situação de iminente perigo à saúde pública pela presença do mosquito transmissor da dengue e da febre chikungunya."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2505/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2505 2015 - AUTÓGRAFO DE LEI N. 126.2015 (10.12) - N. 27.2015 (08.12) Dengue.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3773 2025-LEGIS-Revoga Lei 3460-escolha de nomes bens públicos - c
 tipo: "Lei Ordinária"
 numero: "3773"
 ano: 2025
+data: "2025-02-14"
 ementa: "Dispõe sobre a revogação da Lei Nº 3.460, de 14 de dezembro de 2022, que disciplina sobre a escolha dos nomes para bens de uso comum do povo no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2025/3773/l"
 arquivo_original: "Leis/Leis 2025/Lei 3773 2025-LEGIS-Revoga Lei 3460-escolha de nomes bens públicos - callai.doc"

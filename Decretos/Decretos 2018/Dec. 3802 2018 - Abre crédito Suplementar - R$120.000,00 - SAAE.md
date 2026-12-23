@@ -3,6 +3,7 @@ titulo: "Dec. 3802 2018 - Abre crédito Suplementar - R$120.000,00 - SAAE"
 tipo: "Decreto"
 numero: "3802"
 ano: 2018
+data: "2018-02-19"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3802/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3802 2018 - Abre crédito Suplementar - R$120.000,00 - SAAE.doc"

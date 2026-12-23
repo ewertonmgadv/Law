@@ -3,6 +3,7 @@ titulo: "Dec. 5256 2021 - Notificação para limpeza de lotes e terrenos baldios
 tipo: "Decreto"
 numero: "5256"
 ano: 2021
+data: "2021-01-08"
 ementa: "Dispõe sobre a notificação emergencial para limpeza de lotes e terrenos baldios, bem como a desobstrução dos passeios públicos no Município de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5256/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5256 2021 - Notificação para limpeza de lotes e terrenos baldios e passeios públicos.doc"

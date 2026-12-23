@@ -3,6 +3,7 @@ titulo: "Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - 
 tipo: "Lei Ordinária"
 numero: "4030"
 ano: 2026
+data: "2026-12-08"
 ementa: "Autoriza o poder executivo municipal a desmembrar, afetar, alterar a destinação de uso e unificar os imóveis da Quadra 07 do Bairro Alvorada, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4030/l"
 arquivo_original: "Leis/Leis 2026/Lei 4030 2026-PL 96 2026 - Autoriza a Desmembrar e Unificar Imóveis - Bairro Alvorada.docx"

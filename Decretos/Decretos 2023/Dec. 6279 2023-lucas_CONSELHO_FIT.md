@@ -3,6 +3,7 @@ titulo: "Dec. 6279 2023-lucas_CONSELHO_FIT"
 tipo: "Decreto"
 numero: "6279"
 ano: 2023
+data: "2023-03-20"
 ementa: "Regulamenta a Lei nº 3.457, de 14 de dezembro de 2022, que dispõe sobre estruturação de sistemas, mecanismos e medidas de incentivo e apoio à inovação e tecnológica no ambiente municipal, empresarial, acadêmico e social do Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6279/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6279 2023-lucas_CONSELHO_FIT.docx"

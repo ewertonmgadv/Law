@@ -3,6 +3,7 @@ titulo: "Dec. 5954 2022 - Abre crédito suplementar - 817.937,34"
 tipo: "Decreto"
 numero: "5954"
 ano: 2022
+data: "2022-06-20"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5954/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5954 2022 - Abre crédito suplementar - 817.937,34.doc"

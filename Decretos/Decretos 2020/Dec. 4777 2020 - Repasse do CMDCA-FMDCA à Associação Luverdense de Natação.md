@@ -3,6 +3,7 @@ titulo: "Dec. 4777 2020 - Repasse do CMDCA-FMDCA à Associação Luverdense de N
 tipo: "Decreto"
 numero: "4777"
 ano: 2020
+data: "2020-05-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4777/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4777 2020 - Repasse do CMDCA-FMDCA à Associação Luverdense de Natação.doc"
 formato_original: "doc"

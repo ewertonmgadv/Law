@@ -3,6 +3,7 @@ titulo: "Dec. 2792 2014- Altera o Conselho Municipal dos Direitos da Criança e 
 tipo: "Decreto"
 numero: "2792"
 ano: 2014
+data: "2014-11-17"
 ementa: "Altera membros do Conselho Municipal dos Direitos da Criança e do Adolescente, Decreto nº 2571 de 31 de outubro de 2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2792/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2792 2014- Altera o Conselho Municipal dos Direitos da Criança e do Adolescente.doc"

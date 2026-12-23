@@ -3,6 +3,7 @@ titulo: "Dec. 4688 2020 - Superávit - 3.578.471,00"
 tipo: "Decreto"
 numero: "4688"
 ano: 2020
+data: "2020-03-25"
 ementa: "Abre Crédito Suplementa e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4688/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4688 2020 - Superávit - 3.578.471,00.doc"

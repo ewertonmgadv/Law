@@ -3,6 +3,7 @@ titulo: "Dec. 3771 2018 - Cadastramento e Recadastramento do Salário Família-P
 tipo: "Decreto"
 numero: "3771"
 ano: 2018
+data: "2018-01-17"
 ementa: "Convoca os servidores municipais a realizarem o cadastramento e/ou recadastramento de seus dependentes beneficiários do salário família junto ao Instituo Municipal de Previdência Social dos Servidores de Lucas do Rio Verde – MT - PREVILUCAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3771/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3771 2018 - Cadastramento e Recadastramento do Salário Família-PREVILUCAS.doc"

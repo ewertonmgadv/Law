@@ -3,6 +3,7 @@ titulo: "Dec. 2765 2014 Regulamenta as atribuições da Gerência"
 tipo: "Decreto"
 numero: "2765"
 ano: 2014
+data: "2014-10-22"
 ementa: "Regulamenta as atribuições da Gerência de Desenvolvimento Humano e Qualidade de Vida e da Gerência de Desenvolvimento Econômico e Territorial do Poder Executivo do Município de Lucas do Rio Verde e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2765/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2765 2014 Regulamenta as atribuições da Gerência.doc"

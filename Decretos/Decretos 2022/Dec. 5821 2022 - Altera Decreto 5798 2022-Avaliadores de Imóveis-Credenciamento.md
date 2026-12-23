@@ -3,6 +3,7 @@ titulo: "Dec. 5821 2022 - Altera Decreto 5798 2022-Avaliadores de Imóveis-Crede
 tipo: "Decreto"
 numero: "5821"
 ano: 2022
+data: "2022-02-25"
 ementa: "Altera dispositivo do Decreto Municipal n. 5.798/2022 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5821/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5821 2022 - Altera Decreto 5798 2022-Avaliadores de Imóveis-Credenciamento.doc"

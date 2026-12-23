@@ -3,6 +3,7 @@ titulo: "Dec. 6036 2022 - Altera Decreto 2232 2011-Adiantamentos de viagem"
 tipo: "Decreto"
 numero: "6036"
 ano: 2022
+data: "2022-08-31"
 ementa: "Altera dispositivos do Decreto n° 2.232/2011 que “Regulamenta o Regime de Adiantamento e sua forma de prestação de contas, no âmbito do Poder Executivo do Município de Lucas Do Rio Verde e dá Outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6036/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6036 2022 - Altera Decreto 2232 2011-Adiantamentos de viagem.doc"

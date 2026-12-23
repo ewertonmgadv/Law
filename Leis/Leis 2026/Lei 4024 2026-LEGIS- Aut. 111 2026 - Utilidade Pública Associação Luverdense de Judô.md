@@ -3,6 +3,7 @@ titulo: "Lei 4024 2026-LEGIS- Aut. 111 2026 - Utilidade Pública Associação Lu
 tipo: "Lei Ordinária"
 numero: "4024"
 ano: 2026
+data: "2026-12-08"
 ementa: "Declara de Utilidade Pública à Associação Luverdense de Judô, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4024/l"
 arquivo_original: "Leis/Leis 2026/Lei 4024 2026-LEGIS- Aut. 111 2026 - Utilidade Pública Associação Luverdense de Judô.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 7281 2025-Alteração_decreto_Lot_Jardim_Primaveras_III"
 tipo: "Decreto"
 numero: "7281"
 ano: 2025
+data: "2025-08-15"
 ementa: "Altera dispositivos do Decreto nº 7.180, de 01 de abril de 2025 que “Aprova o Loteamento Urbano denominado \"Jardim Primaveras III”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7281/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7281 2025-Alteração_decreto_Lot_Jardim_Primaveras_III.doc"

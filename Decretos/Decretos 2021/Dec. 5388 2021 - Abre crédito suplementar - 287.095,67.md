@@ -3,6 +3,7 @@ titulo: "Dec. 5388 2021 - Abre crédito suplementar - 287.095,67"
 tipo: "Decreto"
 numero: "5388"
 ano: 2021
+data: "2021-04-09"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5388/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5388 2021 - Abre crédito suplementar - 287.095,67.doc"

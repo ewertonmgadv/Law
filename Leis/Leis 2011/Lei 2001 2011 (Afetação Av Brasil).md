@@ -3,6 +3,7 @@ titulo: "Lei 2001 2011 (Afetação Av Brasil)"
 tipo: "Lei Ordinária"
 numero: "2001"
 ano: 2011
+data: "2011-12-20"
 ementa: "Autoriza o Chefe do Poder Executivo Municipal a receber em doação a título gratuito e a desafetar da classe dos bens dominiais e afetar para a classe dos bens de uso comum do povo os imóveis que menciona, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/2001/l"
 arquivo_original: "Leis/Leis 2011/Lei 2001 2011 (Afetação Av Brasil).doc"

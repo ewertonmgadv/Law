@@ -3,6 +3,7 @@ titulo: "Dec. 5612 2021 - Dispõe sobre medidas COVID-pós vacinação"
 tipo: "Decreto"
 numero: "5612"
 ano: 2021
+data: "2021-10-05"
 ementa: "Dispõe sobre ações de enfrentamento durante a pandemia do Novo Coronavírus e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5612/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5612 2021 - Dispõe sobre medidas COVID-pós vacinação.doc"

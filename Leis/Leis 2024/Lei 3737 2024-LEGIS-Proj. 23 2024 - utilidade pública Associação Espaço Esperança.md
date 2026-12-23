@@ -3,6 +3,7 @@ titulo: "Lei 3737 2024-LEGIS-Proj. 23 2024 - utilidade pública Associação Esp
 tipo: "Lei Ordinária"
 numero: "3737"
 ano: 2024
+data: "2024-11-05"
 ementa: "Declara de utilidade pública a Associação Espaço Esperança de Lucas do Rio Verde"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3737/l"
 arquivo_original: "Leis/Leis 2024/Lei 3737 2024-LEGIS-Proj. 23 2024 - utilidade pública Associação Espaço Esperança.doc"

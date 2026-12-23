@@ -3,6 +3,7 @@ titulo: "Dec. 3995 2018 - abre crédito suplementar - SAAE"
 tipo: "Decreto"
 numero: "3995"
 ano: 2018
+data: "2018-07-13"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3995/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3995 2018 - abre crédito suplementar - SAAE.doc"

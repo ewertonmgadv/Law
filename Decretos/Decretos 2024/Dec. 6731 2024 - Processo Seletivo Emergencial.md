@@ -3,6 +3,7 @@ titulo: "Dec. 6731 2024 - Processo Seletivo Emergencial"
 tipo: "Decreto"
 numero: "6731"
 ano: 2024
+data: "2024-03-18"
 ementa: "Regulamenta o Processo Seletivo Emergencial para contratação de profissionais para atender necessidade temporária de forma urgente e emergencial, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6731/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6731 2024 - Processo Seletivo Emergencial.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4144 2018 - Nomeação membros Conselho Cultura"
 tipo: "Decreto"
 numero: "4144"
 ano: 2018
+data: "2018-11-14"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Cultura, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4144/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4144 2018 - Nomeação membros Conselho Cultura.doc"

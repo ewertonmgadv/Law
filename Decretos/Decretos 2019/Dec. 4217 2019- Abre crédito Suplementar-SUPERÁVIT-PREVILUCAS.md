@@ -3,6 +3,7 @@ titulo: "Dec. 4217 2019- Abre crédito Suplementar-SUPERÁVIT-PREVILUCAS"
 tipo: "Decreto"
 numero: "4217"
 ano: 2019
+data: "2019-01-18"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4217/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4217 2019- Abre crédito Suplementar-SUPERÁVIT-PREVILUCAS.doc"

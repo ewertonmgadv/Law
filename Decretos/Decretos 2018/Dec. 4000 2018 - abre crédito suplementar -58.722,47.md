@@ -3,6 +3,7 @@ titulo: "Dec. 4000 2018 - abre crédito suplementar -58.722,47"
 tipo: "Decreto"
 numero: "4000"
 ano: 2018
+data: "2018-07-18"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4000/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4000 2018 - abre crédito suplementar -58.722,47.doc"

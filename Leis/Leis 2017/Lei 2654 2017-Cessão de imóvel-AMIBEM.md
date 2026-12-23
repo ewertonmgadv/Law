@@ -3,6 +3,7 @@ titulo: "Lei 2654 2017-Cessão de imóvel-AMIBEM"
 tipo: "Lei Ordinária"
 numero: "2654"
 ano: 2017
+data: "2017-06-13"
 ementa: "Autoriza o Poder Executivo a ceder o uso a titulo não oneroso de imóvel urbano de propriedade deste Município à Organização Não Governamental Ame o Bem Semeando o Amor-AMIBEM, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2654/l"
 arquivo_original: "Leis/Leis 2017/Lei 2654 2017-Cessão de imóvel-AMIBEM.doc"

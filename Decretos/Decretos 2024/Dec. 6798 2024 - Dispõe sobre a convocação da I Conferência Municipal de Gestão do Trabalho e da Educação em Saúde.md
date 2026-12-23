@@ -3,6 +3,7 @@ titulo: "Dec. 6798 2024 - Dispõe sobre a convocação da I Conferência Municip
 tipo: "Decreto"
 numero: "6798"
 ano: 2024
+data: "2024-04-18"
 ementa: "Dispõe sobre a Convocação da I Conferência Municipal de Gestão do Trabalho e da Educação em Saúde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6798/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6798 2024 - Dispõe sobre a convocação da I Conferência Municipal de Gestão do Trabalho e da Educação em Saúde.doc"

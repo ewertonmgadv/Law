@@ -3,6 +3,7 @@ titulo: "Lei 2560 2016-Cleusa de Marco-Autistas"
 tipo: "Lei Ordinária"
 numero: "2560"
 ano: 2016
+data: "2016-06-30"
 ementa: "Estabelece princípios para a política municipal de proteção dos direitos da pessoa com transtorno do espectro autista e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2560/l"
 arquivo_original: "Leis/Leis 2016/Lei 2560 2016-Cleusa de Marco-Autistas.doc"

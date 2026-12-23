@@ -3,6 +3,7 @@ titulo: "Dec. 2395 2012 - Abre Crédito Suplementar e dá outras providências."
 tipo: "Decreto"
 numero: "2395"
 ano: 2012
+data: "2012-09-03"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2395/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2395 2012 - Abre Crédito Suplementar e dá outras providências..doc"

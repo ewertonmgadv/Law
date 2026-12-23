@@ -3,6 +3,7 @@ titulo: "Dec. 3599 (Nomeia Conselho Curador e Fiscal - Previlucas)"
 tipo: "Decreto"
 numero: "3599"
 ano: 2017
+data: "2017-09-01"
 ementa: "Dispõe sobre a nomeação dos membros dos Conselhos Curador e Fiscal do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3599/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3599 (Nomeia Conselho Curador e Fiscal - Previlucas).doc"

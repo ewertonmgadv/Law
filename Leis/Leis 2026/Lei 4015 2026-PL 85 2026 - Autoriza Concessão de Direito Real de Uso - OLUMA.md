@@ -3,6 +3,7 @@ titulo: "Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso -
 tipo: "Lei Ordinária"
 numero: "4015"
 ano: 2026
+data: "2026-11-05"
 ementa: "Autoriza o Poder Executivo Municipal a desmembrar, desafetar e realizar a concessão de direito real de uso de imóvel urbano deste Município, pelo prazo de 20 anos, a Organização de Luta Pelo Meio Ambiente, Cultura e Desenvolvimento Social – OLUMA, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4015/l"
 arquivo_original: "Leis/Leis 2026/Lei 4015 2026-PL 85 2026 - Autoriza Concessão de Direito Real de Uso - OLUMA.docx"

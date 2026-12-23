@@ -3,6 +3,7 @@ titulo: "Dec. 4296 2019 - Aprova Comitê de Investimentos"
 tipo: "Decreto"
 numero: "4296"
 ano: 2019
+data: "2019-04-05"
 ementa: "Aprova o Regimento Interno do COMITÊ DE INVESTIMENTOS do PREVILUCAS – Instituto Municipal de Previdência Social dos Servidores de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4296/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4296 2019 - Aprova Comitê de Investimentos.doc"

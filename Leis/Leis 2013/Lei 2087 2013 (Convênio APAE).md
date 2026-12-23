@@ -3,6 +3,7 @@ titulo: "Lei 2087 2013 (Convênio APAE)"
 tipo: "Lei Ordinária"
 numero: "2087"
 ano: 2013
+data: "2013-02-19"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação dos Pais e Amigos dos Excepcionais – APAE para concessão de auxílio financeiro no valor de R$ 280.000,00 (duzentos e oitenta mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2087/l"
 arquivo_original: "Leis/Leis 2013/Lei 2087 2013 (Convênio APAE).doc"

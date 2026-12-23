@@ -3,6 +3,7 @@ titulo: "Dec. 7043 2024 - Regulamenta o Concurso de Decoração Natalina 2024"
 tipo: "Decreto"
 numero: "7043"
 ano: 2024
+data: "2024-11-06"
 ementa: "Regulamenta o Concurso de Decoração Natalina do ano de 2024, instituído pela Lei nº 3.431, de 24 de novembro de 2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7043/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7043 2024 - Regulamenta o Concurso de Decoração Natalina 2024.doc"

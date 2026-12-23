@@ -3,6 +3,7 @@ titulo: "Lei 3495 2023-LEGIS-Aut 35 - Proj. 16.2023 - vale-alimentação - servi
 tipo: "Lei Ordinária"
 numero: "3495"
 ano: 2023
+data: "2023-04-18"
 ementa: "Altera a Lei Municipal n. 2402, de 18 de março de 2015 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3495/l"
 arquivo_original: "Leis/Leis 2023/Lei 3495 2023-LEGIS-Aut 35 - Proj. 16.2023 - vale-alimentação - servidores legislativo.doc"

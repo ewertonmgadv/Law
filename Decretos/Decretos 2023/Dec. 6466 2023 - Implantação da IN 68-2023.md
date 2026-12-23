@@ -3,6 +3,7 @@ titulo: "Dec. 6466 2023 - Implantação da IN 68-2023"
 tipo: "Decreto"
 numero: "6466"
 ano: 2023
+data: "2023-08-25"
 ementa: "Dispõe sobre a aprovação da implementação de Instrução Normativa Pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, no caso em tela no Serviço Autônomo de Água e Esgoto - SAAE, e dá outras Providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6466/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6466 2023 - Implantação da IN 68-2023.doc"

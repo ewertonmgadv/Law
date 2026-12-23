@@ -3,6 +3,7 @@ titulo: "Lei 2630 2017-Cessão uso veículo APAE"
 tipo: "Lei Ordinária"
 numero: "2630"
 ano: 2017
+data: "2017-03-28"
 ementa: "Autoriza o Poder Executivo Municipal a ceder o uso, a título gratuito de 1 (um) veículo público, à Associação dos Pais e Amigos dos Excepcionais – APAE, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2630/l"
 arquivo_original: "Leis/Leis 2017/Lei 2630 2017-Cessão uso veículo APAE.doc"

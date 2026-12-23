@@ -3,6 +3,7 @@ titulo: "Dec. 7689 2026 - Desapropriação Lote 04 Quadra 174- Gilson Borges"
 tipo: "Decreto"
 numero: "7689"
 ano: 2026
+data: "2026-11-18"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7689/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7689 2026 - Desapropriação Lote 04 Quadra 174- Gilson Borges.docx"

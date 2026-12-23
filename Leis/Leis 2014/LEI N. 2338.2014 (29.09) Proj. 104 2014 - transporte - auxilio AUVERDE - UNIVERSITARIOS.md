@@ -3,6 +3,7 @@ titulo: "LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE 
 tipo: "Lei Ordinária"
 numero: "2338"
 ano: 2014
+data: "2014-09-30"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com Associação dos Universitários de Lucas do Rio Verde - AUVERDE para concessão de auxílio financeiro no valor de R$ 31.500,00 (trinta e um mil e quinhentos reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2338/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2338.2014 (29.09) Proj. 104 2014 - transporte - auxilio AUVERDE - UNIVERSITARIOS.docx"

@@ -3,6 +3,7 @@ titulo: "Lei 3592 2023 - LEGIS-Autografo n 131-Proj. 35.2023-Educação com Frio
 tipo: "Lei Ordinária"
 numero: "3592"
 ano: 2023
+data: "2023-10-23"
 ementa: "Autoriza o Poder Executivo Municipal a INSTITUIR o PROGRAMA EDUCAÇÃO NO FRIO COM AMOR E CUIDADO, através da doação de agasalhos escolares aos alunos em vulnerabilidade social, cujas famílias estão inscritas no sistema SANSYS do SAAE, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3592/l"
 arquivo_original: "Leis/Leis 2023/Lei 3592 2023 - LEGIS-Autografo n 131-Proj. 35.2023-Educação com Frio no Amor.doc"

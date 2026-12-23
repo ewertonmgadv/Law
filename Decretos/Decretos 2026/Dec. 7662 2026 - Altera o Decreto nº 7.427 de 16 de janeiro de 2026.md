@@ -3,6 +3,7 @@ titulo: "Dec. 7662 2026 - Altera o Decreto nº 7.427 de 16 de janeiro de 2026"
 tipo: "Decreto"
 numero: "7662"
 ano: 2026
+data: "2026-10-19"
 ementa: "Altera o Decreto nº 7.427, de 16 de janeiro de 2026, que regulamenta a extensão temporária da carga horária para professores da Rede Pública Municipal de Ensino de Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7662/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7662 2026 - Altera o Decreto nº 7.427 de 16 de janeiro de 2026.docx"

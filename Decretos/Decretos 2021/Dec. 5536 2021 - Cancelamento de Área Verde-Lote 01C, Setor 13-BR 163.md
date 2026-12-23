@@ -3,6 +3,7 @@ titulo: "Dec. 5536 2021 - Cancelamento de Área Verde-Lote 01C, Setor 13-BR 163"
 tipo: "Decreto"
 numero: "5536"
 ano: 2021
+data: "2021-08-19"
 ementa: "Autoriza o cancelamento de destinação exclusiva para área verde em imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5536/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5536 2021 - Cancelamento de Área Verde-Lote 01C, Setor 13-BR 163.doc"

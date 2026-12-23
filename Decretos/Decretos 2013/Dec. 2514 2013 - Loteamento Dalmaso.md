@@ -3,6 +3,7 @@ titulo: "Dec. 2514 2013 - Loteamento Dalmaso"
 tipo: "Decreto"
 numero: "2514"
 ano: 2013
+data: "2013-06-24"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Urbano Dalmaso”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2514/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2514 2013 - Loteamento Dalmaso.doc"

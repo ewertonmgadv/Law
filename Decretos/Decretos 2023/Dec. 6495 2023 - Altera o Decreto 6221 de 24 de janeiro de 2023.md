@@ -3,6 +3,7 @@ titulo: "Dec. 6495 2023 - Altera o Decreto 6221 de 24 de janeiro de 2023"
 tipo: "Decreto"
 numero: "6495"
 ano: 2023
+data: "2023-09-13"
 ementa: "Altera o Decreto nº 6.221, de 24 de janeiro de 2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6495/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6495 2023 - Altera o Decreto 6221 de 24 de janeiro de 2023.doc"

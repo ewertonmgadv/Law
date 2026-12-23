@@ -3,6 +3,7 @@ titulo: "Dec. 7216 2025_Premio_Escola_que_Transforma_28_05_25"
 tipo: "Decreto"
 numero: "7216"
 ano: 2025
+data: "2025-05-16"
 ementa: "Regulamenta a Lei Ordinária nº 3.564, de 22 de agosto de 2023, para dispor sobre a Gratificação Anual do Prêmio Escola Que Transforma no âmbito da Rede Pública Municipal de Ensino de Lucas do Rio Verde – MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7216/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7216 2025_Premio_Escola_que_Transforma_28_05_25.doc"

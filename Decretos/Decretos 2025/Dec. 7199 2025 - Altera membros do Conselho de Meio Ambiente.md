@@ -3,6 +3,7 @@ titulo: "Dec. 7199 2025 - Altera membros do Conselho de Meio Ambiente"
 tipo: "Decreto"
 numero: "7199"
 ano: 2025
+data: "2025-04-28"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Meio Ambiente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7199/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7199 2025 - Altera membros do Conselho de Meio Ambiente.doc"

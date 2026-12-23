@@ -3,6 +3,7 @@ titulo: "Lei n. 3429 2022-Aut. 117.2022-Proj. 29 2022 - SUBSTITUTIVO - Altera a 
 tipo: "Lei Ordinária"
 numero: "3429"
 ano: 2022
+data: "2022-11-23"
 ementa: "Dispõe sobre implantação, normatização, regulamentação e funcionamento de Brinquedotecas no Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3429/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3429 2022-Aut. 117.2022-Proj. 29 2022 - SUBSTITUTIVO - Altera a Lei 3064 2020-Brinquedotecas - COM EMENDA.doc"

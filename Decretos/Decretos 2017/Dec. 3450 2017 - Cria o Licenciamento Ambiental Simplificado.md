@@ -3,6 +3,7 @@ titulo: "Dec. 3450 2017 - Cria o Licenciamento Ambiental Simplificado"
 tipo: "Decreto"
 numero: "3450"
 ano: 2017
+data: "2017-04-27"
 ementa: "Institui o Licenciamento Ambiental Simplificado mediante Cadastro no Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3450/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3450 2017 - Cria o Licenciamento Ambiental Simplificado.doc"

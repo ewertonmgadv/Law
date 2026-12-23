@@ -3,6 +3,7 @@ titulo: "Lei n. 3040 2020 - Autógrafo de Lei n. 21 202 - Proj. 17 2020 - doaç�
 tipo: "Lei Ordinária"
 numero: "3040"
 ano: 2020
+data: "2020-03-16"
 ementa: "Autoriza o Chefe do Poder Executivo a doar veículo Fiat/Doblô, placa QBC 4889, ano de fabricação 2014 e ano de modelo 2014, com inscrição no patrimônio do município de Lucas do Rio Verde nº 21834, à Associação Terapêutica Portal da Sobriedade de Lucas do Rio Verde/MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3040/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3040 2020 - Autógrafo de Lei n. 21 202 - Proj. 17 2020 - doação de bem móvel_Portal da Sobriedade_veículo.doc"

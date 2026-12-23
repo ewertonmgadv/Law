@@ -3,6 +3,7 @@ titulo: "LEI N. 2321.2014 (Suplementação Excesso e Anulação SAAE R$ 1.074.87
 tipo: "Lei Ordinária"
 numero: "2321"
 ano: 2014
+data: "2014-09-03"
 ementa: "Altera a Lei n. 2159/2013 (PPA exercício 2014/2017), a Lei n. 2160/2013 (LDO exercício de 2014) e alterações e abre Crédito Suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2321/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2321.2014 (Suplementação Excesso e Anulação SAAE R$ 1.074.875,00).doc"

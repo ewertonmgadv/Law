@@ -3,6 +3,8 @@ titulo: "Dec 2033 2010 - Loteamento Parque dos Buritis publicação"
 tipo: "Decreto"
 numero: "2033"
 ano: 2010
+data: "2010-02-01"
+ementa: "Aprova, com ressalvas, o loteamento urbano denominado “Loteamento Urbano Parque dos Buritis”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2033/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2033 2010 - Loteamento Parque dos Buritis publicação.doc"
 formato_original: "doc"

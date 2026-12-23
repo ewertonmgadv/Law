@@ -3,6 +3,7 @@ titulo: "Dec. 7172 2025 - Passe Livre - Bombeiro do Futuro"
 tipo: "Decreto"
 numero: "7172"
 ano: 2025
+data: "2025-03-26"
 ementa: "Dispõe sobre a concessão de passe livre no transporte coletivo municipal aos participantes do Projeto Social “Bombeiro do Futuro” no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7172/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7172 2025 - Passe Livre - Bombeiro do Futuro.doc"

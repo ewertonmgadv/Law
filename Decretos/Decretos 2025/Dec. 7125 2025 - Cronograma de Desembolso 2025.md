@@ -3,6 +3,7 @@ titulo: "Dec. 7125 2025 - Cronograma de Desembolso 2025"
 tipo: "Decreto"
 numero: "7125"
 ano: 2025
+data: "2025-01-20"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2025, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7125/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7125 2025 - Cronograma de Desembolso 2025.doc"

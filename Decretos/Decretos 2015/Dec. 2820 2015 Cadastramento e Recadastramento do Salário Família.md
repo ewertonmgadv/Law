@@ -3,6 +3,7 @@ titulo: "Dec. 2820 2015 Cadastramento e Recadastramento do Salário Família"
 tipo: "Decreto"
 numero: "2820"
 ano: 2015
+data: "2015-01-14"
 ementa: "Convoca os servidores municipais a realizarem o cadastramento e/ou recadastramento de seus dependentes beneficiários do salário família junto ao Instituo Municipal de Previdência Social dos Servidores de Lucas do Rio Verde – MT - PREVILUCAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2820/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2820 2015 Cadastramento e Recadastramento do Salário Família.doc"

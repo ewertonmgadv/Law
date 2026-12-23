@@ -3,6 +3,7 @@ titulo: "Dec. 6943 2024 - Institui Grupo Condutor da Rede de Atenção Psicossoc
 tipo: "Decreto"
 numero: "6943"
 ano: 2024
+data: "2024-07-31"
 ementa: "Institui o Grupo Condutor da Rede de Atenção Psicossocial - RAPS, conforme Portaria MS/GM nº 3.088, de 23 de dezembro de 2011, que institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6943/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6943 2024 - Institui Grupo Condutor da Rede de Atenção Psicossocial-RAPS.doc"

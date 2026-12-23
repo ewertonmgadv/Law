@@ -3,6 +3,7 @@ titulo: "Dec. 3764 2018 - Conselho Mun. dos Direitos da Criança e do Adolescent
 tipo: "Decreto"
 numero: "3764"
 ano: 2018
+data: "2018-01-02"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Criança e do Adolescente, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3764/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3764 2018 - Conselho Mun. dos Direitos da Criança e do Adolescente-CMDCA.doc"

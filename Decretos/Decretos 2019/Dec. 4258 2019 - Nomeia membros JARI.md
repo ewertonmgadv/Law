@@ -3,6 +3,7 @@ titulo: "Dec. 4258 2019 - Nomeia membros JARI"
 tipo: "Decreto"
 numero: "4258"
 ano: 2019
+data: "2019-02-27"
 ementa: "Nomeia os membros da Junta Administrativa de Recursos de Infrações-JARI e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4258/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4258 2019 - Nomeia membros JARI.doc"

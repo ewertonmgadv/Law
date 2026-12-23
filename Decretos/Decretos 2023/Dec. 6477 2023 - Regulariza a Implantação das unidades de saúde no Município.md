@@ -3,6 +3,7 @@ titulo: "Dec. 6477 2023 - Regulariza a Implantação das unidades de saúde no M
 tipo: "Decreto"
 numero: "6477"
 ano: 2023
+data: "2023-08-31"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6477/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6477 2023 - Regulariza a Implantação das unidades de saúde no Município.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2458 2015 - AUTÓGRAFO DE LEI N. 81.2015 (24.08) Proj. 69 2015 (
 tipo: "Lei Ordinária"
 numero: "2458"
 ano: 2015
+data: "2015-08-27"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2306/2014 e alterações (LDO exercício de 2015) e abre crédito suplementar na Lei n. 2374/2014 (Lei Orçamentária Anual de 2015) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2458/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2458 2015 - AUTÓGRAFO DE LEI N. 81.2015 (24.08) Proj. 69 2015 (suplementação Anulação dotação FOLHA - Corrigido format.doc"

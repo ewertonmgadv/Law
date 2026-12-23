@@ -3,6 +3,7 @@ titulo: "Dec. 7633 2026 - Nomeia membros do Conselho Municipal de Segurança Ali
 tipo: "Decreto"
 numero: "7633"
 ano: 2026
+data: "2026-09-21"
 ementa: "Nomeia membros do Conselho Municipal de Segurança Alimentar e Nutricional - COMSEA, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7633/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7633 2026 - Nomeia membros do Conselho Municipal de Segurança Alimentar e Nutricional.docx"

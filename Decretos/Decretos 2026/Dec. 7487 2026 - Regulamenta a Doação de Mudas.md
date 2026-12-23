@@ -3,6 +3,7 @@ titulo: "Dec. 7487 2026 - Regulamenta a Doação de Mudas"
 tipo: "Decreto"
 numero: "7487"
 ano: 2026
+data: "2026-03-30"
 ementa: "Regulamenta os procedimentos de doação de mudas de espécies vegetais produzidas no horto municipal e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7487/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7487 2026 - Regulamenta a Doação de Mudas.docx"

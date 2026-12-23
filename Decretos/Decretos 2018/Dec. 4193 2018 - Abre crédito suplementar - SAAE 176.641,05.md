@@ -3,6 +3,7 @@ titulo: "Dec. 4193 2018 - Abre crédito suplementar - SAAE 176.641,05"
 tipo: "Decreto"
 numero: "4193"
 ano: 2018
+data: "2018-12-27"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4193/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4193 2018 - Abre crédito suplementar - SAAE 176.641,05.doc"

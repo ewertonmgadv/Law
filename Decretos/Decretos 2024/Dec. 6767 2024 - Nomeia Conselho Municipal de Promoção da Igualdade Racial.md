@@ -3,6 +3,7 @@ titulo: "Dec. 6767 2024 - Nomeia Conselho Municipal de Promoção da Igualdade R
 tipo: "Decreto"
 numero: "6767"
 ano: 2024
+data: "2024-04-04"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6767/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6767 2024 - Nomeia Conselho Municipal de Promoção da Igualdade Racial.doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4197 2019 - Inclui taxas no processo seletivo"
 tipo: "Decreto"
 numero: "4197"
 ano: 2019
+data: "2019-01-03"
 ementa: "Inclui dispositivos no Decreto nº 2.040, de 19 de fevereiro de 2010."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4197/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4197 2019 - Inclui taxas no processo seletivo.doc"

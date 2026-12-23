@@ -3,6 +3,7 @@ titulo: "Dec. 5734 2021 - Abre crédito suplementar - 81.000,00 - SAAE"
 tipo: "Decreto"
 numero: "5734"
 ano: 2021
+data: "2021-12-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5734/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5734 2021 - Abre crédito suplementar - 81.000,00 - SAAE.doc"

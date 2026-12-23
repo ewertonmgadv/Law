@@ -3,6 +3,7 @@ titulo: "Dec. 7145 2025 - regulamentação Ser Luverdense Habitação"
 tipo: "Decreto"
 numero: "7145"
 ano: 2025
+data: "2025-02-13"
 ementa: "Regulamenta o Programa Municipal de Subsídio à Habitação “Ser Luverdense Habitação” instituído pela Lei Municipal Nº 3.634/2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7145/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7145 2025 - regulamentação Ser Luverdense Habitação.doc"

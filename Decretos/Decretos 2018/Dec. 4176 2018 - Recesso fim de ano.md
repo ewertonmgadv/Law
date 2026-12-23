@@ -3,6 +3,7 @@ titulo: "Dec. 4176 2018 - Recesso fim de ano"
 tipo: "Decreto"
 numero: "4176"
 ano: 2018
+data: "2018-12-13"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde, estabelece expediente interno em datas que especifica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4176/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4176 2018 - Recesso fim de ano.doc"

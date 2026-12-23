@@ -3,6 +3,7 @@ titulo: "LEI N. 2272.2014 (Aumento  Estagiários)"
 tipo: "Lei Ordinária"
 numero: "2272"
 ano: 2014
+data: "2014-05-27"
 ementa: "Altera dispositivo da Lei n. 1701, de 18 de março de 2009 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2272/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2272.2014 (Aumento  Estagiários).doc"

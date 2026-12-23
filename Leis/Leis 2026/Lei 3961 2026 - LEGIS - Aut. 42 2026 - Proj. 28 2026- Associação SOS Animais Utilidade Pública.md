@@ -3,6 +3,7 @@ titulo: "Lei 3961 2026 - LEGIS - Aut. 42 2026 - Proj. 28 2026- Associação SOS 
 tipo: "Lei Ordinária"
 numero: "3961"
 ano: 2026
+data: "2026-06-25"
 ementa: "Declara de Utilidade Pública a Associação SOS Animais de Rua de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3961/l"
 arquivo_original: "Leis/Leis 2026/Lei 3961 2026 - LEGIS - Aut. 42 2026 - Proj. 28 2026- Associação SOS Animais Utilidade Pública.docx"

@@ -3,6 +3,7 @@ titulo: "Dec. 6921 2024 - Altera membros do Conselho Munipal de Política sobre 
 tipo: "Decreto"
 numero: "6921"
 ano: 2024
+data: "2024-07-16"
 ementa: "Nomeia os membros para compor o Conselho Municipal de Políticas sobre Drogas - COMPOD, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6921/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6921 2024 - Altera membros do Conselho Munipal de Política sobre Drogas.doc"

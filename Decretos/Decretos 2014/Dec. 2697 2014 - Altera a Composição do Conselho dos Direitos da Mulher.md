@@ -3,6 +3,7 @@ titulo: "Dec. 2697 2014 - Altera a Composição do Conselho dos Direitos da Mulh
 tipo: "Decreto"
 numero: "2697"
 ano: 2014
+data: "2014-07-07"
 ementa: "Altera a composição do Conselho Municipal dos Direitos da Mulher e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2697/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2697 2014 - Altera a Composição do Conselho dos Direitos da Mulher.doc"

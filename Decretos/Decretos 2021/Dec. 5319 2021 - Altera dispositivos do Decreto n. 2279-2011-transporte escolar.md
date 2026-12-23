@@ -3,6 +3,7 @@ titulo: "Dec. 5319 2021 - Altera dispositivos do Decreto n. 2279-2011-transporte
 tipo: "Decreto"
 numero: "5319"
 ano: 2021
+data: "2021-02-24"
 ementa: "Altera dispositivo do Anexo I do Decreto n. 2.279/2011 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5319/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5319 2021 - Altera dispositivos do Decreto n. 2279-2011-transporte escolar.doc"

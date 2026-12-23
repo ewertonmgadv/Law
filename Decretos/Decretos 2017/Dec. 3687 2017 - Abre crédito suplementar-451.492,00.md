@@ -3,6 +3,7 @@ titulo: "Dec. 3687 2017 - Abre crédito suplementar-451.492,00"
 tipo: "Decreto"
 numero: "3687"
 ano: 2017
+data: "2017-11-10"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3687/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3687 2017 - Abre crédito suplementar-451.492,00.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7666 2026 - Nomeia e insitui a Comissão Gestora de Monitoramento 
 tipo: "Decreto"
 numero: "7666"
 ano: 2026
+data: "2026-10-20"
 ementa: "Nomeia e insitui a Comissão Gestora de Monitoramento do Plano Municipal de Educação 2026/2036 de Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7666/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7666 2026 - Nomeia e insitui a Comissão Gestora de Monitoramento do Plano Municipal de Educação 2026 2036.docx"

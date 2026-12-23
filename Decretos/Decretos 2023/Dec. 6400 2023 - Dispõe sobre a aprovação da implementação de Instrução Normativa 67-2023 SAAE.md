@@ -3,6 +3,7 @@ titulo: "Dec. 6400 2023 - Dispõe sobre a aprovação da implementação de Inst
 tipo: "Decreto"
 numero: "6400"
 ano: 2023
+data: "2023-06-05"
 ementa: "Dispõe sobre a aprovação da implementação de Instrução Normativa Pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, no caso em tela no Serviço Autônomo de Água e Esgoto - SAAE, e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6400/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6400 2023 - Dispõe sobre a aprovação da implementação de Instrução Normativa 67-2023 SAAE.doc"

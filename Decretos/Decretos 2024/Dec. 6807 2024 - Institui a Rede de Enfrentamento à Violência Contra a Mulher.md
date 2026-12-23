@@ -3,6 +3,7 @@ titulo: "Dec. 6807 2024 - Institui a Rede de Enfrentamento à Violência Contra 
 tipo: "Decreto"
 numero: "6807"
 ano: 2024
+data: "2024-04-26"
 ementa: "Institui a Rede de Enfrentamento à Violência Contra a Mulher, vinculada à Secretaria Municipal de Assistência Social e Habitação do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6807/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6807 2024 - Institui a Rede de Enfrentamento à Violência Contra a Mulher.doc"

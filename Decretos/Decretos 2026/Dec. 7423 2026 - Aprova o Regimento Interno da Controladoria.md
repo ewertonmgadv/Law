@@ -3,6 +3,7 @@ titulo: "Dec. 7423 2026 - Aprova o Regimento Interno da Controladoria"
 tipo: "Decreto"
 numero: "7423"
 ano: 2026
+data: "2026-01-12"
 ementa: "Aprova o Regimento Interno da Controladoria Interna do Município e seu Organograma e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7423/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7423 2026 - Aprova o Regimento Interno da Controladoria.docx"

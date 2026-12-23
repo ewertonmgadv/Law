@@ -3,6 +3,7 @@ titulo: "Dec. 2402 2012  - Alteração de membros Conselho Bolsa Familia"
 tipo: "Decreto"
 numero: "2402"
 ano: 2012
+data: "2012-09-25"
 ementa: "Altera membros do Conselho Municipal do Programa Bolsa Família nomeados pelo Decreto nº 2324/2012, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2402/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2402 2012  - Alteração de membros Conselho Bolsa Familia.doc"

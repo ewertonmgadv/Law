@@ -3,6 +3,7 @@ titulo: "Dec. 4020 2018 - abre crédito suplementar-508.358,81"
 tipo: "Decreto"
 numero: "4020"
 ano: 2018
+data: "2018-08-07"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4020/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4020 2018 - abre crédito suplementar-508.358,81.doc"

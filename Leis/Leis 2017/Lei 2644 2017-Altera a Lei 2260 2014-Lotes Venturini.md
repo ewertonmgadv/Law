@@ -3,6 +3,7 @@ titulo: "Lei 2644 2017-Altera a Lei 2260 2014-Lotes Venturini"
 tipo: "Lei Ordinária"
 numero: "2644"
 ano: 2017
+data: "2017-05-16"
 ementa: "Altera o inciso III, do artigo 1º da Lei n. 2.260/2014 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2644/l"
 arquivo_original: "Leis/Leis 2017/Lei 2644 2017-Altera a Lei 2260 2014-Lotes Venturini.doc"

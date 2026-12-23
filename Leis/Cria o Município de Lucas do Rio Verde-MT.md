@@ -1,7 +1,11 @@
 ---
 titulo: "Cria o Município de Lucas do Rio Verde-MT"
 tipo: "Lei Ordinária"
-ementa: "Cria o Município de Lucas do Rio Verde-MT"
+numero: "5318"
+ano: 1988
+data: "1988-07-04"
+ementa: "Cria o Município de Lucas do Rio Verde, com sede na localidade do mesmo nome, desmembrado do Município de Diamantino."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/1988/5318/l"
 arquivo_original: "Leis/Cria o Município de Lucas do Rio Verde-MT.pdf"
 formato_original: "pdf"
 paginas: 1

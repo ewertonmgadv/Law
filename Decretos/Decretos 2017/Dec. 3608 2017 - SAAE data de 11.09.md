@@ -3,6 +3,7 @@ titulo: "Dec. 3608 2017 - SAAE data de 11.09"
 tipo: "Decreto"
 numero: "3608"
 ano: 2017
+data: "2017-09-11"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3608/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3608 2017 - SAAE data de 11.09.doc"

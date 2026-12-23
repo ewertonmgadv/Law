@@ -3,6 +3,7 @@ titulo: "Lei 2690 2017 - Termo de Cooperação BRF-Projeto Nós Podemos Nadar"
 tipo: "Lei Ordinária"
 numero: "2690"
 ano: 2017
+data: "2017-09-19"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cooperação Técnica com a Associação Recreativa e Esportiva da BRF de Lucas do Rio Verde-MT-Area e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2690/l"
 arquivo_original: "Leis/Leis 2017/Lei 2690 2017 - Termo de Cooperação BRF-Projeto Nós Podemos Nadar.doc"

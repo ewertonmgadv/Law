@@ -3,6 +3,7 @@ titulo: "Dec. 3533 2017 - Regulamenta Eleições Conselhos-PREVILUCAS"
 tipo: "Decreto"
 numero: "3533"
 ano: 2017
+data: "2017-07-19"
 ementa: "Regulamenta as eleições para membros dos Conselhos Curador e Fiscal do Regime Próprio de Previdência Social dos Servidores de LUCAS DO RIO VERDE-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3533/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3533 2017 - Regulamenta Eleições Conselhos-PREVILUCAS.doc"

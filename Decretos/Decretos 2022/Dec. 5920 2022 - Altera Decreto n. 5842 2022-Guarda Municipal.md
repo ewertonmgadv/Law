@@ -3,6 +3,7 @@ titulo: "Dec. 5920 2022 - Altera Decreto n. 5842 2022-Guarda Municipal"
 tipo: "Decreto"
 numero: "5920"
 ano: 2022
+data: "2022-05-17"
 ementa: "Altera dispositivo do Decreto n. 5.842/2022 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5920/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5920 2022 - Altera Decreto n. 5842 2022-Guarda Municipal.doc"

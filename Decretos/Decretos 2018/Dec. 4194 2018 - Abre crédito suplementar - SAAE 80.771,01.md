@@ -3,6 +3,7 @@ titulo: "Dec. 4194 2018 - Abre crédito suplementar - SAAE 80.771,01"
 tipo: "Decreto"
 numero: "4194"
 ano: 2018
+data: "2018-12-27"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4194/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4194 2018 - Abre crédito suplementar - SAAE 80.771,01.doc"

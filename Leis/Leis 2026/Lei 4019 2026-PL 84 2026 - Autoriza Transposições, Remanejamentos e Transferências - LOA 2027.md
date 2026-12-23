@@ -3,6 +3,7 @@ titulo: "Lei 4019 2026-PL 84 2026 - Autoriza Transposições, Remanejamentos e T
 tipo: "Lei Ordinária"
 numero: "4019"
 ano: 2026
+data: "2026-11-18"
 ementa: "Dispõe sobre autorização legislativa para realização de remanejamento, transferência e transposição de dotações orçamentárias constantes da Lei Orçamentária Anual – LOA 2027 do Município de Lucas do Rio Verde – MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4019/l"
 arquivo_original: "Leis/Leis 2026/Lei 4019 2026-PL 84 2026 - Autoriza Transposições, Remanejamentos e Transferências - LOA 2027.docx"

@@ -3,6 +3,7 @@ titulo: "Lei n. 3044 2020 - Autógrafo de Lei n. 23 2020 - Proj. 114 2019 - Cons
 tipo: "Lei Ordinária"
 numero: "3044"
 ano: 2020
+data: "2020-03-23"
 ementa: "Acrescenta e altera dispositivos da Lei nº 2.909/2019, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3044/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3044 2020 - Autógrafo de Lei n. 23 2020 - Proj. 114 2019 - Conselho Comunitário de Segurança - CONSEP_Altera Lei n. 2909 2019.doc"

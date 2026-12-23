@@ -3,6 +3,7 @@ titulo: "Dec. 6399 2023 - Nomeia novos membros para o Conselho da Municipal de S
 tipo: "Decreto"
 numero: "6399"
 ano: 2023
+data: "2023-07-04"
 ementa: "Nomeia novos membros para comporem o Conselho Municipal de Segurança Alimentar e Nutricional, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6399/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6399 2023 - Nomeia novos membros para o Conselho da Municipal de Segurança Alimentar e Nutrição.doc"

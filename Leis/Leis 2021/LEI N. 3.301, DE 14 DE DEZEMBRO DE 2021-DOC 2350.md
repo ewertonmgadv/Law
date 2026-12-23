@@ -1,14 +1,16 @@
 ---
 titulo: "LEI N. 3.301, DE 14 DE DEZEMBRO DE 2021-DOC 2350"
 tipo: "Lei Ordinária"
-numero: "3"
+numero: "3301"
 ano: 2021
+data: "2021-12-14"
 ementa: "Regulamenta o Processo Administrativo Disciplinar e a Sindicância investigativa previstos no Estatuto dos Servidores Públicos do Município de Lucas do Rio Verde e dá outras providências."
-link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3/l"
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3301/l"
 arquivo_original: "Leis/Leis 2021/LEI N. 3.301, DE 14 DE DEZEMBRO DE 2021-DOC 2350.odt"
 formato_original: "odt"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-22"
+numero_nome_arquivo: "3"
 ---
 # LEI N. 3.301, DE 14 DE DEZEMBRO DE 2021-DOC 2350
 

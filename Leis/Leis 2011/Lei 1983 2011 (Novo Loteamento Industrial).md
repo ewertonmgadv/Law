@@ -3,6 +3,7 @@ titulo: "Lei 1983 2011 (Novo Loteamento Industrial)"
 tipo: "Lei Ordinária"
 numero: "1983"
 ano: 2011
+data: "2011-11-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1983/l"
 arquivo_original: "Leis/Leis 2011/Lei 1983 2011 (Novo Loteamento Industrial).doc"
 formato_original: "doc"

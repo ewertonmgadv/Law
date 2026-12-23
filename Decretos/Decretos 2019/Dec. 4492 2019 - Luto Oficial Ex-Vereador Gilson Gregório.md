@@ -3,6 +3,7 @@ titulo: "Dec. 4492 2019 - Luto Oficial Ex-Vereador Gilson Gregório"
 tipo: "Decreto"
 numero: "4492"
 ano: 2019
+data: "2019-10-02"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4492/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4492 2019 - Luto Oficial Ex-Vereador Gilson Gregório.doc"
 formato_original: "doc"

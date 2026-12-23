@@ -3,6 +3,7 @@ titulo: "Dec. 7293 2025 - Programa Clube do Servidor"
 tipo: "Decreto"
 numero: "7293"
 ano: 2025
+data: "2025-08-29"
 ementa: "Institui o Clube de Benefícios do Servidor no âmbito do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7293/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7293 2025 - Programa Clube do Servidor.doc"

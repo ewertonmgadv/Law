@@ -3,6 +3,7 @@ titulo: "Lei 2528 2016 (Auxílio Financeiro de R$ 100.000,00 para o Show Safra)"
 tipo: "Lei Ordinária"
 numero: "2528"
 ano: 2016
+data: "2016-03-22"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Fundação de Pesquisa e Desenvolvimento Tecnológico Rio Verde para a concessão de auxílio financeiro no valor de R$ 100.000,00 (cem mil reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2528/l"
 arquivo_original: "Leis/Leis 2016/Lei 2528 2016 (Auxílio Financeiro de R$ 100.000,00 para o Show Safra).doc"

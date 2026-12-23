@@ -3,6 +3,7 @@ titulo: "Dec. 7576 2026 - Altera o Dec. 7548 2026 - Férias Professores - Recess
 tipo: "Decreto"
 numero: "7576"
 ano: 2026
+data: "2026-07-14"
 ementa: "Altera o Decreto nº 7.548, de 10 de junho de 2026, que “Regulamenta o recesso escolar de meio de ano letivo, as férias do magistério e o regime de escala dos demais servidores da educação da Rede Pública Municipal de Ensino, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7576/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7576 2026 - Altera o Dec. 7548 2026 - Férias Professores - Recesso de Meio de Ano.docx"

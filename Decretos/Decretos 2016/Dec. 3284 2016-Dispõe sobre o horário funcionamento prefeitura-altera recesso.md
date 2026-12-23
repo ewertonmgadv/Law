@@ -3,6 +3,7 @@ titulo: "Dec. 3284 2016-Dispõe sobre o horário funcionamento prefeitura-altera
 tipo: "Decreto"
 numero: "3284"
 ano: 2016
+data: "2016-10-31"
 ementa: "Dispõe sobre o funcionamento interno e atendimento ao público da Administração Direta e Indireta do dia 03 de novembro de 2016 a 30 de dezembro de 2016 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3284/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3284 2016-Dispõe sobre o horário funcionamento prefeitura-altera recesso.doc"

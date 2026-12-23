@@ -3,6 +3,7 @@ titulo: "Lei 2596 2016- Suplementação saúde 176.200"
 tipo: "Lei Ordinária"
 numero: "2596"
 ano: 2016
+data: "2016-11-22"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2449/2015 e alterações (LDO exercício de 2016) e abre Crédito Suplementar na Lei n. 2503/2015 (Lei Orçamentária Anual para 2016) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2596/l"
 arquivo_original: "Leis/Leis 2016/Lei 2596 2016- Suplementação saúde 176.200.doc"

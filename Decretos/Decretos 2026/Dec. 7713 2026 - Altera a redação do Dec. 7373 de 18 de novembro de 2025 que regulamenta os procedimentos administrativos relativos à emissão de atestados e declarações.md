@@ -3,6 +3,7 @@ titulo: "Dec. 7713 2026 - Altera a redação do Dec. 7373 de 18 de novembro de 2
 tipo: "Decreto"
 numero: "7713"
 ano: 2026
+data: "2026-12-10"
 ementa: "Altera a redação do Decreto nº 7.373, de 18 de novembro de 2025, que “Regulamenta os procedimentos administrativos relativos à emissão de atestados e declarações nas Unidades Públicas de Saúde do Município e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7713/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7713 2026 - Altera a redação do Dec. 7373 de 18 de novembro de 2025 que regulamenta os procedimentos administrativos relativos à emissão de atestados e declarações.docx"

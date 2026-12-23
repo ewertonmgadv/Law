@@ -3,6 +3,7 @@ titulo: "Dec. 3963 2018 - abre crédito suplementar-677.894,72"
 tipo: "Decreto"
 numero: "3963"
 ano: 2018
+data: "2018-06-26"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3963/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3963 2018 - abre crédito suplementar-677.894,72.doc"

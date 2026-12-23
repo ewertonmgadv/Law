@@ -3,6 +3,7 @@ titulo: "Dec. 6216 2023 - Plantão Funerárias 2023"
 tipo: "Decreto"
 numero: "6216"
 ano: 2023
+data: "2023-01-16"
 ementa: "Determina o funcionamento de Plantões das Casas Funerárias em Lucas do Rio Verde, para o período de 03 de janeiro de 2023 a 04 de janeiro de 2024, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6216/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6216 2023 - Plantão Funerárias 2023.doc"

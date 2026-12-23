@@ -3,6 +3,7 @@ titulo: "Dec. 7711 2026 - Nomeia o Coordenador Técnico da Comissão Municipal d
 tipo: "Decreto"
 numero: "7711"
 ano: 2026
+data: "2026-12-09"
 ementa: "Nomeia o Coordenador Técnico da Comissão Municipal de Elaboração do Plano Municipal Integrado de Segurança Pública e Defesa Social – PMISDS, instituída pelo Decreto nº 7.661, de 16 de outubro de 2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7711/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7711 2026 - Nomeia o Coordenador Técnico da Comissão Municipal de Elaboração do Plano Municipal Integrado de Segurança Pública e Defesa Social – PMISD.docx"

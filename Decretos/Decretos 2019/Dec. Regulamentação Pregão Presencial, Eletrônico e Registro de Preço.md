@@ -1,7 +1,11 @@
 ---
 titulo: "Dec. Regulamentação Pregão Presencial, Eletrônico e Registro de Preço"
 tipo: "Decreto"
+numero: "4407"
+ano: 2019
+data: "2019-07-24"
 ementa: "Regulamenta a modalidade de licitação denominada pregão na forma presencial e por meio da utilização de recursos de tecnologia da informação(eletrônico), bem como a possibilidade de adoção do Sistema de Registro de Preços."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4407/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. Regulamentação Pregão Presencial, Eletrônico e Registro de Preço.odt"
 formato_original: "odt"
 metodo_conversao: "extracao_texto"

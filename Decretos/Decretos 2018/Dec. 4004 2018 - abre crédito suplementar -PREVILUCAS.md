@@ -3,6 +3,7 @@ titulo: "Dec. 4004 2018 - abre crédito suplementar -PREVILUCAS"
 tipo: "Decreto"
 numero: "4004"
 ano: 2018
+data: "2018-07-23"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4004/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4004 2018 - abre crédito suplementar -PREVILUCAS.doc"

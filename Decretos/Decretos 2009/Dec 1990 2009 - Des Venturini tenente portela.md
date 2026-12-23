@@ -3,6 +3,7 @@ titulo: "Dec 1990 2009 - Des Venturini tenente portela"
 tipo: "Decreto"
 numero: "1990"
 ano: 2009
+data: "2009-10-21"
 ementa: "Declara de utilidade pública, para fins de desapropriação, o imóvel que especifica para prolongamento de via pública e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1990/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1990 2009 - Des Venturini tenente portela.doc"

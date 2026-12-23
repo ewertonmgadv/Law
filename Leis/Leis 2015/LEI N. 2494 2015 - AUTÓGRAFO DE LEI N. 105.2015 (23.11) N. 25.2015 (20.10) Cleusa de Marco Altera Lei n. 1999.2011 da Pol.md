@@ -3,6 +3,7 @@ titulo: "LEI N. 2494 2015 - AUTÓGRAFO DE LEI N. 105.2015 (23.11) N. 25.2015 (20
 tipo: "Lei Ordinária"
 numero: "2494"
 ano: 2015
+data: "2015-12-02"
 ementa: "Altera dispositivos da Lei n. 1999/2011, que Dispõe sobre a reformulação da Política Municipal de Atendimento dos Direitos da Criança e do Adolescente do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2494/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2494 2015 - AUTÓGRAFO DE LEI N. 105.2015 (23.11) N. 25.2015 (20.10) Cleusa de Marco Altera Lei n. 1999.2011 da Pol.doc"

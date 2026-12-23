@@ -3,6 +3,7 @@ titulo: "Lei 2621 2017-legislativo-declara utilidade pública"
 tipo: "Lei Ordinária"
 numero: "2621"
 ano: 2017
+data: "2017-03-07"
 ementa: "Declara de utilidade pública a Associação Conviver – rede integrada de atenção à criança e ao adolescente em Lucas do Rio Verde – MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2621/l"
 arquivo_original: "Leis/Leis 2017/Lei 2621 2017-legislativo-declara utilidade pública.doc"

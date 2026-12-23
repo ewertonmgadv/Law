@@ -3,6 +3,7 @@ titulo: "Lei 3498 2023-LEGIS-Aut n 39 - Proj. 09-Monte Sião"
 tipo: "Lei Ordinária"
 numero: "3498"
 ano: 2023
+data: "2023-04-25"
 ementa: "Declara de utilidade pública a Comunidade Terapêutica Monte Sião de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2023/3498/l"
 arquivo_original: "Leis/Leis 2023/Lei 3498 2023-LEGIS-Aut n 39 - Proj. 09-Monte Sião.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2487 2015 - AUTÓGRAFO DE LEI N. 109.2015 (30.11) Proj. 94 2015 
 tipo: "Lei Ordinária"
 numero: "2487"
 ano: 2015
+data: "2015-12-02"
 ementa: "Dispõe sobre a concessão de isenção e descontos das Taxas de Licença para Localização e Funcionamento de Estabelecimentos de Produção, Comércio, Indústria e Prestação de Serviços e de Verificação de Funcionamento Regular de Estabelecimentos de Produção, Comércio, Indústria e Prestação de Serviços, no âmbito do Município Lucas do Rio Verde - MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2487/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2487 2015 - AUTÓGRAFO DE LEI N. 109.2015 (30.11) Proj. 94 2015 isencao taxa-ME EPP.doc"

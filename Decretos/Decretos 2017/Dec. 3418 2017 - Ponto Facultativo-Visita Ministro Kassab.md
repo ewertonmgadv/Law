@@ -3,6 +3,7 @@ titulo: "Dec. 3418 2017 - Ponto Facultativo-Visita Ministro Kassab"
 tipo: "Decreto"
 numero: "3418"
 ano: 2017
+data: "2017-03-22"
 ementa: "Estabelece ponto facultativo para os servidores municipais lotados no Paço Municipal do Município de Lucas do Rio Verde-MT, no período compreendido entre às 09h e 13h, do dia 23 de março de 2017, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3418/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3418 2017 - Ponto Facultativo-Visita Ministro Kassab.doc"

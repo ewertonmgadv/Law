@@ -3,6 +3,7 @@ titulo: "Dec. 6534 2023 - Abre crédito suplementar 3.656.133,81"
 tipo: "Decreto"
 numero: "6534"
 ano: 2023
+data: "2023-10-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6534/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6534 2023 - Abre crédito suplementar 3.656.133,81.doc"

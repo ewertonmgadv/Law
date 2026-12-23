@@ -3,6 +3,7 @@ titulo: "Dec. 7119 2025 - Aprova o Regimento Interno da Comissão de Avaliação
 tipo: "Decreto"
 numero: "7119"
 ano: 2025
+data: "2025-01-16"
 ementa: "Aprova o Regimento Interno da Comissão de Avaliação de Metas Coletivas e Individuais para fins de concessão de incentivo à produtividade dos servidores da Atenção Básica da Secretaria Municipal de Saúde e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7119/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7119 2025 - Aprova o Regimento Interno da Comissão de Avaliação de Metas da Atenção Básica da Saúde.doc"

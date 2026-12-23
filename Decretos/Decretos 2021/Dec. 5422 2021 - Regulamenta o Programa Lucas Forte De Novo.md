@@ -3,6 +3,7 @@ titulo: "Dec. 5422 2021 - Regulamenta o Programa Lucas Forte De Novo"
 tipo: "Decreto"
 numero: "5422"
 ano: 2021
+data: "2021-05-10"
 ementa: "Regulamenta o Programa Lucas Forte de Novo e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5422/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5422 2021 - Regulamenta o Programa Lucas Forte De Novo.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4407 2019 - não utilizado"
 tipo: "Decreto"
 numero: "4407"
 ano: 2019
+data: "2019-07-24"
 ementa: "Regulamenta no âmbito do Município de Lucas do Rio Verde – MT o Sistema de Registro de Preços previsto no art. 15 da Lei Federal nº 8.666 de 21 de junho de 1993 e art. 11 da Lei Federal nº 10.520 de 17 de julho de 2002 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4407/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4407 2019 - não utilizado.doc"

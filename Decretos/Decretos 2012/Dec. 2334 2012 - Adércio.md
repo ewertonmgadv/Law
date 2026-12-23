@@ -3,6 +3,7 @@ titulo: "Dec. 2334 2012 - Adércio"
 tipo: "Decreto"
 numero: "2334"
 ano: 2012
+data: "2012-03-28"
 ementa: "Abre Crédito Especial e da outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2334/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2334 2012 - Adércio.doc"

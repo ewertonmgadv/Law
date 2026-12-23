@@ -3,6 +3,7 @@ titulo: "Dec. 7680 2026 - Reajusta o valor da Tarifa de Agua e da outras provid�
 tipo: "Decreto"
 numero: "7680"
 ano: 2026
+data: "2026-10-30"
 ementa: "Reajusta o valor da Tarifa de Água e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7680/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7680 2026 - Reajusta o valor da Tarifa de Agua e da outras providências.docx"

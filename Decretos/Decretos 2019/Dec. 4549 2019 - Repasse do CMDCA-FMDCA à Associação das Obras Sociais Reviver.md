@@ -3,6 +3,7 @@ titulo: "Dec. 4549 2019 - Repasse do CMDCA-FMDCA à Associação das Obras Socia
 tipo: "Decreto"
 numero: "4549"
 ano: 2019
+data: "2019-11-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4549/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4549 2019 - Repasse do CMDCA-FMDCA à Associação das Obras Sociais Reviver.doc"
 formato_original: "doc"

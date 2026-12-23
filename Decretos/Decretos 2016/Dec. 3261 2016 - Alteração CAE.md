@@ -3,6 +3,7 @@ titulo: "Dec. 3261 2016 - Alteração CAE"
 tipo: "Decreto"
 numero: "3261"
 ano: 2016
+data: "2016-10-06"
 ementa: "Altera a Composição do Conselho de Alimentação Escolar – CAE, nomeada pelo Decreto N. 2772, de 24 de outubro de 2014 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3261/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3261 2016 - Alteração CAE.doc"

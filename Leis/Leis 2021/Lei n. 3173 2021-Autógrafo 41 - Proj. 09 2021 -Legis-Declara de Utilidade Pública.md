@@ -3,6 +3,7 @@ titulo: "Lei n. 3173 2021-Autógrafo 41 - Proj. 09 2021 -Legis-Declara de Utilid
 tipo: "Lei Ordinária"
 numero: "3173"
 ano: 2021
+data: "2021-05-19"
 ementa: "Declara de utilidade pública a Igreja Evangélica Missionária Pentecostal A Voz do Evangelho de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3173/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3173 2021-Autógrafo 41 - Proj. 09 2021 -Legis-Declara de Utilidade Pública.doc"

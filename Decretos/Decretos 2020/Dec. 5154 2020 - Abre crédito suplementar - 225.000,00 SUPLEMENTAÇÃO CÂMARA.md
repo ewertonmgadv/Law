@@ -3,6 +3,7 @@ titulo: "Dec. 5154 2020 - Abre crédito suplementar - 225.000,00 SUPLEMENTAÇÃO
 tipo: "Decreto"
 numero: "5154"
 ano: 2020
+data: "2020-11-26"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5154/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5154 2020 - Abre crédito suplementar - 225.000,00 SUPLEMENTAÇÃO CÂMARA.doc"

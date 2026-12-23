@@ -3,6 +3,7 @@ titulo: "Dec. 3572 2017 -Regulamenta Eleições Conselhos"
 tipo: "Decreto"
 numero: "3572"
 ano: 2017
+data: "2017-08-14"
 ementa: "Regulamenta a eleição para membro da* Comissão Institucional de Avaliação de Desempenho Individual – CIADI *do Município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3572/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3572 2017 -Regulamenta Eleições Conselhos.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2689 2017 - Altera a Lei 2151 2013-Loteamento Cidade Nova"
 tipo: "Lei Ordinária"
 numero: "2689"
 ano: 2017
+data: "2017-09-19"
 ementa: "Altera o inciso I, do artigo 3º da Lei n. 2.151/2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2689/l"
 arquivo_original: "Leis/Leis 2017/Lei 2689 2017 - Altera a Lei 2151 2013-Loteamento Cidade Nova.doc"

@@ -3,6 +3,7 @@ titulo: "LEI N. 2329.2014 (Utilidade publica Centro Espirita OConsolador)"
 tipo: "Lei Ordinária"
 numero: "2329"
 ano: 2014
+data: "2014-09-16"
 ementa: "Declara de utilidade pública o Centro Espírita O Consolador de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2329/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2329.2014 (Utilidade publica Centro Espirita OConsolador).doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5280 2021 - Cronograma desembolso"
 tipo: "Decreto"
 numero: "5280"
 ano: 2021
+data: "2021-01-27"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2021, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5280/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5280 2021 - Cronograma desembolso.doc"

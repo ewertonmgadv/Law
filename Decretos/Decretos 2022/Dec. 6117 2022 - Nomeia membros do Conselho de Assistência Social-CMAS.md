@@ -3,6 +3,7 @@ titulo: "Dec. 6117 2022 - Nomeia membros do Conselho de Assistência Social-CMAS
 tipo: "Decreto"
 numero: "6117"
 ano: 2022
+data: "2022-10-25"
 ementa: "Nomeia os membros do Conselho Municipal de Assistência Social, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6117/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6117 2022 - Nomeia membros do Conselho de Assistência Social-CMAS.doc"

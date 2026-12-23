@@ -3,6 +3,7 @@ titulo: "Dec. 3800 2018 - Abre crédito Suplementar-710.167,16"
 tipo: "Decreto"
 numero: "3800"
 ano: 2018
+data: "2018-02-09"
 ementa: "Abre crédito suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3800/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3800 2018 - Abre crédito Suplementar-710.167,16.doc"

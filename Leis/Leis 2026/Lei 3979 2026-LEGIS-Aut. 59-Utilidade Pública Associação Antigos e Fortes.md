@@ -3,6 +3,7 @@ titulo: "Lei 3979 2026-LEGIS-Aut. 59-Utilidade Pública Associação Antigos e F
 tipo: "Lei Ordinária"
 numero: "3979"
 ano: 2026
+data: "2026-08-11"
 ementa: "Declara de Utilidade Pública a Associação Antigos Fortes – Carros Antigos de Lucas do Rio Verde – Mato Grosso, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/3979/l"
 arquivo_original: "Leis/Leis 2026/Lei 3979 2026-LEGIS-Aut. 59-Utilidade Pública Associação Antigos e Fortes.docx"

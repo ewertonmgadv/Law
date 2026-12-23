@@ -3,6 +3,7 @@ titulo: "Lei n. 3022 2020_Autógrafo de Lei n. 138.2019_Proj. 46.2019 Legislativ
 tipo: "Lei Ordinária"
 numero: "3022"
 ano: 2020
+data: "2020-01-06"
 ementa: "Autoriza a Concessão de Uso para utilização de espaço(s) público(s) destinado(s) à instalação de equipamento para carga elétrica em aparelhos portáteis com entrada “USB”, com capacidade de oferecer conexões “wi-fi” por meio de tecnologias sustentáveis, denominado “Árvore Digital”, institui o “PROGRAMA ADOTE UMA ÁRVORE DIGITAL SOLAR” no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3022/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3022 2020_Autógrafo de Lei n. 138.2019_Proj. 46.2019 Legislativo_Programa Adote uma árvore Digital Solar.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 4140 2018 - Repasse do CMDCA-FIA à APAE"
 tipo: "Decreto"
 numero: "4140"
 ano: 2018
+data: "2018-11-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4140/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4140 2018 - Repasse do CMDCA-FIA à APAE.doc"
 formato_original: "doc"

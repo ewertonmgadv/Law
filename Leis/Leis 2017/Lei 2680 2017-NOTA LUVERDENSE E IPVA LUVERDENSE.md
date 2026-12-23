@@ -3,6 +3,7 @@ titulo: "Lei 2680 2017-NOTA LUVERDENSE E IPVA LUVERDENSE"
 tipo: "Lei Ordinária"
 numero: "2680"
 ano: 2017
+data: "2017-08-31"
 ementa: "Autoriza o poder Executivo Municipal a promover a Campanha de Incentivo à solicitação de nota fiscal de prestação de serviços denominada “Campanha da Nota Luverdense” e a Campanha de Incentivo ao Primeiro Emplacamento e transferência de veículos de outros municípios para o Município de Lucas do Rio Verde-MT, denominada “Campanha do IPVA Luverdense”, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2680/l"
 arquivo_original: "Leis/Leis 2017/Lei 2680 2017-NOTA LUVERDENSE E IPVA LUVERDENSE.doc"

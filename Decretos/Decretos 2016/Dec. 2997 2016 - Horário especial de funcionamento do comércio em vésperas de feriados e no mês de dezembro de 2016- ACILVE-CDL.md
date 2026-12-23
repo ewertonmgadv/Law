@@ -3,6 +3,7 @@ titulo: "Dec. 2997 2016 - Horário especial de funcionamento do comércio em vé
 tipo: "Decreto"
 numero: "2997"
 ano: 2016
+data: "2016-01-26"
 ementa: "Determina o horário especial de funcionamento do comércio em vésperas de feriados e no mês de dezembro de 2016."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/2997/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 2997 2016 - Horário especial de funcionamento do comércio em vésperas de feriados e no mês de dezembro de 2016- ACILVE-CDL.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6250 2023 - participação de PF em licitação"
 tipo: "Decreto"
 numero: "6250"
 ano: 2023
+data: "2023-02-14"
 ementa: "Regulamenta a participação de pessoa física nas contratações públicas de que trata a Lei nº 14.133, de 1º de abril de 2021, no âmbito da Administração Pública direta e indireta do Município de Lucas do Rio Verde/MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6250/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6250 2023 - participação de PF em licitação.doc"

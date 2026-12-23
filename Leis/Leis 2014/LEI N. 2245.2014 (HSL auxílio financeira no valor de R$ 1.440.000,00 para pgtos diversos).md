@@ -3,6 +3,7 @@ titulo: "LEI N. 2245.2014 (HSL auxílio financeira no valor de R$ 1.440.000,00 p
 tipo: "Lei Ordinária"
 numero: "2245"
 ano: 2014
+data: "2014-04-16"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Fundação Luverdense de Saúde – Hospital São Lucas no valor de R$ 1.440.000,00 (um milhão, quatrocentos e quarenta mil reais) e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2245/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2245.2014 (HSL auxílio financeira no valor de R$ 1.440.000,00 para pgtos diversos).doc"

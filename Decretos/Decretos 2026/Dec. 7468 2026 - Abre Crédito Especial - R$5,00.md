@@ -3,6 +3,7 @@ titulo: "Dec. 7468 2026 - Abre Crédito Especial - R$5,00"
 tipo: "Decreto"
 numero: "7468"
 ano: 2026
+data: "2026-03-05"
 ementa: "Abre Crédito Adicional Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7468/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7468 2026 - Abre Crédito Especial - R$5,00.docx"

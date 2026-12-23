@@ -3,6 +3,7 @@ titulo: "Lei n. 3066 2020-Proj. 36 2020-Autógrafo 47 - Termo de Cooperação Po
 tipo: "Lei Ordinária"
 numero: "3066"
 ano: 2020
+data: "2020-06-23"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cooperação Técnica com a Polícia Judiciária Civil de Lucas do Rio Verde do Estado de Mato Grosso e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3066/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3066 2020-Proj. 36 2020-Autógrafo 47 - Termo de Cooperação Polícia Civil.doc"

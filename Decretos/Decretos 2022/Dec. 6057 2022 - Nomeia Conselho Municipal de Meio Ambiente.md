@@ -3,6 +3,7 @@ titulo: "Dec. 6057 2022 - Nomeia Conselho Municipal de Meio Ambiente"
 tipo: "Decreto"
 numero: "6057"
 ano: 2022
+data: "2022-09-20"
 ementa: "Dispõe sobre a nomeação dos membros do Conselho Municipal de Meio Ambiente de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6057/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6057 2022 - Nomeia Conselho Municipal de Meio Ambiente.doc"

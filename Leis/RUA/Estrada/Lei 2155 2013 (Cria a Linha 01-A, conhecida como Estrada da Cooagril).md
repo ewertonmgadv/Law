@@ -3,6 +3,7 @@ titulo: "Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril)"
 tipo: "Lei Ordinária"
 numero: "2155"
 ano: 2013
+data: "2013-09-25"
 ementa: "Cria a Linha 01-A, define seu traçado, extensão e demais elementos e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2013/2155/l"
 arquivo_original: "Leis/RUA/Estrada/Lei 2155 2013 (Cria a Linha 01-A, conhecida como Estrada da Cooagril).doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3745 2024-LEGIS-aut 105-Meu bairro Recicla - Proj. 27 2024"
 tipo: "Lei Ordinária"
 numero: "3745"
 ano: 2024
+data: "2024-12-10"
 ementa: "Autoriza o Poder Executivo a Instituir o projeto “Meu Bairro Recicla”, no Município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3745/l"
 arquivo_original: "Leis/Leis 2024/Lei 3745 2024-LEGIS-aut 105-Meu bairro Recicla - Proj. 27 2024.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7033 2024 - Abre crédito suplementar 53.490,97"
 tipo: "Decreto"
 numero: "7033"
 ano: 2024
+data: "2024-10-24"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7033/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7033 2024 - Abre crédito suplementar 53.490,97.doc"

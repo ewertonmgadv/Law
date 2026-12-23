@@ -3,6 +3,7 @@ titulo: "LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 
 tipo: "Lei Ordinária"
 numero: "2457"
 ano: 2015
+data: "2015-08-27"
 ementa: "Autoriza o Poder Executivo a desafetar e a doar imóvel que menciona à Diocese de Diamantino e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2457/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2457 2015 - AUTÓGRAFO DE LEI N. 80.2015 (24.08) Proj. 68  2015 - Rosa Mistica.doc  lote II 15.08- Diocese.doc"

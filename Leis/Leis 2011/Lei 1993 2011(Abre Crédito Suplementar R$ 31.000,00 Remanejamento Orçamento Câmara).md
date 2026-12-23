@@ -3,6 +3,7 @@ titulo: "Lei 1993 2011(Abre Crédito Suplementar R$ 31.000,00 Remanejamento Orç
 tipo: "Lei Ordinária"
 numero: "1993"
 ano: 2011
+data: "2011-12-14"
 ementa: "Altera a Lei N. 1788/2009 (PPA exercício 2010/2013); a Lei N. 1868/2010 (LDO exercício de 2011) e alterações, e abre Crédito suplementar na Lei N. 1901/2010 (Lei Orçamentária Anual para 2011), e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1993/l"
 arquivo_original: "Leis/Leis 2011/Lei 1993 2011(Abre Crédito Suplementar R$ 31.000,00 Remanejamento Orçamento Câmara).doc"

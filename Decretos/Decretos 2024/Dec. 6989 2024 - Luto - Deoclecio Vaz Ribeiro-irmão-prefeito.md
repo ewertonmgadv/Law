@@ -3,6 +3,7 @@ titulo: "Dec. 6989 2024 - Luto - Deoclecio Vaz Ribeiro-irmão-prefeito"
 tipo: "Decreto"
 numero: "6989"
 ano: 2024
+data: "2024-09-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6989/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6989 2024 - Luto - Deoclecio Vaz Ribeiro-irmão-prefeito.doc"
 formato_original: "doc"

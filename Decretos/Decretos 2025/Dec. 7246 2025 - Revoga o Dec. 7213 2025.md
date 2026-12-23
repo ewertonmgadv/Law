@@ -3,6 +3,7 @@ titulo: "Dec. 7246 2025 - Revoga o Dec. 7213 2025"
 tipo: "Decreto"
 numero: "7246"
 ano: 2025
+data: "2025-07-07"
 ementa: "Revoga o Decreto nº 7.213, de 12 de maio de 2025, que \"Dispõe sobre a regulamentação das deduções de materiais na base de cálculo do ISSQN na Construção Civil, conforme Código Tributário Municipal, Lei Complementar nº 46/2006, e Lei Complementar nº 283, de 29 de abril de 2025, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7246/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7246 2025 - Revoga o Dec. 7213 2025.doc"

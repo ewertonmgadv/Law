@@ -3,6 +3,7 @@ titulo: "Dec 2285 2011 - transporte escolar 2012"
 tipo: "Decreto"
 numero: "2285"
 ano: 2011
+data: "2011-11-30"
 ementa: "Determina o período de circulação dos veículos do transporte escolar para o ano letivo de 2012 e dá outras providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2285/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2285 2011 - transporte escolar 2012.doc"

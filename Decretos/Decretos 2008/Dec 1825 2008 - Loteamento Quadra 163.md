@@ -3,6 +3,7 @@ titulo: "Dec 1825 2008 - Loteamento Quadra 163"
 tipo: "Decreto"
 numero: "1825"
 ano: 2008
+data: "2008-06-24"
 ementa: "Aprova a regularização do loteamento urbano denominado “Loteamento Urbano da Quadra* 163*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1825/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1825 2008 - Loteamento Quadra 163.doc"

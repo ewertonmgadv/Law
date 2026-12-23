@@ -3,6 +3,7 @@ titulo: "Lei 2662 2017-Autoriza Cessão de Uso de Bem Público - Itanhangá"
 tipo: "Lei Ordinária"
 numero: "2662"
 ano: 2017
+data: "2017-07-11"
 ementa: "Autoriza o Município de Lucas do Rio Verde a ceder bem público do Município que específica e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2662/l"
 arquivo_original: "Leis/Leis 2017/Lei 2662 2017-Autoriza Cessão de Uso de Bem Público - Itanhangá.doc"

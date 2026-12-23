@@ -3,6 +3,7 @@ titulo: "Dec. 7259 2025 - Autoriza participação em Curso dos Servidores  da Sa
 tipo: "Decreto"
 numero: "7259"
 ano: 2025
+data: "2025-07-15"
 ementa: "Institui o Tempo Protegido para Educação Permanente em Saúde aos Profissionais inseridos na Estratégia de Saúde da Família e dá outras providencias."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7259/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7259 2025 - Autoriza participação em Curso dos Servidores  da Saúde - QUALI-APS-MT.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5372 2021 - CONSEP-Conselho Municipal de Segurança"
 tipo: "Decreto"
 numero: "5372"
 ano: 2021
+data: "2021-04-01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5372/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5372 2021 - CONSEP-Conselho Municipal de Segurança.doc"
 formato_original: "doc"

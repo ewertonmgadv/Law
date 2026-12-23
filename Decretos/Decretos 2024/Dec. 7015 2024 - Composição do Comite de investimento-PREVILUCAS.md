@@ -3,6 +3,7 @@ titulo: "Dec. 7015 2024 - Composição do Comite de investimento-PREVILUCAS"
 tipo: "Decreto"
 numero: "7015"
 ano: 2024
+data: "2024-10-09"
 ementa: "Nomeia os membros do comitê de investimentos do Instituto de Previdência Social dos Servidores de Lucas do Rio Verde – MT e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7015/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7015 2024 - Composição do Comite de investimento-PREVILUCAS.doc"

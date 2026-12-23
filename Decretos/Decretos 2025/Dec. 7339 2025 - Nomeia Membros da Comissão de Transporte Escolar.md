@@ -3,6 +3,7 @@ titulo: "Dec. 7339 2025 - Nomeia Membros da Comissão de Transporte Escolar"
 tipo: "Decreto"
 numero: "7339"
 ano: 2025
+data: "2025-10-14"
 ementa: "Nomeia membros da Comissão de Transporte Escolar no âmbito do Município de Lucas do Rio Verde, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7339/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7339 2025 - Nomeia Membros da Comissão de Transporte Escolar.doc"

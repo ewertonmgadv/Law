@@ -3,6 +3,7 @@ titulo: "Dec. 5261 2021 - Delega competência ao(a) secretário(a) Municipal e D
 tipo: "Decreto"
 numero: "5261"
 ano: 2021
+data: "2021-01-12"
 ementa: "Delega competência ao(a) Secretário(a) Municipal de Administração e Diretor(a) de Desenvolvimento Sustentável e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5261/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5261 2021 - Delega competência ao(a) secretário(a) Municipal e Diretor de Desenvolvimento.doc"

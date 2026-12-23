@@ -3,6 +3,7 @@ titulo: "Dec. 7258 2025 - Abre crédito suplementar 2.500.000,00"
 tipo: "Decreto"
 numero: "7258"
 ano: 2025
+data: "2025-07-15"
 ementa: "Abre Crédito Especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7258/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7258 2025 - Abre crédito suplementar 2.500.000,00.doc"

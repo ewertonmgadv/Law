@@ -3,6 +3,7 @@ titulo: "Dec. 5558 2021 - Altera dispositivos do Decreto 4950 2021-COVID"
 tipo: "Decreto"
 numero: "5558"
 ano: 2021
+data: "2021-09-02"
 ementa: "Altera dispositivos do Decreto n. 4.950/2020 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5558/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5558 2021 - Altera dispositivos do Decreto 4950 2021-COVID.doc"

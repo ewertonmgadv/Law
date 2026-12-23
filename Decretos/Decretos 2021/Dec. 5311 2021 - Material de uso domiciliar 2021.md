@@ -3,6 +3,7 @@ titulo: "Dec. 5311 2021 - Material de uso domiciliar 2021"
 tipo: "Decreto"
 numero: "5311"
 ano: 2021
+data: "2021-02-19"
 ementa: "Institui o Elenco de Material médico hospitalar da Atenção Básica para uso domiciliar e aprova o regulamento dos procedimentos de solicitação e dispensação dos mesmos no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5311/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5311 2021 - Material de uso domiciliar 2021.odt"

@@ -3,6 +3,7 @@ titulo: "Dec. 3565 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3565"
 ano: 2017
+data: "2017-08-07"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3565/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3565 2017 - Abre crédito suplementar.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 2893 2015 Alteração do Conselho Municipal de Educação"
 tipo: "Decreto"
 numero: "2893"
 ano: 2015
+data: "2015-07-07"
 ementa: "Altera o Conselho Municipal de Educação quanto aos representantes da 21ª Subseção da OAB de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2015/2893/d"
 arquivo_original: "Decretos/Decretos 2015/Dec. 2893 2015 Alteração do Conselho Municipal de Educação.doc"

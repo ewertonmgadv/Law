@@ -3,6 +3,7 @@ titulo: "Dec. 4850 2020 - Abre crédito suplementar - 55.000,00 - LEI SUPERÁVIT
 tipo: "Decreto"
 numero: "4850"
 ano: 2020
+data: "2020-06-22"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4850/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4850 2020 - Abre crédito suplementar - 55.000,00 - LEI SUPERÁVIT 3049-2020.doc"

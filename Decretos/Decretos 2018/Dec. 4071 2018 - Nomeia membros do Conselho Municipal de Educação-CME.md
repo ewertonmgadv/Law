@@ -3,6 +3,7 @@ titulo: "Dec. 4071 2018 - Nomeia membros do Conselho Municipal de Educação-CME
 tipo: "Decreto"
 numero: "4071"
 ano: 2018
+data: "2018-09-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4071/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4071 2018 - Nomeia membros do Conselho Municipal de Educação-CME.doc"
 formato_original: "doc"

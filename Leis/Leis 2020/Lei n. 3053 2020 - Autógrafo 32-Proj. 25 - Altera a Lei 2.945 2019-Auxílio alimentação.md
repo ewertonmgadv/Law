@@ -3,6 +3,7 @@ titulo: "Lei n. 3053 2020 - Autógrafo 32-Proj. 25 - Altera a Lei 2.945 2019-Aux
 tipo: "Lei Ordinária"
 numero: "3053"
 ano: 2020
+data: "2020-05-06"
 ementa: "Altera o § 2º, do artigo 2º da Lei n. 2.945/2019 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3053/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3053 2020 - Autógrafo 32-Proj. 25 - Altera a Lei 2.945 2019-Auxílio alimentação.doc"

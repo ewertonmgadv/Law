@@ -3,6 +3,8 @@ titulo: "Lei n. 3095 2020 - Autógrafo de Lei N. 49- Proj. 08 2020 - legislativo
 tipo: "Lei Ordinária"
 numero: "3095"
 ano: 2020
+data: "2020-09-02"
+ementa: "Dispõe* *sobre* *a inclusão da matéria ciências políticas na grade curricular do 6º ao 9º ano do Ensino Fundamental das Escolas Públicas da Rede Municipal de Ensino de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3095/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3095 2020 - Autógrafo de Lei N. 49- Proj. 08 2020 - legislativo ( ciências políticas na escola).doc"
 formato_original: "doc"

@@ -3,6 +3,7 @@ titulo: "Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso)"
 tipo: "Lei Ordinária"
 numero: "2682"
 ano: 2017
+data: "2017-09-05"
 ementa: "Autoriza o Chefe do Poder Executivo Municipal a doar imóvel urbano a Secretaria de Estado de Educação Esporte e Lazer-SEDUC – Governo do Estado de Mato Grosso, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2682/l"
 arquivo_original: "Leis/Leis 2017/Lei 2682 2017 ( Doação Lote  Seduc-Construção Escola-Dalmaso).doc"

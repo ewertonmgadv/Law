@@ -3,6 +3,7 @@ titulo: "LEI N. 2275.2014 (30 novembro SAAE)"
 tipo: "Lei Ordinária"
 numero: "2275"
 ano: 2014
+data: "2014-05-27"
 ementa: "Autoriza a Autarquia Municipal de Serviço Autônomo de Água e Esgoto SAAE a executar rede de água potável, conforme croqui anexo, até as 30(trinta) chácaras da Associação 30 de Novembro e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2275/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2275.2014 (30 novembro SAAE).doc"

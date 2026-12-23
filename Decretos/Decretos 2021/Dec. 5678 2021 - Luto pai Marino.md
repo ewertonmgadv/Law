@@ -3,6 +3,7 @@ titulo: "Dec. 5678 2021 - Luto pai Marino"
 tipo: "Decreto"
 numero: "5678"
 ano: 2021
+data: "2021-11-13"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5678/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5678 2021 - Luto pai Marino.doc"
 formato_original: "doc"

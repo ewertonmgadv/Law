@@ -3,6 +3,7 @@ titulo: "Dec. 7543 2026  - Abre Crédito Suplementar - R$ 221.169,48"
 tipo: "Decreto"
 numero: "7543"
 ano: 2026
+data: "2026-06-01"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7543/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7543 2026  - Abre Crédito Suplementar - R$ 221.169,48.docx"

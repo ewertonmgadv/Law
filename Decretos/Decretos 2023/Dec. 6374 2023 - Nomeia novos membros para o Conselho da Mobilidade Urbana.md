@@ -3,6 +3,7 @@ titulo: "Dec. 6374 2023 - Nomeia novos membros para o Conselho da Mobilidade Urb
 tipo: "Decreto"
 numero: "6374"
 ano: 2023
+data: "2023-06-20"
 ementa: "Nomeia novos membros para comporem o Conselho Gestor da Mobilidade Urbana, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6374/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6374 2023 - Nomeia novos membros para o Conselho da Mobilidade Urbana.doc"

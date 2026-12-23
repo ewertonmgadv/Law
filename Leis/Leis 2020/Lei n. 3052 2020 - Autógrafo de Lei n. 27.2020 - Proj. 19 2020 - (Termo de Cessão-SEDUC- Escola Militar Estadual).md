@@ -3,6 +3,7 @@ titulo: "Lei n. 3052 2020 - Autógrafo de Lei n. 27.2020 - Proj. 19 2020 - (Term
 tipo: "Lei Ordinária"
 numero: "3052"
 ano: 2020
+data: "2020-03-25"
 ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cessão de Uso em favor da Secretaria Estadual de Educação, Esporte e Lazer-SEDUC, com a finalidade de manter o funcionamento da Escola Estadual Militar Tiradentes “Soldado PM Adriana” no Município de Lucas do Rio Verde-MT e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3052/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3052 2020 - Autógrafo de Lei n. 27.2020 - Proj. 19 2020 - (Termo de Cessão-SEDUC- Escola Militar Estadual).doc"

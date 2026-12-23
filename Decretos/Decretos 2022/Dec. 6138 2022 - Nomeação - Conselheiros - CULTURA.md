@@ -3,6 +3,7 @@ titulo: "Dec. 6138 2022 - Nomeação - Conselheiros - CULTURA"
 tipo: "Decreto"
 numero: "6138"
 ano: 2022
+data: "2022-11-07"
 ementa: "Dispõe sobre a nomeação dos membros do o Conselho Municipal Políticas Culturais - C.M.P.C. e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6138/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6138 2022 - Nomeação - Conselheiros - CULTURA.doc"

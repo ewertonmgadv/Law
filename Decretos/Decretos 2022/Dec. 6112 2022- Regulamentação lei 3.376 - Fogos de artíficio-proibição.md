@@ -3,6 +3,7 @@ titulo: "Dec. 6112 2022- Regulamentação lei 3.376 - Fogos de artíficio-proibi
 tipo: "Decreto"
 numero: "6112"
 ano: 2022
+data: "2022-10-24"
 ementa: "Regulamenta a Lei municipal nº 3.376/2022 que “Proíbe o manuseio, a utilização, a queima e a soltura de fogos de estampidos e de artifícios, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso no município de Lucas do Rio Verde-MT, e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6112/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6112 2022- Regulamentação lei 3.376 - Fogos de artíficio-proibição.doc"

@@ -1,8 +1,11 @@
 ---
 titulo: "Dec SAAE"
 tipo: "Decreto"
+numero: "1200"
+ano: 2003
 data: "2003-08-25"
 ementa: "Reajusta o valor das tarifas de água do SAAE-Serviço Autônomo de Água e Esgoto e dá outras providências."
+link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2003/1200/d"
 arquivo_original: "Decretos/Decretos 2003/Dec SAAE.doc"
 formato_original: "doc"
 metodo_conversao: "extracao_texto"

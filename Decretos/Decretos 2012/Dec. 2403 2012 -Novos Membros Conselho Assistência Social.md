@@ -3,6 +3,7 @@ titulo: "Dec. 2403 2012 -Novos Membros Conselho Assistência Social"
 tipo: "Decreto"
 numero: "2403"
 ano: 2012
+data: "2012-09-25"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2012/2403/d"
 arquivo_original: "Decretos/Decretos 2012/Dec. 2403 2012 -Novos Membros Conselho Assistência Social.doc"
 formato_original: "doc"

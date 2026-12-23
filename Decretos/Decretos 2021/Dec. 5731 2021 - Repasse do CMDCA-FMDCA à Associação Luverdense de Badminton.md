@@ -3,6 +3,7 @@ titulo: "Dec. 5731 2021 - Repasse do CMDCA-FMDCA à Associação Luverdense de B
 tipo: "Decreto"
 numero: "5731"
 ano: 2021
+data: "2021-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5731/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5731 2021 - Repasse do CMDCA-FMDCA à Associação Luverdense de Badminton.doc"
 formato_original: "doc"

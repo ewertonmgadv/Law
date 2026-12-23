@@ -3,6 +3,7 @@ titulo: "Dec. 6253 2023 - MENOR PREÇO"
 tipo: "Decreto"
 numero: "6253"
 ano: 2023
+data: "2023-02-14"
 ementa: "Dispõe sobre a licitação pelo critério de julgamento por menor preço ou maior desconto, na forma eletrônica, para contratação de bens, serviços e obras da Administração Pública Direta e Indireta no âmbito do Município de Lucas do Rio Verde/MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6253/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6253 2023 - MENOR PREÇO.doc"

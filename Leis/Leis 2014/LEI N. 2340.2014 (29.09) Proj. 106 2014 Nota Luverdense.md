@@ -3,6 +3,7 @@ titulo: "LEI N. 2340.2014 (29.09) Proj. 106 2014 Nota Luverdense"
 tipo: "Lei Ordinária"
 numero: "2340"
 ano: 2014
+data: "2014-09-30"
 ementa: "Autoriza o Poder Executivo Municipal a promover campanha de incentivo à solicitação de Nota Fiscal, denominada Campanha da Nota Luverdense Premiada e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2340/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2340.2014 (29.09) Proj. 106 2014 Nota Luverdense.doc"

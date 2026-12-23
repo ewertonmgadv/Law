@@ -3,6 +3,7 @@ titulo: "Dec. 7722 2026 - Alt. Dec. 7652 2026 - Suspensão de Prazos - Exceto Pr
 tipo: "Decreto"
 numero: "7722"
 ano: 2026
+data: "2026-12-17"
 ementa: "Altera o Decreto nº 7.652, de 07 de outubro de 2026, que “Dispõe sobre o expediente nos órgãos e entidades da Administração Pública Municipal, direta e autárquica, no período de 21 de dezembro de 2026 a 08 de janeiro de 2027, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7722/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7722 2026 - Alt. Dec. 7652 2026 - Suspensão de Prazos - Exceto Proc Adm de Parcerias do MROSC.docx"

@@ -3,6 +3,8 @@ titulo: "Dec. 7642 2026 - Institui a Agenda Transversal da Criança e Adolescent
 tipo: "Decreto"
 numero: "7642"
 ano: 2026
+data: "2026-09-29"
+ementa: "Institui, divulga e regulamenta a Agenda Transversal da Criança e do Adolescente no âmbito do Plano Plurianual – PPA 2026 a 2029, do município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7642/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7642 2026 - Institui a Agenda Transversal da Criança e Adolescente.docx"
 formato_original: "docx"

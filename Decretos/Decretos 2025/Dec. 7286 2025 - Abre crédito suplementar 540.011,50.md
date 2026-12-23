@@ -3,6 +3,7 @@ titulo: "Dec. 7286 2025 - Abre crédito suplementar 540.011,50"
 tipo: "Decreto"
 numero: "7286"
 ano: 2025
+data: "2025-08-21"
 ementa: "Abre Crédito suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7286/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7286 2025 - Abre crédito suplementar 540.011,50.doc"

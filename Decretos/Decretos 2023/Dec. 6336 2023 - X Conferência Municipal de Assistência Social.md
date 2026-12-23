@@ -3,6 +3,7 @@ titulo: "Dec. 6336 2023 - X Conferência Municipal de Assistência Social"
 tipo: "Decreto"
 numero: "6336"
 ano: 2023
+data: "2023-05-16"
 ementa: "Convoca a X Conferência Municipal de Assistência Social de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6336/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6336 2023 - X Conferência Municipal de Assistência Social.doc"

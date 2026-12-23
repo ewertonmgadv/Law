@@ -3,6 +3,7 @@ titulo: "Dec 2042 2010 - Desp Aeroporto"
 tipo: "Decreto"
 numero: "2042"
 ano: 2010
+data: "2010-03-01"
 ementa: "Declara de utilidade pública, para fins de desapropriação, o imóvel que especifica para ampliação da área de segurança do Aeroporto Municipal “Bom Futuro” e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2042/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2042 2010 - Desp Aeroporto.doc"

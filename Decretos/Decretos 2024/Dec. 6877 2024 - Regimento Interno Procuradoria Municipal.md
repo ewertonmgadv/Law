@@ -3,6 +3,7 @@ titulo: "Dec. 6877 2024 - Regimento Interno Procuradoria Municipal"
 tipo: "Decreto"
 numero: "6877"
 ano: 2024
+data: "2024-06-20"
 ementa: "Aprova o Regimento Interno da Procuradoria Geral do Município."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6877/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6877 2024 - Regimento Interno Procuradoria Municipal.doc"

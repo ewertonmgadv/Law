@@ -3,6 +3,7 @@ titulo: "Dec. 5827 2022 - Uso de máscaras"
 tipo: "Decreto"
 numero: "5827"
 ano: 2022
+data: "2022-03-08"
 ementa: "Dispõe sobre o uso de máscaras no Município de Lucas do Rio Verde-MT e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5827/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5827 2022 - Uso de máscaras.doc"

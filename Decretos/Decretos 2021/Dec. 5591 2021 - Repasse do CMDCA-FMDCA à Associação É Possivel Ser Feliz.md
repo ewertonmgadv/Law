@@ -3,6 +3,7 @@ titulo: "Dec. 5591 2021 - Repasse do CMDCA-FMDCA à Associação É Possivel Ser
 tipo: "Decreto"
 numero: "5591"
 ano: 2021
+data: "2021-09-24"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5591/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5591 2021 - Repasse do CMDCA-FMDCA à Associação É Possivel Ser Feliz.doc"
 formato_original: "doc"

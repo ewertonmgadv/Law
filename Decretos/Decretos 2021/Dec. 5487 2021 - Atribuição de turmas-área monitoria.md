@@ -3,6 +3,7 @@ titulo: "Dec. 5487 2021 - Atribuição de turmas-área monitoria"
 tipo: "Decreto"
 numero: "5487"
 ano: 2021
+data: "2021-07-07"
 ementa: "Dispõe sobre critérios e procedimentos a serem observados no processo de organização do Quadro de Técnico Administrativo Educacional Área Monitoria, efetivos elou removidos, atribuição de turma (s) e jornada de trabalho das Instituições de Educação Infantil da Rede Municipal de Ensino, e dá outras Providências*."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5487/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5487 2021 - Atribuição de turmas-área monitoria.doc"

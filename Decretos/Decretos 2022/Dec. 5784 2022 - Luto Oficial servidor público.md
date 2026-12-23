@@ -3,6 +3,7 @@ titulo: "Dec. 5784 2022 - Luto Oficial servidor público"
 tipo: "Decreto"
 numero: "5784"
 ano: 2022
+data: "2022-01-26"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5784/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5784 2022 - Luto Oficial servidor público.doc"
 formato_original: "doc"

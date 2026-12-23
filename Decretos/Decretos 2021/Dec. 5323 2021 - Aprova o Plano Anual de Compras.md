@@ -3,6 +3,7 @@ titulo: "Dec. 5323 2021 - Aprova o Plano Anual de Compras"
 tipo: "Decreto"
 numero: "5323"
 ano: 2021
+data: "2021-02-25"
 ementa: "Aprova o Plano Anual de Compras da Prefeitura Municipal de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5323/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5323 2021 - Aprova o Plano Anual de Compras.doc"

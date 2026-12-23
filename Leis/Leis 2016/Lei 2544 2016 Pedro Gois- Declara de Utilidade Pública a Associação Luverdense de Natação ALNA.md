@@ -3,6 +3,7 @@ titulo: "Lei 2544 2016 Pedro Gois- Declara de Utilidade Pública a Associação 
 tipo: "Lei Ordinária"
 numero: "2544"
 ano: 2016
+data: "2016-04-07"
 ementa: "Declara de utilidade pública a Associação Luverdense de Natação-A.L.N.A de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2016/2544/l"
 arquivo_original: "Leis/Leis 2016/Lei 2544 2016 Pedro Gois- Declara de Utilidade Pública a Associação Luverdense de Natação ALNA.doc"

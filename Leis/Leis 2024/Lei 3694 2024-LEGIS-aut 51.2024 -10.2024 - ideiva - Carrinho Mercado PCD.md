@@ -3,6 +3,7 @@ titulo: "Lei 3694 2024-LEGIS-aut 51.2024 -10.2024 - ideiva - Carrinho Mercado PC
 tipo: "Lei Ordinária"
 numero: "3694"
 ano: 2024
+data: "2024-06-12"
 ementa: "Institui a obrigatoriedade de disponibilização de carrinhos adaptados para pessoas com deficiência física ou de mobilidade reduzida – cadeirantes, em estabelecimentos comerciais do município de Lucas do Rio Verde-MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3694/l"
 arquivo_original: "Leis/Leis 2024/Lei 3694 2024-LEGIS-aut 51.2024 -10.2024 - ideiva - Carrinho Mercado PCD.doc"

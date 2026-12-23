@@ -3,6 +3,7 @@ titulo: "Dec 1723 2007 - Loteamento Quadra 124"
 tipo: "Decreto"
 numero: "1723"
 ano: 2007
+data: "2007-12-12"
 ementa: "Aprova a regularização do loteamento urbano denominado “Loteamento Urbano da Quadra* 124*”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1723/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1723 2007 - Loteamento Quadra 124.doc"

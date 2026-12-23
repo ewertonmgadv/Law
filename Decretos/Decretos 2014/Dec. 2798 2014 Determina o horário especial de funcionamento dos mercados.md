@@ -3,6 +3,7 @@ titulo: "Dec. 2798 2014 Determina o horário especial de funcionamento dos merca
 tipo: "Decreto"
 numero: "2798"
 ano: 2014
+data: "2014-12-04"
 ementa: "Determina o horário especial de funcionamento dos supermercados do dia 15 de dezembro de 2014 ao dia 15 de fevereiro de 2015."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2014/2798/d"
 arquivo_original: "Decretos/Decretos 2014/Dec. 2798 2014 Determina o horário especial de funcionamento dos mercados.doc"

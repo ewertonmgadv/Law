@@ -3,6 +3,7 @@ titulo: "Lei 2729 2017 - Altera a Lei 2.184 2013"
 tipo: "Lei Ordinária"
 numero: "2729"
 ano: 2017
+data: "2017-12-19"
 ementa: "Acrescenta dispositivo à Lei n. 2.184/2013 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2729/l"
 arquivo_original: "Leis/Leis 2017/Lei 2729 2017 - Altera a Lei 2.184 2013.doc"

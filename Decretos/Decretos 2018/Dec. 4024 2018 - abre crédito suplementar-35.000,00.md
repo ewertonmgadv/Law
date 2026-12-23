@@ -3,6 +3,7 @@ titulo: "Dec. 4024 2018 - abre crédito suplementar-35.000,00"
 tipo: "Decreto"
 numero: "4024"
 ano: 2018
+data: "2018-08-10"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4024/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4024 2018 - abre crédito suplementar-35.000,00.doc"

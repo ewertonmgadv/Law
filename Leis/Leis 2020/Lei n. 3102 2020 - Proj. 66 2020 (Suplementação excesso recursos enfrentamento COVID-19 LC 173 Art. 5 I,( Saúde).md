@@ -3,6 +3,7 @@ titulo: "Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfr
 tipo: "Lei Ordinária"
 numero: "3102"
 ano: 2020
+data: "2020-09-29"
 ementa: "Altera a Lei n.2725/2017 e alterações (PPA exercício 2018/2021), a Lei n. 2.967/2019 e alterações (LDO exercício de 2020) e abre Crédito Suplementar na Lei n. 3.018/2019 (Lei Orçamentária Anual para 2020) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3102/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3102 2020 - Proj. 66 2020 (Suplementação excesso recursos enfrentamento COVID-19 LC 173 Art. 5 I,( Saúde).doc"

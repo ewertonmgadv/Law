@@ -3,6 +3,7 @@ titulo: "Dec. 3858 2018 - Altera membros do Conselho Municipal de Saúde 2018"
 tipo: "Decreto"
 numero: "3858"
 ano: 2018
+data: "2018-04-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3858/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3858 2018 - Altera membros do Conselho Municipal de Saúde 2018.doc"
 formato_original: "doc"

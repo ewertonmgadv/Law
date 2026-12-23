@@ -3,6 +3,7 @@ titulo: "Dec. 5539 2021 - Altera dispositivos do Decreto 5392 2021-COVID"
 tipo: "Decreto"
 numero: "5539"
 ano: 2021
+data: "2021-08-20"
 ementa: "Altera dispositivos do Decreto n. 5.392/2021 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5539/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5539 2021 - Altera dispositivos do Decreto 5392 2021-COVID.doc"

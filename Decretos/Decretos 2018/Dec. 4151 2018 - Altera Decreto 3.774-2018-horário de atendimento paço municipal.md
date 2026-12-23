@@ -3,6 +3,7 @@ titulo: "Dec. 4151 2018 - Altera Decreto 3.774-2018-horário de atendimento paç
 tipo: "Decreto"
 numero: "4151"
 ano: 2018
+data: "2018-11-23"
 ementa: "Dispõe sobre o funcionamento interno e atendimento ao público do Paço Municipal e da Galeria Central de Serviços de Lucas do Rio Verde-MT, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/4151/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 4151 2018 - Altera Decreto 3.774-2018-horário de atendimento paço municipal.doc"

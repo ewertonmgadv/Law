@@ -3,6 +3,7 @@ titulo: "Lei 3738 2024 - monitoramento glicose-Freestyle- Aut-89.2024"
 tipo: "Lei Ordinária"
 numero: "3738"
 ano: 2024
+data: "2024-11-07"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3738/l"
 arquivo_original: "Leis/Leis 2024/Lei 3738 2024 - monitoramento glicose-Freestyle- Aut-89.2024.doc"
 formato_original: "doc"

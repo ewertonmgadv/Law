@@ -3,6 +3,7 @@ titulo: "Dec. 4213 2019 - Institui o Regimento Interno do Comitê Gestor do Prog
 tipo: "Decreto"
 numero: "4213"
 ano: 2019
+data: "2019-01-18"
 ementa: "Institui o Regimento Interno do Comitê Gestor do Programa Municipal de Parcerias Público-Privadas do Município de Lucas do Rio Verde - CGPPP, criada pelo art. 4º da Lei Municipal nº 2.239, de 18 de março de 2014 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4213/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4213 2019 - Institui o Regimento Interno do Comitê Gestor do Programa Municipal de Parcerias Público-Privadas.doc"

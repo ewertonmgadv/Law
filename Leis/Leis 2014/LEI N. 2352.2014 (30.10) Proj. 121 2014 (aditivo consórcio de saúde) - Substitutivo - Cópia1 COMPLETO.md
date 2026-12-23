@@ -3,6 +3,7 @@ titulo: "LEI N. 2352.2014 (30.10) Proj. 121 2014 (aditivo consórcio de saúde) 
 tipo: "Lei Ordinária"
 numero: "2352"
 ano: 2014
+data: "2014-10-31"
 ementa: "Altera dispositivos da Lei Municipal n. 2.259/2014, que autoriza o Poder Executivo Municipal a firmar Convênio com o Consórcio Intermunicipal de Saúde da Região Teles Pires e altera a Lei n. 2159/2013 e alterações (PPA exercício 2014/2017), a Lei n. 2160/2013 e alterações (LDO exercício de 2014) e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providênc"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2352/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2352.2014 (30.10) Proj. 121 2014 (aditivo consórcio de saúde) - Substitutivo - Cópia1 COMPLETO.doc"

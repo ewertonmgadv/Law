@@ -3,6 +3,7 @@ titulo: "Dec. 3245 2016 - Abre crédito suplementar-SAAE - Lei"
 tipo: "Decreto"
 numero: "3245"
 ano: 2016
+data: "2016-09-26"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3245/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3245 2016 - Abre crédito suplementar-SAAE - Lei.doc"

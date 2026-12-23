@@ -3,6 +3,7 @@ titulo: "Dec. 6277 2023-sandbox_lv_V2"
 tipo: "Decreto"
 numero: "6277"
 ano: 2023
+data: "2023-03-20"
 ementa: "Regulamenta o Funcionamento do Ambiente Regulatório Inovador e Experimental, Também Denominado \"Sandbox Regulatório – Lucas do Rio Verde”, Instituído pela Lei Municipal Nº 3.457/2022."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6277/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6277 2023-sandbox_lv_V2.docx"

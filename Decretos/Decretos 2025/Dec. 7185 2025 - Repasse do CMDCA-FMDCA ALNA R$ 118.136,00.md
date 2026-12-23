@@ -3,6 +3,7 @@ titulo: "Dec. 7185 2025 - Repasse do CMDCA-FMDCA ALNA R$ 118.136,00"
 tipo: "Decreto"
 numero: "7185"
 ano: 2025
+data: "2025-04-04"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7185/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7185 2025 - Repasse do CMDCA-FMDCA ALNA R$ 118.136,00.doc"
 formato_original: "doc"

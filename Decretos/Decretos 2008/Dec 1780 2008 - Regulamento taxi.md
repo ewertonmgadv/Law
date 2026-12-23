@@ -3,6 +3,7 @@ titulo: "Dec 1780 2008 - Regulamento taxi"
 tipo: "Decreto"
 numero: "1780"
 ano: 2008
+data: "2008-04-22"
 ementa: "Estabelece o Regulamento do Serviço de Transporte de Passageiros em veículo de aluguel- táxi, previsto na Lei 1.464 de 31 de outubro de 2007."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1780/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1780 2008 - Regulamento taxi.doc"

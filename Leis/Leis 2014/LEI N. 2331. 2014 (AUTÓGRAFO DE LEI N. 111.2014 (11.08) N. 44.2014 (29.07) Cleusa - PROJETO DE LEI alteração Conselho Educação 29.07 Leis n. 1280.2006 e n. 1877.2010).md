@@ -3,6 +3,7 @@ titulo: "LEI N. 2331. 2014 (AUTÓGRAFO DE LEI N. 111.2014 (11.08) N. 44.2014 (29
 tipo: "Lei Ordinária"
 numero: "2331"
 ano: 2014
+data: "2014-09-16"
 ementa: "Altera dispositivos da Lei n. 1280/2006 e alterada pela Lei n. 1877/2010 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2331/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2331. 2014 (AUTÓGRAFO DE LEI N. 111.2014 (11.08) N. 44.2014 (29.07) Cleusa - PROJETO DE LEI alteração Conselho Educação 29.07 Leis n. 1280.2006 e n. 1877.2010).docx"

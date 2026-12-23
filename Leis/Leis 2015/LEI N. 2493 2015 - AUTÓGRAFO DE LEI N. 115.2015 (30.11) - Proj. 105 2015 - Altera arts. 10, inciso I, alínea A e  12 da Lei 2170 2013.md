@@ -3,6 +3,7 @@ titulo: "LEI N. 2493 2015 - AUTÓGRAFO DE LEI N. 115.2015 (30.11) - Proj. 105 20
 tipo: "Lei Ordinária"
 numero: "2493"
 ano: 2015
+data: "2015-12-02"
 ementa: "Altera a redação da alínea “a”, do inciso I, do artigo 10, e o artigo 12 da Lei n. 2.170/2013."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2493/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2493 2015 - AUTÓGRAFO DE LEI N. 115.2015 (30.11) - Proj. 105 2015 - Altera arts. 10, inciso I, alínea A e  12 da Lei 2170 2013.doc"

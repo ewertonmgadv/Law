@@ -3,6 +3,7 @@ titulo: "Dec. 7703 2026 - Abre Credito Suplementar - R$ 280.598,14"
 tipo: "Decreto"
 numero: "7703"
 ano: 2026
+data: "2026-12-03"
 ementa: "Abre Crédito suplementar e dá outras Providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7703/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7703 2026 - Abre Credito Suplementar - R$ 280.598,14.docx"

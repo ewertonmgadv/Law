@@ -3,6 +3,7 @@ titulo: "Dec. 6194 2022 - Regulamenta os dias de recesso escolar para os profess
 tipo: "Decreto"
 numero: "6194"
 ano: 2022
+data: "2022-12-16"
 ementa: "Regulamenta os dias de recesso escolar para os professores da Secretaria Municipal de Educação conforme calendário das Instituições de Ensino da Rede Municipal para o ano letivo de 2023."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6194/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6194 2022 - Regulamenta os dias de recesso escolar para os professores.doc"

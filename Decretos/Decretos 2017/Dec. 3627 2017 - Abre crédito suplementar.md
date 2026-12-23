@@ -3,6 +3,7 @@ titulo: "Dec. 3627 2017 - Abre crédito suplementar"
 tipo: "Decreto"
 numero: "3627"
 ano: 2017
+data: "2017-09-21"
 ementa: "Abre crédito suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3627/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3627 2017 - Abre crédito suplementar.doc"

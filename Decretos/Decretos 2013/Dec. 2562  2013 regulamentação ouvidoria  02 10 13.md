@@ -3,6 +3,7 @@ titulo: "Dec. 2562  2013 regulamentação ouvidoria  02 10 13"
 tipo: "Decreto"
 numero: "2562"
 ano: 2013
+data: "2013-10-02"
 ementa: "Regulamenta o regimento interno da ouvidoria do município de Lucas do Rio Verde"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2562/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2562  2013 regulamentação ouvidoria  02 10 13.doc"

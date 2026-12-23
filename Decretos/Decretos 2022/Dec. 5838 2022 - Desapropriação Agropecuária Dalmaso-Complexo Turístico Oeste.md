@@ -3,6 +3,7 @@ titulo: "Dec. 5838 2022 - Desapropriação Agropecuária Dalmaso-Complexo Turís
 tipo: "Decreto"
 numero: "5838"
 ano: 2022
+data: "2022-03-17"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel rural Fazenda Dois Irmãos – Parte C, para fins de implantação do Complexo Turístico Oeste."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5838/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5838 2022 - Desapropriação Agropecuária Dalmaso-Complexo Turístico Oeste.doc"

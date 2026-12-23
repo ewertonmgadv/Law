@@ -3,6 +3,7 @@ titulo: "Lei 2734 2017 (convênio clube do idoso de bem com a vida 2018)"
 tipo: "Lei Ordinária"
 numero: "2734"
 ano: 2017
+data: "2017-12-19"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com o Clube do Idoso “De Bem com a Vida” para concessão de auxílio financeiro no valor de R$ 19.800,00 (dezenove mil e oitocentos reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2734/l"
 arquivo_original: "Leis/Leis 2017/Lei 2734 2017 (convênio clube do idoso de bem com a vida 2018).doc"

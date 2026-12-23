@@ -3,6 +3,7 @@ titulo: "Dec. 6305 2023 - Composição do Fórum Municipal de Educação Gestão
 tipo: "Decreto"
 numero: "6305"
 ano: 2023
+data: "2023-04-14"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6305/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6305 2023 - Composição do Fórum Municipal de Educação Gestão 2023-2025.doc"
 formato_original: "doc"

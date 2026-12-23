@@ -3,6 +3,7 @@ titulo: "Dec. 4458 2019 - Abre crédito suplementar - 509.355,55 - Corrigido"
 tipo: "Decreto"
 numero: "4458"
 ano: 2019
+data: "2019-09-04"
 ementa: "Abre crédito especial e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4458/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4458 2019 - Abre crédito suplementar - 509.355,55 - Corrigido.doc"

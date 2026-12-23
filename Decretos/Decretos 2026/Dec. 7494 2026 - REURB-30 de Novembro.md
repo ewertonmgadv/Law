@@ -3,6 +3,7 @@ titulo: "Dec. 7494 2026 - REURB-30 de Novembro"
 tipo: "Decreto"
 numero: "7494"
 ano: 2026
+data: "2026-04-06"
 ementa: "Dispõe sobre a instauração da Regularização Fundiária Urbana (REURB) do Núcleo Urbano Informal Consolidado “30 de Novembro” e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7494/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7494 2026 - REURB-30 de Novembro.docx"

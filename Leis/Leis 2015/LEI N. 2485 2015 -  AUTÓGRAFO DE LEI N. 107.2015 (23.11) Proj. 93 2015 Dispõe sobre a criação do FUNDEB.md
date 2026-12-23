@@ -3,6 +3,7 @@ titulo: "LEI N. 2485 2015 -  AUTÓGRAFO DE LEI N. 107.2015 (23.11) Proj. 93 2015
 tipo: "Lei Ordinária"
 numero: "2485"
 ano: 2015
+data: "2015-11-24"
 ementa: "Dispõe sobre reestruturação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Conselho do FUNDEB."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/2485/l"
 arquivo_original: "Leis/Leis 2015/LEI N. 2485 2015 -  AUTÓGRAFO DE LEI N. 107.2015 (23.11) Proj. 93 2015 Dispõe sobre a criação do FUNDEB.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 5330 2021 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa
 tipo: "Decreto"
 numero: "5330"
 ano: 2021
+data: "2021-03-04"
 ementa: "Nomeia novos membros para compor o Conselho Municipal dos Direitos da Pessoa com Deficiência, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5330/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5330 2021 - Nomeia membros do Conselho Mun. dos Direitos da Pessoa com deficiência.doc"

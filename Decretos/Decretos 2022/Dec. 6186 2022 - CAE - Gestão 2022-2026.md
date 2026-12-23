@@ -3,6 +3,7 @@ titulo: "Dec. 6186 2022 - CAE - Gestão 2022-2026"
 tipo: "Decreto"
 numero: "6186"
 ano: 2022
+data: "2022-12-13"
 ementa: "Nomeia membros para compor o Conselho de Alimentação Escolar para Gestão 2022/2026, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6186/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6186 2022 - CAE - Gestão 2022-2026.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 6880 2024 - Nomeação - Conselheiros - CULTURA 2024"
 tipo: "Decreto"
 numero: "6880"
 ano: 2024
+data: "2024-06-24"
 ementa: "Dispõe sobre a nomeação dos membros do o Conselho Municipal Políticas Culturais - C.M.P.C. e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6880/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6880 2024 - Nomeação - Conselheiros - CULTURA 2024.doc"

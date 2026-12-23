@@ -3,6 +3,7 @@ titulo: "Dec. 7019 2024 - Atualiza a Tarifa de Água"
 tipo: "Decreto"
 numero: "7019"
 ano: 2024
+data: "2024-10-15"
 ementa: "Atualiza o valor da tarifa de água e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7019/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7019 2024 - Atualiza a Tarifa de Água.doc"

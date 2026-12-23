@@ -3,6 +3,7 @@ titulo: "Dec. 5899 2022 - Altera Decreto n. 4487 2019"
 tipo: "Decreto"
 numero: "5899"
 ano: 2022
+data: "2022-05-06"
 ementa: "Altera dispositivo do Decreto n. 4.487/2019 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5899/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5899 2022 - Altera Decreto n. 4487 2019.doc"

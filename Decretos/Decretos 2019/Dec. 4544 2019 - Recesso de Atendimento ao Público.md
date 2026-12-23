@@ -3,6 +3,7 @@ titulo: "Dec. 4544 2019 - Recesso de Atendimento ao Público"
 tipo: "Decreto"
 numero: "4544"
 ano: 2019
+data: "2019-11-13"
 ementa: "Dispõe sobre o recesso de atendimento ao público do Paço Municipal de Lucas do Rio Verde, estabelece expediente interno em datas que especifica e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2019/4544/d"
 arquivo_original: "Decretos/Decretos 2019/Dec. 4544 2019 - Recesso de Atendimento ao Público.doc"

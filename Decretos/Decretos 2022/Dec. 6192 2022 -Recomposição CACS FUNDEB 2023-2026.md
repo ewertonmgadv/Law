@@ -3,6 +3,7 @@ titulo: "Dec. 6192 2022 -Recomposição CACS FUNDEB 2023-2026"
 tipo: "Decreto"
 numero: "6192"
 ano: 2022
+data: "2022-12-15"
 ementa: "Institui o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS - FUNDEB, para a Gestão 2023/2026 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/6192/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 6192 2022 -Recomposição CACS FUNDEB 2023-2026.doc"

@@ -3,6 +3,7 @@ titulo: "Lei 3683 2024-LEGIS-Aut 34-Proj-06.2024 -PROIBIÇÃO NOMEAÇÃO LOCAIS 
 tipo: "Lei Ordinária"
 numero: "3683"
 ano: 2024
+data: "2024-05-07"
 ementa: "Dispõe sobre a proibição de nomear logradouros, escolas, unidades de saúde, rodovias ou qualquer outro equipamento público municipal com nomes de pessoas condenadas por crimes de femin icídio ou violência doméstica e familiar contra as mulheres."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2024/3683/l"
 arquivo_original: "Leis/Leis 2024/Lei 3683 2024-LEGIS-Aut 34-Proj-06.2024 -PROIBIÇÃO NOMEAÇÃO LOCAIS PÚBLICOS-VIOLÊNCIA DOMÉSTICA.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 3902 2018 - Aprova o loteamento Vival dos Ipês"
 tipo: "Decreto"
 numero: "3902"
 ano: 2018
+data: "2018-05-08"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Vival dos Ipês”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2018/3902/d"
 arquivo_original: "Decretos/Decretos 2018/Dec. 3902 2018 - Aprova o loteamento Vival dos Ipês.doc"

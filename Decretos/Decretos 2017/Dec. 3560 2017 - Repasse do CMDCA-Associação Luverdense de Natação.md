@@ -3,6 +3,7 @@ titulo: "Dec. 3560 2017 - Repasse do CMDCA-Associação Luverdense de Natação"
 tipo: "Decreto"
 numero: "3560"
 ano: 2017
+data: "2017-08-03"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3560/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3560 2017 - Repasse do CMDCA-Associação Luverdense de Natação.doc"
 formato_original: "doc"

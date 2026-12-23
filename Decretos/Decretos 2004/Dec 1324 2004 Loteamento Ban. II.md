@@ -4,6 +4,7 @@ tipo: "Decreto"
 numero: "1324"
 ano: 2004
 data: "2004-10-26"
+ementa: "Aprova, com ressalvas, o Loteamento denominado “LOTEAMENTO BANDEIRANTES II”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2004/1324/d"
 arquivo_original: "Decretos/Decretos 2004/Dec 1324 2004 Loteamento Ban. II.doc"
 formato_original: "doc"

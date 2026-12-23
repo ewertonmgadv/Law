@@ -3,6 +3,7 @@ titulo: "LEI N. 2362.2014 (17.11) Proj. 130 2014 (Suplementação Obras R$ 510.0
 tipo: "Lei Ordinária"
 numero: "2362"
 ano: 2014
+data: "2014-11-17"
 ementa: "Altera a Lei n. 2159/2013 e alterações (PPA exercício de 2014/2017), a Lei n. 2160/2013 e alterações (LDO exercício de 2014) e abre crédito suplementar na Lei n. 2188/2013 (Lei Orçamentária Anual para 2014) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2362/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2362.2014 (17.11) Proj. 130 2014 (Suplementação Obras R$ 510.000,00).doc"

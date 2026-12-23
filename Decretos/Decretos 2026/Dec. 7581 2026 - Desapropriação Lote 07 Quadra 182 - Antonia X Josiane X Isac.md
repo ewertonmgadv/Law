@@ -3,6 +3,7 @@ titulo: "Dec. 7581 2026 - Desapropriação Lote 07 Quadra 182 - Antonia X Josian
 tipo: "Decreto"
 numero: "7581"
 ano: 2026
+data: "2026-07-20"
 ementa: "Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel que menciona e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7581/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7581 2026 - Desapropriação Lote 07 Quadra 182 - Antonia X Josiane X Isac.docx"

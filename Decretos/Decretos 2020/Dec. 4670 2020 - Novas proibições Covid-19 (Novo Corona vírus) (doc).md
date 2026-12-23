@@ -3,6 +3,7 @@ titulo: "Dec. 4670 2020 - Novas proibições Covid-19 (Novo Corona vírus)"
 tipo: "Decreto"
 numero: "4670"
 ano: 2020
+data: "2020-03-18"
 ementa: "Dispõe sobre a proibição de eventos de aglomeração pública de qualquer natureza no âmbito do Município de Lucas do Rio Verde-MT, como medida de prevenção de contágio pelo Coronavírus (Covid-19), e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4670/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4670 2020 - Novas proibições Covid-19 (Novo Corona vírus).doc"

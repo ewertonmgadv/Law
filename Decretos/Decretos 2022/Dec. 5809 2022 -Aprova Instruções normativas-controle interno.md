@@ -3,6 +3,7 @@ titulo: "Dec. 5809 2022 -Aprova Instruções normativas-controle interno"
 tipo: "Decreto"
 numero: "5809"
 ano: 2022
+data: "2022-02-14"
 ementa: "Dispõe sobre a aprovação da atualização, implantação e reestruturação das Instruções Normativas Pertinente ao Sistema de Controle Interno - SCI do Poder Executivo Municipal, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5809/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5809 2022 -Aprova Instruções normativas-controle interno.doc"

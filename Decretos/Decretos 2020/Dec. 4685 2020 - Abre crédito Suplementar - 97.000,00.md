@@ -3,6 +3,7 @@ titulo: "Dec. 4685 2020 - Abre crédito Suplementar - 97.000,00"
 tipo: "Decreto"
 numero: "4685"
 ano: 2020
+data: "2020-03-25"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4685/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4685 2020 - Abre crédito Suplementar - 97.000,00.doc"

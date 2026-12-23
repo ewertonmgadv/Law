@@ -3,6 +3,7 @@ titulo: "Dec. 3468 2017 - Conselho de Contribuintes"
 tipo: "Decreto"
 numero: "3468"
 ano: 2017
+data: "2017-05-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2017/3468/d"
 arquivo_original: "Decretos/Decretos 2017/Dec. 3468 2017 - Conselho de Contribuintes.doc"
 formato_original: "doc"

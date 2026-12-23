@@ -3,6 +3,7 @@ titulo: "Dec. 6999 2024 - Altera membros do Conselho Mun. de Habitação 2024-20
 tipo: "Decreto"
 numero: "6999"
 ano: 2024
+data: "2024-09-25"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Habitação, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6999/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6999 2024 - Altera membros do Conselho Mun. de Habitação 2024-2026.doc"

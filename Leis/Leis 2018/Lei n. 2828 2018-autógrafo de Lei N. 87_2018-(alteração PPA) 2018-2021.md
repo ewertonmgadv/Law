@@ -3,6 +3,7 @@ titulo: "Lei n. 2828 2018-autógrafo de Lei N. 87_2018-(alteração PPA) 2018-20
 tipo: "Lei Ordinária"
 numero: "2828"
 ano: 2018
+data: "2018-07-18"
 ementa: "Altera a Lei Municipal n. 2.725/2017 (PPA exercício 2018/2021) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2828/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2828 2018-autógrafo de Lei N. 87_2018-(alteração PPA) 2018-2021.doc"

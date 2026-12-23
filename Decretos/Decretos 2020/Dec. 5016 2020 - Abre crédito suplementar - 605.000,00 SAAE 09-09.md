@@ -3,6 +3,7 @@ titulo: "Dec. 5016 2020 - Abre crédito suplementar - 605.000,00 SAAE 09-09"
 tipo: "Decreto"
 numero: "5016"
 ano: 2020
+data: "2020-09-09"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5016/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5016 2020 - Abre crédito suplementar - 605.000,00 SAAE 09-09.doc"

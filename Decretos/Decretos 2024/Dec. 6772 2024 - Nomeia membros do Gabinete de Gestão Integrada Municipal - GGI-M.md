@@ -3,6 +3,7 @@ titulo: "Dec. 6772 2024 - Nomeia membros do Gabinete de Gestão Integrada Munici
 tipo: "Decreto"
 numero: "6772"
 ano: 2024
+data: "2024-04-04"
 ementa: "Nomeia os membros do Gabinete de Gestão Integrada Municipal - GGI-M e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6772/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 6772 2024 - Nomeia membros do Gabinete de Gestão Integrada Municipal - GGI-M.doc"

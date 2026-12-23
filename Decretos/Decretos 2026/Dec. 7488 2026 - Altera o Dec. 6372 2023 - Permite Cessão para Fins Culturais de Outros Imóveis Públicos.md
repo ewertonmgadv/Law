@@ -3,6 +3,7 @@ titulo: "Dec. 7488 2026 - Altera o Dec. 6372 2023 - Permite Cessão para Fins Cu
 tipo: "Decreto"
 numero: "7488"
 ano: 2026
+data: "2026-03-30"
 ementa: "Altera o Decreto nº 6.372, de 19 de junho de 2023, que “Estabelece as regras e procedimentos para autorização de uso de espaços, estruturas e equipamentos nos imóveis públicos utilizados para fins culturais no município de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7488/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7488 2026 - Altera o Dec. 6372 2023 - Permite Cessão para Fins Culturais de Outros Imóveis Públicos.docx"

@@ -3,6 +3,7 @@ titulo: "Lei 2619 2017-legislativo-Calendário de eventos"
 tipo: "Lei Ordinária"
 numero: "2619"
 ano: 2017
+data: "2017-02-22"
 ementa: "Cria e Estabelece normas para o Calendário de Eventos do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2619/l"
 arquivo_original: "Leis/Leis 2017/Lei 2619 2017-legislativo-Calendário de eventos.doc"

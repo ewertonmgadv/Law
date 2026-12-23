@@ -3,6 +3,7 @@ titulo: "Dec. 5729 2021 - Repasse do CMDCA-FMDCA à Associação das Obras Socia
 tipo: "Decreto"
 numero: "5729"
 ano: 2021
+data: "2021-12-10"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5729/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5729 2021 - Repasse do CMDCA-FMDCA à Associação das Obras Sociais Reviver.doc"
 formato_original: "doc"

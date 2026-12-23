@@ -3,6 +3,7 @@ titulo: "Dec. 7022 2024 - Regulariza a Instalação das Unidades de Saúde"
 tipo: "Decreto"
 numero: "7022"
 ano: 2024
+data: "2024-10-17"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/7022/d"
 arquivo_original: "Decretos/Decretos 2024/Dec. 7022 2024 - Regulariza a Instalação das Unidades de Saúde.doc"
 formato_original: "doc"

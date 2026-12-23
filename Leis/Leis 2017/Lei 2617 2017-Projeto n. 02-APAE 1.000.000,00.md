@@ -3,6 +3,7 @@ titulo: "Lei 2617 2017-Projeto n. 02-APAE 1.000.000,00"
 tipo: "Lei Ordinária"
 numero: "2617"
 ano: 2017
+data: "2017-02-21"
 ementa: "Autoriza o Poder Executivo Municipal a firmar Convênio com a Associação dos Pais e Amigos dos Excepcionais – APAE para concessão de auxílio financeiro no valor de R$ 1.000.000,00 (um milhão de reais) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2617/l"
 arquivo_original: "Leis/Leis 2017/Lei 2617 2017-Projeto n. 02-APAE 1.000.000,00.doc"

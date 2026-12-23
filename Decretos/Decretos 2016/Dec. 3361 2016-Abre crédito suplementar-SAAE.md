@@ -3,6 +3,7 @@ titulo: "Dec. 3361 2016-Abre crédito suplementar-SAAE"
 tipo: "Decreto"
 numero: "3361"
 ano: 2016
+data: "2016-12-29"
 ementa: "Abre Crédito Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2016/3361/d"
 arquivo_original: "Decretos/Decretos 2016/Dec. 3361 2016-Abre crédito suplementar-SAAE.doc"

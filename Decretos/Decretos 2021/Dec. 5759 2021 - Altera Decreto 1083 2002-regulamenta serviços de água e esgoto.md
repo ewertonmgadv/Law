@@ -3,6 +3,7 @@ titulo: "Dec. 5759 2021 - Altera Decreto 1083 2002-regulamenta serviços de águ
 tipo: "Decreto"
 numero: "5759"
 ano: 2021
+data: "2021-12-28"
 ementa: "Acrescenta dispositivos no Regulamento dos Serviços de Água e Esgoto do Serviço Autônomo de Água e Esgoto- SAAE, aprovado pelo decreto nº 1.083 de 17 de junho de 2002 e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2021/5759/d"
 arquivo_original: "Decretos/Decretos 2021/Dec. 5759 2021 - Altera Decreto 1083 2002-regulamenta serviços de água e esgoto.doc"

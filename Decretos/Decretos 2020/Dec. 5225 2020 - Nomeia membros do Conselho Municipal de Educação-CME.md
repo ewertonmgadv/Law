@@ -3,6 +3,7 @@ titulo: "Dec. 5225 2020 - Nomeia membros do Conselho Municipal de Educação-CME
 tipo: "Decreto"
 numero: "5225"
 ano: 2020
+data: "2020-12-21"
 ementa: "Nomeia novos membros para compor o Conselho Municipal de Educação para a Gestão 2021/2023 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/5225/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 5225 2020 - Nomeia membros do Conselho Municipal de Educação-CME.doc"

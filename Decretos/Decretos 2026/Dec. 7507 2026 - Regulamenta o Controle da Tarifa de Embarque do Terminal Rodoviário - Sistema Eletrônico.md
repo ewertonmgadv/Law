@@ -3,6 +3,7 @@ titulo: "Dec. 7507 2026 - Regulamenta o Controle da Tarifa de Embarque do Termin
 tipo: "Decreto"
 numero: "7507"
 ano: 2026
+data: "2026-04-16"
 ementa: "Regulamenta o controle, arrecadação e fiscalização da tarifa de embarque e do Imposto Sobre Serviços de Qualquer Natureza – ISS incidente sobre os serviços de terminais rodoviários, autoriza o sistema de controle de embarques eletrônico e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7507/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7507 2026 - Regulamenta o Controle da Tarifa de Embarque do Terminal Rodoviário - Sistema Eletrônico.docx"

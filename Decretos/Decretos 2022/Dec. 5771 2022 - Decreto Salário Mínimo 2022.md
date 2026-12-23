@@ -3,6 +3,7 @@ titulo: "Dec. 5771 2022 - Decreto Salário Mínimo 2022"
 tipo: "Decreto"
 numero: "5771"
 ano: 2022
+data: "2022-01-14"
 ementa: "Dispõe sobre o salário mínimo a partir de 1o de janeiro de 2022, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2022/5771/d"
 arquivo_original: "Decretos/Decretos 2022/Dec. 5771 2022 - Decreto Salário Mínimo 2022.doc"

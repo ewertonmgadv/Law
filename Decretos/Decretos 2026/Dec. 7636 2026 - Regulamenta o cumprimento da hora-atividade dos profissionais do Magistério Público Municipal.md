@@ -3,6 +3,7 @@ titulo: "Dec. 7636 2026 - Regulamenta o cumprimento da hora-atividade dos profis
 tipo: "Decreto"
 numero: "7636"
 ano: 2026
+data: "2026-09-23"
 ementa: "Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7636/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7636 2026 - Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal.docx"

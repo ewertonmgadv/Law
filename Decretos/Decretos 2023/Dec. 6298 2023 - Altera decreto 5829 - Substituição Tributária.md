@@ -3,6 +3,7 @@ titulo: "Dec. 6298 2023 - Altera decreto 5829 - Substituição Tributária"
 tipo: "Decreto"
 numero: "6298"
 ano: 2023
+data: "2023-04-12"
 ementa: "Altera o Anexo Único do Decreto n. 5.829/2022 que “Regulamenta a responsabilidade tributária pela retenção do ISSQN, nomeia os contribuintes responsáveis tributários e dá outras Providências”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6298/d"
 arquivo_original: "Decretos/Decretos 2023/Dec. 6298 2023 - Altera decreto 5829 - Substituição Tributária.doc"

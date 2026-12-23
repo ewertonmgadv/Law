@@ -3,6 +3,7 @@ titulo: "Lei n. 3408 2022-Aut de lei 100 -SUSB- Proj. 69 2022 - Conselho Municip
 tipo: "Lei Ordinária"
 numero: "3408"
 ano: 2022
+data: "2022-09-19"
 ementa: "Reestrutura o Conselho Municipal de Turismo - COMTUR e Cria o Fundo Municipal do Turismo de Lucas do Rio Verde - MT."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2022/3408/l"
 arquivo_original: "Leis/Leis 2022/Lei n. 3408 2022-Aut de lei 100 -SUSB- Proj. 69 2022 - Conselho Municipal de Turismo-Fundo Municipal de Turismo-2.doc"

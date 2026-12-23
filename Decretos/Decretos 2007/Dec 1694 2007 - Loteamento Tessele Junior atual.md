@@ -3,6 +3,7 @@ titulo: "Dec 1694 2007 - Loteamento Tessele Junior atual"
 tipo: "Decreto"
 numero: "1694"
 ano: 2007
+data: "2007-10-10"
 ementa: "Aprova o loteamento urbano denominado “Loteamento Luiz Carlos Tessele Junior”."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2007/1694/d"
 arquivo_original: "Decretos/Decretos 2007/Dec 1694 2007 - Loteamento Tessele Junior atual.doc"

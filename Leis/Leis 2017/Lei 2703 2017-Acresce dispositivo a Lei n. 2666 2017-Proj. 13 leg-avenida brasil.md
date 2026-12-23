@@ -3,6 +3,7 @@ titulo: "Lei 2703 2017-Acresce dispositivo a Lei n. 2666 2017-Proj. 13 leg-aveni
 tipo: "Lei Ordinária"
 numero: "2703"
 ano: 2017
+data: "2017-10-16"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2017/2703/l"
 arquivo_original: "Leis/Leis 2017/Lei 2703 2017-Acresce dispositivo a Lei n. 2666 2017-Proj. 13 leg-avenida brasil.doc"
 formato_original: "doc"

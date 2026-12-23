@@ -3,6 +3,7 @@ titulo: "LEI N. 2250.2014 (Groslândia alteração de valores para R$ 73.500,00)
 tipo: "Lei Ordinária"
 numero: "2250"
 ano: 2014
+data: "2014-04-16"
 ementa: "Altera a súmula e o artigo 1º da Lei Municipal n. 2.203, de 12 de fevereiro de 2014, que autoriza o Poder Executivo Municipal firmar convênio com a Associação de Desenvolvimento Comunitário da Agrovila Groslândia para a concessão de auxílio financeiro dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2250/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2250.2014 (Groslândia alteração de valores para R$ 73.500,00).doc"

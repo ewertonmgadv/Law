@@ -3,6 +3,7 @@ titulo: "LEI N. 2242.2014 (Programa Cidade com Grama sem pó e sem Lama)"
 tipo: "Lei Ordinária"
 numero: "2242"
 ano: 2014
+data: "2014-04-07"
 ementa: "Institui o* *Programa Cidade com Grama, sem Pó e sem Lama* *e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2242/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2242.2014 (Programa Cidade com Grama sem pó e sem Lama).doc"

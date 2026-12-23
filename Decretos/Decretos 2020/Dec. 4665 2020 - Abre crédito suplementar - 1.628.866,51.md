@@ -3,6 +3,7 @@ titulo: "Dec. 4665 2020 - Abre crédito suplementar - 1.628.866,51"
 tipo: "Decreto"
 numero: "4665"
 ano: 2020
+data: "2020-03-13"
 ementa: "Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4665/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4665 2020 - Abre crédito suplementar - 1.628.866,51.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7157 2025 - Utilização de Processo de Liceciamento Ambiental por
 tipo: "Decreto"
 numero: "7157"
 ano: 2025
+data: "2025-03-06"
 ementa: "Dispõe sobre os procedimentos para a utilização de um mesmo processo de licenciamento ambiental por múltiplas empresas."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2025/7157/d"
 arquivo_original: "Decretos/Decretos 2025/Dec. 7157 2025 - Utilização de Processo de Liceciamento Ambiental por Múltiplas Empresas.doc"

@@ -3,6 +3,7 @@ titulo: "Dec. 7572 2026 - Altera o Dec. 7555 2026 - Correção de Dotação - SA
 tipo: "Decreto"
 numero: "7572"
 ano: 2026
+data: "2026-07-08"
 ementa: "Altera a redação do Decreto nº 7.555, de 23 de julho de 2026, que “Abre Crédito Suplementar e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7572/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7572 2026 - Altera o Dec. 7555 2026 - Correção de Dotação - SAAE.docx"

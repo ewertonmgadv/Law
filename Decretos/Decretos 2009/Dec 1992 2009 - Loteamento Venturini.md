@@ -3,6 +3,7 @@ titulo: "Dec 1992 2009 - Loteamento Venturini"
 tipo: "Decreto"
 numero: "1992"
 ano: 2009
+data: "2009-10-27"
 ementa: "Altera as “a”, “b”, “c”, “d”, “e” e “f, do art. 1º do Decreto 1.986 de 16 de outubro 2009 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1992/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1992 2009 - Loteamento Venturini.doc"

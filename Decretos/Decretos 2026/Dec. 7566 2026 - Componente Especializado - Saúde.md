@@ -3,6 +3,7 @@ titulo: "Dec. 7566 2026 - Componente Especializado - Saúde"
 tipo: "Decreto"
 numero: "7566"
 ano: 2026
+data: "2026-07-02"
 ementa: "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e/ou dispensação de medicações da Farmácia de Alto Custo e dos Programas do Ministério, no âmbito da Saúde Pública Municipal."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7566/d"
 arquivo_original: "Decretos/Decretos 2026/Dec. 7566 2026 - Componente Especializado - Saúde.docx"

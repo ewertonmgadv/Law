@@ -3,6 +3,7 @@ titulo: "Dec. 4619 2020 - Cronograma desembolso"
 tipo: "Decreto"
 numero: "4619"
 ano: 2020
+data: "2020-01-28"
 ementa: "Estabelece a programação financeira e o Cronograma de execução mensal de desembolso para o Exercício Financeiro de 2020, e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4619/d"
 arquivo_original: "Decretos/Decretos 2020/Dec. 4619 2020 - Cronograma desembolso.doc"
