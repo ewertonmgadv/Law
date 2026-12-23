@@ -16,6 +16,7 @@ from pathlib import Path
 
 FONTE, REPO, LISTA = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 F = REPO / "ferramentas"
+RES = re.compile(r"\br\s?e\s?s\s?e\w{0,3}v\w{0,3}a\b|reservad|\bresv\b", re.I)   # reserva, RESEREVA, reservado...
 EXC = re.compile(r"reserva (da|das|de|t[ée]cnica)|conting|reservat[óo]rio", re.I)
 
 def run(*a):
@@ -58,7 +59,7 @@ def num_nome(n):
     return m.group(1).lstrip("0") if m else None
 reservas = []
 for md in list(novos):
-    if re.search(r"reserv", md.name, re.I) and not EXC.search(md.name):
+    if RES.search(md.name) and not EXC.search(md.name):
         if num_cab(md.read_text(encoding="utf-8", errors="ignore")) != num_nome(md.name):
             md.unlink(); novos.remove(md); reservas.append(str(md.relative_to(REPO)))
 
