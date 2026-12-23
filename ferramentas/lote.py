@@ -48,6 +48,9 @@ def coletar():
             continue
         ext = arq.suffix.lower()
         rel = arq.relative_to(FONTE)
+        if re.search(r"xxxx|x\.xxx|zzzz", arq.name, re.I) or re.match(r"(?i)minuta", arq.name) \
+                or any(p.upper() == "MINUTAS" for p in rel.parts):
+            log({"arquivo": str(rel), "status": "ignorado", "motivo": "minuta (sem número)"}); continue
         if ext in IGNORAR or (ext not in OFFICE and ext not in DIRETO and ext != ".zip"):
             log({"arquivo": str(rel), "status": "ignorado", "motivo": ext}); continue
         itens.append((arq, rel))

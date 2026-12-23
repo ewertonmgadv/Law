@@ -9201,19 +9201,6 @@
   "caminho": "Decretos/1996/DECRETO 694-96.md"
  },
  {
-  "titulo": "Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea",
-  "tipo": "Decreto",
-  "numero": "3583",
-  "ano": 2023,
-  "ementa": "Regulamenta a Lei nº 3.583, de 20 de setembro de 2023, que “Dispõe sobre a isenção da Taxa de Alvará de Localização e Funcionamento para aberturas de empresas através do Balcão Único e dá outras providências”, dispõe sobre a classificação de atividades econômicas de Baixo Risco “A” e sobre os procedimentos de abertura automática de empresas denominado Balcão Único/Empresa Instantânea, e dá outras ",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/3583/d",
-  "arquivo_original": "Decretos/Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea.md"
- },
- {
   "titulo": "DEC-695",
   "tipo": "Decreto",
   "numero": "695",
@@ -23664,28 +23651,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Decretos/Decretos 2006/Dec Defesa Civil.md"
- },
- {
-  "titulo": "Dec XXXX-Loteamento Alphaville II",
-  "tipo": "Decreto",
-  "data": "2006-12-13",
-  "ementa": "Aprova o loteamento urbano denominado “*Loteamento Alphaville II*”.",
-  "arquivo_original": "Decretos/Decretos 2006/Dec XXXX-Loteamento Alphaville II.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2006/Dec XXXX-Loteamento Alphaville II.md"
- },
- {
-  "titulo": "Dec XXXX-Loteamento Veneza IV",
-  "tipo": "Decreto",
-  "data": "2006-12-06",
-  "ementa": "Aprova o loteamento urbano denominado “*Loteamento Veneza IV*”.",
-  "arquivo_original": "Decretos/Decretos 2006/Dec XXXX-Loteamento Veneza IV.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2006/Dec XXXX-Loteamento Veneza IV.md"
  },
  {
   "titulo": "Dec des Luiz Binotti",
@@ -40292,26 +40257,6 @@
   "data_conversao": "2026-12-22",
   "numero_nome_arquivo": "2013",
   "caminho": "Decretos/Decretos 2013/Dec. ___ 2013 Loteamento Europa II.md"
- },
- {
-  "titulo": "Minuta da Instrução normativa DES-IF",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre regras relativas à Declaração Eletrônica de Serviços de Instituições Financeiras – DES-IF, e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2013/Minuta da Instrução normativa DES-IF.odt",
-  "formato_original": "odt",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2013/Minuta da Instrução normativa DES-IF.md"
- },
- {
-  "titulo": "Minuta do Decreto Implantação DeS-IF",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a Declaração Eletrônica de Serviços de Instituições Financeiras – DES-IF e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2013/Minuta do Decreto Implantação DeS-IF.odt",
-  "formato_original": "odt",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2013/Minuta do Decreto Implantação DeS-IF.md"
  },
  {
   "titulo": "Of-607- 2013 Defensoria",
@@ -75836,71 +75781,6 @@
   "caminho": "Decretos/Decretos 2020/Dec. xx 2020 - Recesso de Atendimento ao Público.md"
  },
  {
-  "titulo": "Dec. xxxx 2020 - Acrescenta dispositivos ao Decreto n. 4.674 2020 avaliação imóveis",
-  "tipo": "Decreto",
-  "numero": "674",
-  "ano": 2020,
-  "ementa": "Acrescenta dispositivos ao Decreto nº 4.674/2020 e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/674/d",
-  "arquivo_original": "Decretos/Decretos 2020/Dec. xxxx 2020 - Acrescenta dispositivos ao Decreto n. 4.674 2020 avaliação imóveis.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Dec. xxxx 2020 - Acrescenta dispositivos ao Decreto n. 4.674 2020 avaliação imóveis.md"
- },
- {
-  "titulo": "Dec. xxxx 2020 - Estabelece liberação de horário a partir de 25.09 durante COVID-19",
-  "tipo": "Decreto",
-  "numero": "25",
-  "ano": 2009,
-  "ementa": "Estabelece novos regramentos do funcionamento do comércio e prestação de serviço a partir de 25 de setembro de 2020 durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/25/d",
-  "arquivo_original": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece liberação de horário a partir de 25.09 durante COVID-19.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece liberação de horário a partir de 25.09 durante COVID-19.md"
- },
- {
-  "titulo": "Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19 v. revisada Heitor",
-  "tipo": "Decreto",
-  "numero": "28",
-  "ano": 2006,
-  "ementa": "Estabelece restrições temporárias durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/28/d",
-  "arquivo_original": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19 v. revisada Heitor.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19 v. revisada Heitor.md"
- },
- {
-  "titulo": "Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19",
-  "tipo": "Decreto",
-  "numero": "28",
-  "ano": 2006,
-  "ementa": "Estabelece restrições temporárias durante a pandemia do Novo Coronavírus (COVID-19) e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/28/d",
-  "arquivo_original": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Dec. xxxx 2020 - Estabelece restrições temporárias de 22 a 28.06.2020 durante COVID-19.md"
- },
- {
-  "titulo": "Dec. xxxx 2020 - Revoga dispositivo do Decreto n. 4724 2020",
-  "tipo": "Decreto",
-  "numero": "4724",
-  "ano": 2020,
-  "ementa": "Revoga dispositivo do Decreto Municipal nº 4.724/2020.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2020/4724/d",
-  "arquivo_original": "Decretos/Decretos 2020/Dec. xxxx 2020 - Revoga dispositivo do Decreto n. 4724 2020.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Dec. xxxx 2020 - Revoga dispositivo do Decreto n. 4724 2020.md"
- },
- {
   "titulo": "Dec. zzzz 2020 - Estabelece liberação de horário a partir de 02.10 durante COVID-19",
   "tipo": "Decreto",
   "numero": "2",
@@ -75933,84 +75813,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Decretos/Decretos 2020/Decreto Lei Aldir Blanc MINUTA.md"
- },
- {
-  "titulo": "Minuta Dec. zzzz de 03.04.2020 - Novas medidas de enfrentamento do COVID-19",
-  "tipo": "Decreto",
-  "numero": "3",
-  "ano": 2004,
-  "ementa": "Estabelece novas medidas temporárias restritivas às atividades privadas para prevenção dos riscos de disseminação do Coronavírus (COVID-19) e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2004/3/d",
-  "arquivo_original": "Decretos/Decretos 2020/Minuta Dec. zzzz de 03.04.2020 - Novas medidas de enfrentamento do COVID-19.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Minuta Dec. zzzz de 03.04.2020 - Novas medidas de enfrentamento do COVID-19.md"
- },
- {
-  "titulo": "Minuta Decreto Desapropriação BRF em 11.05.2020",
-  "tipo": "Decreto",
-  "numero": "11",
-  "ano": 2005,
-  "ementa": "Declara de utilidade pública, para fins de desapropriação, os imóveis que especifica para o funcionamento e ampliação da Creche Municipal Anjo da Guarda e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2005/11/d",
-  "arquivo_original": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 11.05.2020.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 11.05.2020.md"
- },
- {
-  "titulo": "Minuta Decreto Desapropriação BRF em 23.06.2020  (1)",
-  "tipo": "Decreto",
-  "numero": "23",
-  "ano": 2006,
-  "ementa": "Declara de utilidade pública, para fins de desapropriação, os imóveis que especifica para o funcionamento e ampliação da Creche Municipal Anjo da Guarda e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/23/d",
-  "arquivo_original": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 23.06.2020  (1).doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 23.06.2020  (1).md"
- },
- {
-  "titulo": "Minuta Decreto Desapropriação BRF em 26.03.2020",
-  "tipo": "Decreto",
-  "numero": "26",
-  "ano": 2003,
-  "ementa": "Declara de utilidade pública, para fins de desapropriação, os imóveis que especifica para o funcionamento e ampliação da Creche Municipal Anjo da Guarda e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2003/26/d",
-  "arquivo_original": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 26.03.2020.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF em 26.03.2020.md"
- },
- {
-  "titulo": "Minuta Decreto Desapropriação BRF revisado PGM e BRF em 01.10.2020 (002) (1)",
-  "tipo": "Decreto",
-  "numero": "1",
-  "ano": 2010,
-  "ementa": "Declara de utilidade pública, para fins de desapropriação, os imóveis que especifica para o funcionamento e ampliação da Creche Municipal Anjo da Guarda e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/1/d",
-  "arquivo_original": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF revisado PGM e BRF em 01.10.2020 (002) (1).doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/Minuta Decreto Desapropriação BRF revisado PGM e BRF em 01.10.2020 (002) (1).md"
- },
- {
-  "titulo": "z - Dec. xxxx 2020 - ponto facultativo 16.11.2020",
-  "tipo": "Decreto",
-  "numero": "16",
-  "ano": 2011,
-  "ementa": "Estabelece ponto facultativo e dá outras providências",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/16/d",
-  "arquivo_original": "Decretos/Decretos 2020/z - Dec. xxxx 2020 - ponto facultativo 16.11.2020.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2020/z - Dec. xxxx 2020 - ponto facultativo 16.11.2020.md"
  },
  {
   "titulo": "CIRCULAR GAB 01-2021 - Comunica disposições previstas no Decreto Municipal 5327 2021",
@@ -82954,16 +82756,6 @@
   "caminho": "Decretos/Decretos 2021/Dec. xx2021 - Estabelece ações profiláticas COVID-09-04-2021-Versão com revogação.md"
  },
  {
-  "titulo": "Dec. xxxxxx 2021",
-  "tipo": "Decreto",
-  "ementa": "Altera dispositivos do Decreto n. 4.667/2020 e dá outras Providências.",
-  "arquivo_original": "Decretos/Decretos 2021/Dec. xxxxxx 2021.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2021/Dec. xxxxxx 2021.md"
- },
- {
   "titulo": "XX 2021-Retorno das aulas presenciais",
   "tipo": "Decreto",
   "ementa": "Dispõe sobre a retomada segura das atividades educacionais das instituições da rede pública municipal de ensino e as mantidas pela iniciativa privada no âmbito do município de Lucas do Rio Verde, e dá outras providências.",
@@ -88955,57 +88747,6 @@
   "caminho": "Decretos/Decretos 2022/Dec. 6206 2022 - Abre crédito suplementar - 727.626,79.md"
  },
  {
-  "titulo": "Dec. XXXX 2022 - COMDIPI",
-  "tipo": "Decreto",
-  "ementa": "Reestrutura o Conselho Municipal dos Direitos da Pessoa Idosa (COMDIPI).",
-  "arquivo_original": "Decretos/Decretos 2022/Dec. XXXX 2022 - COMDIPI.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Dec. XXXX 2022 - COMDIPI.md"
- },
- {
-  "titulo": "Dec. XXXX 2022 - Carteira de Identidade Funcional da Guarda Civil Municipal - versão corrigida",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre a criação e normatização da Carteira de Identidade Funcional (CIF) da Guarda Civil Municipal de Lucas do Rio Verde-MT.",
-  "arquivo_original": "Decretos/Decretos 2022/Dec. XXXX 2022 - Carteira de Identidade Funcional da Guarda Civil Municipal - versão corrigida.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "imagens": 2,
-  "pasta_imagens": "Decretos/Decretos 2022/Dec. XXXX 2022 - Carteira de Identidade Funcional da Guarda Civil Municipal - versão corrigida - imagens",
-  "caminho": "Decretos/Decretos 2022/Dec. XXXX 2022 - Carteira de Identidade Funcional da Guarda Civil Municipal - versão corrigida.md"
- },
- {
-  "titulo": "Dec. XXXX 2022 - Comissão de Promoção GCM-LRV",
-  "tipo": "Decreto",
-  "ementa": "Institui a Comissão de Promoção da Guarda Civil Municipal, os critérios e as condições para a promoção e progressão na carreira de Guarda Civil Municipal e dá outras Providências.",
-  "arquivo_original": "Decretos/Decretos 2022/Dec. XXXX 2022 - Comissão de Promoção GCM-LRV.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Dec. XXXX 2022 - Comissão de Promoção GCM-LRV.md"
- },
- {
-  "titulo": "Dec. XXXX 2022 - Código de Ética da Guarda Civil Municipal - NOVO - 223 artigos",
-  "tipo": "Decreto",
-  "arquivo_original": "Decretos/Decretos 2022/Dec. XXXX 2022 - Código de Ética da Guarda Civil Municipal - NOVO - 223 artigos.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Dec. XXXX 2022 - Código de Ética da Guarda Civil Municipal - NOVO - 223 artigos.md"
- },
- {
-  "titulo": "Dec. XXXX 2022 - Licença Prêmio",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a concessão e gozo de Licença Prêmio dos servidores públicos efetivos do município de Lucas do Rio Verde, da sua administração direta, e indireta e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2022/Dec. XXXX 2022 - Licença Prêmio.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Dec. XXXX 2022 - Licença Prêmio.md"
- },
- {
   "titulo": "Dec.xxx 2022 - Desapropriação Veneza primeira etapa",
   "tipo": "Decreto",
   "ementa": "Declara de utilidade pública para fins de desapropriação amigável ou judicial, os imóveis constantes do anexo único do presente em cumprimento ao previsto na lei municipal 3430/2022.",
@@ -89014,26 +88755,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Decretos/Decretos 2022/Dec.xxx 2022 - Desapropriação Veneza primeira etapa.md"
- },
- {
-  "titulo": "Minuta de Decreto - recomposição CACS-FUNDEB 2023-2026",
-  "tipo": "Decreto",
-  "ementa": "Institui o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS - FUNDEB, para a Gestão 2023/2026 e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2022/Minuta de Decreto - recomposição CACS-FUNDEB 2023-2026.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Minuta de Decreto - recomposição CACS-FUNDEB 2023-2026.md"
- },
- {
-  "titulo": "Minuta decreto regulamentação lei 3376 - Copia",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a lei municipal 3376/2022 que Proíbe o manuseio, a utilização, a queima e a soltura de fogos de estampidos e de artifícios, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso no município de Lucas do Rio Verde-MT, e dá outras providências..",
-  "arquivo_original": "Decretos/Decretos 2022/Minuta decreto regulamentação lei 3376 - Copia.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2022/Minuta decreto regulamentação lei 3376 - Copia.md"
  },
  {
   "titulo": "Avaliação de Desempenho Unificada  - 09 02 2023",
@@ -93095,19 +92816,6 @@
   "caminho": "Decretos/Decretos 2023/Dec. 6497 2023 - Abre crédito suplementar 598.102,42.md"
  },
  {
-  "titulo": "Dec. 6497 2023 - Reserva Contabilidade - 13-09 - Zé Paulo",
-  "tipo": "Decreto",
-  "numero": "6497",
-  "ano": 2023,
-  "ementa": "Altera o Decreto nº 6.359, de 06 de junho de 2023 e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6497/d",
-  "arquivo_original": "Decretos/Decretos 2023/Dec. 6497 2023 - Reserva Contabilidade - 13-09 - Zé Paulo.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2023/Dec. 6497 2023 - Reserva Contabilidade - 13-09 - Zé Paulo.md"
- },
- {
   "titulo": "Dec. 6498 2023 - Abre crédito suplementar 735.000,00",
   "tipo": "Decreto",
   "numero": "6498",
@@ -93119,19 +92827,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Decretos/Decretos 2023/Dec. 6498 2023 - Abre crédito suplementar 735.000,00.md"
- },
- {
-  "titulo": "Dec. 6498 2023 - Reserva Contabilidade - 15-09 - Zé Paulo",
-  "tipo": "Decreto",
-  "numero": "6498",
-  "ano": 2023,
-  "ementa": "Altera o Decreto nº 6.359, de 06 de junho de 2023 e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/6498/d",
-  "arquivo_original": "Decretos/Decretos 2023/Dec. 6498 2023 - Reserva Contabilidade - 15-09 - Zé Paulo.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2023/Dec. 6498 2023 - Reserva Contabilidade - 15-09 - Zé Paulo.md"
  },
  {
   "titulo": "Dec. 6499 2023 - Regulamenta a utilização de espaços públicos para publicidade",
@@ -95185,35 +94880,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Decretos/Decretos 2023/Dec. xxx 2023 - Regulamenta a utilização de espaços publicos para publicidade.md"
- },
- {
-  "titulo": "Dec. xxxx 2023 - Criação da Patrulha Maria da Penha",
-  "tipo": "Decreto",
-  "arquivo_original": "Decretos/Decretos 2023/Dec. xxxx 2023 - Criação da Patrulha Maria da Penha.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2023/Dec. xxxx 2023 - Criação da Patrulha Maria da Penha.md"
- },
- {
-  "titulo": "Dec. xxxx 2023 - Criação do Grupo de Ronda Preventiva Escolar - ROPE",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre a criação do Grupo da Ronda Preventiva Escolar – ROPE, da Guarda Civil Municipal de Lucas do Rio Verde-MT.",
-  "arquivo_original": "Decretos/Decretos 2023/Dec. xxxx 2023 - Criação do Grupo de Ronda Preventiva Escolar - ROPE.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2023/Dec. xxxx 2023 - Criação do Grupo de Ronda Preventiva Escolar - ROPE.md"
- },
- {
-  "titulo": "Dec. xxxx 2023 - Código de Ética da Guarda Civil Municipal - REEDITADO",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre o Código de Ética da Guarda Civil Municipal de Lucas do Rio Verde – MT.",
-  "arquivo_original": "Decretos/Decretos 2023/Dec. xxxx 2023 - Código de Ética da Guarda Civil Municipal - REEDITADO.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2023/Dec. xxxx 2023 - Código de Ética da Guarda Civil Municipal - REEDITADO.md"
  },
  {
   "titulo": "DECRETO INSPEÇÃO MUNICIPAL",
@@ -101416,19 +101082,6 @@
   "caminho": "Decretos/Decretos 2024/Dec. 7105 2024 - Altera o Dec. 7093 2024 - Loteamento Jardim Esperança I.md"
  },
  {
-  "titulo": "Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea",
-  "tipo": "Decreto",
-  "numero": "3583",
-  "ano": 2023,
-  "ementa": "Regulamenta a Lei nº 3.583, de 20 de setembro de 2023, que “Dispõe sobre a isenção da Taxa de Alvará de Localização e Funcionamento para aberturas de empresas através do Balcão Único e dá outras providências”, dispõe sobre a classificação de atividades econômicas de Baixo Risco “A” e sobre os procedimentos de abertura automática de empresas denominado Balcão Único/Empresa Instantânea, e dá outras ",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2023/3583/d",
-  "arquivo_original": "Decretos/Decretos 2024/Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2024/Dec. xxxx 2024 - Regulamenta Lei  3583 2023 - Isenção Alvará  - Balcão Único Empresa Instantânea.md"
- },
- {
   "titulo": "Decreto componente especializado 2024 (2)",
   "tipo": "Decreto",
   "ementa": "Institui o Elenco de Medicamentos do Componente Especializado e de Complementos Alimentares na Atenção Básica; Aprova o regulamento dos procedimentos de solicitação, aquisição e dispensação dos mesmos e; Aprova o regulamento dos procedimentos de solicitação, intermediação e/ou dispensação de medicações da Farmácia de Alto Custo e dos Programas do Ministério, no âmbito da Saúde Pública Municipal.",
@@ -105948,36 +105601,6 @@
   "caminho": "Decretos/Decretos 2025/Dec. 7413 2025 - Abre crédito suplementar 2.135.995,37.md"
  },
  {
-  "titulo": "Dec. xxxx 2025 - Regimento Interno Controle Interno",
-  "tipo": "Decreto",
-  "ementa": "Aprova o Regimento Interno da Controladoria Interna do Município e seu Organograma e da outras providências.",
-  "arquivo_original": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regimento Interno Controle Interno.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regimento Interno Controle Interno.md"
- },
- {
-  "titulo": "Dec. xxxx 2025 - Regulamenta Procedimento de Concessão de Prótese Dentária",
-  "tipo": "Decreto",
-  "ementa": "Aprova o Regulamento para Solicitação e Concessão de Reabilitação Protética no Âmbito Municipal do SUS de Lucas do Rio Verde - MT.",
-  "arquivo_original": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regulamenta Procedimento de Concessão de Prótese Dentária.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regulamenta Procedimento de Concessão de Prótese Dentária.md"
- },
- {
-  "titulo": "Dec. xxxx 2025 - Regulamenta a Extensão de Jornada",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a extensão temporária da carga horária para professores da Rede Pública Municipal de Ensino de Lucas do Rio Verde – MT e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regulamenta a Extensão de Jornada.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2025/Dec. xxxx 2025 - Regulamenta a Extensão de Jornada.md"
- },
- {
   "titulo": "Documento recuperado",
   "tipo": "Decreto",
   "arquivo_original": "Decretos/Decretos 2025/Documento recuperado.doc",
@@ -110241,96 +109864,14 @@
   "tipo": "Decreto",
   "numero": "7724",
   "ano": 2026,
-  "ementa": "Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental, estabelecendo procedimentos para inscrição, renovação, fiscalização e aplicação das medidas administrativas cabíveis, no âmbito do Município de Lucas do Rio Verde-MT, e dá outras providências.",
+  "ementa": "Revoga o Decreto nº 5.788, de 28 de janeiro",
   "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7724/d",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. 7724 2026 - Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental.docx",
-  "formato_original": "docx",
+  "arquivo_original": "Decretos/Decretos 2026/Dec. 7724 2026 - Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental.pdf",
+  "formato_original": "pdf",
+  "paginas": 12,
   "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
+  "data_conversao": "2026-12-23",
   "caminho": "Decretos/Decretos 2026/Dec. 7724 2026 - Revoga o Decreto nº 5.788, de 28 de janeiro de 2022, e regulamenta o Cadastro Técnico Municipal de Prestadores de Serviços e Consultoria Ambiental.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Altera Lotes Caução Las Industriale VIII - Dec. 6692 2024",
-  "tipo": "Decreto",
-  "numero": "6692",
-  "ano": 2024,
-  "ementa": "Altera o inciso I da Cláusula Terceira do Termo de Compromisso, Anexo Único do Decreto nº 6.692, de 22 de fevereiro de 2024, que “Aprova o loteamento urbano denominado \"Las Industriale VIII\".",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2024/6692/d",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. xxxx 2026 - Altera Lotes Caução Las Industriale VIII - Dec. 6692 2024.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/Dec. xxxx 2026 - Altera Lotes Caução Las Industriale VIII - Dec. 6692 2024.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Regulamenta a jornada de trabalho Guarda Civil",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a jornada de trabalho, os regimes de escala, a compensação de jornada e o banco de horas dos integrantes da Guarda Civil Municipal e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta a jornada de trabalho Guarda Civil.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta a jornada de trabalho Guarda Civil.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Regulamenta o CADPCD",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre a regulamentação do Cadastro Municipal da Pessoa com Deficiência – CADPCD, e institui a Carteira de Identificação da PCD no Município de Lucas do Rio Verde – MT, e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta o CADPCD.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta o CADPCD.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha.",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/Dec. xxxx 2026 - Regulamenta o cumprimento da hora-atividade dos profissionais do Magistério Público Municipal e disciplina sua realização parcial em local de livre escolha.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Revoga Dispositivo REFIS",
-  "tipo": "Decreto",
-  "ementa": "Revoga dispositivo do Decreto nº 7.577, de 15 de julho de 2026, que “Regulamenta a Lei Complementar nº 272/2024, que institui o REFIS - Programa de Recuperação Fiscal do Município de Lucas do Rio Verde-MT, e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2026/Dec. xxxx 2026 - Revoga Dispositivo REFIS.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/Dec. xxxx 2026 - Revoga Dispositivo REFIS.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Passe Livre Egressos Sistema Prisional - Escritório Social",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta o uso do Alvará de Soltura e da Declaração de Passe Livre para egressos do sistema prisional inscritos no projeto Escritório Social no Município de Lucas do Rio Verde - MT.",
-  "arquivo_original": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Passe Livre Egressos Sistema Prisional - Escritório Social.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Passe Livre Egressos Sistema Prisional - Escritório Social.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Regulamenta a Extensão de Jornada",
-  "tipo": "Decreto",
-  "ementa": "Regulamenta a extensão temporária da carga horária para professores da Rede Pública Municipal de Ensino de Lucas do Rio Verde – MT e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Regulamenta a Extensão de Jornada.doc",
-  "formato_original": "doc",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Regulamenta a Extensão de Jornada.md"
- },
- {
-  "titulo": "Dec. xxxx 2026 - Regulamenta o Banco de Horas - inicial",
-  "tipo": "Decreto",
-  "ementa": "Dispõe sobre a regulamentação do regime de banco de horas previsto no art. 60 da Lei Complementar nº 223, de 07 de abril de 2022 e dá outras providências.",
-  "arquivo_original": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Regulamenta o Banco de Horas - inicial.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Decretos/Decretos 2026/MINUTAS/Dec. xxxx 2026 - Regulamenta o Banco de Horas - inicial.md"
  },
  {
   "titulo": "Cria o Município de Lucas do Rio Verde-MT",
@@ -195208,19 +194749,6 @@
   "metodo_conversao": "extracao_texto",
   "data_conversao": "2026-12-22",
   "caminho": "Leis/Leis 2026/Lei 4031 2026-PL 99 2026 - Contratação de Profissionais de Saúde - Unidade de Atendimento de Saúde - Corpo de Bombeiros.md"
- },
- {
-  "titulo": "Lei 4032 2026-RESERVA - LEI WLAD",
-  "tipo": "Lei Ordinária",
-  "numero": "4032",
-  "ano": 2026,
-  "ementa": "Autoriza o Poder Executivo a adotar as providências necessárias para disponibilizar profissionais de saúde à Unidade de Suporte Intermediário de atendimento pré-hospitalar móvel e dá outras providências.",
-  "link": "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4032/l",
-  "arquivo_original": "Leis/Leis 2026/Lei 4032 2026-RESERVA - LEI WLAD.docx",
-  "formato_original": "docx",
-  "metodo_conversao": "extracao_texto",
-  "data_conversao": "2026-12-22",
-  "caminho": "Leis/Leis 2026/Lei 4032 2026-RESERVA - LEI WLAD.md"
  },
  {
   "titulo": "Lei 4033 2026-PL 80 2026 - SUBSTITUTIVO - ANEXOS - Alt. Lei 3904 - Alteração do PPA - Exercício 2027 - DIÁRIO OFICIAL",

@@ -24,6 +24,10 @@ WORD = {".doc", ".docx", ".docm", ".odt"}
 LADO_MAPA, Q_MAPA = 3500, 70        # mapas: legíveis, mas leves
 LADO_DOC, Q_DOC = 1600, 60          # páginas escaneadas
 LOG = Path("/home/claude/imagens_log.jsonl")
+try:    # brasões/timbres já conhecidos (repetidos em 3+ documentos do acervo)
+    TIMBRES = set(json.load(open(Path(sys.argv[2]) / "ferramentas" / "timbres.json")))
+except Exception:
+    TIMBRES = set()
 
 def run(cmd, timeout=900):
     return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
@@ -191,7 +195,7 @@ def main():
             boas, vistos = [], set()
             for nome, dados in midias_word(arq, tmp):
                 h = hashlib.md5(dados).hexdigest()
-                if h in vistos or contagem[h] >= 3: continue
+                if h in vistos or contagem[h] >= 3 or h in TIMBRES: continue
                 vistos.add(h)
                 if len(dados) < 40_000 and not nome.lower().endswith((".wmf", ".emf")): continue
                 im = para_imagem(nome, dados, tmp)
