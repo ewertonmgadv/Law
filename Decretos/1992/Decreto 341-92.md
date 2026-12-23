@@ -3,7 +3,7 @@ titulo: "Decreto 341-92"
 tipo: "Decreto"
 numero: "341"
 ano: 1992
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNOTAS. cerereercenenertasaros"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/341/d"
 arquivo_original: "Decretos/1992/Decreto 341-92.pdf"
 formato_original: "pdf"

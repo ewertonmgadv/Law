@@ -3,7 +3,7 @@ titulo: "Decreto 323-92"
 tipo: "Decreto"
 numero: "323"
 ano: 1992
-ementa: "AJUSTA TABELA DE PREÇOS MÍNIMOS DE"
+ementa: "AJUSTA TABELA DE PREÇOS MÍNIMOS DE BI E DA OUTRAS PROVIDÊNCIAS”......"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/323/d"
 arquivo_original: "Decretos/1992/Decreto 323-92.pdf"
 formato_original: "pdf"

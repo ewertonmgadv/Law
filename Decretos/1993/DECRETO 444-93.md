@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "444"
 ano: 1993
 data: "1993-05-31"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVEDÊNCIAS” « auanaaaus"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/444/d"
 arquivo_original: "Decretos/1993/DECRETO 444-93.pdf"
 formato_original: "pdf"

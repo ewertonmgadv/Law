@@ -3,7 +3,7 @@ titulo: "DECRETO 514-93"
 tipo: "Decreto"
 numero: "514"
 ano: 1993
-ementa: "REAJUSTA A U.F.L.-UNIDDE FISCAL DE LUCAS - E DÁ"
+ementa: "REAJUSTA A U.F.L.-UNIDDE FISCAL DE LUCAS - E DÁ OUTRAS PROVIDÊNCIAS\".....ccccccre neves ass"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/514/d"
 arquivo_original: "Decretos/1993/DECRETO 514-93.pdf"
 formato_original: "pdf"

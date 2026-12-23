@@ -3,7 +3,7 @@ titulo: "DECRETO 551-94"
 tipo: "Decreto"
 numero: "551"
 ano: 1994
-ementa: "REAJUSTA A U.F.L. —UNIDADE FISCAL DE LUCAS"
+ementa: "REAJUSTA A U.F.L. —UNIDADE FISCAL DE LUCAS E DA OUTRAS PROVIDÊNCIAS\". .......ccccrsecs"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/551/d"
 arquivo_original: "Decretos/1994/DECRETO 551-94.pdf"
 formato_original: "pdf"

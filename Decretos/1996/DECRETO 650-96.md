@@ -3,7 +3,7 @@ titulo: "DECRETO 650-96"
 tipo: "Decreto"
 numero: "650"
 ano: 1996
-ementa: "NOMEIA APROVADOS EM CONCURSO"
+ementa: "NOMEIA APROVADOS EM CONCURSO PUBLICO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/650/d"
 arquivo_original: "Decretos/1996/DECRETO 650-96.pdf"
 formato_original: "pdf"

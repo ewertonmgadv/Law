@@ -3,7 +3,7 @@ titulo: "DECRETO 428-93"
 tipo: "Decreto"
 numero: "428"
 ano: 1993
-ementa: "REAJUSTA O REGIME DE DIARIAS E DA OUTRAS"
+ementa: "REAJUSTA O REGIME DE DIARIAS E DA OUTRAS PROVIDÊNCIAS\". ...cccecccccercercercrcerco"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/428/d"
 arquivo_original: "Decretos/1993/DECRETO 428-93.pdf"
 formato_original: "pdf"

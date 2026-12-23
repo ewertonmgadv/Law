@@ -3,7 +3,7 @@ titulo: "Decreto 300-91"
 tipo: "Decreto"
 numero: "300"
 ano: 1991
-ementa: "AUTORIZA OCUPAÇÃO LOTES Nº 03 e 04 DA"
+ementa: "AUTORIZA OCUPAÇÃO LOTES Nº 03 e 04 DA QUADRA 89 DA CIDADE NOVA\" a. cuuncanaca"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/300/d"
 arquivo_original: "Decretos/1991/Decreto 300-91.pdf"
 formato_original: "pdf"

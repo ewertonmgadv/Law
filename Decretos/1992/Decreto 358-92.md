@@ -3,7 +3,7 @@ titulo: "Decreto 358-92"
 tipo: "Decreto"
 numero: "358"
 ano: 1992
-ementa: "REGULAMENTA O ART. 42 II DO CÓDIGO"
+ementa: "REGULAMENTA O ART. 42 II DO CÓDIGO TRIBUTÁRIO MUNICIPAL” ;;;zzzzzziis; RANA NAFANAR:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/358/d"
 arquivo_original: "Decretos/1992/Decreto 358-92.pdf"
 formato_original: "pdf"

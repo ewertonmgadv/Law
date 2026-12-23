@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "687"
 ano: 1996
 data: "1996-11-11"
-ementa: "autorizado a abrir Credito Especial Suplementar no valor de R$"
+ementa: "autorizado a abrir Credito Especial Suplementar no valor de R$ 1000400 C Vinte e Dois Mil Reais) para atender as seguintes dotações Orçgamentariasa TARA MUNICIPAL ADM E PLANEJAMENTO E DO SECRETARIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/687/d"
 arquivo_original: "Decretos/1996/DECRETO 687-96.pdf"
 formato_original: "pdf"

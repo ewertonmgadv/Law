@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1891"
 ano: 2010
 data: "2010-11-10"
-ementa: "Altera a Lei nº 1868, de 20 de agosto de 2010"
+ementa: "Altera a Lei nº 1868, de 20 de agosto de 2010 (LDO exercício 2011) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2010/1891/l"
 arquivo_original: "Leis/Leis 2010/LDO 10-11-2010/LivroLDO2011-LEI.pdf"
 formato_original: "pdf"

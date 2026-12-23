@@ -3,7 +3,7 @@ titulo: "DECRETO 479-93"
 tipo: "Decreto"
 numero: "479"
 ano: 1993
-ementa: "REAJUSTA O REGIME DE DIÁRIAS E DA OUTRAS"
+ementa: "REAJUSTA O REGIME DE DIÁRIAS E DA OUTRAS PROVIDÊNCIAS\". ....cccccccecerereccrrrec"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/479/d"
 arquivo_original: "Decretos/1993/DECRETO 479-93.pdf"
 formato_original: "pdf"

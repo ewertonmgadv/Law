@@ -3,7 +3,7 @@ titulo: "Lei 138 (Revogada pela Lei n. 2.463.2015)"
 tipo: "Lei Ordinária"
 numero: "463"
 ano: 2015
-ementa: "DISPÕE SOBRE O SERVIÇO FUNERÁRIO DO MUNICI-"
+ementa: "DISPÕE SOBRE O SERVIÇO FUNERÁRIO DO MUNICI- PIO DE LUCAS DO RIO VERDE E DÁ OUTRAS PROVI DÊNCIAS ooreneno eae Uns seo o Unentess o ds 4064"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2015/463/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis/Leis 1991 Nº 113 à 169/Lei 138 (Revogada pela Lei n. 2.463.2015).doc"

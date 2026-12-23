@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "557"
 ano: 1994
 data: "1994-04-80"
-ementa: "suplementar no valor de CR$ 34,000,9090,00 CC Trinta e Quatro"
+ementa: "suplementar no valor de CR$ 34,000,9090,00 CC Trinta e Quatro Milhões de Cruzeiros Reais), para atender ag seguintes dotações Orçamentáriass SECRETARIA MUNICIPAL DE FINANCAS «GABINETE DO SECRETARIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/557/d"
 arquivo_original: "Decretos/1994/DECRETO 557-94.pdf"
 formato_original: "pdf"

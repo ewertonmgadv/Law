@@ -3,7 +3,7 @@ titulo: "DECRETO 589-94"
 tipo: "Decreto"
 numero: "589"
 ano: 1994
-ementa: "suplementar no valor de R6 10.000,00 (Des Mi) Neaiedpara atender"
+ementa: "suplementar no valor de R6 10.000,00 (Des Mi) Neaiedpara atender a seguinte dotação Orqamentalr ias SECRETARIA MUN. EDUCAÇÃO, CULTURA E DESPORTOS GABINETE DO SECRETARIO DESPESAS DE CUSTEIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/589/d"
 arquivo_original: "Decretos/1994/DECRETO 589-94.pdf"
 formato_original: "pdf"

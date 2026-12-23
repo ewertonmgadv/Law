@@ -3,7 +3,7 @@ titulo: "DECRETO 088-89"
 tipo: "Decreto"
 numero: "88"
 ano: 1989
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUERAS"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUERAS PROVIDENCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/88/d"
 arquivo_original: "Decretos/1989/DECRETO 088-89.pdf"
 formato_original: "pdf"

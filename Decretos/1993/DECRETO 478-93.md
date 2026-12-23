@@ -3,7 +3,7 @@ titulo: "DECRETO 478-93"
 tipo: "Decreto"
 numero: "478"
 ano: 1993
-ementa: "ABRE CREDITO ADICIONAL. SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL. SUPLEMENTAR E DA OUTRAS: PROVIDENCIAS. à emas id à Ramais s PAULO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/478/d"
 arquivo_original: "Decretos/1993/DECRETO 478-93.pdf"
 formato_original: "pdf"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "489"
 ano: 1993
 data: "4993-10-23"
-ementa: "ABRE CREDITO ADICIONAL. SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL. SUPLEMENTAR E DÁ OUTRAS PROVEDENCIAS” 4 uuuuuumau"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/489/d"
 arquivo_original: "Decretos/1993/DECRETO 489-93.pdf"
 formato_original: "pdf"

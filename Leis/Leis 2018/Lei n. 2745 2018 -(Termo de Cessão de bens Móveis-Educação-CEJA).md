@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2745"
 ano: 2018
 data: "2018-03-06"
-ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cessão de Uso com a Secretaria de Estado de Educação, Esporte e Lazer-SEDUC, e dá outras providências"
+ementa: "Autoriza o Chefe do Poder Executivo a firmar Termo de Cessão de Uso com a Secretaria de Estado de Educação, Esporte e Lazer-SEDUC, e dá outras providências O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, faz saber que a Câmara Municipal aprovou e ele sanciona e promulga a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2745/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2745 2018 -(Termo de Cessão de bens Móveis-Educação-CEJA).doc"
 formato_original: "doc"

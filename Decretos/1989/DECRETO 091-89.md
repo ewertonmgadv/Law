@@ -3,7 +3,7 @@ titulo: "DECRETO 091-89"
 tipo: "Decreto"
 numero: "91"
 ano: 1989
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU- PRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/91/d"
 arquivo_original: "Decretos/1989/DECRETO 091-89.pdf"
 formato_original: "pdf"

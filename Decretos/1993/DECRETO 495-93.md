@@ -3,7 +3,7 @@ titulo: "DECRETO 495-93"
 tipo: "Decreto"
 numero: "495"
 ano: 1993
-ementa: "REAJUSTA A U.F.L. — UNIDADE FISCAL DE LUCAS —- E DA"
+ementa: "REAJUSTA A U.F.L. — UNIDADE FISCAL DE LUCAS —- E DA OUTRAS PROVIDENCIAS\" se ssssuses essere cosas"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/495/d"
 arquivo_original: "Decretos/1993/DECRETO 495-93.pdf"
 formato_original: "pdf"

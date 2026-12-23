@@ -3,7 +3,7 @@ titulo: "DECRETO 457-93"
 tipo: "Decreto"
 numero: "457"
 ano: 1993
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DÁ OUTRAS PROVEDÊNCIASO « aunumunaa"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/457/d"
 arquivo_original: "Decretos/1993/DECRETO 457-93.pdf"
 formato_original: "pdf"

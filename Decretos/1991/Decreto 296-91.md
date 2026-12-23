@@ -3,7 +3,7 @@ titulo: "Decreto 296-91"
 tipo: "Decreto"
 numero: "296"
 ano: 1991
-ementa: "PRORROGA PRAZO DE PAGAMENTO PARCELA"
+ementa: "PRORROGA PRAZO DE PAGAMENTO PARCELA À VISTA DE CONTRIBUIÇÃO MELHORIA”. ."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/296/d"
 arquivo_original: "Decretos/1991/Decreto 296-91.pdf"
 formato_original: "pdf"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "587"
 ano: 1994
 data: "4994-10-43"
-ementa: "suplementar no valor de Nb 40.000,00 (Quarenta MIT Reais) para"
+ementa: "suplementar no valor de Nb 40.000,00 (Quarenta MIT Reais) para atender a seguinte dotação Orgamentdrias SECRETARIA MUN. VIAÇÃO, OBRAS E SERVIÇOS URBANOS GABINETE DO SECRETARIO DESPESAS DE. CUSTEIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/587/d"
 arquivo_original: "Decretos/1994/DECRETO 587-94.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 671-96"
 tipo: "Decreto"
 numero: "671"
 ano: 1996
-ementa: "ABRE CRÉDITO ADICIONAL SRELEMENTAR) E"
+ementa: "ABRE CRÉDITO ADICIONAL SRELEMENTAR) E DA OUTRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/671/d"
 arquivo_original: "Decretos/1996/DECRETO 671-96.pdf"
 formato_original: "pdf"

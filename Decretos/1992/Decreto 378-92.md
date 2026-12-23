@@ -3,7 +3,7 @@ titulo: "Decreto 378-92"
 tipo: "Decreto"
 numero: "378"
 ano: 1992
-ementa: "REAJUSTA REGIME DE DIÁRIAS E DÁ"
+ementa: "REAJUSTA REGIME DE DIÁRIAS E DÁ OUTRAS PROVIDÊNCIAS\"..........."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/378/d"
 arquivo_original: "Decretos/1992/Decreto 378-92.pdf"
 formato_original: "pdf"

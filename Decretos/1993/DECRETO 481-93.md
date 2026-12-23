@@ -3,7 +3,7 @@ titulo: "DECRETO 481-93"
 tipo: "Decreto"
 numero: "481"
 ano: 1993
-ementa: "REAJUSTA A U.F.L.- UNIDADE FISCAL DE"
+ementa: "REAJUSTA A U.F.L.- UNIDADE FISCAL DE LUCAS E DÁ OUTRAS PROVIDÊNCIAS\". ....."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/481/d"
 arquivo_original: "Decretos/1993/DECRETO 481-93.pdf"
 formato_original: "pdf"

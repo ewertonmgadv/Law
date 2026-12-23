@@ -3,7 +3,7 @@ titulo: "Decreto 298-91"
 tipo: "Decreto"
 numero: "298"
 ano: 1991
-ementa: "INSTITUI COMISSÃO ESPECIAL DE LICITAÇÃO"
+ementa: "INSTITUI COMISSÃO ESPECIAL DE LICITAÇÃO PARA JULGAMENTO ESPECIFICO DOS CONVITES 027/91; 008/91 e 020/01.\" aus ua va we má má"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/298/d"
 arquivo_original: "Decretos/1991/Decreto 298-91.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 182-90"
 tipo: "Decreto"
 numero: "182"
 ano: 1990
-ementa: "NOMEIA OS REPRESENTANTES DA COMISSÃO"
+ementa: "NOMEIA OS REPRESENTANTES DA COMISSÃO INTERINSTITUCIONAL DE SAÚDE\" cesacase"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/182/d"
 arquivo_original: "Decretos/1990/DECRETO 182-90.pdf"
 formato_original: "pdf"

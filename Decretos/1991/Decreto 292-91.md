@@ -3,7 +3,7 @@ titulo: "Decreto 292-91"
 tipo: "Decreto"
 numero: "292"
 ano: 1991
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS. ..ccocococcecosseses"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/292/d"
 arquivo_original: "Decretos/1991/Decreto 292-91.pdf"
 formato_original: "pdf"

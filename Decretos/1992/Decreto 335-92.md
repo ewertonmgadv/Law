@@ -3,7 +3,7 @@ titulo: "Decreto 335-92"
 tipo: "Decreto"
 numero: "335"
 ano: 1992
-ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 16, 17 e"
+ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 16, 17 e 18 DA. QUADRA 897 «xau wamamemimimemamems"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/335/d"
 arquivo_original: "Decretos/1992/Decreto 335-92.pdf"
 formato_original: "pdf"

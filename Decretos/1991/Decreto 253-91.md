@@ -3,7 +3,7 @@ titulo: "Decreto 253-91"
 tipo: "Decreto"
 numero: "253"
 ano: 1991
-ementa: "NOMEIA, PARA CARGO DE PROVIMENTO EFETIVO,"
+ementa: "NOMEIA, PARA CARGO DE PROVIMENTO EFETIVO, FUNCIONARIO APROVADO EM CONCURSO”, n"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/253/d"
 arquivo_original: "Decretos/1991/Decreto 253-91.pdf"
 formato_original: "pdf"

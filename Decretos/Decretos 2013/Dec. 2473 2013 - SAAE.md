@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2473"
 ano: 2013
 data: "2013-03-25"
-ementa: "Abre Crédito Adicional Suplementar e dá"
+ementa: "Abre Crédito Adicional Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2013/2473/d"
 arquivo_original: "Decretos/Decretos 2013/Dec. 2473 2013 - SAAE.doc"
 formato_original: "doc"

@@ -3,7 +3,7 @@ titulo: "DECRETO 150-90"
 tipo: "Decreto"
 numero: "150"
 ano: 1990
-ementa: "CRIA O CONSELHO MUNICIPAL DE SAUDE E DA"
+ementa: "CRIA O CONSELHO MUNICIPAL DE SAUDE E DA OUTRAS PROVIDÊNCIAS”. .auuucccnunencunto"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/150/d"
 arquivo_original: "Decretos/1990/DECRETO 150-90.pdf"
 formato_original: "pdf"

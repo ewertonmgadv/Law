@@ -3,7 +3,7 @@ titulo: "DECRETO 604-95"
 tipo: "Decreto"
 numero: "604"
 ano: 1995
-ementa: "CRIA E FIXA PONTO DE TÁXI NO BAIRRO CIDADE NOVA,"
+ementa: "CRIA E FIXA PONTO DE TÁXI NO BAIRRO CIDADE NOVA, El LUCAS DO RIO VERDE/UT., E DÁ OUTRAS PROVIDÊN CIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/604/d"
 arquivo_original: "Decretos/1995/DECRETO 604-95.pdf"
 formato_original: "pdf"

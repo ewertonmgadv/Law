@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "196"
 ano: 1990
 data: "1990-08-15"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA Em/SICEIZO. SUMUL. BRE CREDITO oa + SUPLEMENTAR B D! PROVIDÊNCI! q dnibecnnocosncca cerne sc senado e"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/196/d"
 arquivo_original: "Decretos/1990/DECRETO 196-90.pdf"
 formato_original: "pdf"

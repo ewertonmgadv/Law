@@ -3,7 +3,7 @@ titulo: "Decreto 398-92"
 tipo: "Decreto"
 numero: "398"
 ano: 1992
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/398/d"
 arquivo_original: "Decretos/1992/Decreto 398-92.pdf"
 formato_original: "pdf"

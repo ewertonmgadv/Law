@@ -3,7 +3,7 @@ titulo: "DECRETO 652-96"
 tipo: "Decreto"
 numero: "652"
 ano: 1996
-ementa: "DETERMINA PONTO FACULTATIVO NO MUNICIPIO DE LUCAS"
+ementa: "DETERMINA PONTO FACULTATIVO NO MUNICIPIO DE LUCAS DO RIO VERDE NO DIA 19/02/96 E DIA 21/02/96 ATE AS 12:00 HORAS ( Aa"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/652/d"
 arquivo_original: "Decretos/1996/DECRETO 652-96.pdf"
 formato_original: "pdf"

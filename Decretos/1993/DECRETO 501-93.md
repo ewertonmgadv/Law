@@ -3,7 +3,7 @@ titulo: "DECRETO 501-93"
 tipo: "Decreto"
 numero: "501"
 ano: 1993
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DÁ OUTRAS PROVEDÊNCIAS” & 1 uuuumunu"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/501/d"
 arquivo_original: "Decretos/1993/DECRETO 501-93.pdf"
 formato_original: "pdf"

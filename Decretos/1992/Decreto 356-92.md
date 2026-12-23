@@ -3,7 +3,7 @@ titulo: "Decreto 356-92"
 tipo: "Decreto"
 numero: "356"
 ano: 1992
-ementa: "DEFINE SERVIÇOS ODONTOLÓGICOS ESSENCIAIS” |"
+ementa: "DEFINE SERVIÇOS ODONTOLÓGICOS ESSENCIAIS” | ,999999999999999299"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/356/d"
 arquivo_original: "Decretos/1992/Decreto 356-92.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 222-90"
 tipo: "Decreto"
 numero: "222"
 ano: 1990
-ementa: "AUTORIZA A OCUPAÇÃO DO LOTE 02 e 03 DA"
+ementa: "AUTORIZA A OCUPAÇÃO DO LOTE 02 e 03 DA QUADRA 16=L DA CIDADE NOVA pcsséndasda 7º 199090999909999999090904 | WERNER HAROLDO KOTHRADE, Prefeito Municipal de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribui"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/222/d"
 arquivo_original: "Decretos/1990/DECRETO 222-90.pdf"
 formato_original: "pdf"

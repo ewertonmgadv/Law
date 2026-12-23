@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1865"
 ano: 2010
 data: "2010-08-09"
-ementa: "Dispõe sobre as condições de funcionamento dos"
+ementa: "Dispõe sobre as condições de funcionamento dos estúdios de tatuagem e estúdios de piercing e proibição de menores de idade realizar tal procedimento."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2010/1865/l"
 arquivo_original: "Leis/Leis 2010/Lei 1865 2010 estudio de tatuagem.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 395-92"
 tipo: "Decreto"
 numero: "395"
 ano: 1992
-ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 01 a 04 e"
+ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 01 a 04 e 15 a 18 DA QUADRA 49 — CIDADE NOVA\"...."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/395/d"
 arquivo_original: "Decretos/1992/Decreto 395-92.pdf"
 formato_original: "pdf"

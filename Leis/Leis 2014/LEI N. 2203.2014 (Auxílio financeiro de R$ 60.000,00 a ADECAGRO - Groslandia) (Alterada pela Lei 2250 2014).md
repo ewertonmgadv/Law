@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2203"
 ano: 2014
 data: "2014-02-12"
-ementa: "Autoriza o Poder Executivo Municipal firmar Convênio com a Associação de Desenvolvimento Comunitário da Agrovila Groslândia no valor de R$ 73.500,00 (setenta e três mil e quinhentos reais) e dá outras providências.* (Redação dada pela Lei Municipal nº 2250 de 16 de abril de 2014)"
+ementa: "Autoriza o Poder Executivo Municipal firmar Convênio com a Associação de Desenvolvimento Comunitário da Agrovila Groslândia no valor de R$ 73.500,00 (setenta e três mil e quinhentos reais) e dá outras providências.* (Redação dada pela Lei Municipal nº 2250 de 16 de abril de 2014) O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara Municipal aprovou, e eu s"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2203/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2203.2014 (Auxílio financeiro de R$ 60.000,00 a ADECAGRO - Groslandia) (Alterada pela Lei 2250 2014).doc"
 formato_original: "doc"

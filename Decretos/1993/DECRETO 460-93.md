@@ -3,7 +3,7 @@ titulo: "DECRETO 460-93"
 tipo: "Decreto"
 numero: "460"
 ano: 1993
-ementa: "REAJUSTA O REGIME DE DIÁRIAS E DA OUTRAS"
+ementa: "REAJUSTA O REGIME DE DIÁRIAS E DA OUTRAS PROVIDÊNCIAS\". ...ccccccecerccrrecccecca"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/460/d"
 arquivo_original: "Decretos/1993/DECRETO 460-93.pdf"
 formato_original: "pdf"

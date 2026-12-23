@@ -3,7 +3,7 @@ titulo: "DECRETO 679-96"
 tipo: "Decreto"
 numero: "679"
 ano: 1996
-ementa: "NOMEIA APROVADO EM CONCURSO PÚBLICO"
+ementa: "NOMEIA APROVADO EM CONCURSO PÚBLICO 9999999999 9999999"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/679/d"
 arquivo_original: "Decretos/1996/DECRETO 679-96.pdf"
 formato_original: "pdf"

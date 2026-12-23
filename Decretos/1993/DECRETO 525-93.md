@@ -3,7 +3,7 @@ titulo: "DECRETO 525-93"
 tipo: "Decreto"
 numero: "525"
 ano: 1993
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR NO ORÇA —"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR NO ORÇA — MENTO DO SAAE - SERVIÇO AUTONOMO DE AGUA E ESGOTO E DA OUTRAS PROVIDENCIAS\". ......c...."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/525/d"
 arquivo_original: "Decretos/1993/DECRETO 525-93.pdf"
 formato_original: "pdf"

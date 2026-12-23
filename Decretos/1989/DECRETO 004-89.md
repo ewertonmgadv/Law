@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "4"
 ano: 1989
 data: "1989-03-01"
-ementa: "REGULAMENTA A APLICAÇÃO DA LEI Nº"
+ementa: "REGULAMENTA A APLICAÇÃO DA LEI Nº ; U78/89 QUE INSTITUI O IMPOSTO MUNICIPAL SOBRE Publico d lim DE TRANSMISSÃO \"INTER VIVOS\" A QUAL- QUER TITULO E DA OUTRAS PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/4/d"
 arquivo_original: "Decretos/1989/DECRETO 004-89.pdf"
 formato_original: "pdf"

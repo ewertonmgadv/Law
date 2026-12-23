@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "345"
 ano: 1992
 data: "1992-05-22"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA Prefeitura Municipal de Lucas do Rio Verde —» OUTRAS PROVIDÊNCIAS. ......cccccccorcoree |"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/345/d"
 arquivo_original: "Decretos/1992/Decreto 345-92.pdf"
 formato_original: "pdf"

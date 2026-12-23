@@ -3,7 +3,7 @@ titulo: "Decreto 369-92"
 tipo: "Decreto"
 numero: "369"
 ano: 1992
-ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 07 E 08"
+ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 07 E 08 DA QUADRA 77"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/369/d"
 arquivo_original: "Decretos/1992/Decreto 369-92.pdf"
 formato_original: "pdf"

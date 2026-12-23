@@ -3,7 +3,7 @@ titulo: "Decreto 248-91"
 tipo: "Decreto"
 numero: "248"
 ano: 1991
-ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO,"
+ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO, FUNCIONARIOS APROVADOS EM CONCURSO."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/248/d"
 arquivo_original: "Decretos/1991/Decreto 248-91.pdf"
 formato_original: "pdf"

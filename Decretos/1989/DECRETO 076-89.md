@@ -3,7 +3,7 @@ titulo: "DECRETO 076-89"
 tipo: "Decreto"
 numero: "76"
 ano: 1989
-ementa: "REAJUSTA A UFL - UNIDADE FISCAL DE LUCAS -"
+ementa: "REAJUSTA A UFL - UNIDADE FISCAL DE LUCAS - DE Nc:$5,00 PARA NC$25,00..creceneceserecas"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/76/d"
 arquivo_original: "Decretos/1989/DECRETO 076-89.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 245-90"
 tipo: "Decreto"
 numero: "245"
 ano: 1990
-ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO,"
+ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO, FUNCIONARIOS APROVADOS EM CONCURSO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/245/d"
 arquivo_original: "Decretos/1990/DECRETO 245-90.pdf"
 formato_original: "pdf"

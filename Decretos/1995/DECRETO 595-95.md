@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "595"
 ano: 1995
 data: "1995-01-03"
-ementa: "REGULAMENTA A CONTAGEM DE PONTOS PARA APURAÇÃO DE MÉDIAS"
+ementa: "REGULAMENTA A CONTAGEM DE PONTOS PARA APURAÇÃO DE MÉDIAS PARA PROVA DE TITULOS E DA OUTRAS PROVIDENCIAS\"."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/595/d"
 arquivo_original: "Decretos/1995/DECRETO 595-95.pdf"
 formato_original: "pdf"

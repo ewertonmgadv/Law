@@ -3,7 +3,7 @@ titulo: "Decreto 390-92"
 tipo: "Decreto"
 numero: "390"
 ano: 1992
-ementa: "suplementar no valor de CR$ J10.000.000,060 L(Trexentos e Dex"
+ementa: "suplementar no valor de CR$ J10.000.000,060 L(Trexentos e Dex Milhões de Cruzeiros ) para atender as seguintes dotações Orçamentárias!"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/390/d"
 arquivo_original: "Decretos/1992/Decreto 390-92.pdf"
 formato_original: "pdf"

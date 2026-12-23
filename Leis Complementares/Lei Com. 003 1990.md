@@ -4,7 +4,7 @@ tipo: "Lei Complementar"
 numero: "3"
 ano: 1990
 data: "1990-12-03"
-ementa: "DISPÕE SOBRE O PLANO DE CARREIRA E VENCIMENTO"
+ementa: "DISPÕE SOBRE O PLANO DE CARREIRA E VENCIMENTO DOS FUNCIONÁRIOS DA PREFEITURA MUNICIPAL DE LUCAS DO NIO VENDE E DÁ OUTRAS PROVIDÊNCIAS”..."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1990/3/l"
 arquivo_original: "Leis Complementares/Lei Com. 003 1990.pdf"
 formato_original: "pdf"

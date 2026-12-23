@@ -3,7 +3,7 @@ titulo: "Decreto 288-91"
 tipo: "Decreto"
 numero: "288"
 ano: 1991
-ementa: "REGULAMENTA O ATENDIMENTO À SAÍDE PREVISTO"
+ementa: "REGULAMENTA O ATENDIMENTO À SAÍDE PREVISTO NOS ARTS. 24 E SEGUINTES DA LEI Nº 109/90"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/288/d"
 arquivo_original: "Decretos/1991/Decreto 288-91.pdf"
 formato_original: "pdf"

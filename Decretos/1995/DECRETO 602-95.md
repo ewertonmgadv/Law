@@ -3,7 +3,7 @@ titulo: "DECRETO 602-95"
 tipo: "Decreto"
 numero: "602"
 ano: 1995
-ementa: "FIXA PRAZO, CONDIÇÕES E CONCEDE DESCONTO PA"
+ementa: "FIXA PRAZO, CONDIÇÕES E CONCEDE DESCONTO PA RA PAGAMENTO DO IMPOSTO SOBRE 4 PROPRIEDADE PREDIAL E TERRITORIAL URBANA - IPTU, REFE- RENTE 40 EXERCÍCIO DE 1995."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/602/d"
 arquivo_original: "Decretos/1995/DECRETO 602-95.pdf"
 formato_original: "pdf"

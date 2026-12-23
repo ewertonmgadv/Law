@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "1840"
 ano: 2008
 data: "2008-07-16"
-ementa: "Abre credito adicional suplementar e da outras"
+ementa: "Abre credito adicional suplementar e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1840/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1840 2008 - Suplementação.doc"
 formato_original: "doc"

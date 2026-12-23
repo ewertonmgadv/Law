@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "311"
 ano: 1991
 data: "1990-12-05"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS. ecccssscosonccccrsaceve"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/311/d"
 arquivo_original: "Decretos/1991/Decreto 311-91.pdf"
 formato_original: "pdf"

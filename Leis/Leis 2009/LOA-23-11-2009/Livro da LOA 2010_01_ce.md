@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1773"
 ano: 2009
 data: "2009-11-23"
-ementa: "Estima a Receita e fixa a Despesa do Município de"
+ementa: "Estima a Receita e fixa a Despesa do Município de Lucas do Rio Verde, Estado de Mato Grosso, para o Exercício Financeiro de 2010, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2009/1773/l"
 arquivo_original: "Leis/Leis 2009/LOA-23-11-2009/Livro da LOA 2010_01_ce.pdf"
 formato_original: "pdf"

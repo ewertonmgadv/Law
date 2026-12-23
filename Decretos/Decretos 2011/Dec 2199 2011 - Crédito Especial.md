@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2199"
 ano: 2011
 data: "2011-04-01"
-ementa: "Abre Crédito Especial e dá outras"
+ementa: "Abre Crédito Especial e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2199/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2199 2011 - Crédito Especial.doc"
 formato_original: "doc"

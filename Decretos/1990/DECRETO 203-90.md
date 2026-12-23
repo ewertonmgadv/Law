@@ -3,7 +3,7 @@ titulo: "DECRETO 203-90"
 tipo: "Decreto"
 numero: "203"
 ano: 1990
-ementa: "AUTORIZAA A OCUPAÇÃO DOS LOTES 06 e 13 DA"
+ementa: "AUTORIZAA A OCUPAÇÃO DOS LOTES 06 e 13 DA UADRA 89 DA CIDADE NOVA - SETOR INDUSTRIAL"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/203/d"
 arquivo_original: "Decretos/1990/DECRETO 203-90.pdf"
 formato_original: "pdf"

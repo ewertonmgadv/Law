@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2927"
 ano: 2019
 data: "2019-05-17"
-ementa: "Define as atividades turísticas que especifica como atividades de Turismo Rural"
+ementa: "Define as atividades turísticas que especifica como atividades de Turismo Rural O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara municipal aprovou e eu sanciono e promulgo a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2927/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2927 2019 - Proj.15 legislativo-Define atividades turísticas como atividades de Turismo Rural.doc"
 formato_original: "doc"

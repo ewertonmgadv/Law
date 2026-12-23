@@ -3,7 +3,7 @@ titulo: "Decreto 413-92"
 tipo: "Decreto"
 numero: "413"
 ano: 1992
-ementa: "suplementar no valor de CR$ 45.916.567,04 € Quarenta e Cinco"
+ementa: "suplementar no valor de CR$ 45.916.567,04 € Quarenta e Cinco Milhões Novecentos e Dezeseis Mil, Quinhentos e Sescenta e Sete Cruzeiros, e Um Centavo), para atender as seguintes dotações Orcamentariass SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/413/d"
 arquivo_original: "Decretos/1992/Decreto 413-92.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 549-94"
 tipo: "Decreto"
 numero: "549"
 ano: 1994
-ementa: "FIXA PRAZO PARA PAGAMENTO DE ALVARÁS DE"
+ementa: "FIXA PRAZO PARA PAGAMENTO DE ALVARÁS DE LOCALIZAÇÃO E FUNCIONAMENTO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/549/d"
 arquivo_original: "Decretos/1994/DECRETO 549-94.pdf"
 formato_original: "pdf"

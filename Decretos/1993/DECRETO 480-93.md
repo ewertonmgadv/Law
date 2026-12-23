@@ -3,7 +3,7 @@ titulo: "DECRETO 480-93"
 tipo: "Decreto"
 numero: "480"
 ano: 1993
-ementa: "ALTERA MÉTODOS DE AVALIAÇÃO DE IMÓVEIS SUJEITOS"
+ementa: "ALTERA MÉTODOS DE AVALIAÇÃO DE IMÓVEIS SUJEITOS À“TRIBUEAÇÃO! DE TB pesa serspasase egos"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/480/d"
 arquivo_original: "Decretos/1993/DECRETO 480-93.pdf"
 formato_original: "pdf"

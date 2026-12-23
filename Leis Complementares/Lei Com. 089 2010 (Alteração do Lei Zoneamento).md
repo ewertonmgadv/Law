@@ -4,7 +4,7 @@ tipo: "Lei Complementar"
 numero: "89"
 ano: 2010
 data: "2010-10-22"
-ementa: "Altera Anexos da Lei Complementar N. 57/2007,"
+ementa: "Altera Anexos da Lei Complementar N. 57/2007, que dispõe sobre o Zoneamento do Uso e da Ocupação do Solo Urbano no município de Lucas do Rio Verde."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2010/89/l"
 arquivo_original: "Leis Complementares/Lei Com. 089 2010 (Alteração do Lei Zoneamento).pdf"
 formato_original: "pdf"

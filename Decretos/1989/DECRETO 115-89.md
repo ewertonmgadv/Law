@@ -3,7 +3,7 @@ titulo: "DECRETO 115-89"
 tipo: "Decreto"
 numero: "115"
 ano: 1989
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/115/d"
 arquivo_original: "Decretos/1989/DECRETO 115-89.pdf"
 formato_original: "pdf"

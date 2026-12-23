@@ -3,7 +3,7 @@ titulo: "Decreto 283-91"
 tipo: "Decreto"
 numero: "283"
 ano: 1991
-ementa: "INSTITUI EXIGÊNCIA DE APRESENTAÇÃO DE"
+ementa: "INSTITUI EXIGÊNCIA DE APRESENTAÇÃO DE PROJETOS DE CONSTRUÇÕES”. ..ccxeuaenso"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/283/d"
 arquivo_original: "Decretos/1991/Decreto 283-91.pdf"
 formato_original: "pdf"

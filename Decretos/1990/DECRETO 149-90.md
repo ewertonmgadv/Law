@@ -3,7 +3,7 @@ titulo: "DECRETO 149-90"
 tipo: "Decreto"
 numero: "149"
 ano: 1990
-ementa: "REAJUSTA TABELA DE PREÇOS MINIMOS DO"
+ementa: "REAJUSTA TABELA DE PREÇOS MINIMOS DO I.T.B.I. E DA OUTRAS PROVIDÊNCIAS”..."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/149/d"
 arquivo_original: "Decretos/1990/DECRETO 149-90.pdf"
 formato_original: "pdf"

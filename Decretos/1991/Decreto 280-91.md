@@ -3,7 +3,7 @@ titulo: "Decreto 280-91"
 tipo: "Decreto"
 numero: "280"
 ano: 1991
-ementa: "FIXA O VALOR DOS IMÓVEIS PARA FINS DE TRIBU="
+ementa: "FIXA O VALOR DOS IMÓVEIS PARA FINS DE TRIBU= TR"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/280/d"
 arquivo_original: "Decretos/1991/Decreto 280-91.pdf"
 formato_original: "pdf"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "410"
 ano: 1992
 data: "4992-12-22"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E Dê OUTRAS PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/410/d"
 arquivo_original: "Decretos/1992/Decreto 410-92.pdf"
 formato_original: "pdf"

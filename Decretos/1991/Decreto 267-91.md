@@ -3,7 +3,7 @@ titulo: "Decreto 267-91"
 tipo: "Decreto"
 numero: "267"
 ano: 1991
-ementa: "PRORROGA PRAZO DE PAGAMENTO E AUTORIZA"
+ementa: "PRORROGA PRAZO DE PAGAMENTO E AUTORIZA CONCESSÃO DE DESCONTO PARA PAGAMENTO À VISTA DOS CARNÊS DE LUZ”... «zencesencas"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/267/d"
 arquivo_original: "Decretos/1991/Decreto 267-91.pdf"
 formato_original: "pdf"

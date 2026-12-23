@@ -3,7 +3,7 @@ titulo: "DECRETO 488-93"
 tipo: "Decreto"
 numero: "488"
 ano: 1993
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DÁ OUTRAS PROVEDÊNCIAS” «uu uuuuuuu"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/488/d"
 arquivo_original: "Decretos/1993/DECRETO 488-93.pdf"
 formato_original: "pdf"

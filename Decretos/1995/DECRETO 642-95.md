@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "642"
 ano: 1995
 data: "1995-12-29"
-ementa: "Homologa Resultado de Concursos Públicos"
+ementa: "Homologa Resultado de Concursos Públicos 2990990000 009 O Senhor PAULO VICENTE NUNES, Prefeito Municipal de LUCAS DO RIO VERDE, Estado de Mato Grosso, no uso de suas atribuições legais:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/642/d"
 arquivo_original: "Decretos/1995/DECRETO 642-95.pdf"
 formato_original: "pdf"

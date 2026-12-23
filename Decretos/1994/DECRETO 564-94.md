@@ -3,7 +3,7 @@ titulo: "DECRETO 564-94"
 tipo: "Decreto"
 numero: "564"
 ano: 1994
-ementa: "REGULAMENTA OS ARTIGOS 254 E 270 E PARÁGRAFOS"
+ementa: "REGULAMENTA OS ARTIGOS 254 E 270 E PARÁGRAFOS DA LEI COMPLEMENTAR No. 007/93 - CODIGO TRIBUTÁRIO MUNICIPALO aaa csunansacenananaanema"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/564/d"
 arquivo_original: "Decretos/1994/DECRETO 564-94.pdf"
 formato_original: "pdf"

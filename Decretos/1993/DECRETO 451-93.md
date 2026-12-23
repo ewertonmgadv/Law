@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "451"
 ano: 1993
 data: "1993-06-24"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/451/d"
 arquivo_original: "Decretos/1993/DECRETO 451-93.pdf"
 formato_original: "pdf"

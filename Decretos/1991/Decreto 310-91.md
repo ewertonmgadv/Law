@@ -3,7 +3,7 @@ titulo: "Decreto 310-91"
 tipo: "Decreto"
 numero: "310"
 ano: 1991
-ementa: "NOMEIA, PARA CARGO DE PROVIMENTO EFETIVO"
+ementa: "NOMEIA, PARA CARGO DE PROVIMENTO EFETIVO FUNCIONARIO APROVADO EM CONCURSO”......."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/310/d"
 arquivo_original: "Decretos/1991/Decreto 310-91.pdf"
 formato_original: "pdf"

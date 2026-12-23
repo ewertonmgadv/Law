@@ -3,7 +3,7 @@ titulo: "DECRETO 661-96"
 tipo: "Decreto"
 numero: "661"
 ano: 1996
-ementa: "DETERMINA PONTO FACULTATIVO O DIA 04/04/96"
+ementa: "DETERMINA PONTO FACULTATIVO O DIA 04/04/96 NO MUNICÍPIO DE LUCAS DO RIO VERDE-MT"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/661/d"
 arquivo_original: "Decretos/1996/DECRETO 661-96.pdf"
 formato_original: "pdf"

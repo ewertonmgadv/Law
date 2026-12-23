@@ -3,7 +3,7 @@ titulo: "DECRETO 461-93"
 tipo: "Decreto"
 numero: "461"
 ano: 1993
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVEDENCIASO «auunnunea 299999999"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/461/d"
 arquivo_original: "Decretos/1993/DECRETO 461-93.pdf"
 formato_original: "pdf"

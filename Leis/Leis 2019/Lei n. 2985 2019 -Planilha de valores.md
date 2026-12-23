@@ -3,7 +3,7 @@ titulo: "Lei n. 2985 2019 -Planilha de valores"
 tipo: "Lei Ordinária"
 numero: "2985"
 ano: 2019
-ementa: "Atualização Planta Generica de Valores por M²"
+ementa: "Atualização Planta Generica de Valores por M² Setor 01 01 01"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/2985/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 2985 2019 -Planilha de valores.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 262-91"
 tipo: "Decreto"
 numero: "262"
 ano: 1991
-ementa: "DESIGNA ÁREA PARA INSTALAÇÃO DE FÁBRICA DE"
+ementa: "DESIGNA ÁREA PARA INSTALAÇÃO DE FÁBRICA DE TUBOS E PRÉ HOLDADOS qua uu na A DO RR EU E DT AE E"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/262/d"
 arquivo_original: "Decretos/1991/Decreto 262-91.pdf"
 formato_original: "pdf"

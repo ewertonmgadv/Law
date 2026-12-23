@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "505"
 ano: 1993
 data: "4993-11-22"
-ementa: "ABRE CRÉDITO ADICIONAL. SUPLEMENTAR E DÁ"
+ementa: "ABRE CRÉDITO ADICIONAL. SUPLEMENTAR E DÁ OUTRAS PROVIDÊNCIAS. « «uuunununcannmumanu"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/505/d"
 arquivo_original: "Decretos/1993/DECRETO 505-93.pdf"
 formato_original: "pdf"

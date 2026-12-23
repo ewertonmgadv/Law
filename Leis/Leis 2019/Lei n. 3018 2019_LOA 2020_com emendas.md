@@ -3,7 +3,7 @@ titulo: "Lei n. 3018 2019_LOA 2020_com emendas"
 tipo: "Lei Ordinária"
 numero: "3018"
 ano: 2019
-ementa: "Orçamento - 2020 Página.: 1"
+ementa: "Orçamento - 2020 Página.: 1 ADENDO II À PORTARIA SOF Nº 4.320/64 - ANEXO I DEMONSTRAÇÃO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS R E C E I T A D E S P E S A RECEITAS CORRENTES D espesas Correntes"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2019/3018/l"
 arquivo_original: "Leis/Leis 2019/Lei n. 3018 2019_LOA 2020_com emendas.pdf"
 formato_original: "pdf"

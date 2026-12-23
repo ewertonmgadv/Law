@@ -3,7 +3,7 @@ titulo: "DECRETO 677-96"
 tipo: "Decreto"
 numero: "677"
 ano: 1996
-ementa: "ABRE CRÉDITO ADICIONAL SERENA) E"
+ementa: "ABRE CRÉDITO ADICIONAL SERENA) E DA QUTRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1996/677/d"
 arquivo_original: "Decretos/1996/DECRETO 677-96.pdf"
 formato_original: "pdf"

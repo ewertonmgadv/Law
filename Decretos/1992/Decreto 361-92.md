@@ -3,7 +3,7 @@ titulo: "Decreto 361-92"
 tipo: "Decreto"
 numero: "361"
 ano: 1992
-ementa: "REAJUSTA TABELA DE PREÇOS MÍNIMOS DE |"
+ementa: "REAJUSTA TABELA DE PREÇOS MÍNIMOS DE | ITBI E DA OUTRAS PROVIDÊNCIAS”......"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/361/d"
 arquivo_original: "Decretos/1992/Decreto 361-92.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 330-92"
 tipo: "Decreto"
 numero: "330"
 ano: 1992
-ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 15 a 17"
+ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 15 a 17 DA QUADRA 89 — CIDADE NOVA”.........."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/330/d"
 arquivo_original: "Decretos/1992/Decreto 330-92.pdf"
 formato_original: "pdf"

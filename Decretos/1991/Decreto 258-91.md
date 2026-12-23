@@ -3,7 +3,7 @@ titulo: "Decreto 258-91"
 tipo: "Decreto"
 numero: "258"
 ano: 1991
-ementa: "CRIA A COMISSÃO MUNICIPAL DE DEFESA CIVIL"
+ementa: "CRIA A COMISSÃO MUNICIPAL DE DEFESA CIVIL (combec) DO MUNICIPIO DE LUCAS DO RIO VERDE"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/258/d"
 arquivo_original: "Decretos/1991/Decreto 258-91.pdf"
 formato_original: "pdf"

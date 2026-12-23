@@ -4,7 +4,7 @@ tipo: "Lei Complementar"
 numero: "43"
 ano: 2006
 data: "2006-10-30"
-ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o"
+ementa: "Dispõe sobre o Plano de Cargos, Carreiras e Salários, fixa o quadro de pessoal, classifica cargos, função, nível e referência, do SAAE – Serviço Autônomo de Água e Esgoto do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2006/43/l"
 arquivo_original: "Leis Complementares/Lei Com. 043 2006 (PCCS SAAE)/Lei Com. 043 2006 (PCCS SAAE).pdf"
 formato_original: "pdf"

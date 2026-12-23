@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2805"
 ano: 2018
 data: "2018-05-30"
-ementa: "Denomina via pública urbana localizada no município de Lucas do Rio Verde – MT"
+ementa: "Denomina via pública urbana localizada no município de Lucas do Rio Verde – MT O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara municipal aprovou e eu sanciono e promulgo a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2805/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2805 2018 - nomeia rua vinícius de morais de cora coralina-Legislativo.doc"
 formato_original: "doc"

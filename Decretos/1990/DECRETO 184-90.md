@@ -3,7 +3,7 @@ titulo: "DECRETO 184-90"
 tipo: "Decreto"
 numero: "184"
 ano: 1990
-ementa: "AUTORIZA A AQUISIÇÃO DE MÁQUINAS E EQUIPA-"
+ementa: "AUTORIZA A AQUISIÇÃO DE MÁQUINAS E EQUIPA- MENTOS E DA CUTRAS PROVIDÊNCIAS”... cecunca"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/184/d"
 arquivo_original: "Decretos/1990/DECRETO 184-90.pdf"
 formato_original: "pdf"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "459"
 ano: 1993
 data: "1993-07-14"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DÁ OUTRAS PROVEDÊNCIAS” ...caneema"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/459/d"
 arquivo_original: "Decretos/1993/DECRETO 459-93.pdf"
 formato_original: "pdf"

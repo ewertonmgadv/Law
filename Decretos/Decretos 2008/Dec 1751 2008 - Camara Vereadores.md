@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "1751"
 ano: 2008
 data: "2008-02-14"
-ementa: "Abre credito adicional suplementar e da outras"
+ementa: "Abre credito adicional suplementar e da outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2008/1751/d"
 arquivo_original: "Decretos/Decretos 2008/Dec 1751 2008 - Camara Vereadores.doc"
 formato_original: "doc"

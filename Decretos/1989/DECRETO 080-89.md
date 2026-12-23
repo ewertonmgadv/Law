@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "80"
 ano: 1989
 data: "1989-10-13"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OU- TRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/80/d"
 arquivo_original: "Decretos/1989/DECRETO 080-89.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 414-92"
 tipo: "Decreto"
 numero: "414"
 ano: 1992
-ementa: "suplementar no valor de CR$ 1.154.942,75 € Hun Milhão, Cento e"
+ementa: "suplementar no valor de CR$ 1.154.942,75 € Hun Milhão, Cento e Cinquenta e Um Mil, Trezentos e Doze Cruzeiros, e Setenta e Cinco Centavos), para atender a seguinte dotação Orçamentárias SECRETARIA MUNICIPAL DE FINANÇAS DEPARTAMENTO DE ADMINISTRAÇÃO -"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/414/d"
 arquivo_original: "Decretos/1992/Decreto 414-92.pdf"
 formato_original: "pdf"

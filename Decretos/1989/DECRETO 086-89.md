@@ -3,7 +3,7 @@ titulo: "DECRETO 086-89"
 tipo: "Decreto"
 numero: "86"
 ano: 1989
-ementa: "FIXA O VALOR DOS IMÓVEIS PARA FINS DE"
+ementa: "FIXA O VALOR DOS IMÓVEIS PARA FINS DE PELA a 0 SS É GR d Li CRS y"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/86/d"
 arquivo_original: "Decretos/1989/DECRETO 086-89.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 308-91"
 tipo: "Decreto"
 numero: "308"
 ano: 1991
-ementa: "REVOGA CARTAS CONVITE Nº027/028/029/91"
+ementa: "REVOGA CARTAS CONVITE Nº027/028/029/91 E NOMEAÇÃO DE COMISSÃO ESPECIAL DE LI- RR e DO AA UE O NE DEC O O O O O"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/308/d"
 arquivo_original: "Decretos/1991/Decreto 308-91.pdf"
 formato_original: "pdf"

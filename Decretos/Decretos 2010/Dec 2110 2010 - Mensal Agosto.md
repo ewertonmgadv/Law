@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2110"
 ano: 2010
 data: "2010-08-02"
-ementa: "Abre Crédito Suplementar e da outras providências"
+ementa: "Abre Crédito Suplementar e da outras providências Marino Jose Franz, Prefeito Municipal de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei nº 1790/2009."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2110/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2110 2010 - Mensal Agosto.doc"
 formato_original: "doc"

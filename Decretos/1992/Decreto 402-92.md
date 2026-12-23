@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "402"
 ano: 1992
 data: "1992-12-07"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA PROVIDENCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/402/d"
 arquivo_original: "Decretos/1992/Decreto 402-92.pdf"
 formato_original: "pdf"

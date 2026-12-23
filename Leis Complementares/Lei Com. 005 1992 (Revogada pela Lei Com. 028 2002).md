@@ -4,7 +4,7 @@ tipo: "Lei Complementar"
 numero: "5"
 ano: 1992
 data: "1992-06-23"
-ementa: "Institui Código de Obras"
+ementa: "Institui Código de Obras INSTITUI CÓDIGO DE OBRAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1992/5/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/Lei Com. 005 1992 (Revogada pela Lei Com. 028 2002).doc"

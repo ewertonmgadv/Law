@@ -3,7 +3,7 @@ titulo: "Lei Com. 006 1993"
 tipo: "Lei Complementar"
 numero: "6"
 ano: 1993
-ementa: "INSTITUI NOVO LOTACIOGRAMA E FIXA NOVO PLANO DE CARREIRA"
+ementa: "INSTITUI NOVO LOTACIOGRAMA E FIXA NOVO PLANO DE CARREIRA E VENCIMENTOS DOS SERVIDORES DA PREFEITURA MUNICIPAL DE | LUCAS DO RIO VERDE E DÁ OUTRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/1993/6/l"
 arquivo_original: "Leis Complementares/Lei Com. 006 1993.pdf"
 formato_original: "pdf"

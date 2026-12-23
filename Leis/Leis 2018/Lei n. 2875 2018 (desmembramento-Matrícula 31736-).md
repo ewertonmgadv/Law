@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2875"
 ano: 2018
 data: "2018-12-04"
-ementa: "Autoriza o Chefe do Poder Executivo Municipal a desmembrar e a desafetar o imóvel que menciona e dá outras providências"
+ementa: "Autoriza o Chefe do Poder Executivo Municipal a desmembrar e a desafetar o imóvel que menciona e dá outras providências O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2875/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2875 2018 (desmembramento-Matrícula 31736-).doc"
 formato_original: "doc"

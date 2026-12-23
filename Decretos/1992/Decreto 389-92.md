@@ -3,7 +3,7 @@ titulo: "Decreto 389-92"
 tipo: "Decreto"
 numero: "389"
 ano: 1992
-ementa: "ABRE CREDITO ADICIONAL GUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL GUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/389/d"
 arquivo_original: "Decretos/1992/Decreto 389-92.pdf"
 formato_original: "pdf"

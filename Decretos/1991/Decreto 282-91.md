@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "282"
 ano: 1991
 data: "1991-06-24"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS... cosas ns maca có má"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/282/d"
 arquivo_original: "Decretos/1991/Decreto 282-91.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 195-90"
 tipo: "Decreto"
 numero: "195"
 ano: 1990
-ementa: "DISPÕE SOBRE PROIBIÇÕES EM MATÉRIA DE PROPA-"
+ementa: "DISPÕE SOBRE PROIBIÇÕES EM MATÉRIA DE PROPA- GANDA NOS LOGRADOUROS PÚBLICOS E PARTICULA - RES, NO PERÍODO ELEITORAL E DÁ OUTRAS PROVI - DÊNCIAS senenvi names semen na am ane mpea a |"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/195/d"
 arquivo_original: "Decretos/1990/DECRETO 195-90.pdf"
 formato_original: "pdf"

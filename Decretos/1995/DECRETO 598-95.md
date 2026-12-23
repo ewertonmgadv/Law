@@ -3,7 +3,7 @@ titulo: "DECRETO 598-95"
 tipo: "Decreto"
 numero: "598"
 ano: 1995
-ementa: "FIXA PRAZO PARA REQUERIMENTO E PAGAMENTO DA"
+ementa: "FIXA PRAZO PARA REQUERIMENTO E PAGAMENTO DA TAXA DE RENOVAÇÃO DE ALVARÁS DE LOCALIZAÇÃO E FUNCIONANENTO."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/598/d"
 arquivo_original: "Decretos/1995/DECRETO 598-95.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 388-92"
 tipo: "Decreto"
 numero: "388"
 ano: 1992
-ementa: "suplementar no valor de CR$ O DOG. VOO,0O ( Seis Milhões de"
+ementa: "suplementar no valor de CR$ O DOG. VOO,0O ( Seis Milhões de Cruzeiros), para atender a seguinte dotação Orçamentárias SECRETARIA MUNICIPAL DE FINANCAS DESPESAS CORRENTES DESPESAS DE CUSTEIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/388/d"
 arquivo_original: "Decretos/1992/Decreto 388-92.pdf"
 formato_original: "pdf"

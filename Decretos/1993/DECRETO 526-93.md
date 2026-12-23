@@ -3,7 +3,7 @@ titulo: "DECRETO 526-93"
 tipo: "Decreto"
 numero: "526"
 ano: 1993
-ementa: "REAJUSTA O REGIME DE DIÁRIAS E DÁ OUTRAS"
+ementa: "REAJUSTA O REGIME DE DIÁRIAS E DÁ OUTRAS PROVIDÊNCIAS\"......cccc... ecaro SST E GUS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/526/d"
 arquivo_original: "Decretos/1993/DECRETO 526-93.pdf"
 formato_original: "pdf"

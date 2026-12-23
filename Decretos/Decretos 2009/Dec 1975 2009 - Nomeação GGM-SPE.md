@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "1975"
 ano: 2009
 data: "2009-09-11"
-ementa: "Nomeia membros para compor o Grupo Gestor Municipal do projeto Saúde e Prevenção nas Escolas e da outras providências"
+ementa: "Nomeia membros para compor o Grupo Gestor Municipal do projeto Saúde e Prevenção nas Escolas e da outras providências Marino José Franz, Prefeito Municipal de Lucas do Rio Verde, Estado do Mato, Grosso no uso de suas atribuições legais, que lhe são conferidas pela a Lei; RESOLVE:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2009/1975/d"
 arquivo_original: "Decretos/Decretos 2009/Dec 1975 2009 - Nomeação GGM-SPE.doc"
 formato_original: "doc"

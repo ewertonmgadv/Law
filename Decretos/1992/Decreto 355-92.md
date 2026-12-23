@@ -3,7 +3,7 @@ titulo: "Decreto 355-92"
 tipo: "Decreto"
 numero: "355"
 ano: 1992
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR NO"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR NO ORÇAMENTO DA S.A ALE. Ca avo aro rs emu axe mm mus |"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/355/d"
 arquivo_original: "Decretos/1992/Decreto 355-92.pdf"
 formato_original: "pdf"

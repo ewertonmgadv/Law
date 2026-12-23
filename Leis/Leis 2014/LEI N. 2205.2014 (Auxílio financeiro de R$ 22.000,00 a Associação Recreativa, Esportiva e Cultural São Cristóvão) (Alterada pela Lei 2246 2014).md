@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2205"
 ano: 2014
 data: "2014-02-12"
-ementa: "Autoriza o Poder Executivo Municipal firmar Convênio com a Associação Recreativa, Esportiva e Cultural São Cristóvão no valor de R$ 35.500,00 (trinta e cinco mil e quinhentos reais) e dá outras providências.*(Redação dada pela Lei Municipal nº 2246 de 16 de abril de 2014)"
+ementa: "Autoriza o Poder Executivo Municipal firmar Convênio com a Associação Recreativa, Esportiva e Cultural São Cristóvão no valor de R$ 35.500,00 (trinta e cinco mil e quinhentos reais) e dá outras providências.*(Redação dada pela Lei Municipal nº 2246 de 16 de abril de 2014) O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara Municipal aprovou e eu sanciono e"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2014/2205/l"
 arquivo_original: "Leis/Leis 2014/LEI N. 2205.2014 (Auxílio financeiro de R$ 22.000,00 a Associação Recreativa, Esportiva e Cultural São Cristóvão) (Alterada pela Lei 2246 2014).doc"
 formato_original: "doc"

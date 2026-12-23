@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "352"
 ano: 1992
 data: "1992-06-17"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS......ccrccccrrcocos"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/352/d"
 arquivo_original: "Decretos/1992/Decreto 352-92.pdf"
 formato_original: "pdf"

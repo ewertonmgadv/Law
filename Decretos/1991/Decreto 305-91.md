@@ -3,7 +3,7 @@ titulo: "Decreto 305-91"
 tipo: "Decreto"
 numero: "305"
 ano: 1991
-ementa: "REAJUSTA TABELA DE PREÇOS MÍNIMOS DE ITBI"
+ementa: "REAJUSTA TABELA DE PREÇOS MÍNIMOS DE ITBI E DA OUTRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/305/d"
 arquivo_original: "Decretos/1991/Decreto 305-91.pdf"
 formato_original: "pdf"

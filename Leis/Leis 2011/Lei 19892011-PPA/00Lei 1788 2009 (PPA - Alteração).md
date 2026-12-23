@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1788"
 ano: 2009
 data: "2009-12-15"
-ementa: "Altera a Lei nº 1.751, de 16 de setembro de"
+ementa: "Altera a Lei nº 1.751, de 16 de setembro de 2009(PPA exercício 2010/2013) e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2009/1788/l"
 arquivo_original: "Leis/Leis 2011/Lei 19892011-PPA/00Lei 1788 2009 (PPA - Alteração).pdf"
 formato_original: "pdf"

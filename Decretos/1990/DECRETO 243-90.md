@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "243"
 ano: 1990
 data: "1990-12-26"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA O0U-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA O0U- TRAS PROVIDENCIAS. eu um sis 6 SSIS DIRIA SI RSS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/243/d"
 arquivo_original: "Decretos/1990/DECRETO 243-90.pdf"
 formato_original: "pdf"

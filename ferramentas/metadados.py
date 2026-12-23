@@ -76,9 +76,13 @@ def do_texto(corpo):
                 y = re.search(r"[/\-]\s*((?:19|20)\d{2})\b", l)
                 if y: res["ano_texto"] = int(y.group(1))
             # ementa: próxima linha que começa com verbo típico ou SÚMULA/EMENTA
-            for l2 in linhas[i + 1:i + 12]:
+            for j, l2 in enumerate(linhas[i + 1:i + 12], i + 1):
                 l2 = re.sub(r"^(S[ÚU]MULA|EMENTA)\s*:?\s*", "", l2, flags=re.I).strip(" *\"“”")
                 if re.match(VERBOS, l2, re.I):
+                    for l3 in linhas[j + 1:j + 5]:          # continua frase quebrada (PDF)
+                        if l2.rstrip().endswith(".") or re.match(r"(O\s+PREFEITO|A\s+PREFEIT|DECRETA|CONSIDERANDO|Art\.?|A\s+C[ÂA]MARA|[A-ZÁÉÍÓÚÃÕ ]{12,},)", l3):
+                            break
+                        l2 += " " + l3.strip(" *\"“”")
                     res["ementa"] = re.sub(r"\s+", " ", l2)[:400]
                     break
             break

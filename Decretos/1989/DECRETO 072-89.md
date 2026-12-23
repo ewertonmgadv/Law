@@ -3,7 +3,7 @@ titulo: "DECRETO 072-89"
 tipo: "Decreto"
 numero: "72"
 ano: 1989
-ementa: "DENOMINA DE \"ERNANI MACHADO\" A BIBLIOTECA"
+ementa: "DENOMINA DE \"ERNANI MACHADO\" A BIBLIOTECA FÚBLICA MUNICIPAL DE LUCAS DO RIO VERDE\","
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/72/d"
 arquivo_original: "Decretos/1989/DECRETO 072-89.pdf"
 formato_original: "pdf"

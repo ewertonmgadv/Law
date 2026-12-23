@@ -3,7 +3,7 @@ titulo: "DECRETO 010-89"
 tipo: "Decreto"
 numero: "10"
 ano: 1989
-ementa: "NOMEIA OS REPRESENTANTES: DOS: DIVERSOS"
+ementa: "NOMEIA OS REPRESENTANTES: DOS: DIVERSOS Public:ido , no SEGMENTOS DA SOCIEDADE, PARA CONSTI - q Lelis TULREM O CONSELHO COMUNITARIO MUNICI- pa OG125. 27 PAL E DA OUTRAS PROVIDENCIAS........0"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/10/d"
 arquivo_original: "Decretos/1989/DECRETO 010-89.pdf"
 formato_original: "pdf"

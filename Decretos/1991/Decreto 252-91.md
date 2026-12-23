@@ -3,7 +3,7 @@ titulo: "Decreto 252-91"
 tipo: "Decreto"
 numero: "252"
 ano: 1991
-ementa: "NOMEIA EXAMINADOR PARA APLICAÇÃO DE EXAME"
+ementa: "NOMEIA EXAMINADOR PARA APLICAÇÃO DE EXAME PRATICO EM CANDIDATOS À MOTQRISTAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/252/d"
 arquivo_original: "Decretos/1991/Decreto 252-91.pdf"
 formato_original: "pdf"

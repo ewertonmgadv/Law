@@ -3,7 +3,7 @@ titulo: "Decreto 320-92"
 tipo: "Decreto"
 numero: "320"
 ano: 1992
-ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO"
+ementa: "NOMEIA, PARA CARGOS DE PROVIMENTO EFETIVO FUNCIONARIOS APROVADOS EM CONCURSO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/320/d"
 arquivo_original: "Decretos/1992/Decreto 320-92.pdf"
 formato_original: "pdf"

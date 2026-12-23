@@ -3,7 +3,7 @@ titulo: "DECRETO 606-95"
 tipo: "Decreto"
 numero: "606"
 ano: 1995
-ementa: "FIXA NORHAS PARA REGINE DE ADIANTAMENTO"
+ementa: "FIXA NORHAS PARA REGINE DE ADIANTAMENTO E DÁ OUTRAS PROVIDÊNCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/606/d"
 arquivo_original: "Decretos/1995/DECRETO 606-95.pdf"
 formato_original: "pdf"

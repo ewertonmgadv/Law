@@ -3,7 +3,7 @@ titulo: "Decreto 328-92"
 tipo: "Decreto"
 numero: "328"
 ano: 1992
-ementa: "ALTERA CONSTITUIÇÃO DO CONSELHO MUNICIPAL"
+ementa: "ALTERA CONSTITUIÇÃO DO CONSELHO MUNICIPAL DE SAÚDE E DA OUTRAS PROVIDÊNCIAS”......."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/328/d"
 arquivo_original: "Decretos/1992/Decreto 328-92.pdf"
 formato_original: "pdf"

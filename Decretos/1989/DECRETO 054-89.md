@@ -3,7 +3,7 @@ titulo: "DECRETO 054-89"
 tipo: "Decreto"
 numero: "54"
 ano: 1989
-ementa: "NOMEIA OS REPRES"
+ementa: "NOMEIA OS REPRES Pub : ú ' Wescetia Br LO SIHCL LE"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/54/d"
 arquivo_original: "Decretos/1989/DECRETO 054-89.pdf"
 formato_original: "pdf"

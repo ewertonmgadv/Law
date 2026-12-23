@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1498"
 ano: 2007
 data: "2007-12-11"
-ementa: "Autoriza o Chefe do Poder Executivo Municipal, a alienar 338(trezentos e trinta e oito) lotes urbanos, aos beneficiários dos Programas Habitacionais realizados em parceria com a Caixa Econômica Federal, e dá outras providências.* (Redação dada pela Lei nº 1533 de 04 de março de 2008)"
+ementa: "Autoriza o Chefe do Poder Executivo Municipal, a alienar 338(trezentos e trinta e oito) lotes urbanos, aos beneficiários dos Programas Habitacionais realizados em parceria com a Caixa Econômica Federal, e dá outras providências.* (Redação dada pela Lei nº 1533 de 04 de março de 2008) O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso, faço saber que a Câmara Municipal aprovou e e"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2007/1498/l"
 arquivo_original: "Leis/Leis 2007/Lei 1498 2007 (Com Alteração Lei nº 1533 2008).doc"
 formato_original: "doc"

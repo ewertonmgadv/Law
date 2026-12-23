@@ -3,7 +3,7 @@ titulo: "DECRETO 417-93"
 tipo: "Decreto"
 numero: "417"
 ano: 1993
-ementa: "FIXA DATA DE VENCIMENTO PARA PAGAMENTO"
+ementa: "FIXA DATA DE VENCIMENTO PARA PAGAMENTO DE ALVARÁS E DÁ OUTRAS PROVIDÊNCIAS\". ."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/417/d"
 arquivo_original: "Decretos/1993/DECRETO 417-93.pdf"
 formato_original: "pdf"

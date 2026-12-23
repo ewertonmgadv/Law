@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2196"
 ano: 2011
 data: "2011-03-16"
-ementa: "Abre Crédito Adicional Suplementar e dá outras"
+ementa: "Abre Crédito Adicional Suplementar e dá outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2196/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2196 2011 - Suplementação.doc"
 formato_original: "doc"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "493"
 ano: 1993
 data: "1993-11-93"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVEDEÊENCIAS” & num mm una"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/493/d"
 arquivo_original: "Decretos/1993/DECRETO 493-93.pdf"
 formato_original: "pdf"

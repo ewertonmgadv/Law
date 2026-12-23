@@ -3,7 +3,7 @@ titulo: "DECRETO 423-93"
 tipo: "Decreto"
 numero: "423"
 ano: 1993
-ementa: "INSTITUI O BRAZÃO DE ARMAS DO MUNICIPIO DE"
+ementa: "INSTITUI O BRAZÃO DE ARMAS DO MUNICIPIO DE LUCAS DO RIO VERDE\"..........0c.cccccccccs"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/423/d"
 arquivo_original: "Decretos/1993/DECRETO 423-93.pdf"
 formato_original: "pdf"

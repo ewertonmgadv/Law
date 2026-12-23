@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "313"
 ano: 1991
 data: "1991-12-11"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU- TRAS PRO LDRNO CAD a a e id RIO UN TE UA"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/313/d"
 arquivo_original: "Decretos/1991/Decreto 313-91.pdf"
 formato_original: "pdf"

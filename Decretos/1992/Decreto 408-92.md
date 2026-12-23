@@ -3,7 +3,7 @@ titulo: "Decreto 408-92"
 tipo: "Decreto"
 numero: "408"
 ano: 1992
-ementa: "AUTORIZA OCUPAÇÃO LOTES 02 a 06 e 11 a 15"
+ementa: "AUTORIZA OCUPAÇÃO LOTES 02 a 06 e 11 a 15 DA QUADRA 55 DA CIDADE NOVA\".........00000"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/408/d"
 arquivo_original: "Decretos/1992/Decreto 408-92.pdf"
 formato_original: "pdf"

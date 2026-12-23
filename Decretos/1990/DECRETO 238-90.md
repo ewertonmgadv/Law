@@ -3,7 +3,7 @@ titulo: "DECRETO 238-90"
 tipo: "Decreto"
 numero: "238"
 ano: 1990
-ementa: "REGULAMENTA HORÁRIOS COMERCIAIS DURANTE"
+ementa: "REGULAMENTA HORÁRIOS COMERCIAIS DURANTE AS FESTAS DE FIM DE ANO”. ..seanencanaas"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/238/d"
 arquivo_original: "Decretos/1990/DECRETO 238-90.pdf"
 formato_original: "pdf"

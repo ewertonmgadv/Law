@@ -3,7 +3,7 @@ titulo: "DECRETO 046-89"
 tipo: "Decreto"
 numero: "46"
 ano: 1989
-ementa: "AUTORIZA AGRUPAMENTO DE LOTES PARA COMERCIO"
+ementa: "AUTORIZA AGRUPAMENTO DE LOTES PARA COMERCIO Publicad Dueto said ERES e ÊêNG IA"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/46/d"
 arquivo_original: "Decretos/1989/DECRETO 046-89.pdf"
 formato_original: "pdf"

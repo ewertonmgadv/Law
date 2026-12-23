@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2184"
 ano: 2011
 data: "2011-02-02"
-ementa: "Abre Crédito Adicional Suplementar e dá"
+ementa: "Abre Crédito Adicional Suplementar e dá Outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2184/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2184 2011 - Credito Suplementar Camara.doc"
 formato_original: "doc"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "463"
 ano: 1993
 data: "1993-07-26"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DÁ OUTRAS PROVEDÊNCIAS «uumuumnama"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/463/d"
 arquivo_original: "Decretos/1993/DECRETO 463-93.pdf"
 formato_original: "pdf"

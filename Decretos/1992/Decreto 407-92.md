@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "407"
 ano: 1992
 data: "4992-12-47"
-ementa: "suplementar no valor de CR5 419.443,.047,78 € Dezenove Milhões,"
+ementa: "suplementar no valor de CR5 419.443,.047,78 € Dezenove Milhões, Quatrocentos e Quarenta e Três Mil, Duzentos e Quarenta e Sete Cruzeiros é Setenta e Dois Centavos),para atender as seguintes - dotações Orçamentárias: INSTITUTO DE PREV. DOS SERVIDORES MUNICIPAIS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/407/d"
 arquivo_original: "Decretos/1992/Decreto 407-92.pdf"
 formato_original: "pdf"

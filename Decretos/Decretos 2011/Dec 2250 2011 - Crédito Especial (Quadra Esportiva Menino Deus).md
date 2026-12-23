@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2250"
 ano: 2011
 data: "2011-08-24"
-ementa: "Abre Crédito Especial e da outras providências"
+ementa: "Abre Crédito Especial e da outras providências MARINO JOSE FRANZ Prefeito Municipal de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e especialmente a Lei nº 1961/2011."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2250/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2250 2011 - Crédito Especial (Quadra Esportiva Menino Deus).doc"
 formato_original: "doc"

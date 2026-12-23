@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "348"
 ano: 1992
 data: "1992-06-10"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS... ..cccccccrercrerre"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/348/d"
 arquivo_original: "Decretos/1992/Decreto 348-92.pdf"
 formato_original: "pdf"

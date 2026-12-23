@@ -3,7 +3,7 @@ titulo: "Decreto 249-91"
 tipo: "Decreto"
 numero: "249"
 ano: 1991
-ementa: "REVOGA, A PEDIDO, NOMEAÇÕES DO DECRETO"
+ementa: "REVOGA, A PEDIDO, NOMEAÇÕES DO DECRETO N$ 241/90 DE 21/12/90, RECLASSIFICANDO-AS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/249/d"
 arquivo_original: "Decretos/1991/Decreto 249-91.pdf"
 formato_original: "pdf"

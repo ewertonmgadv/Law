@@ -3,7 +3,7 @@ titulo: "Decreto 374-92"
 tipo: "Decreto"
 numero: "374"
 ano: 1992
-ementa: "REAJUSTA REGIME DE DIÁRIAS E DÁ OUTRAS"
+ementa: "REAJUSTA REGIME DE DIÁRIAS E DÁ OUTRAS PROVIDÊNCIAS !'ssisjaçaa é 5 eme é ds semana"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/374/d"
 arquivo_original: "Decretos/1992/Decreto 374-92.pdf"
 formato_original: "pdf"

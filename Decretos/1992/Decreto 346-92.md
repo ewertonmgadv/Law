@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "346"
 ano: 1992
 data: "1992-05-25"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU- TRAS PROVIDÊNCIAS. ....cccccccccrrcrccereso"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/346/d"
 arquivo_original: "Decretos/1992/Decreto 346-92.pdf"
 formato_original: "pdf"

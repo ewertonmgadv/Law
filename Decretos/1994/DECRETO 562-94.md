@@ -3,7 +3,7 @@ titulo: "DECRETO 562-94"
 tipo: "Decreto"
 numero: "562"
 ano: 1994
-ementa: "PRORROGA PRAZO DE PAGAMENTO DE I.P.T.U E"
+ementa: "PRORROGA PRAZO DE PAGAMENTO DE I.P.T.U E DÁ OUTRAS PROVIDÊNCIAS\"... ..ccccccereeers ."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/562/d"
 arquivo_original: "Decretos/1994/DECRETO 562-94.pdf"
 formato_original: "pdf"

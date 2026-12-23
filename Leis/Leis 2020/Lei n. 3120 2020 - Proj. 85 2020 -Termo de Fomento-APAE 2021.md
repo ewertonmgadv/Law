@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "3120"
 ano: 2020
 data: "2020-12-21"
-ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Associação de Pais e Amigos dos Excepcionais – APAE para concessão de auxílio financeiro no valor de R$"
+ementa: "Autoriza o Poder Executivo Municipal a firmar Termo de Fomento com a Associação de Pais e Amigos dos Excepcionais – APAE para concessão de auxílio financeiro no valor de R$ 1.400.000,00 (um milhão e quatrocentos mil reais) e dá outras Providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3120/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3120 2020 - Proj. 85 2020 -Termo de Fomento-APAE 2021.doc"
 formato_original: "doc"

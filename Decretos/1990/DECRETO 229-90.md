@@ -3,7 +3,7 @@ titulo: "DECRETO 229-90"
 tipo: "Decreto"
 numero: "229"
 ano: 1990
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU- ancas TRAS PROVIDÊNCIAS. .cccosoncecerco ses ceneoro"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/229/d"
 arquivo_original: "Decretos/1990/DECRETO 229-90.pdf"
 formato_original: "pdf"

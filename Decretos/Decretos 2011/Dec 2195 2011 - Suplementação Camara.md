@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2195"
 ano: 2011
 data: "2011-03-15"
-ementa: "Abre Crédito Adicional Suplementar e"
+ementa: "Abre Crédito Adicional Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2195/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2195 2011 - Suplementação Camara.doc"
 formato_original: "doc"

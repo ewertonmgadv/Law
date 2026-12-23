@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1219"
 ano: 2005
 data: "2005-11-22"
-ementa: "Autoriza o Chefe do Poder Executivo Municipal, a alienar"
+ementa: "Autoriza o Chefe do Poder Executivo Municipal, a alienar 24(vinte e quatro) lotes urbanos, aos beneficiários do Programa Habitacional denominado “Casa Par” realizado em parceria com a Caixa Econômica Federal, e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2005/1219/l"
 arquivo_original: "Leis/Leis 2005/PDF/LEI N.º 1219 2005..pdf"
 formato_original: "pdf"

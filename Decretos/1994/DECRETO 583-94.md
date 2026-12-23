@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "583"
 ano: 1994
 data: "1994-09-42"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS. «usununueunuunnannacananas"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/583/d"
 arquivo_original: "Decretos/1994/DECRETO 583-94.pdf"
 formato_original: "pdf"

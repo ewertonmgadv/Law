@@ -4,7 +4,7 @@ tipo: "Lei Complementar"
 numero: "121"
 ano: 2013
 data: "2013-04-01"
-ementa: "Altera dispositivos e a Tabela I do Anexo I e atualiza"
+ementa: "Altera dispositivos e a Tabela I do Anexo I e atualiza os Anexos I, II, III, IV, V, VI, VII e VIII da Lei Complementar n. 114, de 14 de novembro de 2012, que trata do Plano de Cargos Carreira e Salários - PCCS dos Servidores Municipais e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-complementar/2013/121/l"
 situacao_indicada: "revogada/não vigente (conforme nome do arquivo ou pasta)"
 arquivo_original: "Leis Complementares/PCCS - Prefeitura-não vigente/Lei Comp. 121 2013/Lei Com. 121 2013 (Alteração PCCS) substitutivo 26.03.doc"

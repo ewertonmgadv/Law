@@ -3,7 +3,7 @@ titulo: "DECRETO 217-90"
 tipo: "Decreto"
 numero: "217"
 ano: 1990
-ementa: "REVOGA ESTADO BE EMERGÊNCIA IMPOSTO PELO"
+ementa: "REVOGA ESTADO BE EMERGÊNCIA IMPOSTO PELO DECRETO Nº 043/89 DE 08/08/1.989 Em 2140: 20"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/217/d"
 arquivo_original: "Decretos/1990/DECRETO 217-90.pdf"
 formato_original: "pdf"

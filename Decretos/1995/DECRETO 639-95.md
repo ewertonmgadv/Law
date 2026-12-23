@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "639"
 ano: 1995
 data: "1995-11-20"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDENCIAS..............."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/639/d"
 arquivo_original: "Decretos/1995/DECRETO 639-95.pdf"
 formato_original: "pdf"

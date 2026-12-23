@@ -3,7 +3,7 @@ titulo: "Decreto 314-91"
 tipo: "Decreto"
 numero: "314"
 ano: 1991
-ementa: "NOMEIA FISCAIS PARA O CONCURSO DE"
+ementa: "NOMEIA FISCAIS PARA O CONCURSO DE PROFESSORES”. .....cacacecccacecea"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/314/d"
 arquivo_original: "Decretos/1991/Decreto 314-91.pdf"
 formato_original: "pdf"

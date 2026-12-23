@@ -3,7 +3,7 @@ titulo: "DECRETO 469-93"
 tipo: "Decreto"
 numero: "469"
 ano: 1993
-ementa: "REGULAMENTA O CÓDIGO TRIBUTÁRIO MUNICIPAL"
+ementa: "REGULAMENTA O CÓDIGO TRIBUTÁRIO MUNICIPAL LEI COMPLEMENTAR Nº 001/89\".............."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/469/d"
 arquivo_original: "Decretos/1993/DECRETO 469-93.pdf"
 formato_original: "pdf"

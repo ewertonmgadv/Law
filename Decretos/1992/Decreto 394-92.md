@@ -3,7 +3,7 @@ titulo: "Decreto 394-92"
 tipo: "Decreto"
 numero: "394"
 ano: 1992
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA PROVIDENCIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/394/d"
 arquivo_original: "Decretos/1992/Decreto 394-92.pdf"
 formato_original: "pdf"

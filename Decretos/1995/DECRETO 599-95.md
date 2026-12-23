@@ -3,7 +3,7 @@ titulo: "DECRETO 599-95"
 tipo: "Decreto"
 numero: "599"
 ano: 1995
-ementa: "REGULAMENTA A APRESENTAÇÃO DO REGISTRO DE"
+ementa: "REGULAMENTA A APRESENTAÇÃO DO REGISTRO DE PRESTAÇÃO DE SERVIÇOS, PELO MÉTODO DE IN- FORMA TIZAÇÃO."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/599/d"
 arquivo_original: "Decretos/1995/DECRETO 599-95.pdf"
 formato_original: "pdf"

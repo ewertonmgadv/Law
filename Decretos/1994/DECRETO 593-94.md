@@ -3,7 +3,7 @@ titulo: "DECRETO 593-94"
 tipo: "Decreto"
 numero: "593"
 ano: 1994
-ementa: "CRIA E FIXA PONTO DE TÁXI NA CIDADE DE LU-"
+ementa: "CRIA E FIXA PONTO DE TÁXI NA CIDADE DE LU- CAS DO RIO VERDE/HT., E DÁ OUTRAS PROVIDÊN CIAS."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/593/d"
 arquivo_original: "Decretos/1994/DECRETO 593-94.pdf"
 formato_original: "pdf"

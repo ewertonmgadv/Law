@@ -3,7 +3,7 @@ titulo: "DECRETO 233-90"
 tipo: "Decreto"
 numero: "233"
 ano: 1990
-ementa: "DECLARA PONTO FACULTATIVO NA PREFEITURA"
+ementa: "DECLARA PONTO FACULTATIVO NA PREFEITURA MUNICIPAL - CONCURSO PÚBLICO... ..uununos"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/233/d"
 arquivo_original: "Decretos/1990/DECRETO 233-90.pdf"
 formato_original: "pdf"

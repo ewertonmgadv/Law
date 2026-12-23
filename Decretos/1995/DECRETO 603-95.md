@@ -3,7 +3,7 @@ titulo: "DECRETO 603-95"
 tipo: "Decreto"
 numero: "603"
 ano: 1995
-ementa: "CONCEDE DESCONTO PARA PAGAMENTO ANTECIPADO"
+ementa: "CONCEDE DESCONTO PARA PAGAMENTO ANTECIPADO DA TAXA DE RENOVAÇÃO DE ALVARÁS DE' LORALI ZAÇÃO E FUNCIONAMENTO,"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/603/d"
 arquivo_original: "Decretos/1995/DECRETO 603-95.pdf"
 formato_original: "pdf"

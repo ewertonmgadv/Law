@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2043"
 ano: 2010
 data: "2010-03-01"
-ementa: "Abre Crédito Adicional Suplementar e dá"
+ementa: "Abre Crédito Adicional Suplementar e dá Outras providências"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2043/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2043 2010 - Camara.doc"
 formato_original: "doc"

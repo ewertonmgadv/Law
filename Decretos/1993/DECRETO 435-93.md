@@ -3,7 +3,7 @@ titulo: "DECRETO 435-93"
 tipo: "Decreto"
 numero: "435"
 ano: 1993
-ementa: "PRORROGA PRAZO DE PAGAMENTO DE I.P.T.U. E DÁ"
+ementa: "PRORROGA PRAZO DE PAGAMENTO DE I.P.T.U. E DÁ OUTRAS PROVIDÊNCIAS\".......cccccccccserccos"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/435/d"
 arquivo_original: "Decretos/1993/DECRETO 435-93.pdf"
 formato_original: "pdf"

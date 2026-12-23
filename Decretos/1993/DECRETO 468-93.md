@@ -3,7 +3,7 @@ titulo: "DECRETO 468-93"
 tipo: "Decreto"
 numero: "468"
 ano: 1993
-ementa: "REVOGA DECRETO Nº 436/93 -— Autoriza ocupação de"
+ementa: "REVOGA DECRETO Nº 436/93 -— Autoriza ocupação de barracao de expositores\"............. ccccssesos"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/468/d"
 arquivo_original: "Decretos/1993/DECRETO 468-93.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 370-92"
 tipo: "Decreto"
 numero: "370"
 ano: 1992
-ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 01 A 06"
+ementa: "AUTORIZA A OCUPAÇÃO DOS LOTES 01 A 06 DA QUADRA 77"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/370/d"
 arquivo_original: "Decretos/1992/Decreto 370-92.pdf"
 formato_original: "pdf"

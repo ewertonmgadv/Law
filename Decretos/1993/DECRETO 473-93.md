@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "473"
 ano: 1993
 data: "1993-08-47"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDENCIAS. « aunnaunnuunuucaneca +"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/473/d"
 arquivo_original: "Decretos/1993/DECRETO 473-93.pdf"
 formato_original: "pdf"

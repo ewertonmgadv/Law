@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2822"
 ano: 2018
 data: "2018-07-02"
-ementa: "Proíbe a inauguração e a entrega de obras públicas incompletas ou que, embora concluídas, não atendam ao fim a que se destinam"
+ementa: "Proíbe a inauguração e a entrega de obras públicas incompletas ou que, embora concluídas, não atendam ao fim a que se destinam O Presidente da Câmara de Vereadores do Município de Lucas do Rio Verde, Estado de Mato Grosso, no uso de suas atribuições legais e regimentais, em especial ao que dispõe os arts. 36, § 7º, da Lei Orgânica Municipal e 30, inciso XV, do Regimento Interno desta Casa de Leis,"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2822/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2822 2018 - Inauguração de Obras Públicas-Legislativo.doc"
 formato_original: "doc"

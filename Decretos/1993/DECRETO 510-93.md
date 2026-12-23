@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "510"
 ano: 1993
 data: "1993-11-30"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDENCIAS. ..asusecsraroncornzaccucu"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/510/d"
 arquivo_original: "Decretos/1993/DECRETO 510-93.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 574-94"
 tipo: "Decreto"
 numero: "574"
 ano: 1994
-ementa: "REAJUSTA A Usa. E DÁ OUTRAS PROVIDENCIAS! 4 ua"
+ementa: "REAJUSTA A Usa. E DÁ OUTRAS PROVIDENCIAS! 4 ua à Manicipal ce 1» eos LiECO Leoa el iss press À gre"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/574/d"
 arquivo_original: "Decretos/1994/DECRETO 574-94.pdf"
 formato_original: "pdf"

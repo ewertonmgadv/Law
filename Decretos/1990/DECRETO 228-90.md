@@ -3,7 +3,7 @@ titulo: "DECRETO 228-90"
 tipo: "Decreto"
 numero: "228"
 ano: 1990
-ementa: "AUTORIZA OCUPAÇÃO DOS LOTES 03, 04 e 15"
+ementa: "AUTORIZA OCUPAÇÃO DOS LOTES 03, 04 e 15 Publi: d> noA QUADRA 89 DA CIDADE NOVA”.......crs MG."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/228/d"
 arquivo_original: "Decretos/1990/DECRETO 228-90.pdf"
 formato_original: "pdf"

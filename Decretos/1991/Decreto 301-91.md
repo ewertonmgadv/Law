@@ -3,7 +3,7 @@ titulo: "Decreto 301-91"
 tipo: "Decreto"
 numero: "301"
 ano: 1991
-ementa: "AUTORIZA OCUPAÇÃO DOS LOTES 08 a II DA"
+ementa: "AUTORIZA OCUPAÇÃO DOS LOTES 08 a II DA QUADRA 103 DA CIDADE NOVA ama ma fio snes"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/301/d"
 arquivo_original: "Decretos/1991/Decreto 301-91.pdf"
 formato_original: "pdf"

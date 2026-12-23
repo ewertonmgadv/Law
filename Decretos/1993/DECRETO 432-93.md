@@ -3,7 +3,7 @@ titulo: "DECRETO 432-93"
 tipo: "Decreto"
 numero: "432"
 ano: 1993
-ementa: "FIXA VALOR DOS IMÓVEIS URBANOS PARA FINS DE"
+ementa: "FIXA VALOR DOS IMÓVEIS URBANOS PARA FINS DE TRIBUTAÇÃO DO IMPOSTO PREDIAL E TERRITORIAL URBANO\". ...ccccccrrcorco nene recon c nene"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/432/d"
 arquivo_original: "Decretos/1993/DECRETO 432-93.pdf"
 formato_original: "pdf"

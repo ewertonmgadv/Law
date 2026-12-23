@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "466"
 ano: 1993
 data: "4993-07-30"
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDENCIAS «amena mma mma"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/466/d"
 arquivo_original: "Decretos/1993/DECRETO 466-93.pdf"
 formato_original: "pdf"

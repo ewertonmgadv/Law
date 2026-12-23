@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "2824"
 ano: 2018
 data: "2018-07-03"
-ementa: "Institui o Licenciamento Ambiental Simplificado mediante Cadastro no Município de Lucas do Rio Verde"
+ementa: "Institui o Licenciamento Ambiental Simplificado mediante Cadastro no Município de Lucas do Rio Verde O Prefeito do Município de Lucas do Rio Verde, Estado de Mato Grosso. Faço saber que a Câmara municipal aprovou o seguinte Projeto de Lei:"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2018/2824/l"
 arquivo_original: "Leis/Leis 2018/Lei n. 2824 2018-Proj. 30 Leg-Institui o Licenciamento Ambiental simplificado.doc"
 formato_original: "doc"

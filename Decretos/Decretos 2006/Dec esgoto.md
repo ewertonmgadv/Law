@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "1531"
 ano: 2006
 data: "2006-06-30"
-ementa: "Determina que os projetos de construções e parcelamentos de solo sejam submetidos a"
+ementa: "Determina que os projetos de construções e parcelamentos de solo sejam submetidos a Fixa condições para a aprovoação dire autoriza a cobrança da tarifa do serviço de esgoto sanitário na rede pública e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2006/1531/d"
 arquivo_original: "Decretos/Decretos 2006/Dec esgoto.doc"
 formato_original: "doc"

@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "333"
 ano: 1992
 data: "1992-04-06"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÔNCIAS o qué duo Sid Siociididrçid dire did drÔ 976 650 Mio rdira doi did"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/333/d"
 arquivo_original: "Decretos/1992/Decreto 333-92.pdf"
 formato_original: "pdf"

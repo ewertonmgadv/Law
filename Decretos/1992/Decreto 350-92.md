@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "350"
 ano: 1992
 data: "1992-06-12"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA |"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA | ÓDTRAS PROVIDENCIAS . cu cs va coco cacamems so |"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/350/d"
 arquivo_original: "Decretos/1992/Decreto 350-92.pdf"
 formato_original: "pdf"

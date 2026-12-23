@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1868"
 ano: 2010
 data: "2010-08-20"
-ementa: "Dispõe sobre as diretrizes para a elaboração da lei"
+ementa: "Dispõe sobre as diretrizes para a elaboração da lei orçamentária para o exercício de 2011 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2010/1868/l"
 arquivo_original: "Leis/Leis 2010/LDO 10-11-2010/LivroLDO_TCE2011_Previ.pdf"
 formato_original: "pdf"

@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "3077"
 ano: 2020
 data: "2020-07-15"
-ementa: "Torna obrigatório o atendimento preferencial às pessoas com Transtorno do Espectro Autista nos estabelecimentos públicos e privados do Município de Lucas do Rio Verde e dá outras Providências"
+ementa: "Torna obrigatório o atendimento preferencial às pessoas com Transtorno do Espectro Autista nos estabelecimentos públicos e privados do Município de Lucas do Rio Verde e dá outras Providências Poder Legislativo."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2020/3077/l"
 arquivo_original: "Leis/Leis 2020/Lei n. 3077 2020 - Atendimento Preferencial - Espectro Autista.doc"
 formato_original: "doc"

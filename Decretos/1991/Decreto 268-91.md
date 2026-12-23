@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "268"
 ano: 1991
 data: "1991-04-18"
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS VWiliDosecosecccroco once coce"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/268/d"
 arquivo_original: "Decretos/1991/Decreto 268-91.pdf"
 formato_original: "pdf"

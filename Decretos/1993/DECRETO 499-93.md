@@ -3,7 +3,7 @@ titulo: "DECRETO 499-93"
 tipo: "Decreto"
 numero: "499"
 ano: 1993
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS. «uumumumnumum una"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/499/d"
 arquivo_original: "Decretos/1993/DECRETO 499-93.pdf"
 formato_original: "pdf"

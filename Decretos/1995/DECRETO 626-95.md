@@ -3,7 +3,7 @@ titulo: "DECRETO 626-95"
 tipo: "Decreto"
 numero: "626"
 ano: 1995
-ementa: "CRIA 4 ESCOLA MUNICIPAL DE 1º GRAU \"ÉRICO VE-"
+ementa: "CRIA 4 ESCOLA MUNICIPAL DE 1º GRAU \"ÉRICO VE- RÍSSINO”, Ca sta crase rio as aaa das sta ams as e nana sra as a asa in Teses"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1995/626/d"
 arquivo_original: "Decretos/1995/DECRETO 626-95.pdf"
 formato_original: "pdf"

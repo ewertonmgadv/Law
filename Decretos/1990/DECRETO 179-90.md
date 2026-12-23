@@ -3,7 +3,7 @@ titulo: "DECRETO 179-90"
 tipo: "Decreto"
 numero: "179"
 ano: 1990
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1990/179/d"
 arquivo_original: "Decretos/1990/DECRETO 179-90.pdf"
 formato_original: "pdf"

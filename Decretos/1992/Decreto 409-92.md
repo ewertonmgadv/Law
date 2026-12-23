@@ -3,7 +3,7 @@ titulo: "Decreto 409-92"
 tipo: "Decreto"
 numero: "409"
 ano: 1992
-ementa: "suplementar no valor de CR$ B.04iL.290,25 € Cinco Milhões Ses-"
+ementa: "suplementar no valor de CR$ B.04iL.290,25 € Cinco Milhões Ses- centa e Um Mil, Novecentos & Noventa e Dois Cruzeiros, e Vinte e Cinco Centavos), para atender a seguinte dotação Orça- nentaárias SECRETARIA MUN.VIAÇÃO, OBRAS E SERV. URBANOS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/409/d"
 arquivo_original: "Decretos/1992/Decreto 409-92.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "DECRETO 545-94"
 tipo: "Decreto"
 numero: "545"
 ano: 1994
-ementa: "INSTITUI CONSELHO ADMINISTRATIVO E CONSELHO"
+ementa: "INSTITUI CONSELHO ADMINISTRATIVO E CONSELHO FISCAL DA PREVIDÊNCIA MUNICIPAL\". .........."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/545/d"
 arquivo_original: "Decretos/1994/DECRETO 545-94.pdf"
 formato_original: "pdf"

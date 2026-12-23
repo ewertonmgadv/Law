@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "3304"
 ano: 2021
 data: "2021-12-16"
-ementa: "Autoriza o Poder Executivo Municipal a realizar a desafetação e afetação de imóvel que menciona e dá outras pro"
+ementa: "Autoriza o Poder Executivo Municipal a realizar a desafetação e afetação de imóvel que menciona e dá outras pro vidências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2021/3304/l"
 arquivo_original: "Leis/Leis 2021/Lei n. 3304 2021-Proj.145-alteração de uso da área-afetação-Lote 05B-Parque das Emas.doc"
 formato_original: "doc"

@@ -3,7 +3,7 @@ titulo: "DECRETO 051-89"
 tipo: "Decreto"
 numero: "51"
 ano: 1989
-ementa: "ABRE CREDITO ADICIONAL SUPLELINTPAR E DA OU"
+ementa: "ABRE CREDITO ADICIONAL SUPLELINTPAR E DA OU TRAS PROVIDÍNCIAS y"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/51/d"
 arquivo_original: "Decretos/1989/DECRETO 051-89.pdf"
 formato_original: "pdf"

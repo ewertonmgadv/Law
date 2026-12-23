@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "399"
 ano: 1992
 data: "4499-11-30"
-ementa: "suplementar no valor de CR$ 45,.800,.000,00 (Quinze Milhões é"
+ementa: "suplementar no valor de CR$ 45,.800,.000,00 (Quinze Milhões é Oitocentos Mil Cruzeiros), para atender as seguintes dotações Orçamentárias! SECRETARIA MUNICIPAL DE FINANÇAS GABINETE DO SECRETARIO"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/399/d"
 arquivo_original: "Decretos/1992/Decreto 399-92.pdf"
 formato_original: "pdf"

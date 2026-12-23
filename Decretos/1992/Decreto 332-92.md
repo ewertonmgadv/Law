@@ -3,7 +3,7 @@ titulo: "Decreto 332-92"
 tipo: "Decreto"
 numero: "332"
 ano: 1992
-ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CRÉDITO ADICIONAL SUPLEMENTAR E DA OU- TRAS TROS TARNDAD o vs ds oo e fes USA SR"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/332/d"
 arquivo_original: "Decretos/1992/Decreto 332-92.pdf"
 formato_original: "pdf"

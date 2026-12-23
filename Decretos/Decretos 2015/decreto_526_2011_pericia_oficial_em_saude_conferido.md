@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "526"
 ano: 2011
 data: "2011-05-30"
-ementa: "Dispõe sobre a concessão de licença para tratamento de saúde do"
+ementa: "Dispõe sobre a concessão de licença para tratamento de saúde do servidor e para o acompanhamento de pessoa de sua família."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/526/d"
 arquivo_original: "Decretos/Decretos 2015/decreto_526_2011_pericia_oficial_em_saude_conferido.pdf"
 formato_original: "pdf"

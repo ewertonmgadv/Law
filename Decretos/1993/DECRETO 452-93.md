@@ -3,7 +3,7 @@ titulo: "DECRETO 452-93"
 tipo: "Decreto"
 numero: "452"
 ano: 1993
-ementa: "DETERMINA A RETENÇÃO, NA ORIGEM, DE UMA VIA"
+ementa: "DETERMINA A RETENÇÃO, NA ORIGEM, DE UMA VIA DO CONHECIMENTO DE FRETE\"............0000.00"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/452/d"
 arquivo_original: "Decretos/1993/DECRETO 452-93.pdf"
 formato_original: "pdf"

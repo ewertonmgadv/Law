@@ -3,7 +3,7 @@ titulo: "DECRETO 431-93"
 tipo: "Decreto"
 numero: "431"
 ano: 1993
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E Dá OUTRAS PROVIDENCIAS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/431/d"
 arquivo_original: "Decretos/1993/DECRETO 431-93.pdf"
 formato_original: "pdf"

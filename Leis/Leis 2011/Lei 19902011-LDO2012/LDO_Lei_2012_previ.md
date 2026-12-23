@@ -4,7 +4,7 @@ tipo: "Lei Ordinária"
 numero: "1954"
 ano: 2011
 data: "2011-07-14"
-ementa: "Dispõe sobre as diretrizes para a elaboração da"
+ementa: "Dispõe sobre as diretrizes para a elaboração da lei orçamentária para o exercício de 2012 e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2011/1954/l"
 arquivo_original: "Leis/Leis 2011/Lei 19902011-LDO2012/LDO_Lei_2012_previ.pdf"
 formato_original: "pdf"

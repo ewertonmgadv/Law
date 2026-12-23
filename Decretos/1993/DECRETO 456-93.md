@@ -3,7 +3,7 @@ titulo: "DECRETO 456-93"
 tipo: "Decreto"
 numero: "456"
 ano: 1993
-ementa: "REGULAMENTA A CONSTRUÇÃO DE CALÇADAS E DÁ"
+ementa: "REGULAMENTA A CONSTRUÇÃO DE CALÇADAS E DÁ OUTRAS PROVIDÊNCIAS\". ......ccccccccerceso"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/456/d"
 arquivo_original: "Decretos/1993/DECRETO 456-93.pdf"
 formato_original: "pdf"

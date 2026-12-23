@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2155"
 ano: 2010
 data: "2010-11-19"
-ementa: "Abre Crédito Adicional Suplementar e dá"
+ementa: "Abre Crédito Adicional Suplementar e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2010/2155/d"
 arquivo_original: "Decretos/Decretos 2010/Dec 2155 2010 - Suplementação.doc"
 formato_original: "doc"

@@ -3,7 +3,7 @@ titulo: "DECRETO 474-93"
 tipo: "Decreto"
 numero: "474"
 ano: 1993
-ementa: "REAJUSTA A U.F.L.- UNIDADE FISCAL DE LUCAS-"
+ementa: "REAJUSTA A U.F.L.- UNIDADE FISCAL DE LUCAS- E DA OUTRAS PROVIDÊNCIAS\". ......ccccrece os"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1993/474/d"
 arquivo_original: "Decretos/1993/DECRETO 474-93.pdf"
 formato_original: "pdf"

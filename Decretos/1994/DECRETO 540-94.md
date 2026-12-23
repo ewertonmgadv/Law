@@ -3,7 +3,7 @@ titulo: "DECRETO 540-94"
 tipo: "Decreto"
 numero: "540"
 ano: 1994
-ementa: "REAJUSTA A UFL «= UNIDADE FISCAL DE LUCAS — E DÁ OUTRAS"
+ementa: "REAJUSTA A UFL «= UNIDADE FISCAL DE LUCAS — E DÁ OUTRAS PROVIDÊNCIAS\"... ccececesccccereccecerceccccccerereeoo ."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/540/d"
 arquivo_original: "Decretos/1994/DECRETO 540-94.pdf"
 formato_original: "pdf"

@@ -3,7 +3,7 @@ titulo: "Decreto 331-92"
 tipo: "Decreto"
 numero: "331"
 ano: 1992
-ementa: "PRORROGA PRAZO DE PAGAMENTO DE IPTU"
+ementa: "PRORROGA PRAZO DE PAGAMENTO DE IPTU 20 DE ABRIL DE 1.992"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1992/331/d"
 arquivo_original: "Decretos/1992/Decreto 331-92.pdf"
 formato_original: "pdf"

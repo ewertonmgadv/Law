@@ -3,7 +3,7 @@ titulo: "DECRETO 559-94"
 tipo: "Decreto"
 numero: "559"
 ano: 1994
-ementa: "PRORROGA PRAZ B PAGAMENTO DE IePeTeDo E DA"
+ementa: "PRORROGA PRAZ B PAGAMENTO DE IePeTeDo E DA S, Prefeito Municipal de Lu- Lã PAULO VICENTE NUN! cas do Rio Verde, Estado de Mato Grosso, no uso de suas atri"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/559/d"
 arquivo_original: "Decretos/1994/DECRETO 559-94.pdf"
 formato_original: "pdf"

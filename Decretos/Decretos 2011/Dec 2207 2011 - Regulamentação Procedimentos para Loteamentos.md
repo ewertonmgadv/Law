@@ -4,7 +4,7 @@ tipo: "Decreto"
 numero: "2207"
 ano: 2011
 data: "2011-04-13"
-ementa: "Aprova o Manual de Procedimentos para"
+ementa: "Aprova o Manual de Procedimentos para Aprovação de Loteamentos no âmbito do Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2011/2207/d"
 arquivo_original: "Decretos/Decretos 2011/Dec 2207 2011 - Regulamentação Procedimentos para Loteamentos.pdf"
 formato_original: "pdf"

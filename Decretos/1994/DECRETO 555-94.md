@@ -3,7 +3,7 @@ titulo: "DECRETO 555-94"
 tipo: "Decreto"
 numero: "555"
 ano: 1994
-ementa: "REAJUSTA A UcFoLo - UNIDADE FISCAL DE LUCAS"
+ementa: "REAJUSTA A UcFoLo - UNIDADE FISCAL DE LUCAS E DA OUTRAS PROVIDÊNCIAS assi «ques cad dEUS"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1994/555/d"
 arquivo_original: "Decretos/1994/DECRETO 555-94.pdf"
 formato_original: "pdf"

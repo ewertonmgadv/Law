@@ -3,7 +3,7 @@ titulo: "Decreto 260-91"
 tipo: "Decreto"
 numero: "260"
 ano: 1991
-ementa: "ALTERA REDAÇÃO DO DECRETO Nº 216/90 QUE"
+ementa: "ALTERA REDAÇÃO DO DECRETO Nº 216/90 QUE CONSTITUI O CONSELHO MUNICIPAL DE SAUDE"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1991/260/d"
 arquivo_original: "Decretos/1991/Decreto 260-91.pdf"
 formato_original: "pdf"

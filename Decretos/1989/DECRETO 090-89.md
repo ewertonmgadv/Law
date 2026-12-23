@@ -3,7 +3,7 @@ titulo: "DECRETO 090-89"
 tipo: "Decreto"
 numero: "90"
 ano: 1989
-ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OU-"
+ementa: "ABRE CREDITO ADICIONAL SUPLEMENTAR E DA OU- TRAS FROVIDÊNCIAS à HAROLDO KOTHRADE, Prefeito Hunicipal de Lucas do Rio Verde, Estado go, usando das atribuições que lhe são conferidas por Lei e espe-"
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/1989/90/d"
 arquivo_original: "Decretos/1989/DECRETO 090-89.pdf"
 formato_original: "pdf"
