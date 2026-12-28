@@ -43,13 +43,15 @@ def padrao(ato):
     if not m: raise ValueError(f"ato fora do formato 'LC|Lei|Decreto número/ano': {ato}")
     t, n, a = m.groups()
     num = (n[:-3] + r"\.?" + n[-3:]) if len(n) > 3 else n
-    return re.compile(TIPO[t] + r"(?:\s+municipal|\s+ordinaria)*\s*(?:n[o.]*\s*)?0*" + num + r"(?!\d|\.\d)(.{0,45})"), a
+    tipo = r"(?P<lc>" + TIPO["LC"] + r")|\blei\b" if t == "LC" else TIPO[t]   # LC citada só como "Lei nº 42/2006"
+    return re.compile(r"(?:" + tipo + ")" + r"(?:\s+municipal|\s+ordinaria)*\s*(?:n[o.]*\s*)?0*" + num + r"(?!\d|\.\d)(?P<fim>.{0,45})"), a
 
 def cita(texto, ato):
     """None | 'cita' | 'altera ou revoga'. Descarta se o ano logo após o número for outro (ex.: lei federal)."""
     rx, ano = padrao(ato); achou = None
     for m in rx.finditer(texto):
-        y = re.search(r"^\s*/\s*(\d{4}|\d{2})\b|\b((?:19|20)\d\d)\b", m.group(1))
+        y = re.search(r"^\s*/\s*(\d{4}|\d{2})\b|\b((?:19|20)\d\d)\b", m.group("fim"))
+        if ato.startswith("LC") and not m.group("lc") and not y: continue     # "Lei nº 42" sem ano: ambíguo
         if y:
             v = y.group(1) or y.group(2)
             if v not in (ano, ano[2:]): continue
