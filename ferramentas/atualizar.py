@@ -8,7 +8,7 @@ Uso: atualizar.py <fonte> <repo> <lista.txt>
   <lista.txt> linhas "data;acao;caminho relativo" (acao = novo | atualizado), do copiados.log
 
 Etapas: remove .md antigos dos atualizados -> converte (lote.py) -> descarta reservas e minutas
--> imagens (imagens.py) -> metadados (metadados.py --dedup) -> índices (indice.py).
+-> imagens (imagens.py) -> metadados (metadados.py --dedup) -> índices (indice.py) -> fichas (conferir_fichas.py).
 Imprime um resumo JSON na última linha.
 """
 import sys, re, json, subprocess, shutil
@@ -74,4 +74,12 @@ novos = [p for p in novos if p.exists()]
 resumo = {"convertidos": [str(p.relative_to(REPO)) for p in novos],
           "reservas_ignoradas": reservas,
           "atualizados": [c for a, c in itens if a == "atualizado"]}
+
+# 5) fichas: aponta as que podem ter sido afetadas pelos atos novos (Fichas/LEIAME.md)
+try:
+    fichas = json.loads(run(F / "conferir_fichas.py", REPO, "--gravar").stdout.strip().splitlines()[-1])
+    resumo["fichas_com_pendencia"] = fichas["fichas_com_pendencia"]
+    resumo["fichas_erros"] = fichas["erros"]
+except Exception as e:                       # a conferência nunca impede a sincronização
+    resumo["fichas_erros"] = [f"conferência não executada: {e}"]
 print(json.dumps(resumo, ensure_ascii=False))

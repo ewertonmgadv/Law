@@ -10,6 +10,7 @@ Acervo de atos normativos (Lei Orgânica, leis complementares, leis ordinárias 
 Leis Complementares/   leis complementares (mesma estrutura de pastas do acervo original)
 Leis/                  leis ordinárias, Lei Orgânica e emendas, Regimento Interno, legislação de servidores
 Decretos/              decretos de 1989 a 2026
+Fichas/                fichas de consulta por tema (leia Fichas/LEIAME.md)
 INDICE.md              resumo, com links para os índices por tipo
 indices/               índice descritivo por tipo (número, data, ementa, link do portal, arquivo)
 indice.json            todos os metadados em formato de dados

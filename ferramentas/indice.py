@@ -9,7 +9,7 @@ EXCLUIR = [a.split("=",1)[1] for a in sys.argv[2:] if a.startswith("--excluir=")
 itens = []
 for md in sorted(REPO.rglob("*.md")):
     rel = md.relative_to(REPO)
-    if rel.parts[0].startswith(".") or rel.parts[0] in ["indices", "ferramentas"] + EXCLUIR or rel.name in ("README.md", "INDICE.md"):
+    if rel.parts[0].startswith(".") or rel.parts[0] in ["indices", "ferramentas", "Fichas"] + EXCLUIR or rel.name in ("README.md", "INDICE.md"):
         continue
     txt = md.read_text(encoding="utf-8", errors="replace")
     m = re.match(r"---\n(.*?)\n---\n", txt, re.S)

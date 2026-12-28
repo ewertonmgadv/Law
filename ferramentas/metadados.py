@@ -179,5 +179,5 @@ if __name__ == "__main__":
         print(len(rem), "PDFs duplicados removidos")
         Path("/home/claude/dedup_log.json").write_text(json.dumps(rem, ensure_ascii=False, indent=1))
     for md in sorted(REPO.rglob("*.md")):
-        if md.name in ("README.md", "INDICE.md") or md.relative_to(REPO).parts[0].startswith("."): continue
+        if md.name in ("README.md", "INDICE.md") or md.relative_to(REPO).parts[0].startswith(".") or md.relative_to(REPO).parts[0] == "Fichas": continue
         processar(md)
