@@ -7,5 +7,5 @@ Gerado automaticamente a partir do cabeçalho de cada arquivo. Ementa, número e
 | Lei Orgânica | 36 | 0 | [indices/lei-organica.md](indices/lei-organica.md) |
 | Lei Complementar | 354 | 230 | [indices/lei-complementar.md](indices/lei-complementar.md) |
 | Lei Ordinária | 5415 | 641 | [indices/lei-ordinaria.md](indices/lei-ordinaria.md) |
-| Decreto | 8064 | 148 | [indices/decreto.md](indices/decreto.md) |
+| Decreto | 8068 | 148 | [indices/decreto.md](indices/decreto.md) |
 | Regimento Interno | 5 | 0 | [indices/regimento-interno.md](indices/regimento-interno.md) |
