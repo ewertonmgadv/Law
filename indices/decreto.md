@@ -1,6 +1,6 @@
 # Decreto — índice descritivo
 
-8068 atos e 148 anexos. Colunas: número, ano, data, ementa (ou título do arquivo), link do portal leis.org e arquivo no repositório.
+8069 atos e 148 anexos. Colunas: número, ano, data, ementa (ou título do arquivo), link do portal leis.org e arquivo no repositório.
 
 | Nº | Ano | Data | Ementa | Portal | Arquivo | Obs. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8072,6 +8072,7 @@
 | 7726 | 2026 | 2026-12-22 | Dec. 7726 2026 - Feriados e Pontos Facultativos 2027 | [abrir](https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7726/d) | [Dec. 7726 2026 - Feriados e Pontos Facultativos 2027](../Decretos/Decretos%202026/Dec.%207726%202026%20-%20Feriados%20e%20Pontos%20Facultativos%202027.md) |  |
 | 7727 | 2026 | 2026-12-23 | Abre Crédito Suplementar e dá outras Providências. | [abrir](https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7727/d) | [Dec. 7727 2026 - Abre Crédito Suplementar - R$ 636.200,00](../Decretos/Decretos%202026/Dec.%207727%202026%20-%20Abre%20Crédito%20Suplementar%20-%20R$%20636.200,00.md) |  |
 | 7730 | 2026 | 2026-12-28 | Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS-FUNDEB, para a Gestão 2027/2030, e dá outras providências. | [abrir](https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7730/d) | [Dec. 7730 2026 - Nomeia Membros para Compor o CACS FUNDEB](../Decretos/Decretos%202026/Dec.%207730%202026%20-%20Nomeia%20Membros%20para%20Compor%20o%20CACS%20FUNDEB.md) |  |
+| 7732 | 2026 | 2026-12-29 | Altera o Anexo Único do Decreto nº 7.022, de 17 de outubro de 2024, que “Regulariza a instalação das Unidades de Saúde do Município. | [abrir](https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7732/d) | [Dec. 7732 2026 - Alt. Dec. 7022 2024 - Inclui UBSs Parque da](../Decretos/Decretos%202026/Dec.%207732%202026%20-%20Alt.%20Dec.%207022%202024%20-%20Inclui%20UBSs%20Parque%20das%20Emas%20e%20Araras.md) |  |
 
 ## Anexos
 
