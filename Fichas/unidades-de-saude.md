@@ -29,7 +29,7 @@ atos_vistos: ["Decretos/Decretos 2026/Dec. 7732 2026 - Alt. Dec. 7022 2024 - Inc
 
 ## Pontos a confirmar
 
-- O texto do Decreto 7732/2026 traz no cabeçalho "Decreto nº 7.730", número já usado pelo decreto do CACS-FUNDEB de 28/12/2026; no acervo foi adotado o número do nome do arquivo (7732). Confirmar o número no portal e a data de publicação.
+- Data de publicação do Decreto 7732/2026 (início da vigência, art. 2º) não consta do acervo.
 - O arquivo "Dec. 6720 2024 - Regulariza a Implantação das unidades de saúde" contém o texto do Decreto 6477/2023.
 
 ## Pendências
