@@ -132,6 +132,8 @@ def processar(md: Path):
     if ocr and n_nome:                      # OCR lê mal números do cabeçalho: vale o nome do arquivo
         t.pop("numero_texto", None)
     numero = t.get("numero_texto") or n_nome
+    if meta.get("numero_manual"):           # número corrigido à mão (ex.: texto com número errado): prevalece
+        numero = str(meta["numero_manual"]); t.pop("numero_texto", None)
     ano = (a_nome if ocr and a_nome else None) or t.get("ano_texto") or a_nome
     if t.get("numero_texto") and n_nome and t["numero_texto"] != n_nome:
         meta["numero_nome_arquivo"] = n_nome          # divergência: registra para conferência

@@ -1,19 +1,19 @@
 ---
-titulo: "Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m²"
+titulo: "Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m²"
 tipo: "Lei Ordinária"
 numero: "4011"
 ano: 2026
 data: "2026-10-29"
 ementa: "Autoriza o Poder Executivo Municipal a promover a recomposição parcial da permuta autorizada pela Lei nº 3.452, de 14 de dezembro de 2022, mediante restituição de fração de imóvel ao Centro Educacional Piaget Ltda., ressarcimento de valores ao Município de Lucas do Rio Verde e dá outras providências."
 link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/lei-ordinaria/2026/4011/l"
-arquivo_original: "Leis/Leis 2026/Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m².docx"
+arquivo_original: "Leis/Leis 2026/Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m².docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
-data_conversao: "2026-12-22"
+data_conversao: "2026-12-30"
 imagens: 3
-pasta_imagens: "Leis/Leis 2026/Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² - imagens"
+pasta_imagens: "Leis/Leis 2026/Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² - imagens"
 ---
-# Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m²
+# Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m²
 
 LEI Nº 4.011, DE 29 DE OUTUBRO DE 2026.
 
@@ -101,8 +101,8 @@ Lucas do Rio Verde – MT, 29 de outubro de 2026.
 
 ## Imagens do documento
 
-Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² - imagens/`:
+Este anexo é visual (mapa, planta ou documento escaneado). Imagens em `Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² - imagens/`:
 
-![Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 1](Lei%204011%202026%20-%20Proj.%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-01.jpg)
-![Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 2](Lei%204011%202026%20-%20Proj.%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-02.jpg)
-![Lei 4011 2026 - Proj. 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 3](Lei%204011%202026%20-%20Proj.%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-03.jpg)
+![Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 1](Lei%204011%202026-PL%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-01.jpg)
+![Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 2](Lei%204011%202026-PL%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-02.jpg)
+![Lei 4011 2026-PL 70 2026 - Recomposição Parcial Permuta PIAGET - 450m² – imagem 3](Lei%204011%202026-PL%2070%202026%20-%20Recomposi%C3%A7%C3%A3o%20Parcial%20Permuta%20PIAGET%20-%20450m%C2%B2%20-%20imagens/imagem-03.jpg)

@@ -11,6 +11,7 @@ formato_original: "docx"
 metodo_conversao: "extracao_texto"
 data_conversao: "2026-12-29"
 numero_no_texto: "7730"
+numero_manual: "7732"
 observacao: "O texto do ato diz Decreto nº 7.730, número já usado pelo decreto do CACS-FUNDEB; adotado o número 7732 do nome do arquivo. Confirmar no portal."
 ---
 # Dec. 7732 2026 - Alt. Dec. 7022 2024 - Inclui UBSs Parque das Emas e Araras
