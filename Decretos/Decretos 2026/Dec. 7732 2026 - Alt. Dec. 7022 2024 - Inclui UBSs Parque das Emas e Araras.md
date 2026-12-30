@@ -9,14 +9,11 @@ link: "https://leis.org/prefeitura/mt/lucas-do-rio-verde/lei/decreto/2026/7732/d
 arquivo_original: "Decretos/Decretos 2026/Dec. 7732 2026 - Alt. Dec. 7022 2024 - Inclui UBSs Parque das Emas e Araras.docx"
 formato_original: "docx"
 metodo_conversao: "extracao_texto"
-data_conversao: "2026-12-29"
-numero_no_texto: "7730"
-numero_manual: "7732"
-observacao: "O cabeçalho do texto diz Decreto nº 7.730 por erro material; o número correto é 7732 (confirmado)."
+data_conversao: "2026-12-30"
 ---
 # Dec. 7732 2026 - Alt. Dec. 7022 2024 - Inclui UBSs Parque das Emas e Araras
 
-DECRETO Nº 7.730, DE 29 DE DEZEMBRO DE 2026.
+DECRETO Nº 7.732, DE 29 DE DEZEMBRO DE 2026.
 
 Altera o Anexo Único do Decreto nº 7.022, de 17 de outubro de 2024, que “Regulariza a instalação das Unidades de Saúde do Município.”
 
